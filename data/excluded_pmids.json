@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "items": {
     "pmid:24926861": {
       "uid": "pmid:24926861",
@@ -16773,6 +16773,34 @@
       "method": "llm",
       "date": "2026-11-28",
       "source": "europepmc"
+    },
+    "doi:10.64898/2026.11.22.767178": {
+      "uid": "doi:10.64898/2026.11.22.767178",
+      "pmid": "",
+      "doi": "10.64898/2026.11.22.767178",
+      "title": "Diverse ecological pressures govern microbial heterogeneity across dark ocean ecosystems",
+      "journal": "bioRxiv",
+      "pub_date": "2026-11-28",
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "深海热液与氧最小带微生物生态研究，纯环境生态，无医学或方法学贡献。",
+      "method": "llm",
+      "date": "2026-11-29",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.11.27.769469": {
+      "uid": "doi:10.64898/2026.11.27.769469",
+      "pmid": "",
+      "doi": "10.64898/2026.11.27.769469",
+      "title": "Geomicrobiology of small primary and secondary lava caves at Capulin Volcano National Monument, NM, USA",
+      "journal": "bioRxiv",
+      "pub_date": "2026-11-28",
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "研究火山岩洞微生物群落，属环境/地质微生物生态，无人类医学或生物信息学方法贡献。",
+      "method": "llm",
+      "date": "2026-11-29",
+      "source": "biorxiv"
     }
   }
 }

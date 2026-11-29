@@ -1,0 +1,357 @@
+[
+  {
+    "uid": "pmid:43106157",
+    "source": "europepmc",
+    "pmid": "43106157",
+    "doi": "10.1080/19490976.2026.2770281",
+    "title": "A precision acetate-producing probiotic alters brain metabolism, reduces neuroinflammation, and modifies brain gene expression in pre-symptomatic APOE4 mice",
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-11-28",
+    "authors": "Aware C; Rezek M; Kurdi S; Bresette N; Woods C et al.",
+    "abstract": "The apolipoprotein E4 (APOE4) allele is the strongest genetic risk factor for late-onset Alzheimer's disease (AD) and is associated with early cerebral metabolic dysfunction and gut microbial dysbiosis, particularly depletion of acetate-producing bacteria. Here, we first demonstrated reduced acetate utilization and astrocytic oxidative metabolism in 7-8-month-old APOE4 mice compared with APOE3 mice, with statistically significant deficits observed in females. Building on these findings, we evaluated a precision probiotic intervention using the acetate-producing strain <i>Bifidobacterium animalis</i> subsp. <i>lactis</i> ATCC 27536. Treatment began at 3 months of age, before significant brain metabolic deficits emerged, to assess its effects on brain metabolism and neuroinflammation in APOE4 mice. We found that the probiotic supplementation enriched <i>B. animalis</i> and other carbohydrate-fermenting taxa and altered brain metabolite profiles consistent with changes in energy metabolism, with TCA-associated changes particularly evident in females. It also reduced microglial reactivity and, in exploratory spatial transcriptomic analyzes, was associated with transcriptional changes in excitatory and inhibitory neurons within hippocampal and prefrontal cortical circuits. Together, these findings identify early astrocytic metabolic dysfunction as a hallmark of APOE4 and demonstrate that precision probiotics can alter host metabolism and neuroimmune homeostasis, supporting further investigation of this pathway in APOE4 carriers. This work highlights the gut-derived acetate pathway as a candidate mechanism and supports precision microbiome interventions to protect against brain metabolic vulnerability and reduce AD risk in asymptomatic APOE4 carriers.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "Alzheimer's disease",
+      "Acetate",
+      "Metabolomics",
+      "Apoe4",
+      "Gut–brain Axis",
+      "Astrocyte Metabolism",
+      "Precision Probiotics",
+      "Spatial Single-cell Transcriptomics"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "症状前APOE4小鼠存在早期星形胶质细胞代谢缺陷，产乙酸益生菌可改变脑代谢、降低神经炎症并调节脑基因表达。",
+    "innovation": "使用产乙酸精准益生菌Bifidobacterium animalis subsp. lactis ATCC 27536在症状前APOE4小鼠中进行干预 | 识别早期星形胶质细胞代谢功能障碍为APOE4特征 | 结合脑代谢物分析与探索性空间转录组分析益生菌对海马和前额叶皮质回路的影响",
+    "limitation": "空间转录组分析为探索性",
+    "study_object": "小鼠（APOE4/APOE3） + 脑组织与肠道菌群 + 益生菌干预、脑代谢物分析和空间转录组",
+    "disease": "阿尔茨海默病（APOE4携带者，症状前）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106157/",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "pmid:43104782",
+    "source": "europepmc",
+    "pmid": "43104782",
+    "doi": "10.1080/19490976.2026.2755645",
+    "title": "Prenatal stress shapes maternal microbiota and immune programming: consequences for neonatal colonization and long-term health",
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-11-28",
+    "authors": "Cenac N; Barascud R; Maurel S; Sakanwi J; Saoudi A.",
+    "abstract": "Prenatal stress is a major determinant of developmental programming, acting through integrated neuroendocrine, immune, and microbial pathways. Activation of the maternal hypothalamic-pituitary-adrenal axis alters fetal exposure to glucocorticoids and inflammatory signals, reshaping immune ontogeny and inducing long-lasting epigenetic modifications. In parallel, maternal microbial ecosystems, including gut, vaginal, and mammary microbiota, undergo stress-dependent remodeling, affecting the composition and function of vertically transmitted microbial communities. Early-life colonization, driven by pioneer species that regulate redox balance and nutrient availability, is therefore particularly sensitive to these alterations. Disrupted host-microbiota interactions contribute to persistent immune imbalance and increased susceptibility to infectious, allergic, autoimmune, and inflammatory diseases. Together, these findings position prenatal stress as an intergenerational regulator of microbiota-dependent immune programming.",
+    "pub_types": [
+      "Review",
+      "Journal Article"
+    ],
+    "article_type": "综述",
+    "keywords": [
+      "Immunity",
+      "Microbiota",
+      "Developmental programming",
+      "Prenatal Stress",
+      "Gut-brain Axis"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "综述产前应激通过神经内分泌-免疫-微生物通路重塑母体微生物群并影响子代定植与免疫编程。",
+    "innovation": "提出产前应激是微生物群依赖免疫编程的代际调节因素 | 整合神经内分泌、免疫和微生物通路阐释产前应激影响 | 强调母体肠道、阴道和乳腺微生物群重塑对垂直传播及早期定植的影响",
+    "limitation": "未描述",
+    "study_object": "母婴宿主；肠道、阴道和乳腺微生物群；技术类型未描述",
+    "disease": "感染性疾病、过敏性疾病、自身免疫性疾病、炎症性疾病",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43104782/",
+    "topic_hits": [
+      "microbial communities",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.11.25.769217",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.11.25.769217",
+    "title": "Dietary fibre hierarchical structure determines gut microbiota responses to apple (poly)phenols through metabolite-associated microbial guilds",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-11-28",
+    "authors": "Lopez-Rodulfo; I. M.; Swackhamer; C.; Bechtner; J.; Fang; F.; Hamaker et al.",
+    "abstract": "Dietary fibres frequently coexist in the colon with vacuole-derived (poly)phenolic compounds following consumption of whole and minimally processed plant foods or combinations of dietary sources. However, whether (poly)phenols can direct microbial community composition and metabolic outputs during fibre fermentation, and whether such effects depend on fibre composition and physical assembly, remains unknown, possibly explaining inconsistent (poly)phenol clinical outcomes. Here, we investigated how dietary fibre hierarchical structural assembly and vacuole-derived (poly)phenols interact to shape gut microbial community composition and metabolite output. We developed tunable, (poly)phenol-free bacterial analogues of dicotyledonous primary cell walls, enabling comparison with compositionally matched but unstructured polysaccharide mixtures. Using a fully characterised apple (poly)phenol extract at physiologically relevant colonic concentrations and human faecal inocula, we show that (poly)phenols had minimal effects on overall microbial community composition and diversity but significantly altered microbial metabolic outputs. These changes were associated with subtle, context-dependent shifts in taxa assigned to putative saccharolytic and proteolytic guilds based on taxon-metabolite correlations. However, these effects occurred only within specific fermentation contexts characterized by low fermentability (e.g., cellulose and physically-assembled cell walls) or slowly fermentable substrates (xyloglucan), but not rapidly fermentable substrates (e.g., pectin or unstructured polysaccharide blends). Results revealed a hierarchical framework of microbial fermentation in which fibre composition defines metabolic potential, physical assembly governs substrate accessibility and fermentation dynamics, and (poly)phenols unlock utilization of recalcitrant dietary fibres through context-dependent trophic and antimicrobial (duplibiotic) effects on specialized microbial guilds, establishing fibre composition and physical assembly as key determinants of microbiota responses to dietary (poly)phenols.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "利用人粪便接种物和可调控纤维结构体外发酵，揭示苹果多酚仅在低或慢发酵纤维背景下改变菌群代谢输出。",
+    "innovation": "构建无多酚、可调控的细菌细胞壁类似物，并与组成匹配但无结构的多糖混合物比较 | 发现多酚对整体菌群组成和多样性影响小，但显著改变代谢输出且效应依赖纤维组成与物理组装 | 提出多酚通过情境依赖的双重生物效应对特殊微生物功能类群起作用",
+    "limitation": "未描述",
+    "study_object": "人类肠道 + 人粪便接种物 + 体外发酵（可调控细胞壁类似物与苹果多酚提取物）",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.11.25.769217",
+    "topic_hits": [
+      "microbial community",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.11.23.768725",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.11.23.768725",
+    "title": "A Method to Correct Internal Standard Normalization Errors in Sequencing Data",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-11-28",
+    "authors": "Graham; R.; Tikhonov; M.",
+    "abstract": "Measuring the absolute abundances of microbial communities using only sequencing requires the introduction of an internal DNA standard to all samples. However, any error in the measurement of the internal standard becomes a systematic error propagated to all taxa in a sample. In this work we present a method utilizing random combinations of low-count sequences to detect and correct these systematic errors. When applied to sequencing data from Lee et al. (2025), the method reduced replicate-replicate variance in 66% of samples and did not increase replicate-replicate variance in the remaining samples. This is consistent with a systematic error that is not present in all samples but can be significant when it occurs. Additionally, we show that prior expectations based on the experiment can be incorporated into the method to improve corrections further.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "ecology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "提出利用低计数序列随机组合检测并校正内标归一化系统误差的方法，在66%样本中降低重复间方差。",
+    "innovation": "利用低计数序列随机组合检测并校正内标归一化系统误差 | 可将基于实验的先验期望纳入方法以进一步改进校正",
+    "limitation": "仅在Lee等（2025）的测序数据上验证",
+    "study_object": "微生物群落 + 未描述样本类型 + 测序数据/内标归一化",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.11.23.768725",
+    "topic_hits": [
+      "microbial communities"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.05.25.727473",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.05.25.727473",
+    "title": "Protozoan Anaerobic Metabolism Emits Acetaldehyde as a Volatile Infochemical Driving Bacterial Biofilm Dispersal",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-11-28",
+    "authors": "Murugan; P. A.; Mahapatra; S.; Trebicz-Geffen; M.; Ankri; S.; Kolodkin-Gal et al.",
+    "abstract": "Entamoeba histolytica (Eh) is a formidable intestinal pathogen, yet the ecological principles governing its invasion of the gut microbiome remain elusive. Upon colonization, Eh encounters resident bacteria typically sequestered within aggregates and biofilms. While Eh utilizes cysteine proteinases to degrade biofilm matrices and access bacterial prey, the strategies bacteria employ to sense and evade this predation are largely unknown. Here, we identify a metabolic signalling axis that allows the probiotic bacterium Bacillus subtilis to perceive and respond to predatory Eh. In the absence of mitochondria, Eh relies on fermentative glycolysis, using alcohol dehydrogenase to produce distinct metabolic byproducts. Using quantitative proteomics and single-cell imaging, we demonstrate that B. subtilis detects the Eh-derived metabolite acetaldehyde as a proxy for predator presence. By mapping the acetaldehyde-responsive regulatory network, we show how this metabolic input is transduced to control the motility machinery, while our data suggest that the broader predatory secretome acts as a multi-modal signal influencing multiple bacterial physiological programs. This chemical cue triggers a rapid phenotypic switch in B. subtilis, driving a transition towards a motile, planktonic \"flight\" response. Our findings reveal that commensal bacteria exploit the unique metabolic signature of anaerobic parasites to coordinate defensive behaviours, highlighting how inter-kingdom signalling shapes microbiome architecture during infection.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "发现溶组织内阿米巴发酵产生的乙醛被枯草芽孢杆菌感知，触发其运动性浮游逃逸反应，揭示跨物种代谢信号塑造菌群结构。",
+    "innovation": "鉴定乙醛作为厌氧寄生虫来源的挥发性信息化学物质，介导跨物种信号传递 | 绘制枯草芽孢杆菌中乙醛响应的调控网络，阐明代谢输入如何转导至运动机器 | 提出寄生secretome作为多模态信号影响细菌多种生理程序",
+    "limitation": "研究聚焦于溶组织内阿米巴与枯草芽孢杆菌的二元互作，摘要未涉及复杂肠道菌群或体内验证",
+    "study_object": "肠道病原体溶组织内阿米巴与益生菌枯草芽孢杆菌共培养体系 + 定量蛋白质组学与单细胞成像",
+    "disease": "溶组织内阿米巴感染",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.05.25.727473",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.1101/2024.09.03.610885",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.1101/2024.09.03.610885",
+    "title": "A replication-centered phylogeny illuminates the evolutionary landscape of bacterial plasmids",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-11-28",
+    "authors": "Nishimura; Y.; Kaneko; K.; Kamijo; T.; Isogai; N.; Morishita et al.",
+    "abstract": "Plasmids are amongst the most influential engines of bacterial evolution and horizontal gene transfer, fueling the global spread of traits such as antimicrobial resistance. Their deep evolutionary relationships, however, remain difficult to resolve because current classification schemes are constrained by host range and nucleotide similarity. Replication initiation proteins (RIPs), which govern plasmid persistence and diversification, also remain poorly annotated across public databases. Here we establish PInc, a curated and experimentally grounded replicon classification framework anchored in historically defined incompatibility groups of Pseudomonas plasmids. Homology searches beyond PInc revealed that most replication initiators analyzed here share a conserved winged-helix (WH) domain, defining a broad WH RIP superfamily. Using the conserved WH region, we reconstructed a large-scale phylogeny that linked WH RIPs to over 100,000 plasmids, representing approximately half of those analyzed across public databases. This phylogeny resolved eight major clades and the deep split between the single- and double-winged-helix superclades, while revealing clade-specific host and environmental distributions and substantial RIP diversity not captured by current typing tools or annotation schemes. Together, these results overcome the historical host bias of plasmid typing and provide a replication-centered view of plasmid diversification across bacterial lineages and environments.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "建立以复制起始蛋白为核心的PInc分类框架，重建超10万质粒的系统发育，揭示八个主要分支及宿主环境分布。",
+    "innovation": "建立基于历史不相容群且经实验支持的PInc复制子分类框架 | 发现多数复制起始蛋白共享保守WH结构域，定义广谱WH RIP超家族 | 基于WH区重建关联超10万质粒的大规模系统发育，揭示八个主要分支及单/双WH超分支深分化",
+    "limitation": "未描述",
+    "study_object": "细菌质粒（假单胞菌质粒及公共数据库质粒序列）；同源搜索与系统发育分析",
+    "disease": "无",
+    "sample_size": "超过100,000个质粒（约公共数据库分析质粒的一半）",
+    "ai_done": true,
+    "url": "https://doi.org/10.1101/2024.09.03.610885",
+    "topic_hits": [
+      "antimicrobial resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.11.18.767662",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.11.18.767662",
+    "title": "Quantifying pathogen spread across scales from pairwise genetic distance distributions",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-11-28",
+    "authors": "Lefrancq; N.; Neher; R. A.; Stadler; T.",
+    "abstract": "Pathogen spread is structured across space, demographic groups, and host species. Yet quantifying movement between these states remains a central challenge of genomic epidemiology, particularly with uneven sampling. Here, we developed a scalable framework that quantifies symmetric transition rates from pairwise genetic distance distributions. In simulations, our framework recovered transition rates across diverse demographic histories and sampling schemes, and remained robust to uneven sampling intensities. Applied to SARS-CoV-2, it quantified international spread associated with human mobility and local transmission across age groups associated with social contacts. Analyses of influenza, respiratory syncytial virus, and MERS-CoV extended these results across pathogens and host systems. Together, these results establish a general framework for accurate and scalable inference of pathogen spread across scales.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genetics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发可扩展框架，从成对遗传距离分布量化病原体跨空间、人群和宿主传播率，并在多种病原体中验证。",
+    "innovation": "提出从成对遗传距离分布量化对称传播转移率的可扩展框架 | 在模拟中可恢复多种人口史和采样方案下的转移率，并对不均匀采样强度保持稳健 | 将框架应用于SARS-CoV-2、流感、呼吸道合胞病毒和MERS-CoV及不同宿主系统",
+    "limitation": "未描述",
+    "study_object": "人类/多宿主系统 + 病原体基因组序列（成对遗传距离分布） + 基因组流行病学计算框架",
+    "disease": "SARS-CoV-2感染、流感、呼吸道合胞病毒感染、MERS-CoV感染",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.11.18.767662",
+    "topic_hits": [
+      "genomic epidemiology"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.11.19.767787",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.11.19.767787",
+    "title": "MINet: a microbiome foundation model integrating microbial co-occurrence priors with abundance information",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-11-28",
+    "authors": "Zang; J.; Yang; H.; Ma; S.; Qian; K.; Liu et al.",
+    "abstract": "The composition and dynamics of microbial communities are shaped by complex ecological interactions among taxa, yet most existing microbiome foundation models rely largely on the categorical identity of microbial taxa, giving limited attention to the association structure and quantitative abundance within communities. Here we present Microbial Interaction Network (MINet), a microbiome foundation model that integrates microbial co-occurrence priors with an abundance-aware mechanism. Specifically, we construct a large-scale microbial co-occurrence network from the standardized data of the Earth Microbiome Project (EMP) to provide co-occurrence-based association priors for the model, and then pretrain MINet autoregressively on more than 260,000 microbiome samples (MicroCorpus-260K). In addition to standard attention, MINet encodes z-score-normalized abundance values as input features through a two-layer multilayer perceptron, and superimposes a co-occurrence bias matrix onto the attention scores with a learnable weight, so that the attention distribution reflects both the sequence context and interactions among microorganisms. Our results show that (i) the full model consistently outperforms ablated variants with the co-occurrence bias or abundance removed in terms of pretraining loss; (ii) on the task of predicting naphthalene degradation rates for 14-strain synthetic consortia, the Transformer architecture with abundance learning significantly outperforms the vanilla Transformer and conventional machine learning methods; (iii) on downstream tasks such as biome classification and prediction of infant gut microbiota developmental stages, MINet achieves performance comparable to or better than MGM; and (iv) in generation tasks trained on data from different environments, MINet produces ecologically plausible synthetic communities whose diversity, compositional structure and co-occurrence patterns closely match those of real communities. These findings demonstrate that explicitly incorporating microbial co-occurrence priors and abundance information into pretraining can effectively enhance the representational capacity and ecological plausibility of microbiome foundation models, providing a new modelling paradigm for community-scale microbiome analysis.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "构建整合共现先验与丰度信息的微生物组基础模型MINet，并在26万余样本上预训练，验证其表征与生态合理性优于基线。",
+    "innovation": "构建大规模地球微生物组计划共现网络作为先验，并将共现偏置以可学习权重叠加到注意力分数 | 将z-score标准化丰度经两层多层感知机编码为输入特征，实现丰度感知预训练 | 在超26万微生物组样本上自回归预训练MINet",
+    "limitation": "未描述",
+    "study_object": "多环境微生物组样本（含婴儿肠道菌群与合成菌群）+ 自回归Transformer基础模型",
+    "disease": "无",
+    "sample_size": ">260,000个微生物组样本（MicroCorpus-260K）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.11.19.767787",
+    "topic_hits": [
+      "microbial communities",
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.11.20.768241",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.11.20.768241",
+    "title": "A harmonized human glioblastoma single-cell chromatin accessibility atlas (snATAC-seq, 10 studies, 67 patients, 1.65M nuclei, 2.08M peaks)",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-11-28",
+    "authors": "Mallannagari; S.; Ngwudike; S.; Mahmoud; J.; Garcia; Y. L.; Carreon et al.",
+    "abstract": "As advancing molecular technologies begin to offer exquisite control over cellular processes, the bottleneck becomes our ability to deliver those tools into the specific cell types we want. The paradigm of identifying cell-type-specific enhancer sequences and testing their ability to drive cell-type-specific expression of transgenes has been tried with relatively impressive success in mouse models. It has not been tried to the same degree with enhancer data from humans, and certainly not in human neurological diseases that could benefit from cell-type-selective therapies. Because the first step of this process is compiling single-nucleus ATAC-sequencing data to identify cell-type-specific regions of open chromatin, we present a harmonized atlas of all publicly available IDH-WT glioblastoma snATAC-seq data at cell-type- and patient-level resolution (10 studies, 67 patients, 1,650,376 nuclei total). These are unified into a reference set containing 2,085,175 peaks. 75.7% of distal peaks are absent from the CATLAS reference adult human brain peak set, establishing the novel GBM-specific chromatin landscape across involved cell types. Peaks within recurrent CNV loci (chr7 EGFR, chr12 MDM2, chr8 MYC, chr9 CDKN2A) were flagged to distinguish copy-number inflation from genuine chromatin states. We generated per-cell-type candidate lists--malignant tumor cells, tumor-associated macrophages, resident microglia, astrocytes, oligodendrocytes, OPCs, excitatory neurons, inhibitory neurons, endothelial cells, T cells, and an unassigned but likely-malignant cluster. We focus on peaks [&ge;] 2 kb from transcriptional start sites and detected in [&ge;]60% of evaluable patients (where a patient is evaluable for a given cell type if they contribute at least 50 quality cells of that type); a peak counts as detected in a patient if [&ge;]1% of that patients cells of the target type carry [&ge;]1 Tn5 fragment at the peak. Peaks are then scored per cell type by the mean of two percentile ranks: for strength, the patient-averaged, width-normalized Tn5 fragments per cell at the peak; and for specificity, the log2FC of (target-cell-type strength/next-highest-cell-type strength). Top hits recover expected lineage markers as top-ranked elements in their expected cell types--KDR at rank 1 of the endothelial list, CD3D at rank 4 of the T cell list, and MAG at rank 29 of the oligodendrocyte list--and nominate de novo distal enhancers for every lineage. This atlas is intended to facilitate cell-type-directed therapeutics but will be useful to the broader glioblastoma field. We have made openly available the full ranked lists for all cell types, an interactive and user-friendly HTML viewer, and the underlying pseudobulk matrix, along with per-cell AnnData h5ads for each cohort and an integrated h5ad file encompassing all included studies.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "cancer biology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "整合公开IDH-WT胶质母细胞瘤snATAC-seq数据，构建67例患者统一图谱，鉴定细胞类型特异性开放染色质和候选增强子。",
+    "innovation": "整合全部公开IDH-WT胶质母细胞瘤snATAC-seq数据，构建细胞类型和患者分辨率统一图谱 | 统一参考集含2,085,175个峰，75.7%远端峰未见于CATLAS成人脑参考集，揭示GBM特异染色质景观 | 标记复发CNV位点内峰以区分拷贝数扩增与真实染色质状态，并提供各细胞类型候选峰排名列表和交互查看器",
+    "limitation": "未描述",
+    "study_object": "人类胶质母细胞瘤 + 单核ATAC-seq（snATAC-seq）",
+    "disease": "IDH野生型胶质母细胞瘤",
+    "sample_size": "10项研究、67例患者、1,650,376个细胞核",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.11.20.768241",
+    "topic_hits": [
+      "mags?\\b"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.08.14.26360472",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.08.14.26360472",
+    "title": "Duodenal microbiota and associated environmental enteric dysfunction in undernourished Bangladeshi women and gnotobiotic mice",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-11-28",
+    "authors": "Pruss; K. M.; Chang; Z. L.; Hossain; M. S.; Rahman; M. M.; Mahfuz et al.",
+    "abstract": "Undernutrition is an intergenerational global health challenge. Environmental enteric dysfunction (EED) is a small intestinal (SI) disorder characterized by villous atrophy, gut barrier dysfunction, malabsorption and systemic inflammation. To examine its pathogenesis and role in undernutrition, we performed esophagogastroduodenoscopy on undernourished Bangladeshi women with EED and their healthy counterparts. Histologic characterization of duodenal mucosal biopsies, aptamer-based proteomic analyses of their duodenal mucosa and plasma, plus metagenomic analyses of their duodenal and fecal microbiota, revealed associations between bacterial taxa and duodenal tissue and plasma proteomes indicative of EED. Colonization of germ-free female mice with consortia of duodenal bacteria from these women, followed by measurements of SI bacterial abundances, SI cellular patterns of gene expression (single nucleus RNA-seq), plus proteomic and flow cytometric analyses disclosed bacterial, epithelial, and immune features in dams and their offspring resembling those in the women. These findings have diagnostic and therapeutic implications.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "public and global health"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "通过内镜和多组学分析营养不良孟加拉女性十二指肠菌群与EED关联，并用无菌小鼠定植验证。",
+    "innovation": "联合十二指肠和粪便宏基因组与十二指肠黏膜、血浆蛋白质组解析EED相关菌群-宿主关联 | 用患者十二指肠细菌联合体定植无菌雌鼠，并在母鼠及子代中重现人类相关特征",
+    "limitation": "未描述",
+    "study_object": "营养不良孟加拉女性与无菌小鼠；十二指肠黏膜活检、十二指肠黏膜/血浆、十二指肠和粪便菌群；内镜、组织学、适配体蛋白质组、宏基因组、单核RNA测序和流式细胞术",
+    "disease": "环境性肠功能障碍（EED）、营养不良",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.08.14.26360472",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbiota"
+    ]
+  }
+]

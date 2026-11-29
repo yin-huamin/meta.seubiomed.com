@@ -148090,7 +148090,364 @@
       "classified_at": "2026-11-28",
       "prompt_version": "scope-v1",
       "model": "rule"
+    },
+    "doi:10.64898/2026.11.27.769469": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "研究火山岩洞微生物群落，属环境/地质微生物生态，无人类医学或生物信息学方法贡献。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "cyanobacteria"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "2a7b6b8b4e35b593",
+      "classified_at": "2026-11-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.08.14.26360472": {
+      "category": "medical",
+      "confidence": 0.97,
+      "reason": "研究孟加拉营养不良女性十二指肠菌群与环境性肠功能障碍，含患者队列及无菌小鼠疾病模型。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "fecal",
+          "gnotobiotic",
+          "mice",
+          "plasma"
+        ],
+        "human_title": [
+          "gnotobiotic",
+          "mice"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "6fc1dad8dc68e0b6",
+      "classified_at": "2026-11-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43106157": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "APOE4阿尔茨海默病小鼠模型，益生菌干预脑代谢与神经炎症，属人类疾病动物模型。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "alzheimer",
+          "gut microb\\w*",
+          "mice"
+        ],
+        "human_title": [
+          "mice"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ferment\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "a3a6671785ac9b6b",
+      "classified_at": "2026-11-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43104782": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "产前应激与母体-新生儿微生物及免疫编程，涉及人类健康与疾病易感性。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "maternal",
+          "neonat\\w*"
+        ],
+        "human_title": [
+          "maternal",
+          "neonat\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "6a9738f6dbfae36a",
+      "classified_at": "2026-11-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.25.769217": {
+      "category": "medical",
+      "confidence": 0.8,
+      "reason": "膳食纤维与多酚对肠道菌群体外发酵的应用研究，未提出新工具或算法。 | rule: human title anchor",
+      "flags": [
+        "human_anchor_override"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "faecal",
+          "gut microb\\w*",
+          "human"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "plant"
+        ],
+        "weak_body": [
+          "ferment\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "97b1d30e9c8d754e",
+      "classified_at": "2026-11-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.22.767178": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "深海热液与氧最小带微生物生态研究，纯环境生态，无医学或方法学贡献。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "mags?\\b",
+          "metagenome-assembled"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "ocean"
+        ],
+        "strong_body": [
+          "biodiversity",
+          "biogeochem\\w*",
+          "ecosystem",
+          "marine",
+          "ocean"
+        ],
+        "weak_body": [
+          "ecolog\\w*",
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "f22909bb703164d0",
+      "classified_at": "2026-11-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.23.768725": {
+      "category": "bioinformatics_method",
+      "confidence": 0.95,
+      "reason": "提出校正内标归一化系统误差的测序数据分析新方法。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "method"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "1646ea0544233015",
+      "classified_at": "2026-11-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.05.25.727473": {
+      "category": "medical",
+      "confidence": 0.75,
+      "reason": "溶组织内阿米巴肠道致病菌与益生菌互作，涉及人类感染与肠道微生态。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*",
+          "ferment\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "13f7eb61734bac1d",
+      "classified_at": "2026-11-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1101/2024.09.03.610885": {
+      "category": "bioinformatics_method",
+      "confidence": 0.9,
+      "reason": "建立质粒复制子分类框架与大规模系统发育，属数据库/分类工具贡献。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "annotation",
+          "antimicrobial resistance",
+          "framework",
+          "plasmid"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "15c6d94e6d15db22",
+      "classified_at": "2026-11-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.18.767662": {
+      "category": "bioinformatics_method",
+      "confidence": 0.9,
+      "reason": "提出从成对遗传距离分布量化病原传播的可扩展新框架。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "human",
+          "influenza",
+          "sars-cov-2"
+        ],
+        "human_title": [],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "39771f7abe873567",
+      "classified_at": "2026-11-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.19.767787": {
+      "category": "bioinformatics_method",
+      "confidence": 0.95,
+      "reason": "提出微生物组基础模型MINet，属新算法/模型贡献。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*",
+          "infant"
+        ],
+        "human_title": [],
+        "method": [
+          "machine learning",
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "dbd7ecc5619c1030",
+      "classified_at": "2026-11-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.20.768241": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "人类胶质母细胞瘤单细胞染色质可及性图谱，属人类疾病研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adult",
+          "cohort",
+          "human",
+          "humans",
+          "mouse",
+          "patient",
+          "patients",
+          "tumou?r"
+        ],
+        "human_title": [
+          "human",
+          "patients"
+        ],
+        "method": [
+          "mags?\\b"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "b569b6bd2d4d2857",
+      "classified_at": "2026-11-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
     }
   },
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
 }
