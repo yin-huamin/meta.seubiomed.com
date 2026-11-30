@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "items": {
     "pmid:24926861": {
       "uid": "pmid:24926861",
@@ -16801,6 +16801,104 @@
       "method": "llm",
       "date": "2026-11-29",
       "source": "biorxiv"
+    },
+    "doi:10.64898/2026.03.04.709505": {
+      "uid": "doi:10.64898/2026.03.04.709505",
+      "pmid": "",
+      "doi": "10.64898/2026.03.04.709505",
+      "title": "Impact of ecotourism on the diversity of bacteria, archaea, and fungi in the freshwater stream of the Agua Azul Waterfalls in southeastern Mexico",
+      "journal": "bioRxiv",
+      "pub_date": "2026-11-29",
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "生态旅游对淡水溪流微生物多样性影响，属环境生态研究",
+      "method": "llm",
+      "date": "2026-11-30",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.11.26.768007": {
+      "uid": "doi:10.64898/2026.11.26.768007",
+      "pmid": "",
+      "doi": "10.64898/2026.11.26.768007",
+      "title": "Microbial activity transitions underlie community stability following persistent warming",
+      "journal": "bioRxiv",
+      "pub_date": "2026-11-30",
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "土壤微生物群落增温响应研究，纯生态，无医学或方法贡献",
+      "method": "llm",
+      "date": "2026-11-30",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.11.26.769284": {
+      "uid": "doi:10.64898/2026.11.26.769284",
+      "pmid": "",
+      "doi": "10.64898/2026.11.26.769284",
+      "title": "Toward urban dark earths: Biochar-compost improves soil chemistry and reshapes dispersal and selection in community assembly",
+      "journal": "bioRxiv",
+      "pub_date": "2026-11-30",
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: compost, soil",
+      "method": "rule",
+      "date": "2026-11-30",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.11.26.769348": {
+      "uid": "doi:10.64898/2026.11.26.769348",
+      "pmid": "",
+      "doi": "10.64898/2026.11.26.769348",
+      "title": "Metatranscriptomic reanalysis reveals common and specific photosynthetic acclimation of cyanobacteria across diverse natural environments",
+      "journal": "bioRxiv",
+      "pub_date": "2026-11-30",
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: cyanobacteria",
+      "method": "rule",
+      "date": "2026-11-30",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.11.26.769432": {
+      "uid": "doi:10.64898/2026.11.26.769432",
+      "pmid": "",
+      "doi": "10.64898/2026.11.26.769432",
+      "title": "Resistance to Predation is Not Constrained by Growth-Defense Trade-Offs in Freshwater Bacterial Communities",
+      "journal": "bioRxiv",
+      "pub_date": "2026-11-30",
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: freshwater",
+      "method": "rule",
+      "date": "2026-11-30",
+      "source": "biorxiv"
+    },
+    "pmid:42858969": {
+      "uid": "pmid:42858969",
+      "pmid": "42858969",
+      "doi": "10.1016/j.foodres.2026.120411",
+      "title": "Temporal dynamics of the antibiotic resistome in pepper fruits: The trade-off between phytochemical defenses and heavy metal-induced co-selection.",
+      "journal": "Food research international (Ottawa, Ont.)",
+      "pub_date": "2026-11-30",
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "辣椒果实抗性组与重金属共选择研究，属农业食品链环境耐药，非临床",
+      "method": "llm",
+      "date": "2026-11-30",
+      "source": "pubmed"
+    },
+    "pmid:42858978": {
+      "uid": "pmid:42858978",
+      "pmid": "42858978",
+      "doi": "10.1016/j.foodres.2026.120441",
+      "title": "Isolation and food-relevant evaluation of a novel lytic Kayfunavirus phage vB-EcoP-B10 for controlling STEC on food-contact surfaces and in raw beef.",
+      "journal": "Food research international (Ottawa, Ont.)",
+      "pub_date": "2026-11-30",
+      "category": "non_medical",
+      "confidence": 0.75,
+      "reason": "噬菌体控制牛肉及食品接触面STEC，属食品安全/兽医应用，非临床医学",
+      "method": "llm",
+      "date": "2026-11-30",
+      "source": "pubmed"
     }
   }
 }

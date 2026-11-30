@@ -148447,7 +148447,663 @@
       "classified_at": "2026-11-29",
       "prompt_version": "scope-v1",
       "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.01.05.697599": {
+      "category": "bioinformatics_method",
+      "confidence": 0.9,
+      "reason": "提出人类微生物组基础模型BiomeGPT，属于可复用工具/模型贡献",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "human"
+        ],
+        "human_title": [
+          "human"
+        ],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "d6288d0e4e5e15ea",
+      "classified_at": "2026-11-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.04.764119": {
+      "category": "bioinformatics_method",
+      "confidence": 0.95,
+      "reason": "提出TIGRdisco工具用于发现TIGR阵列和Tas蛋白，属新工具",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "tool"
+        ],
+        "method_title": [
+          "tool"
+        ],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "8583304ac552e5b6",
+      "classified_at": "2026-11-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.07.16.738988": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "研究沙眼患者眼部微生物组与疾病严重程度及感染关系",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adult",
+          "gut microb\\w*"
+        ],
+        "human_title": [],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "porcine"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "f1580eeda8356bd5",
+      "classified_at": "2026-11-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.04.10.717786": {
+      "category": "bioinformatics_method",
+      "confidence": 0.95,
+      "reason": "提出GRG v2格式和grapp工具，属基因组分析新方法/软件",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "algorithm",
+          "graph-based",
+          "method",
+          "methods",
+          "tool"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "ecosystem"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "7bb63fe78dc83415",
+      "classified_at": "2026-11-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.24.769077": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "HIV患者队列研究，涉及治疗、免疫重建与肠道微生物组",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "cohort",
+          "fecal",
+          "gut microb\\w*",
+          "hiv",
+          "participants"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "403376fb121c6945",
+      "classified_at": "2026-11-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.26.768007": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "土壤微生物群落增温响应研究，纯生态，无医学或方法贡献",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "ecosystem",
+          "soil"
+        ],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "eff3e07cc715a02a",
+      "classified_at": "2026-11-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.27.769564": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "癌症宏基因组中区分人源MAG与污染物，涉及肿瘤临床样本",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "cohort",
+          "colorectal",
+          "human",
+          "stool",
+          "tumou?r"
+        ],
+        "human_title": [
+          "cancer",
+          "human"
+        ],
+        "method": [
+          "mags?\\b",
+          "metagenome-assembled",
+          "mobilome",
+          "plasmid"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "864b9c92be88b134",
+      "classified_at": "2026-11-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.17.767181": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "肿瘤耐药与化疗增敏研究，属人类疾病治疗研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "colorectal",
+          "patient",
+          "patient-derived",
+          "tumou?r"
+        ],
+        "human_title": [],
+        "method": [
+          "platform"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "d21d92cceb0e2502",
+      "classified_at": "2026-11-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.24.26368765": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "疟疾疫苗临床试验中临床感染样本测序，属临床研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "children",
+          "clinical",
+          "participants"
+        ],
+        "human_title": [
+          "clinical"
+        ],
+        "method": [
+          "methods",
+          "pipeline",
+          "platform",
+          "resource"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "3e47998a6f5ff35b",
+      "classified_at": "2026-11-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42859038": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "食源性病原弧菌的耐药与人类感染动态研究，含临床相关ARGs和人群传播分析",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "human"
+        ],
+        "human_title": [],
+        "method": [
+          "amr\\b",
+          "antimicrobial resistance"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "aquatic",
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "042876d1999e62a0",
+      "classified_at": "2026-11-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42859003": {
+      "category": "medical",
+      "confidence": 0.7,
+      "reason": "利用人粪便体外发酵研究膳食纤维对肠道菌群影响，属人体微生态",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*",
+          "human"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ferment\\w*",
+          "food"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "5d6fd7d0908d345b",
+      "classified_at": "2026-11-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42859015": {
+      "category": "bioinformatics_method",
+      "confidence": 0.9,
+      "reason": "白酒高温大曲发酵微生物暗物质研究，属食品发酵生态，无医学或新方法贡献 | rule: method title anchor",
+      "flags": [
+        "method_anchor_override"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "mags?\\b",
+          "metagenome-assembled"
+        ],
+        "method_title": [
+          "metagenome-assembled"
+        ],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ferment\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "36f7fd563d0196dc",
+      "classified_at": "2026-11-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43109109": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "综述肠道菌群代谢物SCFA及FFA2受体在人类非传染性疾病中的作用",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "cancer",
+          "diabetes",
+          "gut microb\\w*",
+          "human",
+          "mouse"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ferment\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "3f15db536fa10dd6",
+      "classified_at": "2026-11-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42858964": {
+      "category": "medical",
+      "confidence": 0.6,
+      "reason": "益生菌抗生物膜研究针对人体病原菌，具潜在人体健康应用，但来源为发酵剂",
+      "flags": [
+        "low_confidence"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "antibiotic resistance"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ferment\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "af734a572da44d91",
+      "classified_at": "2026-11-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42858969": {
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "辣椒果实抗性组与重金属共选择研究，属农业食品链环境耐药，非临床",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "human"
+        ],
+        "human_title": [],
+        "method": [
+          "antibiotic resistance",
+          "resistome"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "heavy metal"
+        ],
+        "strong_body": [
+          "agricultur\\w*",
+          "heavy metal",
+          "plant",
+          "soil"
+        ],
+        "weak_body": [
+          "ecolog\\w*",
+          "food"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "8b4b1dfb776bb780",
+      "classified_at": "2026-11-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42858978": {
+      "category": "non_medical",
+      "confidence": 0.75,
+      "reason": "噬菌体控制牛肉及食品接触面STEC，属食品安全/兽医应用，非临床医学",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "antimicrobial resistance"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "cattle",
+          "wastewater"
+        ],
+        "weak_body": [
+          "food"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "7420cf8bb6d95f3d",
+      "classified_at": "2026-11-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1038/s41467-026-79847-1": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "生殖支原体临床菌株基因组与耐药研究，直接涉及患者与公共卫生",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "patient"
+        ],
+        "human_title": [],
+        "method": [
+          "antimicrobial resistance"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "89ddd9d43878d331",
+      "classified_at": "2026-11-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.28.769932": {
+      "category": "bioinformatics_method",
+      "confidence": 0.6,
+      "reason": "AI药物设计的高通量动力学筛选平台，属方法工具，但非微生物组/耐药方向",
+      "flags": [
+        "weak_method",
+        "low_confidence"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "binning",
+          "platform"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "df00c2c429119289",
+      "classified_at": "2026-11-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.03.04.709505": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "生态旅游对淡水溪流微生物多样性影响，属环境生态研究",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "human"
+        ],
+        "human_title": [],
+        "method": [
+          "tool"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "freshwater"
+        ],
+        "strong_body": [
+          "biodiversity",
+          "ecosystem",
+          "freshwater",
+          "sediment"
+        ],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "fd6720edb67b9b7f",
+      "classified_at": "2026-11-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.26.769348": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: cyanobacteria",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "cyanobacteria"
+        ],
+        "strong_body": [
+          "cyanobacteria",
+          "hot spring",
+          "lake"
+        ],
+        "weak_body": [
+          "environment"
+        ]
+      },
+      "title_hash": "0d34a007b439f519",
+      "classified_at": "2026-11-30",
+      "prompt_version": "scope-v1",
+      "model": "rule"
+    },
+    "doi:10.64898/2026.11.26.769284": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: compost, soil",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "compost",
+          "soil"
+        ],
+        "strong_body": [
+          "agricultur\\w*",
+          "compost",
+          "soil",
+          "soils"
+        ],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "title_hash": "c1a0b6a973b1754f",
+      "classified_at": "2026-11-30",
+      "prompt_version": "scope-v1",
+      "model": "rule"
+    },
+    "doi:10.64898/2026.11.26.769432": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: freshwater",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "freshwater"
+        ],
+        "strong_body": [
+          "ecosystem",
+          "freshwater",
+          "lake"
+        ],
+        "weak_body": [
+          "ecolog\\w*",
+          "environmental",
+          "food"
+        ]
+      },
+      "title_hash": "e67144bc4e50f4ba",
+      "classified_at": "2026-11-30",
+      "prompt_version": "scope-v1",
+      "model": "rule"
     }
   },
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
 }

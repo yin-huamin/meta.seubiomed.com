@@ -1,0 +1,574 @@
+[
+  {
+    "uid": "pmid:42859038",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42859038/",
+    "pmid": "42859038",
+    "title": "Integrating genomic surveillance and policy intervention to reconstruct the antimicrobial resistance and zoonotic transmission dynamics of Vibrio parahaemolyticus.",
+    "doi": "10.1016/j.foodres.2026.120576",
+    "journal": "Food research international (Ottawa, Ont.)",
+    "issn": "1873-7145",
+    "journal_issn": "1873-7145",
+    "pub_date": "2026-11-30",
+    "authors": "Wu Ke; Zhan Xiaoheng; Fang Mingjin; Wang Xiaoqin; Liu Luya et al.",
+    "abstract": "Vibrio parahaemolyticus is a leading seafood foodborne pathogen of significant public health concern. This study conducted antimicrobial resistance (AMR) investigation and genomic surveillance of 239 V. parahaemolyticus isolates from 2378 seafood products across 12 major cities in China. Publicly available genomic data were also integrated to comprehensively characterize the pathogen's population structure, AMR trends, and human infection dynamics. Genomic analysis revealed high genomic diversity among seafood-derived V. parahaemolyticus and the presence of clinically significant ARGs such as blaNDM-1 and blaPER-3. A temporal shift in AMR was observed among V. parahaemolyticus in China, with AMR levels beginning to decline around 2016. This trend temporally coincided with the implementation of national antibiotic restriction policies, indicating a potential link between the observed trend and the policy implementation. Despite high genomic diversity of aquatic strains. Three dominant phylogenetic clades (C1-C3), primarily composed of sequence types ST3, ST2516, and ST332, consistently exhibited a strong association with human infections. These clades harbored fewer ARGs but were enriched in virulence genes, including T3SS2 and various environmental-adaptation determinants, offering a mechanistic explanation for their successful spread within human populations. Bayesian evolutionary analysis indicated a recent decline in the population sizes of these dominant clades. However, the thermostable direct hemolysin gene continued to enrich, indicating an elevated infection risk despite the population contraction. In summary, this study integrates genomic surveillance with policy interventions to provide comprehensive insights into the trends in AMR and the human infection characteristics of V. parahaemolyticus, offering valuable references for the prevention and control of foodborne infections caused by this pathogen.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "mesh_terms": [
+      "Vibrio parahaemolyticus",
+      "Humans",
+      "Animals",
+      "Seafood",
+      "Drug Resistance, Bacterial",
+      "Zoonoses",
+      "China",
+      "Phylogeny",
+      "Vibrio Infections",
+      "Food Microbiology",
+      "Anti-Bacterial Agents",
+      "Foodborne Diseases",
+      "Genome, Bacterial",
+      "Genomics",
+      "Bacterial Zoonoses"
+    ],
+    "keywords": [
+      "Antimicrobial resistance",
+      "Food safety",
+      "Genome evolution",
+      "Seafood",
+      "Vibrio parahaemolyticus"
+    ],
+    "summary_zh": "对239株海产品副溶血弧菌开展耐药与基因组监测，结合公共数据揭示耐药下降趋势及人感染优势克隆群。",
+    "innovation": "整合海产品分离株基因组监测与公共基因组数据 | 将耐药性下降趋势与全国抗生素限制政策实施时间关联 | 识别与人感染强关联且毒力基因富集的三个优势分支",
+    "limitation": "未描述",
+    "study_object": "海产品 + 副溶血弧菌分离株 + 基因组监测",
+    "disease": "人感染（食源性感染）",
+    "sample_size": "239株副溶血弧菌分离株（来自2378份海产品）",
+    "ai_done": true,
+    "fetch_date": "2026-11-30"
+  },
+  {
+    "uid": "pmid:42859003",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42859003/",
+    "pmid": "42859003",
+    "title": "Polymerization-dependent gut microbiome responses to curdlan β-1,3-glucan and its oligosaccharides.",
+    "doi": "10.1016/j.foodres.2026.120524",
+    "journal": "Food research international (Ottawa, Ont.)",
+    "issn": "1873-7145",
+    "journal_issn": "1873-7145",
+    "pub_date": "2026-11-30",
+    "authors": "Dong Lianger; Luo Shaoqing; Misbahullah Shah Muhammad; Xu Jiangqi; Wan Sibao et al.",
+    "abstract": "β-1,3-Glucan is a dietary fiber with microbiome-modulating potential, yet the role of polymerization degree on microbial composition and metabolism remains unclear. Curdlan is an insoluble linear β-1,3-glucan widely used as a food hydrocolloid that provides a model to examine structure-dependent microbiome responses. We compared glucose, curdlan (CBG), and curdlan-derived β-1,3-glucan oligosaccharides (OBG) using anaerobic in vitro fermentation of pooled human feces. A multi-omics approach integrating 16S rRNA sequencing, shotgun metagenomics, short-chain fatty acid (SCFA) quantification, and untargeted metabolomics was applied to resolve taxonomic, functional, and metabolic shifts. Both CBG and OBG enriched Bacteroidota and enhanced carbohydrate metabolism relative to glucose, but through distinct pathways. CBG promoted polymer-associated carbohydrate processing, with enrichment of β-1,3-glucan-degrading enzymes such as GH16, Sus-like transport systems, and polysaccharide-specialized taxa (e.g., Prevotella and Bifidobacterium), and butyrate production. In contrast, OBG favored transporter-mediated substrate uptake, broader microbial participation (e.g. Parabacteroides and Enterobacteriaceae), and a metabolite profile enriched in amino acid-derived compounds and branched-chain SCFAs. These findings demonstrate that β-1,3-glucan polymerization degree governs microbiome functional routing and highlight polymerization degree as a tunable parameter for designing microbiome-directed carbohydrate ingredients with predictable metabolic outcomes.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "mesh_terms": [
+      "beta-Glucans",
+      "Humans",
+      "Gastrointestinal Microbiome",
+      "Feces",
+      "Oligosaccharides",
+      "Polymerization",
+      "Fermentation",
+      "Dietary Fiber",
+      "Fatty Acids, Volatile",
+      "Glucose",
+      "RNA, Ribosomal, 16S"
+    ],
+    "keywords": [
+      "Curdlan",
+      "Gut microbiome",
+      "Multi-omics integration",
+      "Oligosaccharides",
+      "β-1,3-Glucan"
+    ],
+    "summary_zh": "比较不同聚合度β-1,3-葡聚糖体外发酵，发现聚合度决定肠道菌群功能路径与代谢产物。",
+    "innovation": "揭示β-1,3-葡聚糖聚合度决定菌群功能分流 | 整合16S rRNA测序、鸟枪法宏基因组、短链脂肪酸定量和非靶向代谢组学解析菌群响应",
+    "limitation": "仅为体外混合人粪便发酵，不能完全反映体内肠道微生态 | 使用混合粪便，未评估个体间差异",
+    "study_object": "人类混合粪便 + 体外厌氧发酵 + 16S rRNA测序/宏基因组/代谢组",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-11-30"
+  },
+  {
+    "uid": "pmid:42859015",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42859015/",
+    "pmid": "42859015",
+    "title": "Temporal dynamics and metabolic potential of microbial dark matter during dry storage of high-temperature Daqu revealed by metagenome-assembled genomes.",
+    "doi": "10.1016/j.foodres.2026.120539",
+    "journal": "Food research international (Ottawa, Ont.)",
+    "issn": "1873-7145",
+    "journal_issn": "1873-7145",
+    "pub_date": "2026-11-30",
+    "authors": "Yu Zhihai; Wang Wansong; Chen Fan; Li Lian; Luo Lihuan et al.",
+    "abstract": "High-temperature Daqu is the core starter culture for Jiang-flavor Baijiu production, whose microbial community directly shapes the enzymatic properties and flavor precursor profiles of fermentation systems. Dry storage drives microbial succession and functional maturation of Daqu, yet existing studies have predominantly focused on cultivable and well-characterized taxa, leaving the temporal dynamics and metabolic contributions of microbial dark matter (MDM) largely unexplored at the genome-resolved level. Using genome-resolved metagenomics, we reconstructed 52 medium- to high-quality metagenome-assembled genomes (MAGs) from high-temperature Daqu samples across a six-month dry storage period and identified five novel unclassified MDM lineages comprising four Bacillota-affiliated bacterial lineages and one archaeal lineage. Comparative genomic analysis revealed distinct functional differentiation between MDM lineages and dominant culturable taxa, as MDM lineages were enriched in genes associated with carbohydrate uptake and fermentative acid production and harbored a streamlined biosynthetic gene cluster (BGC) profile with uniformly high sequence novelty. Temporal dynamic analysis showed that MDM lineages from different storage microhabitats exhibited divergent succession patterns, and conventional physicochemical parameters showed limited explanatory power for MDM community variation, with only glucoamylase activity displaying a marginal association trend. This study provides genome-resolved insights into uncultured MDM lineages during high-temperature Daqu dry storage, expands the genomic repertoire of uncultured microbiota in traditional fermentation ecosystems, and offers novel perspectives for deciphering Daqu maturation mechanisms and quality regulation.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "mesh_terms": [
+      "Metagenome",
+      "Alcoholic Beverages",
+      "Hot Temperature",
+      "Fermentation",
+      "Food Microbiology",
+      "Metagenomics",
+      "Food Storage",
+      "Bacillota",
+      "Archaea",
+      "Microbiota"
+    ],
+    "keywords": [
+      "Bacillota",
+      "Biosynthetic gene clusters",
+      "Dry storage",
+      "High-temperature Daqu",
+      "Metagenome-assembled genomes",
+      "Microbial dark matter",
+      "Temporal dynamics"
+    ],
+    "summary_zh": "基于基因组解析宏基因组，重建高温大曲干储期52个MAG，揭示5个新MDM谱系动态与代谢潜力。",
+    "innovation": "从基因组层面解析高温大曲干储过程中未培养微生物暗物质的时序动态与代谢贡献 | 鉴定出5个新的未分类MDM谱系，包括4个Bacillota相关细菌谱系和1个古菌谱系 | 揭示MDM谱系与优势可培养类群的功能分化及不同储藏微生境中的差异化演替",
+    "limitation": "传统理化参数对MDM群落变化的解释力有限，仅葡糖淀粉酶活性呈边缘关联趋势",
+    "study_object": "高温大曲干储样品 + 基因组解析宏基因组（MAGs）",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-11-30"
+  },
+  {
+    "uid": "pmid:43109109",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43109109/",
+    "pmid": "43109109",
+    "title": "Harnessing microbiome metabolite signalling: The role of free fatty acid receptor 2 in non-communicable diseases.",
+    "doi": "10.1111/bph.70762",
+    "journal": "British journal of pharmacology",
+    "issn": "1476-5381",
+    "journal_issn": "1476-5381",
+    "pub_date": "2026-11-30",
+    "authors": "Vecchio Elizabeth A; Drego Naomi; Marques Francine Z",
+    "abstract": "Non-communicable diseases, such as cardiovascular disease, diabetes, cancer and inflammatory diseases, are significant burdens to global health. These are now understood to be influenced by the gut microbiome, which produces short-chain fatty acids (SCFAs) through fermentation of dietary fibre. SCFAs, primarily through their interaction with G protein-coupled receptors, significantly influence human physiology. A key receptor in this context is free fatty acid receptor 2 (FFA2, formerly GPR43, also known by its human gene name FFAR2 or mouse Ffar2), which regulates many physiological responses, including immune activation and blood pressure reduction, in experimental models and human studies. Therapeutic activation of FFA2 by SCFAs is challenging because these ligands exhibit relatively low potency, limited receptor selectivity and suboptimal pharmacokinetic properties. As such, there is interest in directly targeting and pharmacologically activating FFA2. This review summarises current knowledge of FFA2's role in non-communicable diseases, explores known agonists and evaluates the challenges and opportunities in drug development. Therapeutically targeting FFA2 may offer a novel strategy for managing several non-communicable diseases.",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "article_type": "综述",
+    "mesh_terms": [],
+    "keywords": [
+      "FFA2",
+      "G protein‐coupled receptor",
+      "GPR43",
+      "agonist",
+      "microbiome",
+      "short‐chain fatty acids"
+    ],
+    "summary_zh": "综述FFA2在非传染性疾病中的作用、已知激动剂及靶向药物开发的挑战与机遇。",
+    "innovation": "总结FFA2在非传染性疾病中的作用 | 探讨已知FFA2激动剂并评估药物开发挑战与机遇",
+    "limitation": "未描述",
+    "study_object": "肠道微生物短链脂肪酸信号与FFA2受体；综述",
+    "disease": "心血管疾病、糖尿病、癌症、炎症性疾病",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-11-30"
+  },
+  {
+    "uid": "pmid:42858964",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42858964/",
+    "pmid": "42858964",
+    "title": "Culture-free supernatant of potential probiotic Bacillus albus attenuates the expression of biofilm-associated virulence determinants in Burkholderia thailandensis and Staphylococcus aureus.",
+    "doi": "10.1016/j.foodres.2026.120341",
+    "journal": "Food research international (Ottawa, Ont.)",
+    "issn": "1873-7145",
+    "journal_issn": "1873-7145",
+    "pub_date": "2026-11-30",
+    "authors": "Vinothkanna Annadurai; Dar Owias Iqbal; Chen Ligang; Ke XiaoSu; Sethupathy Sivasamy et al.",
+    "abstract": "The role of native bacterial probiotics in the Chinese traditional fermentation starter, Qubing, has not been previously studied. In this investigation, 22 bacterial strains were isolated from Qubing, and potential probiotic candidates were selected for their antibiofilm activity against Burkholderia thailandensis and Staphylococcus aureus. The most resistant bacterial isolates were highly tolerant of simulated harsh conditions, including acid, bile salts, and gastric juice. Many isolates exhibited bile-salt hydrolase activity, suggesting that they reduce cholesterol levels by deconjugating bile acids. Furthermore, numerous isolates exhibit greater auto-aggregation and hydrophobicity, enabling adhesion to the gastrointestinal tract and facilitating colonization while preventing pathogen invasion. Moreover, culture-free supernatants (CFSs) from the isolates showed considerable antibacterial effect against B. thailandensis and S. aureus. Tricine-SDS gel electrophoresis revealed protein bands at 8 kDa, indicating bacteriocin-like activity. The proteolytic, amylolytic, lipolytic, and cellulolytic activities were observed in the majority of isolates, whereas a few isolates demonstrated β-galactosidase, phytase, and exopolysaccharide production. Almost all isolates demonstrated notable cholesterol assimilation and free radical-scavenging activities. The absence of antibiotic resistance and the non-hemolytic properties underscore safety. Bacillus subtilis QB-07 and Bacillus albus QB-10 were identified as potential isolates by principal component analysis. The B. albus QB-10 CFS showed a dose-dependent reduction in biofilm formation by the tested bacterial pathogens, confirmed by microscopic observation (CLSM and SEM). RT-qPCR studies exhibited that CFS differentially regulates biofilm-associated virulence gene expression in tested pathogens. Thus, the promising probiotic B. albus CFS could serve as an alternative source for identifying novel antibiofilm peptides in the future.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "mesh_terms": [
+      "Biofilms",
+      "Probiotics",
+      "Staphylococcus aureus",
+      "Burkholderia",
+      "Bacillus",
+      "Virulence",
+      "Virulence Factors",
+      "Anti-Bacterial Agents",
+      "Fermentation"
+    ],
+    "keywords": [
+      "Anti-biofilm effect",
+      "Bacillus spp.",
+      "Chinese fermentation starter Qubing",
+      "Principal component analysis",
+      "Probiotics",
+      "RT-qPCR analysis"
+    ],
+    "summary_zh": "从曲饼分离22株菌筛选益生菌，发现白色芽孢杆菌QB-10无细胞上清可剂量依赖抑制两种病原菌生物膜及毒力基因表达。",
+    "innovation": "首次研究中国传统发酵剂曲饼中天然细菌益生菌 | 发现白色芽孢杆菌QB-10无细胞上清剂量依赖抑制泰国伯克霍尔德菌和金黄色葡萄球菌生物膜 | RT-qPCR揭示无细胞上清差异调控生物膜相关毒力基因表达",
+    "limitation": "未描述",
+    "study_object": "环境：中国传统发酵剂曲饼；样本：细菌分离株及无细胞上清；技术：体外筛选、CLSM、SEM、RT-qPCR",
+    "disease": "无",
+    "sample_size": "22株细菌分离株",
+    "ai_done": true,
+    "fetch_date": "2026-11-30"
+  },
+  {
+    "uid": "doi:10.1038/s41467-026-79847-1",
+    "source": "openalex",
+    "pmid": "",
+    "doi": "10.1038/s41467-026-79847-1",
+    "title": "Genomic characterisation of Mycoplasma genitalium in Victoria, Australia, reveals lineage diversification and antimicrobial resistance drivers",
+    "journal": "Nature Communications",
+    "issn": "2041-1723",
+    "journal_issn": "2041-1723",
+    "pub_date": "2026-11-29",
+    "authors": "Francesca Azzato; George Taiaroa; Janath A. Fernando; Mona L. Taouk; Vesna De Petra et al.",
+    "abstract": "Mycoplasma genitalium is a sexually transmitted infection where antimicrobial resistance poses marked challenges to patient care and public health. Genetic studies of M. genitalium have remained limited due to the fastidious culture requirements of this organism. To address this, we developed a targeted and culture-independent sequencing approach to enable genomic studies. A global data set of 220 M. genitalium genomes was compiled, comprising contemporary genomes from Victoria, Australia (n = 189), and publicly available genomes sourced globally (n = 31). Major lineages were identified, with many showing evidence of transmitted antimicrobial resistance. Macrolide resistance associated variants were pervasive and have reached concerning rates in Australia (152/189; 80.4%), while known fluoroquinolone resistance–associated variants correlated with treatment failure (aOR 22.67; 95% CI 4.08-168.4). Of genomes with metadata, most were derived from gay, bisexual and other men who have sex with men (55/113; 48.7%); one lineage showed a higher percentage of women (17/63; 27%), and another a higher percentage of heterosexual men (21/43; 48.8%). Genome-based typing schemes are shown to offer higher resolution and robustness when compared with traditional single-locus approaches. Together these findings clarify M. genitalium population structure and drivers of resistance, with genomics adding value in identifying effective treatments and guiding public health responses.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "开发不依赖培养的靶向测序，分析220株生殖支原体基因组，揭示谱系多样化和耐药传播。",
+    "innovation": "开发不依赖培养的靶向测序方法以开展生殖支原体基因组研究 | 构建含220株基因组的全球数据集并识别主要谱系 | 证明基因组分型较传统单基因座方法分辨率更高、更稳健",
+    "limitation": "未描述",
+    "study_object": "人类/性传播感染 + 样本类型未描述 + 不依赖培养的靶向基因组测序",
+    "disease": "生殖支原体感染（性传播感染）",
+    "sample_size": "220株基因组（澳大利亚维多利亚n=189；全球公开n=31）",
+    "ai_done": true,
+    "url": "https://doi.org/10.1038/s41467-026-79847-1",
+    "topic_hits": [
+      "antimicrobial resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.11.28.769932",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.11.28.769932",
+    "title": "Rapid Validation of AI-designed Drugs via 384-channel Parallel Kinetic Analysis in an Autonomous Laboratory",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-11-29",
+    "authors": "Huang; L.; Wang; Y.; Zhang; Y.; Yang; Y.; Li et al.",
+    "abstract": "While AI-driven protein design rapidly generates vast candidate sequences, experimental affinity screening remains a rate-limiting step in drug discovery. Conventional surface plasmon resonance (SPR) provides real-time kinetics but is limited in channel number, requiring weeks to months for large-scale validation and thereby hindering the design-build-test-learn (DBTL) cycle. Here, we report a fully automated 384-Channel throughput metasurface plasmon resonance (MetaSPR) imaging platform designed to address this throughput challenge. The system integrates three key innovations: a semiconductor-enhanced nanoplasmonic chip providing >3-fold signal amplification, an AI-driven machine vision system enabling truly simultaneous kinetics measurement from all 384 channels at 100 Hz, and a multivalent 3D-hydrogel interface that suppresses non-specific adsorption, enabling direct analysis of unpurified samples. An innovative design combining an automated liquid-handling module with a tubeless parallel detection architecture eliminates sequential scanning, reducing large-scale kinetic screening from weeks to hours. Within a single unattended run, the system completes high-throughput screening of 384 crude samples and a 15 * 15 pairwise epitope binning in 30 minutes, representing a >10-fold efficiency improvement over conventional label-free techniques. To validate its role in the AI loop, we observed conflicting ranking predictions across 141 AI-designed sequences and constructed a 48-candidate adversarial panel to resolve these discrepancies. Screening these binders on our platform (384 kinetic curves in 15 minutes) revealed that physical interface parameters (e.g., ICs) predict experimental KD with far greater accuracy than conventional AI geometric scores (e.g., pLDDT, ipTM). These results indicate that wet-lab kinetic feedback is needed to correct biases in computational scoring. By aligning wet-lab throughput with computational capacity, this platform provides a scalable basis for closed-loop AI-driven biotherapeutic discovery.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioengineering"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "构建全自动384通道MetaSPR平台，实现AI设计药物候选的高通量动力学筛选，并证明湿实验反馈可纠正计算评分偏倚。",
+    "innovation": "半导体增强纳米等离激元芯片使信号放大>3倍 | AI机器视觉在100 Hz下同时测量384通道动力学，结合3D水凝胶界面直接分析未纯化样本 | 自动化液体处理与无管并行检测架构消除顺序扫描，将大规模动力学筛选从数周缩短至数小时",
+    "limitation": "未描述",
+    "study_object": "AI设计药物候选序列/未纯化样本；384通道MetaSPR成像与平行动力学分析平台",
+    "disease": "无",
+    "sample_size": "384份粗样本；141条AI设计序列；48个候选对抗面板；15×15表位分箱",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.11.28.769932",
+    "topic_hits": [
+      "binning"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.01.05.697599",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.01.05.697599",
+    "title": "BiomeGPT: A taxonomy-aware foundation model for the human microbiome",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-11-29",
+    "authors": "Medearis; N. A.; Yousefi; N. S.; Zomorrodi; A. R.",
+    "abstract": "The human microbiome encodes rich information about host health, yet current analysis pipelines remain narrowly optimized for individual tasks. This limits our ability to gain a thorough view of how the microbiome impacts health and disease. Here, we introduce BiomeGPT, a taxonomy-aware microbiome foundation model pretrained on 13,500 human metagenomes spanning 34 phenotypes, including healthy and 33 diseases, to learn species-level representations of microbiome composition. BiomeGPT explicitly encodes within-sample species abundance patterns and incorporates the full microbial taxonomic hierarchy into species representations, encompassing all eight taxonomic ranks. This enables the model to capture fine-grained microbial community composition, taxonomic relationships among species, and context-dependent cross-species dependencies embedded within community profiles. When fine-tuned for predicting host health status, BiomeGPT accurately distinguishes healthy from diseased microbiomes and resolves individual disease types across a broad clinical spectrum. Furthermore, differential attention analysis showed that phenotype-associated shifts in model attention often aligned with differential abundance, but the strength and direction of this relationship varied markedly across diseases, indicating that the model captures signals beyond univariate abundance changes alone. By providing a unified, scalable framework for microbiome representation learning and prediction, BiomeGPT enables new avenues for investigating microbiome-host phenotype relationships across diverse clinical contexts.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "构建基于13,500个人体宏基因组、涵盖34种表型的分类感知基础模型BiomeGPT，实现物种级微生物组表征与疾病预测。",
+    "innovation": "构建分类感知的微生物组基础模型，在13,500个人体宏基因组上预训练 | 将物种丰度模式与全部八个分类层级纳入物种表征 | 提供统一可扩展的微生物组表征学习与预测框架",
+    "limitation": "未描述",
+    "study_object": "人类宿主 + 人体宏基因组 + 分类感知基础模型",
+    "disease": "健康与33种疾病",
+    "sample_size": "n=13,500个人体宏基因组",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.01.05.697599",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbial community",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.11.04.764119",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.11.04.764119",
+    "title": "TIGRdisco: a tool for the discovery of TIGR arrays and TIGR-associated Tas proteins from nucleotide sequences",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-11-29",
+    "authors": "Gu; S.; Gong; Z.; Mortimer; J.",
+    "abstract": "Motivation Tandem Interspaced Guide RNA (TIGR)-TIGR-associated protein (Tas) represents a new class of RNA-guided DNA-targeting systems, characterized by a hypercompact Tas effector guided by tigRNAs processed from TIGR arrays. In contrast to CRISPR arrays where detection relies on its near-identical direct repeats, TIGR arrays are found in dual-repeat or stem-loop architectures with extremely short box motifs and units show sequence variability within an array. This complicates its identification and limits the discovery of TIGR-Tas systems. Results Here, we present TIGRdisco, an integrated tool capable of discovering both the Tas protein and its associated TIGR arrays directly from unannotated nucleotide sequences. TIGRdisco implements independent engines to detect the two array architectures through a motif-agnostic approach. We benchmarked TIGRdisco against a reference dataset of TIGR-Tas loci, recovering more than 80% of array units within its search window for both types of TIGR array architectures. Furthermore, TIGRdisco recovered arrays for loci within clusters of Tas where associated arrays were mostly unannotated in the existing reference. We found that these arrays largely contain non-canonical box motifs or unit lengths. Lastly, as a case study, we utilized TIGRdisco and successfully uncovered TIGR-Tas loci across metagenomic and genomic datasets. Availability and Implementation TIGRdisco is open-source and available at https://github.com/JennyMortimer/TIGRdisco. All analysis outputs are attached in the Supplementary Data and available at Figshare (doi.org/10.25909/34974796).",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发TIGRdisco工具，从未注释核苷酸序列中同时发现Tas蛋白和TIGR阵列，并在基准及宏基因组/基因组数据中验证。",
+    "innovation": "可直接从未注释核苷酸序列同时发现Tas蛋白及相关TIGR阵列 | 采用不依赖基序的方法检测双重复和茎环两种TIGR阵列架构 | 在宏基因组和基因组数据集中成功发现TIGR-Tas位点",
+    "limitation": "未描述",
+    "study_object": "未描述（未注释核苷酸序列及宏基因组/基因组数据集；生物信息学工具分析）",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.11.04.764119",
+    "topic_hits": [
+      "metagenom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.07.16.738988",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.07.16.738988",
+    "title": "Deciphering ocular microbiomes across trachomatous disease severity and Chlamydia trachomatis infection using metagenomics",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-11-29",
+    "authors": "Uwamanzu-Nna; A.; Olagoke; O.; Shi; C. X.; Mengistie; H. D.; Asfaha et al.",
+    "abstract": "Chlamydia trachomatis (Ct) is the etiologic agent of trachoma, the leading infectious cause of blindness worldwide; ~100M people are at risk of blindness, particularly in Amhara, Ethiopia, where Ct infection and trachoma remain highly prevalent. Currently, there are no data on the role of ocular microbiomes in Ct susceptibility and disease pathogenesis. We used metagenomics and multinomial mixture modeling to identify microbial compositions associated with disease severity and Ct infection in the microbiomes of 680 Amhara residents. Ten distinct microbial compositions were identified. Healthy microbiomes were dominated by Mesomycoplasma hyorhinis, a zoonotic porcine bacterium, and Staphylococcus aureus. Both species form biofilms that may competitively prevent or down-regulate chlamydial infections. Ct-infected microbiomes had higher species richness and were dominated by Corynebacterium macginleyi, Blautia wexlerae, a gut microbe associated with dry eye disease, and S. epidermidis. The latter two produce acetate that may collectively enhance inflammation and damage mucosal barriers, predisposing individuals to Ct infection/persistence. Microbiomes with active inflammation (TF/TI) were dominated by five Haemophilus spp., while those with chronic scarring (TS/TT) had low diversity and Corynebacterium spp. dominance. Moraxella spp. dominated microbiomes with inflammation on-top-of scarring (I-TS/TT) and TS/TT among adult females. Applying our microbiome-based framework to other trachoma-endemic populations will generate further insights into pathogenic and healthy ocular microbiomes on a global scale. Our data highlight discrete microbiome shifts that can be quantified and linked to healthy conjunctivae, Ct infection and trachoma severity, forming a foundation for mechanistic and prospective studies to develop prediction models for infection and disease progression.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "对680名埃塞俄比亚居民眼部微生物组行宏基因组和多分类混合建模，识别10种微生物组成并与沙眼衣原体感染及沙眼严重程度关联。",
+    "innovation": "利用宏基因组学和多分类混合建模识别眼部微生物组组成 | 发现10种不同微生物组成并与健康结膜、沙眼衣原体感染和沙眼严重程度相关联 | 提出可量化的微生物组框架用于感染和疾病进展预测研究",
+    "limitation": "未描述",
+    "study_object": "埃塞俄比亚Amhara居民眼部微生物组（结膜样本）宏基因组学",
+    "disease": "沙眼、沙眼衣原体感染",
+    "sample_size": "680名Amhara居民",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.07.16.738988",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.04.10.717786",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.04.10.717786",
+    "title": "General, orders-of-magnitude faster whole-genome analysis with genotype representation graphs",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-11-29",
+    "authors": "DeHaas; D.; Adonizio; C.; Pan; Z.; Wei; X.",
+    "abstract": "Whole-genome sequencing (WGS) of biobank-scale cohorts have generated datasets that traditional tabular genotype formats cannot efficiently store or analyze. Genotype Representation Graphs (GRGs) offer a compelling alternative: a biologically-motivated, hierarchical, graph-based representation that compactly and losslessly encodes the genotypes, and that supports computation directly on the graph rather than on a materialized genotype matrix. Here we introduce two advances that together make GRG a practical foundation for biobank-scale population and statistical genetics. First, we present GRG v2, a substantially improved format and construction algorithm that reduces construction time by 10-20x, halves the disk and RAM footprint of the resulting files, and improves load time by more than 20x. Applied to the recently phased UK Biobank WGS dataset (490,541 individuals, 706,556,181 variants), GRG v2 produces files 25 times smaller than .vcf.gz and more than 8 times smaller than PLINK2's PGEN format, while costing less than 90 GBP to construct. Second, we introduce grapp, a Python library and command-line tool that exploits the computational advantages of GRG for both routine analyses and new method development. grapp provides standard pipelines for variant and sample filtering, genome-wide association studies (GWAS) with covariates, principal component analysis (PCA), and data export, all implemented as graph-based operations. Moreover, it provides linear operators that integrate with the numpy and scipy sparse linear algebra ecosystem, enabling implicit matrix multiplication against the standardized genotype matrix, the linkage disequilibrium matrix, and the genetic relatedness matrix all via an underlying GRG. Using these operators, scipy-based PCA can be implemented in four lines of Python and runs 51-492x faster than existing methods while using less RAM. PCA on 89,988,512 variants in the UK Biobank runs in two to four hours. This scalability allows us to introduce a leave-one-chromosome-out (LOCO) approach to GWAS covariate construction that avoids LD artifacts without requiring LD pruning. Together, GRG v2 and grapp enable a level of scalability and methodological flexibility that is not achievable with traditional genotype formats.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genetics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "提出GRG v2格式与grapp工具，加速全基因组存储分析，在UK Biobank实现高效GWAS与PCA。",
+    "innovation": "GRG v2将构建时间缩短10-20倍、磁盘和内存占用减半、加载时间提升20倍以上 | 在UK Biobank WGS数据上生成文件比.vcf.gz小25倍、比PLINK2 PGEN小8倍，构建成本低于90英镑 | grapp提供基于图的常规分析流程和稀疏线性算子，使scipy PCA比现有方法快51-492倍，并支持无需LD剪枝的LOCO GWAS协变量构建",
+    "limitation": "未描述",
+    "study_object": "人类UK Biobank全基因组测序数据+基因型表示图（GRG）技术",
+    "disease": "无",
+    "sample_size": "490,541名个体（UK Biobank WGS；706,556,181个变异）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.04.10.717786",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.11.24.769077",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.11.24.769077",
+    "title": "Effects of Antiretroviral/ Cotrimoxazole Treatment on Metabolic Markers are Linked to Immune Reconstitution and Depletion of the Gut Protist Blastocystis",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-11-30",
+    "authors": "OConnor; J.; Colorado; A. S. B.; Nusbacher; N. M.; Higgins; J.; Neff et al.",
+    "abstract": "BackgroundHIV remains a global health threat, with many people with HIV (PWH) residing in sub-Saharan Africa (SSA). Despite effective antiretroviral therapy (ART), metabolic complications are common. In this longitudinal study in Zimbabwe, we enrolled ART-naive, ART-treated, and healthy control (HC) participants and investigated factors associated with metabolic health.\n\nApproachAll cohorts were sampled 24 weeks apart, with the ART-naive cohort sampled before and after treatment with ART and cotrimoxazole prophylaxis. Metabolic markers, including high and low-density lipoprotein cholesterol (HDL-C and LDL-C), triglycerides, and glucose, were related to blood inflammatory cytokines and immune cell populations and the fecal microbiome composition and its functional potential, while controlling for confounding factors including diet. Mediation analyses were conducted for causal inference.\n\nResultsHDL-C was significantly lower in ART-naive compared to ART-treated PWH and HCs and increased longitudinally with treatment. Increases in HDL-C correlated with immune reconstitution with reductions in inflammation identified as a significant mediator. However, treatment was also associated with increased triglyceride and glucose concentrations. Depletion of intermediate monocytes mediated triglyceride increases. Loss of the intestinal protist Blastocystis, a known target of cotrimoxazole, correlated with loss of bacterial diversity and higher fasting glucose concentration. Microbial functional potential, notably utilization of the phosphotransferase system, correlated with improved metabolic health across cohorts.\n\nConclusionsTreatment with ART and cotrimoxazole and concomitant immune reconstitution was associated with reversal of compromised HDL-C levels in PWH. However, the potential effects of treatment on commensal microbes, such as Blastocystis, may contribute to treatment-induced metabolic effects in PWH.\n\nImportanceThe gut microbiomes influence on metabolic health in PWH in SSA is not well understood. We provide insights into this relationship while considering HIV- and ART-associated immune dysfunction/reconstitution and other potential confounders. Standard of care prophylactic cotrimoxazole treatment protects against opportunistic infections in PWH in SSA and largely spares anaerobic intestinal commensals. However, cotrimoxazole directly targets the intestinal protist Blastocystis, which is common in parts of SSA and has been associated with higher gut microbiome diversity and improved metabolic health. Our results suggest that the decreased inflammation occurring with treatment of PWH reverses HIV-associated reductions in HDL-C, a healthy form of cholesterol. Blastocystis associated with both higher gut microbiome diversity and lower fasting glucose, and was significantly reduced with treatment, suggesting that Blastocystis loss may be a driver of poor metabolic health markers that arise with cotrimoxazole prophylaxis.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "津巴布韦纵向队列：ART/复方新诺明经免疫重建改善HIV感染者HDL-C，但Blastocystis减少与代谢不良相关。",
+    "innovation": "在津巴布韦开展ART初治、ART治疗及健康对照的24周纵向研究 | 将代谢标志物与免疫细胞、炎症因子及粪便微生物组/功能潜力关联并行中介分析 | 发现复方新诺明靶向的肠道原虫Blastocystis耗竭与菌群多样性下降及空腹血糖升高相关",
+    "limitation": "未描述",
+    "study_object": "津巴布韦HIV感染者及健康对照 + 血液/粪便样本 + 24周纵向代谢、免疫和粪便微生物组分析",
+    "disease": "HIV感染",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.11.24.769077",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.11.27.769564",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.11.27.769564",
+    "title": "Artefact or ecology? Integrating bacteria-phage defence and mobilome signatures to distinguish human-associated MAGs from probable contaminants in low biomass cancer metagenomes",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-11-30",
+    "authors": "Muthuraman; V.; Rand; V.; Shehreen; S.",
+    "abstract": "Low-biomass cancer metagenomes are highly susceptible to contamination, complicating the identification of authentic human-associated microorganisms. Here, we investigated whether bacteria-phage co-evolutionary signatures and mobile genetic elements provide complementary evidence for distinguishing human-associated bacteria from probable contaminants in cancer metagenomes. We analysed 514 metagenome-assembled genomes (MAGs) from metastatic tumour biopsies and 785 MAGs from an independent colorectal cancer stool cohort, integrating phage-host predictions, defence and anti-defence systems, insertion sequences, plasmids, prophages and genome architecture. Of the 514 tumour-derived MAGs, 131 (25.5%) were classified as probable contaminants based on concordant taxonomic assignments and ecological signatures indicative of non-human-associated origins. Human-associated MAGs exhibited concordant phage-host affiliations, conserved defence repertoires and distinct mobilome profiles across cohorts. Probable contaminants displayed larger genomes, higher GC content, greater insertion-sequence abundance and approximately 20-fold higher plasmid-associated sequence burdens. Although most shared defence signatures reflected bacterial lineage, AbiQ and Wadjet-III emerged as notable exceptions, being detected in both cancer-derived datasets while remaining uncommon in reference genomes and absent from probable contaminants. Together, these findings support the use of complementary phage-host, defence and mobilome signatures to assess the ecological plausibility of microbial genomes recovered from cancer metagenomes. They also identify candidate defence systems for experimental investigation, with potential relevance to future defence-guided phage selection in microbial modulation.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究整合噬菌体-宿主、防御与移动元件特征，区分癌症低生物量宏基因组中的人源MAG与可能污染物，并识别候选防御系统。",
+    "innovation": "将噬菌体-宿主预测、防御/抗防御系统和移动遗传元件整合用于低生物量癌症宏基因组MAG的污染物判别 | 发现AbiQ与Wadjet-III在两类癌症来源数据中均检出、参考基因组中不常见且可能污染物中缺失",
+    "limitation": "低生物量癌症宏基因组易受污染，增加真实微生物识别难度",
+    "study_object": "人类癌症患者 + 转移性肿瘤活检/结直肠癌粪便 + 宏基因组组装基因组（MAGs）分析",
+    "disease": "转移性肿瘤；结直肠癌",
+    "sample_size": "514个转移瘤活检MAGs；785个结直肠癌粪便队列MAGs",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.11.27.769564",
+    "topic_hits": [
+      "mags?\\b",
+      "metagenom\\w*",
+      "metagenome-assembled",
+      "mobilome"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.11.17.767181",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.11.17.767181",
+    "title": "Sensitize drug-resistant tumors to chemo- and targeted therapies by smart ferroptosis",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-11-30",
+    "authors": "Zhao; Y.; Wang; L.; Kong; Z.; Yan; A.; Wen et al.",
+    "abstract": "Therapeutic resistance and insufficient sensitivity of tumors to anticancer agents remain major challenges in the current cancer treatments. Here, we developed an NF-{kappa}B-responsive rAAV-T7 platform that specifically disrupts ferroptosis and redox defenses in tumor cells by simultaneously targeting seven regulators of ferroptosis defense, redox homeostasis, and iron metabolism, including GPX4, SLC7A11, FSP1, FPN, NRF2, LCN2, and FTH1. rAAV-T7 specifically induced expression of the encoded miRNAs in tumor cells with higher RELA expression, leading to suppression of their corresponding target genes, while showing little or no detectable activity in normal cells. rAAV-T7 enhanced tumor-cell sensitivity to multiple chemotherapeutic agents and restored chemosensitivity in doxorubicin- and gemcitabine-resistant cells. Combination treatment increased intracellular Fe{superscript 2} accumulation, lipid peroxidation, and total ROS levels, whereas ferrostatin-1 and N-acetylcysteine attenuated the associated cytotoxicity, indicating that ferroptosis-associated oxidative stress contributes to the enhanced therapeutic response. The therapeutic effects of rAAV-T7 were further validated in MCF-7/ADR tumor spheroids and patient-derived colorectal cancer organoids. In vivo, rAAV-T7 potentiated doxorubicin-mediated tumor suppression and restored DOX sensitivity without detectable additional toxicity in major organs under the conditions tested. Moreover, rAAV-T7 sensitized sorafenib-resistant PLC-PRF-5/SR cells to sorafenib, accompanied by enhanced Fe{superscript 2} accumulation, lipid peroxidation, and oxidative stress. Collectively, these findings establish tumor-selective disruption of ferroptosis and redox defenses as a strategy for enhancing anticancer therapy and overcoming acquired drug resistance.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "cancer biology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发NF-κB响应型rAAV-T7平台，同时靶向七个铁死亡与氧化还原相关基因，增强耐药肿瘤对化疗和靶向治疗的敏感性。",
+    "innovation": "NF-κB响应型rAAV-T7同时靶向GPX4、SLC7A11、FSP1、FPN、NRF2、LCN2和FTH1七个铁死亡防御、氧化还原稳态及铁代谢调控因子 | 在RELA高表达肿瘤细胞中选择性诱导miRNA表达并抑制靶基因，对正常细胞活性低 | 在耐药细胞、肿瘤球、患者来源结直肠癌类器官及体内模型中验证可恢复化疗和靶向治疗敏感性",
+    "limitation": "未描述",
+    "study_object": "人类肿瘤细胞、MCF-7/ADR肿瘤球、患者来源结直肠癌类器官及体内肿瘤模型；rAAV-T7基因治疗平台",
+    "disease": "耐药性肿瘤；结直肠癌",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.11.17.767181",
+    "topic_hits": [
+      "drug resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.11.24.26368765",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.11.24.26368765",
+    "title": "Pilot long-read amplicon sequencing of clinical malaria infections from the R21/Matrix-M Phase III vaccine trial",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-11-29",
+    "authors": "Jennings; L. J.; Forster; A. J.; Docker; J.; Rapi; K.; Flaxman et al.",
+    "abstract": "With the rollout of effective liver-stage vaccines against Plasmodium falciparum (P. falciparum) malaria across sub-Saharan Africa, a major concern is that parasite populations might evolve genetic forms of vaccine resistance. Here, we describe a pilot project to sequence the PfCSP gene, which encodes the major immunological target of the currently approved vaccines, and nine other gene regions in infections of children in the R21/Matrix-M vaccine Phase III trial. Our approach uses DNA extracted from study dried blood spots, and adapts the recently-developed NOMADS long-read amplicon panel to the PacBio platform. We develop a pipeline to call full-length amino acid sequences and infer polyclonality, and apply this to a single clinical infection from each of 319 children recruited at age 5-17 months, from four study sites in Burkina Faso, Mali, and Kenya. Approximately half of these infections are inferred to be polyclonal; we observed lower levels of polyclonality in infections of R21-vaccinated individuals, and in individuals who experienced fewer episodes in the year following vaccination. At CSP, we find that no study haplotype perfectly matches the full CSP reference coding sequence, and only 8% fully match the vaccine-encoded C-terminal sequence. The majority of haplotype variation was observed in the central NANP/NVDP repeat (37-46 repeats), in the Th2R and Th3R epitope regions, and at a common 19-residue deletion variant. No major differences in variant frequencies were observed between R21-vaccinated and control participants, but we caution that these pilot data are not sufficiently powered to detect plausible true vaccine escape effects. Our data provide a new resource of P. falciparum haplotype data across CSP and multiple other loci in these populations, and we illustrate this by analysing antimalarial resistance profiles in detail. The methods described here are now being applied across more than 4,500 trial timepoints in the R21/Matrix-M Phase III study.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "infectious diseases"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开展R21试验儿童疟原虫长读长扩增子测序，分析PfCSP等位点多克隆与变异，疫苗组间无主要差异但把握度不足。",
+    "innovation": "将NOMADS长读长扩增子面板适配PacBio平台用于干血斑临床疟疾样本 | 建立全长氨基酸序列与多克隆性推断流程 | 提供CSP及多个位点的恶性疟原虫单倍型资源并分析抗疟药耐药谱",
+    "limitation": "试点数据统计效能不足，无法检测可能的真实疫苗逃逸效应",
+    "study_object": "非洲疟疾流行区儿童 | 干血斑 | PacBio长读长扩增子测序",
+    "disease": "恶性疟疾",
+    "sample_size": "n=319名儿童（每人1例感染）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.11.24.26368765",
+    "topic_hits": [
+      "amplicon sequencing"
+    ]
+  }
+]
