@@ -151549,7 +151549,676 @@
       "classified_at": "2026-12-01",
       "prompt_version": "scope-v1",
       "model": "rule"
+    },
+    "doi:10.64898/2026.11.30.770289": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "研究水生甲虫肠道线虫的形态与基因组，属昆虫/动物寄生虫生态，无人类医学或通用方法贡献",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "genome assembly"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "arthropod"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "7d70ff79a4dd975d",
+      "classified_at": "2026-12-02",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.30.770130": {
+      "category": "medical",
+      "confidence": 0.75,
+      "reason": "研究肠杆菌科致病菌耐药相关G4结构及抗菌策略，属临床病原与耐药研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "antibiotic resistance",
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "50c33a1f370d3f2e",
+      "classified_at": "2026-12-02",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.01.770427": {
+      "category": "bioinformatics_method",
+      "confidence": 0.95,
+      "reason": "提出FASTQ预处理新工具SOAPnuke3，属生物信息学软件贡献",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cohort",
+          "human",
+          "participants"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "b51d24878e72a3e6",
+      "classified_at": "2026-12-02",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.30.26369059": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "出生队列儿童肠道菌群与社会情绪行为症状关联，属人体微生态与健康研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "autism",
+          "child",
+          "children",
+          "cohort",
+          "faecal",
+          "gut microb\\w*",
+          "infant",
+          "participants"
+        ],
+        "human_title": [
+          "cohort",
+          "gut microb\\w*"
+        ],
+        "method": [
+          "method"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "1e75911beb3d96ec",
+      "classified_at": "2026-12-02",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43119953": {
+      "category": "medical",
+      "confidence": 0.98,
+      "reason": "幽门螺杆菌感染、耐药与临床根除策略的综述，直接涉及人类疾病与临床治疗。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "clinical"
+        ],
+        "human_title": [],
+        "method": [
+          "antimicrobial resistance",
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "c1fda298c7446979",
+      "classified_at": "2026-12-02",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43112839": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "工程益生菌治疗MASH，含患者队列分析与小鼠疾病模型，属人体微生态与疾病治疗研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cohort",
+          "gut microb\\w*",
+          "mouse"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "animal"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "c6a927640e6f34cc",
+      "classified_at": "2026-12-02",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43112837": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "基于MASH患者微生物组酶活性发现保护性代谢物，属人类疾病微生态研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*",
+          "patients"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "be115ccea183e006",
+      "classified_at": "2026-12-02",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43112835": {
+      "category": "medical",
+      "confidence": 0.97,
+      "reason": "膳食纤维干预的随机对照试验，涉及超重成人的临床代谢指标。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adults",
+          "blood",
+          "clinical",
+          "fecal",
+          "gut microb\\w*"
+        ],
+        "human_title": [
+          "clinical"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ferment\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "35cf09d6a4a80448",
+      "classified_at": "2026-12-02",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.29.770060": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "四膜虫捕食者-猎物表型动态的纯生态学研究，无人类医学或方法学贡献。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "a185024be288b4f8",
+      "classified_at": "2026-12-02",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.27.769833": {
+      "category": "non_medical",
+      "confidence": 0.8,
+      "reason": "建筑管道系统中军团菌温度生长研究，属环境生态，未涉及临床或新方法。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "strain-resolved"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "e8d89822ff4ba38e",
+      "classified_at": "2026-12-02",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.04.08.717138": {
+      "category": "bioinformatics_method",
+      "confidence": 0.95,
+      "reason": "提出二线结核耐药预测的系统性机器学习基准，属生物信息学方法学贡献。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "cohort",
+          "tuberculosis"
+        ],
+        "human_title": [],
+        "method": [
+          "amr\\b",
+          "benchmark",
+          "benchmarking",
+          "deep learning",
+          "framework",
+          "machine learning",
+          "methods",
+          "resource"
+        ],
+        "method_title": [
+          "benchmark",
+          "deep learning",
+          "machine learning"
+        ],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "708a8bebc0457af5",
+      "classified_at": "2026-12-02",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.30.770276": {
+      "category": "bioinformatics_method",
+      "confidence": 0.93,
+      "reason": "评估读段级序列表征用于稀疏宏基因组样本分类，属宏基因组分析方法研究。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "e2298f56b17ec631",
+      "classified_at": "2026-12-02",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.03.31.715617": {
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "农业土壤来源细菌新种描述与基因组特征分析，属环境微生物学。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "annotation",
+          "antimicrobial resistance"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "agricultur\\w*",
+          "heavy metal",
+          "soil"
+        ],
+        "weak_body": [
+          "environmental",
+          "terrestrial"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "f1a2d78f750c9ee5",
+      "classified_at": "2026-12-02",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1101/2025.11.17.686825": {
+      "category": "medical",
+      "confidence": 0.75,
+      "reason": "大肠杆菌colibactin与结直肠癌及耐药共进化研究，涉及人类疾病相关菌株。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "colorectal",
+          "human"
+        ],
+        "human_title": [],
+        "method": [
+          "antibiotic resistance",
+          "plasmid"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "390c5be8f07cc3f1",
+      "classified_at": "2026-12-02",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.01.768749": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "火星类似物盐湖沉积物的原位脂质同位素探针研究，属环境/天体生物学，无人类医学或生信方法贡献。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "method"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "90a89cecdc560982",
+      "classified_at": "2026-12-02",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.30.769182": {
+      "category": "medical",
+      "confidence": 0.97,
+      "reason": "研究肠道共生致病菌与膳食精氨酸对结肠炎的影响，涉及IBD患者，属人体微生态与疾病。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "colitis",
+          "gut microb\\w*",
+          "humans",
+          "ibd",
+          "patients"
+        ],
+        "human_title": [
+          "colitis"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "0b478b9ac79ee3a8",
+      "classified_at": "2026-12-02",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.02.26.708187": {
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "从稗子谷物提取寡糖并评估益生元潜力，属食品/农业营养研究，仅体外细胞与小鼠粪菌实验，非临床医学。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "fecal",
+          "mouse"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "porcine"
+        ],
+        "weak_body": [
+          "ferment\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "2a7578657ab8b432",
+      "classified_at": "2026-12-02",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1101/2025.10.07.680347": {
+      "category": "bioinformatics_method",
+      "confidence": 0.95,
+      "reason": "提出mrpast工具，基于ARG的复合似然推断群体历史，属群体遗传学生信方法学贡献。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "pipeline",
+          "tool"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "a48c335dcb67979c",
+      "classified_at": "2026-12-02",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.05.26.727915": {
+      "category": "bioinformatics_method",
+      "confidence": 0.9,
+      "reason": "提出DORAS自适应采样新方法用于靶向测序，虽验证于临床分离株，主要贡献为测序方法工具。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "hospital"
+        ],
+        "human_title": [],
+        "method": [
+          "methods",
+          "software"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "41e2a286501610af",
+      "classified_at": "2026-12-02",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.10.01.755998": {
+      "category": "medical",
+      "confidence": 0.8,
+      "reason": "小鼠肠道菌群在饮食转换下的适应性进化研究，属宿主-微生物组基础研究，与人类健康微生态相关。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cohort",
+          "gut microb\\w*",
+          "mice"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "c43f2291bf56ca39",
+      "classified_at": "2026-12-02",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.08.18.745395": {
+      "category": "bioinformatics_method",
+      "confidence": 0.9,
+      "reason": "黑麦草基因组组装与育种资源，属植物/农业研究；ParaLies为组装后处理工具但非宏基因组/微生物组方向。 | rule: method title anchor",
+      "flags": [
+        "method_anchor_override"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "genome assembly",
+          "method",
+          "tool"
+        ],
+        "method_title": [
+          "genome assembly"
+        ],
+        "strong_title": [],
+        "strong_body": [
+          "livestock"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "77d3fdcea6fa8093",
+      "classified_at": "2026-12-02",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.10.18.759956": {
+      "category": "bioinformatics_method",
+      "confidence": 0.95,
+      "reason": "提出GPU加速的BWA-aln比对工具G-ALN，属基因组比对算法/软件方法学贡献。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "algorithm",
+          "algorithms",
+          "database"
+        ],
+        "method_title": [
+          "algorithm"
+        ],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "86872c24150e6105",
+      "classified_at": "2026-12-02",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1101/2024.06.03.597234": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "丁酸钠在氧诱导视网膜病变小鼠模型中的保护作用，属人类疾病动物模型研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "mice",
+          "mouse",
+          "neonat\\w*"
+        ],
+        "human_title": [
+          "mouse"
+        ],
+        "method": [
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "fe78bc326a76b4a2",
+      "classified_at": "2026-12-02",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.05.01.722254": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "四倍体紫花苜蓿单倍型基因组组装，属植物/农业基因组研究，无人类医学或微生物组方法贡献。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "annotation",
+          "genome assembly",
+          "resource"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "1070b63c400decd8",
+      "classified_at": "2026-12-02",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
     }
   },
-  "updated": "2026-12-01"
+  "updated": "2026-12-02"
 }

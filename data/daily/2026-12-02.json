@@ -1,0 +1,603 @@
+[
+  {
+    "uid": "pmid:43119953",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43119953/",
+    "pmid": "43119953",
+    "title": "Helicobacter pylori: pathogenesis, antimicrobial resistance and precision eradication strategies.",
+    "doi": "10.1038/s41392-026-03112-6",
+    "journal": "Signal transduction and targeted therapy",
+    "issn": "2059-3635",
+    "journal_issn": "2059-3635",
+    "pub_date": "2026-12-02",
+    "authors": "Feng Tiejun; Tu Yifan; Lin Zhiqiang; Xie Fuda; Wu Jialin et al.",
+    "abstract": "Chronic Helicobacter pylori (H. pylori) infection remains the most important modifiable risk factor for gastric adenocarcinoma. However, the increasing global prevalence of antimicrobial resistance is undermining the efficacy of conventional eradication regimens and threatening population-level gastric cancer prevention. In this Review, we provide a clinically oriented and translational synthesis of H. pylori infection, spanning molecular pathogenesis, disease associations, antimicrobial resistance, and resistance-informed eradication strategies. We first summarize the oncogenic mechanisms driven by major virulence factors, including CagA, VacA, and the type IV secretion system, and critically evaluate gastric and selected extra-gastric disease associations. We then review the global epidemiology and molecular mechanisms of resistance to clarithromycin, levofloxacin, and metronidazole, together with susceptibility-guided diagnostic approaches that enable personalized therapy. To address the resistance crisis, we evaluate clinically applicable strategies, including optimized bismuth quadruple therapy, high-dose dual therapy, and susceptibility-guided regimens, while also discussing emerging approaches such as novel small-molecule inhibitors, phage therapy, antimicrobial peptides, and nanotechnology-based delivery systems, most of which remain preclinical. Finally, we propose a tiered priority framework that stratifies therapeutic innovations according to clinical maturity, from immediately implementable strategies to long-term exploratory approaches. This integrated framework provides a pragmatic roadmap for improving eradication outcomes, containing antimicrobial resistance, and reducing the global burden of H. pylori-associated gastric cancer.",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "article_type": "综述",
+    "mesh_terms": [
+      "Helicobacter pylori",
+      "Humans",
+      "Helicobacter Infections",
+      "Drug Resistance, Bacterial",
+      "Anti-Bacterial Agents",
+      "Bacterial Proteins",
+      "Stomach Neoplasms",
+      "Virulence Factors"
+    ],
+    "keywords": [],
+    "summary_zh": "本文综述幽门螺杆菌分子致病、耐药机制及耐药导向的精准根除策略，并提出分层优先框架以改善根除和胃癌预防。",
+    "innovation": "提出按临床成熟度分层的治疗创新优先框架 | 整合分子致病、疾病关联、耐药机制与耐药导向精准根除策略",
+    "limitation": "多数新兴疗法仍处于临床前阶段",
+    "study_object": "人类宿主/胃部及部分胃外疾病 + 样本类型未描述 + 综述（转化综合）",
+    "disease": "幽门螺杆菌感染、胃腺癌",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-02"
+  },
+  {
+    "uid": "pmid:43112839",
+    "source": "europepmc",
+    "pmid": "43112839",
+    "doi": "10.1016/j.cell.2026.11.007",
+    "title": "An engineered probiotic synthesizes stercobilinogen for MASH therapy",
+    "journal": "Cell",
+    "issn": "0092-8674",
+    "journal_issn": "0092-8674",
+    "pub_date": "2026-11-30",
+    "authors": "Zhuo Y; Zhang Z; Liu C; Yan S; Ma T et al.",
+    "abstract": "Stercobilinogen production represents a core function of the gut microbiota, yet its biosynthetic pathways remain unclear. Here, we identified a prevalent gut bacterium, proposed as Fastidiosymbionella stercobilinogena, that produces stercobilinogen and characterized I-urobilinogen reductase (I-uroR), an enzyme mediating its production. Cohort analyses linked lower F. stercobilinogena and I-uroR gene abundances to greater metabolic dysfunction-associated steatotic liver disease severity, with animal experiments confirming stercobilinogen's ability to ameliorate metabolic dysfunction-associated steatohepatitis (MASH). However, given its instability in vitro, we developed a gut-colonizing probiotic for sustained in situ stercobilinogen production. To achieve this goal, we combined activity-guided protein purification, protein function prediction, and biochemical assays to delineate cross-phyletic bacterial cooperation in a four-step bilirubin-to-stercobilinogen pathway involving four enzymes. Guided by this pathway, we engineered the stercobilinogen-producing probiotic MEc30-SBG, which ameliorated MASH after a single-dose gavage in two mouse models. Together, these findings elucidate stercobilinogen biosynthesis and provide a preclinical proof of concept for MASH interventions.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "Biosynthetic pathway",
+      "Mash",
+      "Uncultured Bacterium",
+      "Stercobilinogen"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "研究阐明粪胆素原生物合成途径，并构建产粪胆素原工程益生菌，在两种小鼠模型中单剂灌胃改善MASH。",
+    "innovation": "发现产粪胆素原的肠道细菌并鉴定I-尿胆素原还原酶 | 阐明涉及四种酶的四步胆红素至粪胆素原跨门细菌协作途径 | 构建可原位持续产粪胆素原的工程益生菌MEc30-SBG",
+    "limitation": "粪胆素原体外不稳定 | 研究仅为临床前概念验证",
+    "study_object": "肠道环境与小鼠模型 + 肠道细菌/工程益生菌 + 蛋白纯化、功能预测、生化实验及动物实验",
+    "disease": "代谢功能障碍相关脂肪性肝病（MASLD）；代谢功能障碍相关脂肪性肝炎（MASH）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43112839/",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "pmid:43112837",
+    "source": "europepmc",
+    "pmid": "43112837",
+    "doi": "10.1016/j.cell.2026.11.008",
+    "title": "Gut microbial enzyme activity reveals MASH-protective metabolites",
+    "journal": "Cell",
+    "issn": "0092-8674",
+    "journal_issn": "0092-8674",
+    "pub_date": "2026-11-30",
+    "authors": "Zhang Z; Zhuo Y; Yan S; Wang K; Gao Y et al.",
+    "abstract": "Gut microbial enzymes transform endogenous metabolites, influencing host health, yet correlative sequencing-based microbiota profiling cannot measure their activities, limiting mechanistic understanding and therapeutic discovery. We developed a functional framework integrating compatible reactions to assess enzyme activities across 262 endobiotic transformations, validating robustness through reproducibility and perturbation experiments. Activity profiling of microbiota from patients with metabolic dysfunction-associated steatohepatitis (MASH) identified potential benefits of the newly identified microbial amino-acid-conjugated bile acid aspartate-conjugated lithocholic acid (AspLCA) and the heme catabolite stercobilinogen against MASH. Integrated lipidomics and ceramide-metabolizing enzyme activity analyses revealed that AspLCA ameliorates MASH by inhibiting the intestinal NEU3-ceramide axis. Bacterial genetic manipulation, defined consortia, and binding assays demonstrated that stercobilinogen selectively enriches the commensal Parabacteroides distasonis by targeting the microbial sigma factor sig-SBG (stercobilinogen-related sigma factor), improving MASH. These findings advance our understanding of microbial endogenous metabolite metabolism, identify therapeutic targets for MASH, and establish a framework for investigating microbial enzyme-associated metabolic diseases.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "Mash",
+      "Asplca",
+      "Gut Microbial Enzyme",
+      "Stercobilinogen"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "构建微生物酶活性功能框架并分析MASH患者菌群，发现AspLCA和粪胆素原可改善MASH。",
+    "innovation": "开发整合兼容反应、覆盖262种内源性代谢转化的微生物酶活性功能框架 | 发现AspLCA通过抑制肠道NEU3-神经酰胺轴改善MASH | 粪胆素原靶向微生物sigma因子sig-SBG富集Parabacteroides distasonis以改善MASH",
+    "limitation": "未描述",
+    "study_object": "MASH患者肠道菌群；微生物酶活性功能框架、脂质组学、细菌遗传操作与结合实验",
+    "disease": "代谢功能障碍相关脂肪性肝炎（MASH）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43112837/",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "pmid:43112835",
+    "source": "europepmc",
+    "pmid": "43112835",
+    "doi": "10.1016/j.chom.2026.11.007",
+    "title": "Fermentation-independent and microbiome-linked individualized clinical responses to dietary fiber in a randomized controlled trial",
+    "journal": "Cell host & microbe",
+    "issn": "1931-3128",
+    "journal_issn": "1931-3128",
+    "pub_date": "2026-11-30",
+    "authors": "Armet AM; Li F; Deehan EC; Nikolaeva DD; Delannoy-Bruno O et al.",
+    "abstract": "Dietary fiber supplementation can induce cardiometabolic benefits, but how fiber-microbiome interactions, especially fermentation, drive physiological responses, and why responses vary between individuals, remain unclear. We compared fermentable acacia gum (AG) and resistant starch type IV (RS4) with non-fermentable microcrystalline cellulose in a 6-week parallel-arm, randomized controlled trial in 195 adults with excess body weight. AG and RS4 induce structure-specific shifts in gut microbiota and short-chain fatty acids, but these shifts did not associate with physiological outcomes, and no fiber improved cardiometabolic markers. Gut inflammation, gut barrier function, and satiety improved in all arms, indicating fermentation-independent effects. Functionally, AG reduces ghrelin and associates with microbial carbohydrate-active enzyme genes. Machine-learning models establish individualized, fiber-specific, cross-validation out-of-fold predictions of blood pressure (AG) and C-reactive protein (RS4) from baseline microbial pathways and fecal bile acids. These findings delineate microbiome-dependent and -independent effects of fiber supplementation, identifying plausible microbial functions underlying individualized responses. This study was registered at ClinicalTrials.gov (NCT02322112).",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "Fermentation",
+      "Obesity",
+      "dietary fiber",
+      "chronic diseases",
+      "Machine Learning",
+      "Personalized Nutrition",
+      "Gut Microbiome",
+      "Precision Nutrition",
+      "Fermentation-independent Effects",
+      "Isolated Fiber Supplements"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "在195名超重成人中开展6周随机对照试验，比较可发酵与不可发酵纤维，发现代谢效应不依赖发酵且个体反应与微生物组相关。",
+    "innovation": "比较可发酵阿拉伯胶/RS4与非发酵纤维素，区分发酵依赖与非依赖效应 | 利用机器学习从基线微生物通路和粪便胆汁酸预测个体化、纤维特异性血压和C反应蛋白反应",
+    "limitation": "未描述",
+    "study_object": "超重成人 + 粪便/肠道微生物组 + 随机对照试验与机器学习",
+    "disease": "超重",
+    "sample_size": "195名成人（n=195）",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43112835/",
+    "topic_hits": [
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.04.08.717138",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.04.08.717138",
+    "title": "TB-AMR-Bench: A Systematic Benchmark of Machine Learning and Deep Learning Methods for Second-Line TB Drug Resistance Prediction",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-01",
+    "authors": "VP; B.; Jaiswal; S.; Meshram; A.; PVS; D.; S C et al.",
+    "abstract": "Drug-resistant tuberculosis (TB), characterized by prolonged treatment regimens and suboptimal treatment outcomes, remains a major obstacle to global TB elimination. Advances in sequencing technologies have enabled the development of machine-learning (ML), including deep-learning (DL) approaches, to predict drug resistance directly from genomic data. However, a significant gap remains in translating these advances into clinical practice. While current approaches reliably predict resistance to first-line drugs, their performance on second-line drugs remains lower and more variable compared with traditional drug-susceptibility testing. Comprehensive benchmarking using large, diverse datasets is therefore needed to better characterize these limitations and assess the practical utility of ML and DL methods for second-line drug resistance prediction. However, most existing benchmarking studies have focused on first-line drugs or relied on relatively small datasets. To address this gap, we conducted a systematic survey and standardized benchmarking of approaches for predicting TB drug resistance from large-scale whole-genome sequencing (WGS) data. Using systematic selection criteria, we identified 20 traditional ML and DL models from multiple published studies and evaluated drug-specific versions across 14 second-line drugs within a unified framework. The models were assessed using three distinct feature sets reflecting variability in input representations. We trained and evaluated the models on different subsets of a filtered WHO dataset comprising 49,266 high-quality isolates obtained from an original collection of 50,801 samples, and assessed generalizability using an external validation subset of 1,199 isolates selected from an independent cohort of 9,071 samples. In the internal evaluation on the held-out WHO test dataset, traditional ML models using binary features achieved higher predictive performance than DL models. For example, XGBoost achieved the highest area under the precision-recall curve (PRAUC) scores for 10 of the 14 drugs, but its performance varied substantially across drugs (0.46-0.93), likely due to class imbalance and spurious variant associations driven by cross-/co-resistance. The competitive performance of traditional ML models, even with reduced feature sets, highlights their suitability in low-resource settings. When evaluated on the external validation dataset, traditional ML and DL models exhibited comparable performance, with neither class consistently outperforming the other across all drugs, underscoring the challenges of cross-dataset generalization. Overall, the comprehensive and systematic evaluation of different methods in this benchmarking study not only identifies existing models with competitive performance, but also recommends specific challenges such as spurious associations from cross-/co-resistance, multi-country generalization, and competitiveness against well-established baselines that future studies should tackle. To facilitate reproducibility and extension to additional datasets and models, all source code has been made publicly available at https://github.com/BIRDSgroup/TB-AMR-Bench, providing a rigorous framework for future evaluations and comparisons.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "系统基准评估机器学习/深度学习基于全基因组测序预测14种二线结核药耐药，内部验证传统机器学习较优而外部泛化有限。",
+    "innovation": "对20个传统机器学习与深度学习模型在14种二线抗结核药物上开展统一框架的系统标准化基准评估 | 使用三种特征集并在大规模WHO全基因组测序数据及独立外部队列上评估泛化性 | 公开源代码以促进可重复性与扩展",
+    "limitation": "摘要指出二线药物预测性能低于传统药敏试验且变异较大；存在类别不平衡、交叉/共同耐药导致的虚假变异关联及跨数据集泛化挑战。",
+    "study_object": "结核分枝杆菌分离株 + 全基因组测序数据 + 机器学习/深度学习模型",
+    "disease": "耐药结核病",
+    "sample_size": "49,266株高质量分离株（原始50,801份样本）；外部验证1,199株（独立队列9,071份样本）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.04.08.717138",
+    "topic_hits": [
+      "amr\\b",
+      "drug resistance",
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.11.30.770276",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.11.30.770276",
+    "title": "Read-level sequence representations retain sample information in sparse metagenomes",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-01",
+    "authors": "Dai; Q.; Granek; J. A.; Gunsch; C.; Shi; P.; Ma et al.",
+    "abstract": "Metagenomic analysis typically treats reference-based profiling as a necessary first step, although profiles become unreliable when reads are scarce and exclude reads without a reference match. We show that read-level features contain predictive information that profiling methods do not capture, particularly when data are sparse. Using Oxford Nanopore Technologies (ONT) metagenomes from five environments, we compared taxonomic profiles with read-level features for predicting environmental origin. Read-level features, Evo2 DNA language model embeddings and tetranucleotide frequencies (TNF), were aggregated to the sample level using several strategies. Evaluated on BioProjects held out from training, read-level models matched taxonomic models with 2,000 4-kb fragments per sample. At lower depths, read-level models outperformed taxonomic models both with or without model retraning on fewer fragments. In the latter setting, with five fragments per sample, Evo2 with attention-based aggregation retained a macro-F1 of 0.68 to 0.74, whereas taxonomic models fell to 0.07 to 0.49. Simple averaging of read features matched attention performance at low depth but plateaued as depth increased, suggesting that aggregation is more important at higher depths. Read-level features also distinguished environments among fragments assigned to the same taxon. Splitting fragments into shorter segments reduced Evo2 but not TNF performance, indicating that the language model uses contiguous sequence context. The low-depth advantage held when ONT-trained models were applied to PacBio metagenomes without retraining. These findings support direct read representation for low-depth and reference-limited metagenomic applications.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "利用五个环境的ONT宏基因组比较读段级特征与分类谱预测环境来源，发现稀疏数据下读段级模型优于分类模型。",
+    "innovation": "证明读段级序列特征在稀疏宏基因组中保留样本/环境来源信息，且低深度下优于基于参考的分类谱模型 | 展示Evo2 DNA语言模型嵌入与注意力聚合在每样本仅5个片段时仍具预测性能，并可跨测序平台应用 | 发现读段级特征可区分同一分类单元内来自不同环境的片段",
+    "limitation": "未描述",
+    "study_object": "五个环境宏基因组样本 + ONT/PacBio测序 + 读段级序列特征分析",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.11.30.770276",
+    "topic_hits": [
+      "metagenom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.1101/2025.11.17.686825",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.1101/2025.11.17.686825",
+    "title": "Co-selection between antibiotic resistance, colibactin production and colibactin immunity has shaped clone success in Escherichia coli",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-01",
+    "authors": "Mäklin; T.; Lorentzen; O. M.; MacAlasdair; N.; Allander; L.; Lauksund et al.",
+    "abstract": "Specific strains of Escherichia coli employ the polyketide synthase island to produce a metabolite called colibactin that is implicated in colorectal tumorigenesis via its genotoxic effect on human DNA. However, the damage to host DNA is essentially collateral from ecological competition during bacterial colonisation, where colibactin is used to displace other bacteria. The evolutionary dynamics related to colibactin production remain poorly characterised, which motivated us to map co-evolution of colibactin production and immunity together with antibiotic resistance determinants using a large collection of high-resolution E. coli genomes. We show that colibactin production and immunity have co-evolved through both vertical and horizontal dissemination of the two traits, in conjunction with several antibiotic resistance traits that are significantly enriched in lineages that have lost the colibactin production genes. Experimental evidence further demonstrates cumulative fitness costs associated with carriage of the colibactin genes and an antibiotic resistance plasmid, with the greatest costs observed when both are present. Together, our genomic and experimental results suggest that the joint fitness cost of colibactin production and antibiotic resistance constrain their co-occurrence, and that immunity against colibactin is an important fitness determinant in non-producers that co-circulate endemically in the same host niche.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "基于大规模高分辨率大肠杆菌基因组与实验，揭示大肠杆菌素产生、免疫和抗生素耐药的共选择及共同适应代价。",
+    "innovation": "整合大规模高分辨率大肠杆菌基因组与实验适应度证据，解析大肠杆菌素产生、免疫与抗生素耐药的共进化 | 发现大肠杆菌素产生与免疫通过垂直和水平传播共进化，且多种抗生素耐药性状富集于丢失大肠杆菌素产生基因的谱系 | 实验证明携带大肠杆菌素基因与抗生素耐药质粒存在累积适应度代价，二者同时存在时代价最大",
+    "limitation": "未描述",
+    "study_object": "宿主生态位中的大肠杆菌；大规模高分辨率基因组；基因组学与实验适应度测定",
+    "disease": "结直肠肿瘤发生",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.1101/2025.11.17.686825",
+    "topic_hits": [
+      "antibiotic resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.11.30.769182",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.11.30.769182",
+    "title": "Gut Commensal Pathobionts Determine Colitis Response to Dietary Arginine",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-01",
+    "authors": "Yan; C.; Dong; W.; Korwin-Mihavics; B.; Hughes; G.; Stack et al.",
+    "abstract": "The role of dietary arginine (Arg) in inflammatory bowel disease (IBD) remains controversial, where studies have yielded contradictory results, with elevated Arg reported to both worsen and ameliorate disease. The precise mechanism underlying these conflicting findings remains unclear. Here, we demonstrate that the disease implications of dietary Arg are dictated by both the metabolic capacity of gut microbes and the downstream immune consequences they provoke. We isolated a previously uncultivated commensal pathobiont, Clostridium muricolitidis, which alone can worsen colitis. C. muricolitidis harbors the Arg catabolism gene speA (encoding Arg decarboxylase), and exogenous Arg enhances its oxidative stress resistance and contributes to its expansion during colitis. Upon inflammation-induced barrier disruption, C. muricolitidis translocates into the damaged mucosa and drives colitis severity in a macrophage-dependent manner. Mechanistically, phagocytosis of C. muricolitidis stimulates NF-{kappa}B signaling to promote thrombospondin-1 (Thbs1) expression, which subsequently activates latent TGF-{beta} and ultimately impairs epithelial regeneration. In humans, Arg-metabolizing pathobionts are distributed across individuals; yet, overall enriched in IBD patients. Together, our findings reveal that the impact of dietary Arg hinges on the interplay between microbial metabolic capacity and host immune responses, laying the groundwork for future microbiota-informed precision nutrition in IBD, in which gut microbiota metabolic profiles and the immune modulatory potential of these microbes may help identify patients most likely to benefit from dietary Arg interventions.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "分离肠道共生致病菌并开展机制研究，发现膳食精氨酸对结肠炎的作用取决于微生物代谢与宿主免疫互作。",
+    "innovation": "分离出此前未培养的肠道共生致病菌Clostridium muricolitidis，并证明其单独可加重结肠炎 | 揭示膳食精氨酸经speA增强该菌氧化应激抵抗和扩张，并通过巨噬细胞NF-κB/Thbs1/TGF-β轴损害上皮再生 | 发现精氨酸代谢致病菌在IBD患者中总体富集",
+    "limitation": "未描述",
+    "study_object": "肠道 + 肠道共生致病菌、受损黏膜及IBD患者肠道菌群 + 细菌分离培养与机制研究",
+    "disease": "炎症性肠病（IBD）、结肠炎",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.11.30.769182",
+    "topic_hits": [
+      "args?\\b",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.1101/2025.10.07.680347",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.1101/2025.10.07.680347",
+    "title": "Inference of complex demographic history using composite likelihood based on whole-genome genealogies",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-01",
+    "authors": "DeHaas; D.; Jia; Z.; Speidel; L.; Wei; X.",
+    "abstract": "Accurate parametric inference on complex demographic models is a continuing challenge in population genetics. Ancestral recombination graphs (ARGs) provide richer information than simple population genetic summary statistics and can potentially improve the power and accuracy of such inference. We present mrpast, a tool for inferring complex demographic history from ARGs. mrpast uses a composite likelihood formulation based on the pairwise sample coalescence time, observable in an ARG, and the coalescence probabilities from a continuous-time Markov process. We have evaluated mrpast's accuracy on a variety of models, including stepping-stone models with asymmetric migrations, changes in effective population sizes, out-of-Africa, and American admixture. We demonstrated mrpast's accuracy using simulated ARGs and inferred ARGs, and its high versatility in jointly inferring all parameters in complex models, including time of demographic events (e.g., population split, admixture), effective population size (e.g., constant, exponential growth), and gene flow (e.g., admixture proportion, migration rate). Extending the three-population out-of-Africa model with asymmetric migrations, we observed significantly more migrations from East Asians to Europeans than from Europeans to East Asians. Notably, mrpast can reliably recover all parameters in an American admixture model, when treating non-admixed Native American as an unsampled (\"ghost\") population. Applying this model to Mexican, Puerto Rican, and Colombian populations, we found that the reconstructed histories of Native and admixed Americans align closely with both historical records and genetic evidence. Lastly, mrpast provides a comprehensive pipeline to facilitate easier, more appropriate, and robust demographic inference, such that users can easily use it to simulate, infer, and manipulate ARGs, and illustrate and test a demographic model.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genetics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "提出mrpast，基于ARG复合似然推断复杂人口历史，并用模拟与推断ARG验证其准确性和通用性。",
+    "innovation": "利用ARG中成对样本合并时间构建复合似然推断复杂人口历史 | 可联合推断人口事件时间、有效群体大小和基因流等参数 | 将未混合美洲原住民作为未采样“幽灵”群体可靠推断美洲混合模型参数",
+    "limitation": "未描述",
+    "study_object": "人类群体（墨西哥、波多黎各、哥伦比亚人群及模拟ARG） + 全基因组谱系/ARG数据 + 复合似然推断",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.1101/2025.10.07.680347",
+    "topic_hits": [
+      "args?\\b"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.05.26.727915",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.05.26.727915",
+    "title": "PCR-free, targeted genomic sequencing using Dynamically optimized reference Adaptive Sampling (DORAS)",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-01",
+    "authors": "Borcard; L.; Gempeler; S.; Terrazos Miani; M. A.; Casanova; C.; Ramette et al.",
+    "abstract": "Whole genome sequencing (WGS) has become a cornerstone of clinical microbiology, enabling comprehensive analysis of microbial genome diversity. However, WGS is often computationally intensive and time-consuming when applied to specific applications like multilocus sequence typing (MLST), where only a subset of genes is needed for typing. This study evaluates the potential of adaptive sampling (AS), a software-based solution available on Oxford Nanopore Technologies (ONT) devices, to optimize sequencing runs for MLST by reducing the production of unnecessary reads falling outside of the target areas. We demonstrate that AS, when used directly with the target gene sequences, does not reach sufficient target depth when compared to WGS baseline sequencing due to inefficient read recruitment. Thus, we developed a novel, PCR-free approach, termed Dynamically Optimized Reference Adaptive Sampling (DORAS), which streamlines gene-specific enrichment by targeting genomic regions of interest and their genomic vicinity. DORAS first determines the genomic context of regions of interest for each sample, and then dynamically adjusts the length of the reference sequences during live sequencing. Consensus sequences are periodically constructed and evaluated for taxonomic classification. We demonstrate that full MLST profiles can be obtained in approximately one-quarter to one-half of the time required for whole-genome sequencing to achieve a read depth of 30 (3 vs. 6 h), with no additional hands-on library preparation time. Validation on clinical isolates from hospital outbreaks belonging to Corynebacterium diphtheriae, vancomycin-resistant Enterococci, and routine clinical E. coli isolates, demonstrated the consistent retrieval of MLST types as compared to standard WGS methods. DORAS thus offers a cost-effective, efficient solution for routine surveillance and outbreak investigations based on MLST types in the clinical setting.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genomics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "为优化MLST测序，开发无需PCR的DORAS动态参考自适应采样法，可在约3小时获得完整MLST谱，并与WGS分型一致。",
+    "innovation": "提出无需PCR的DORAS，可在测序过程中动态调整参考序列长度以富集目标基因及其邻近区域 | 相较WGS将达到30×深度并获取完整MLST谱的时间缩短至约1/4–1/2（3 vs. 6小时），且不增加手工建库时间 | 在医院暴发相关临床分离株上验证MLST分型与标准WGS一致",
+    "limitation": "未描述",
+    "study_object": "医院暴发临床分离株（白喉棒状杆菌、耐万古霉素肠球菌、大肠埃希菌）；ONT自适应采样靶向测序",
+    "disease": "医院暴发相关临床分离株；耐万古霉素肠球菌表型",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.05.26.727915",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.10.01.755998",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.10.01.755998",
+    "title": "Community-wide adaptive evolution of gut bacteria during dietary transitions",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-01",
+    "authors": "Hernandez; S. G.; Uppal; S.; Jin; D.-M.; Landers; A. A.; Ennis et al.",
+    "abstract": "Diet exerts selection on the mammalian gut microbiota1,2,3,4,5, but the extent, modes, genomic bases, and repeatability of gut bacterial adaptive evolution in response to dietary variation remain poorly understood. Here, we show that within-host dietary transitions drive ubiquitous and highly reproducible adaptive evolution of gut bacterial populations. We deeply profiled allele-frequency dynamics in gut microbiota of an experimental cohort of litter-matched wild-derived isogenic mice either transitioned from low-fat/high-carbohydrate diets to high-fat/low-carbohydrate diets or maintained on their ancestral diet. Dietary transitions induced significantly parallel allele-frequency changes across replicates in 61/62 core gut bacterial species within five months, compared to 0/62 species in controls, indicating deterministic adaptive evolutionary responses across the gut microbiota. Adaptation proceeded through multiple modes, including strain sorting and gene-wise responses. The latter were enriched across species in a subset of gene families and functions, including invertases. In Phocaeicola sartorii, an invertible DNA switch reproducibly positioned a promoter upstream of cell-surface glycan foraging genes in response to high-fat/low-carbohydrate diets. In vitro experiments with evolved isolates of Bacteroides muris and Ligilactobacillus murinus revealed growth and persistence advantages in media mimicking their hosts' respective diets, confirming local adaptation. These findings elucidate widespread gut bacterial adaptive evolution mediated by within-host dietary variation.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "evolutionary biology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "通过小鼠饮食转换队列深度追踪肠道菌群等位基因频率，发现多数核心菌种在5个月内发生可重复的适应性进化，并验证局部适应。",
+    "innovation": "发现饮食转换可在5个月内驱动61/62个核心肠道菌种发生高度可重复的平行等位基因频率变化 | 揭示菌株分选和基因水平响应等多种适应模式，并鉴定转化酶等基因家族 | 在Phocaeicola sartorii中发现可重复响应的可倒置DNA开关调控细胞表面聚糖获取基因",
+    "limitation": "未描述",
+    "study_object": "小鼠 + 肠道菌群 + 深度等位基因频率动态分析及体外培养实验",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.10.01.755998",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.08.18.745395",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.08.18.745395",
+    "title": "A chromosome-scale genome assembly of the Swiss Lolium multiflorum ecotype Tremona reveals a scalable method to purge spurious duplications",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-01",
+    "authors": "Piat; L.; Herren; G.; Grieder; C.; Roulin; A. C.",
+    "abstract": "Italian ryegrass (Lolium multiflorum) is a key temperate forage species underpinning livestock production in Europe. Genomic resources remain limited by its large (2.2 Gb), repetitive, and highly heterozygous genome. Here, we present a high-quality chromosome-scale genome assembly of the Swiss L. multiflorum ecotype Tremona, collected in 2008 in Ticino, Switzerland, and subsequently incorporated into recurrent breeding cycles in the Swiss breeding program. To address systematic assembly artefacts caused by unresolved haplotypes in our initial PacBio HiFi assembly, we developed ParaLies, a post-assembly tool that identifies and removes artefactual duplications based on sequence divergence while preserving true paralogous gene copies. ParaLies reduced the duplicated BUSCO rate from 16.91% to 6.72% without loss of bona fide genomic content. The resulting assembly has a contig N50 of 15.69 Mb and captures 94% of the expected 2.2-Gb genome size. We further analyzed whole-genome resequencing data from Tremona, additional Swiss ecotypes, and publicly available North American germplasm. Tremona was genetically homogeneous, with no evidence of pronounced recent bottlenecks or substantial within-population structure, and was genetically distinct from the other Swiss ecotypes analyzed. Together, the Tremona genome and ParaLies provide valuable resources for L. multiflorum genomics and breeding and demonstrate a scalable approach for reducing haplotype-induced redundancy in highly heterozygous genomes.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genomics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "组装瑞士黑麦草Tremona染色体级基因组，开发ParaLies去除伪重复，并分析其遗传多样性。",
+    "innovation": "开发ParaLies后组装工具，基于序列差异识别并去除伪重复且保留真实旁系同源基因 | 将重复BUSCO率由16.91%降至6.72%且不丢失真实基因组内容 | 获得染色体级Tremona基因组并分析瑞士及北美种质重测序数据",
+    "limitation": "组装覆盖约94%的预期基因组大小，仍有约6%未捕获",
+    "study_object": "意大利黑麦草（Lolium multiflorum）瑞士Tremona生态型；基因组；PacBio HiFi组装与全基因组重测序",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.08.18.745395",
+    "topic_hits": [
+      "genome assembly"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.10.18.759956",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.10.18.759956",
+    "title": "G-ALN: a GPU-accelerated BWA-aln algorithm for palaeogenomics",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-01",
+    "authors": "Sharif; B.; Hedfors; K.; Valk; T. v. d.; Heintzman; P. D.; Dalen et al.",
+    "abstract": "Summary: The most widely used approach for mapping short and damaged ancient DNA (aDNA) reads is BWA-aln with seeding disabled. However, this CPU-based search is computationally demanding because the aligner must allow mismatches and gaps along the entire read. Here we present G-ALN, a GPU implementation of the BWA-aln and BWA indexing algorithms. G-ALN first searches all reads on the GPU, then shares the reads that need a long search between the GPU and any spare CPU cores. Every read is searched with the same algorithm as BWA, so the output files are byte-identical, which we confirmed with mammoth and neanderthal datasets. On a GPU node, G-ALN indexed a mammalian genome ~200 times faster, and aligned reads ~6 times faster, than BWA run on a modern CPU node. Indexing and mapping 50 million reads took three to five minutes instead of about an hour (15-20 times faster), with a three to four fold reduction in energy consumption. In addition, G-ALN can report multiple alignments per read, thereby allowing for its implementation in metagenomics pipelines that typically use Bowtie2. Using a database of 99 mammal, bird, and fish genomes (195.6 Gbp), G-ALN built the index 97 times faster than Bowtie2. With default settings, G-ALN mapped the reads 1.3 times faster than Bowtie2, and indexing and mapping together were 68 times faster and used 13 times less energy. Although, with the addition of aDNA settings in G-ALN, the mapping took 16.8 times longer than with default settings (or 12.5 times longer than Bowtie2). However, indexing and mapping together were still 11.7 times faster than Bowtie2 and used 1.6 times less energy. G-ALN thus makes GPU resources usable in established aDNA workflows without changing their results. Availability and Implementation: G-ALN is implemented in C and CUDA and is freely available under the GPLv3 license at https://github.com/bilalbioinfo/galn and from Bioconda. It runs on x86-64 and ARM64 (aarch64) Linux systems with an NVIDIA GPU of compute capability 7.0 or higher.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发GPU加速的G-ALN实现BWA-aln与索引算法，在古DNA和宏基因组比对中显著提速并保持输出一致。",
+    "innovation": "GPU实现BWA-aln及BWA索引算法 | 输出文件与BWA逐字节一致（猛犸象和尼安德特人数据验证） | 支持每read多比对，可接入宏基因组流程并兼容既定aDNA工作流",
+    "limitation": "需NVIDIA GPU（计算能力7.0及以上）及x86-64/ARM64 Linux系统 | 启用aDNA设置后比对耗时较默认设置增加16.8倍",
+    "study_object": "古DNA/宏基因组 + 测序reads + GPU加速BWA-aln比对与索引技术",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.10.18.759956",
+    "topic_hits": [
+      "metagenom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.1101/2024.06.03.597234",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.1101/2024.06.03.597234",
+    "title": "Sodium Butyrate Supplementation Protects Against Pathological Neovascularization in an Oxygen-Induced Retinopathy Mouse Model",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-01",
+    "authors": "Brokemond; A. J.; Oxenrider; A.; Bui; T.; Lester; J.; Seth et al.",
+    "abstract": "Background/Objectives: Retinopathy of prematurity (ROP) remains a leading cause of childhood blindness worldwide and highlights the need for safe, mechanism-based in-terventions that can be deployed before vision-threatening retinal damage develops. Current therapies primarily target advanced stages of disease and may be associated with significant ocular and systemic complications. We investigated the therapeutic potential of sodium butyrate (NaB), a microbiota-derived short-chain fatty acid with an-ti-inflammatory and neuroprotective properties, in a preclinical model of ROP. Methods: Using the mouse oxygen-induced retinopathy (OIR) model, neonatal mice received oral NaB at doses of 200 or 500 mg/kg body weight daily from postnatal day (P)7 to P17. Retinas were collected at P17 for retinal flat-mount analysis, immunohistochem-istry, and protein expression studies to evaluate retinal neovascularization, avascular area, retinal ganglion cell survival, reactive gliosis, microglial activation, and inflam-matory responses. To determine stage-specific effects, additional cohorts of OIR mice received 500 mg/kg NaB during the hyperoxic phase (P7-P9, assessed at P9), the vaso-obliterative phase (P7-P12, assessed at P17), the hypoxia-driven neovascular phase (P12-P17, assessed at P17), or the late remodeling phase (P17-P23, assessed at P23), using isolectin B4 staining. Results: Oral NaB administration significantly reduced pathological retinal neovascu-larization and vascular abnormalities in OIR mice. NaB treatment also preserved retinal ganglion cell survival, attenuated reactive gliosis and microglial activation markers, and reduced inflammatory signaling in the retina. Importantly, NaB demonstrated efficacy during both early and later stages of disease progression. Early intervention during the hyperoxic and vaso-obliterative phases mitigated retinal vascular injury, while treatment during the neovascular phase also reduced pathological angiogenesis. These findings indicate that NaB provides protection across multiple retinal cell types and disease stages. Late-phase treatment (P17-P23) selectively reduced persistent neovascularization at P23 without altering residual avascular area. Conclusions: Sodium butyrate exerts broad vascular, neuronal, and anti-inflammatory protective effects in experimental ROP and represents a promising preventive and therapeutic strategy for this blinding disease. These findings support further investigation of the mechanisms underlying NaB-mediated retinal protection and provide a foundation for the development of microbiota-derived therapies for ROP.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "pharmacology and toxicology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "本研究在小鼠氧诱导视网膜病变模型中评估丁酸钠的保护作用，发现其可减轻病理性新生血管、保护视网膜神经节细胞并抑制炎症。",
+    "innovation": "在氧诱导视网膜病变小鼠模型中评估口服丁酸钠的预防/治疗潜力 | 分阶段给药揭示丁酸钠在早期和新生血管期均有保护作用 | 发现晚期给药可选择性减少持续性新生血管而不改变残余无血管区",
+    "limitation": "仅在小鼠OIR模型中进行临床前研究 | 丁酸钠介导视网膜保护的具体机制尚待进一步研究",
+    "study_object": "小鼠 + 视网膜 + 氧诱导视网膜病变(OIR)模型、视网膜铺片、免疫组化及蛋白表达分析",
+    "disease": "早产儿视网膜病变（ROP）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.1101/2024.06.03.597234",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.11.30.770130",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.11.30.770130",
+    "title": "Conserved DNA Motifs Capable of Forming G-quadruplexes in Bacteria of the Enterobacteriaceae Family",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-02",
+    "authors": "Iakushkina; I.; Nikiforova; L.; Ivanov; I.; Kubareva; E.; Arutyunyan et al.",
+    "abstract": "Background: Antibiotic resistance among pathogenic bacteria, particularly members of the family Enterobacteriaceae, represents a major public health concern. G-quadruplexes (G4s) are non-canonical DNA structures that may regulate transcription and other genome-associated processes. However, the distribution and functional properties of conserved G4-forming sequences in Enterobacter remain insufficiently characterized. Methods: Conserved motifs were identified using nBMST and Clustal Omega. G4 formation and thermal stability in vitro were investigated using circular dichroism spectroscopy and NMR. The effects of introducing G4-prone sequences on gene expression were assessed using a dual-reporter assay in Escherichia coli. The potential effects of G4 formation in the presence of TMPyP4 on messenger RNA (mRNA) synthesis were examined by quantitative reverse transcription polymerase chain reaction. Results: Analysis of 2,109 predicted G4 sequences revealed that approximately 68% matched the consensus motif 5'-GGGAGAGGGNNNGGGTGAGGG-3', characterized by three-nucleotide loops. The two most abundant variants, PQS1 and PQS2, were selected for further characterization. These motifs were particularly prevalent in Enterobacter genomes and predominantly located in intergenic regions or immediately upstream of genes, suggesting potential regulatory functions. Circular dichroism spectroscopy and nuclear magnetic resonance confirmed that both sequences formed G4 structures with multiple conformations. Cellular experiments provided additional evidence of G4 formation by PQS2. Furthermore, experiments involving TMPyP4 demonstrated an effect on mRNA synthesis from genes associated with environmental responses. Conclusions: Conserved G4-forming sequences are prevalent in Enterobacter genomes and can adopt G4 structures under experimental conditions. Their genomic distribution and the observed effects associated with TMPyP4 suggest potential roles in transcriptional regulation and bacterial environmental responses. These findings provide a basis for further investigation of G4-mediated gene regulation and its potential relevance to antimicrobial strategies.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "biochemistry"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "通过生物信息学和实验分析肠杆菌科保守G4序列的分布、结构及转录调控潜力。",
+    "innovation": "发现肠杆菌基因组中约68%的预测G4序列匹配5'-GGGAGAGGGNNNGGGTGAGGG-3'保守基序 | 证实PQS1和PQS2可形成多构象G4结构 | 发现TMPyP4影响环境应答相关基因的mRNA合成",
+    "limitation": "未描述",
+    "study_object": "肠杆菌科细菌 + 基因组DNA + 生物信息学分析、圆二色光谱、NMR、双报告基因实验及qRT-PCR",
+    "disease": "抗生素耐药",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.11.30.770130",
+    "topic_hits": [
+      "antibiotic resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.01.770427",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.01.770427",
+    "title": "SOAPnuke3: fast and memory-efficient FASTQ preprocessing",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-02",
+    "authors": "Chen; Y.; Gong; C.; Li; S.; Li; X.; Li et al.",
+    "abstract": "FASTQ quality control is an early step in workflows for human variant calling, RNA-seq quantification and metagenomic pathogen surveillance. In nf-core/sarek, users can trim adapters before read alignment [1]. RASflow uses a quality report to guide the decision to trim before quantifying gene expression [2], while PathoGFAIR uses fastp v0.23.2 to assess and filter reads before pathogen identification [3]. These choices determine which reads, and which bases within them, enter the downstream analysis. The cost of preprocessing accumulates across samples. In 2025, UK Biobank reported whole-genome sequencing (WGS) data for 490,640 participants at an average depth of 32.5x [4]. At this scale, even a modest reduction in the time needed to filter one sample can save substantial computing time across a cohort. When memory limits the number of jobs a cluster node can accommodate, a smaller memory footprint can also allow more samples to run concurrently. On rented infrastructure, it can make a less expensive instance suitable for the same job. Established tools such as SOAPnuke [5], fastp, Trimmomatic and Cutadapt already support common trimming and filtering operations (Additional file 1). Here we present SOAPnuke v3, a re-engineered version for fast, low-memory FASTQ preprocessing. SOAPnuke v3 supports configurable workflows for single-end and paired-end reads. On the complete HG002 whole-genome dataset, v3 had a shorter median runtime and lower median peak resident set size (RSS) than the tested SOAPnuke v2 and fastp profiles at 8, 16 and 32 threads. The three profiles yielded similar single-nucleotide polymorphism (SNP) and indel F1 scores in downstream variant calling.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "提出重工程化的FASTQ预处理工具SOAPnuke v3，在HG002全基因组数据上验证其运行更快、内存更低且下游变异检测准确性相当。",
+    "innovation": "重工程化实现快速、低内存的FASTQ预处理，支持单端与双端可配置流程 | 在8、16、32线程下，中位运行时间与峰值内存均优于SOAPnuke v2和fastp | 下游SNP与indel F1分数与对比工具相近",
+    "limitation": "仅在HG002全基因组数据集及8、16、32线程配置下评估，未涉及其他样本类型或测序平台",
+    "study_object": "人类全基因组测序数据（HG002） + FASTQ质量控制与过滤预处理工具",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.01.770427",
+    "topic_hits": [
+      "metagenom\\w*",
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.11.30.26369059",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.11.30.26369059",
+    "title": "Gut microbiota composition and social-emotional and behavioural symptoms across childhood: The FinnBrain Birth Cohort Study",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-01",
+    "authors": "Korteniemi; J.; Perasto; L.; Bastiaanssen; T. F. S.; Lukkarinen; M.; Karlsson et al.",
+    "abstract": "Evidence suggest that gut microbiota is associated with mental health disorders via the gut-brain axis. Research in children remains scarce and has mostly focused on autism spectrum disorders and is often limited to single-timepoint microbiota measurements. This study examined the cross-sectional, longitudinal and prospective associations between gut microbiota composition and social-emotional and behavioural symptoms in children aged 2-9 years. Participants (n=886) were recruited from the FinnBrain Birth Cohort study. Faecal samples collected at 2.5, 6, and 14 months, and 2.5 and 5 years, were analysed using deep, short-read metagenomic sequencing. Symptoms were assessed with Brief Infant-Toddler Social and Emotional Assessment (BITSEA) at 2 years and Strengths and Difficulties Questionnaire (SDQ) at 4, 5 and 9 years. Latent profile analysis identified symptom profiles and microbiota diversity trajectories across childhood, while mixed-effects models and the Bayesian DiPPER method examined longitudinal species-symptom associations. Sex-specific associations were investigated using moderation and stratified analyses. Latent profile analysis identified distinct profiles of social-emotional and behavioural symptoms. Modest associations were found between the gut microbiota and child symptoms. Increased Clostridium and Veillonella species, among others, were found in children exhibiting increasing autism spectrum disorder -related symptoms across childhood. Multiple species, including increased Bacteroides species and decreased Firmicutes species, were found in children with higher conduct problems at 5 years of age. In addition, various species were associated with internalizing symptoms profile exclusively in boys. Future research utilizing functional data to discover the metabolic capacity of the gut microbiota is needed to further investigate the underlying mechanisms.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "psychiatry and clinical psychology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "基于芬兰出生队列886名儿童，纵向宏基因组分析显示肠道菌群与2–9岁社会情绪和行为症状关联较弱，并具性别差异。",
+    "innovation": "在2–9岁儿童中结合多时点粪便宏基因组与症状轨迹分析 | 识别社会情绪和行为症状的潜在剖面并分析菌群多样性轨迹 | 探讨菌群与症状关联的性别特异性",
+    "limitation": "缺乏功能数据，肠道菌群的代谢能力及潜在机制尚不清楚",
+    "study_object": "儿童（2–9岁）粪便样本 + 深度短读长宏基因组测序",
+    "disease": "社会情绪与行为症状；孤独症谱系障碍相关症状、品行问题、内化症状",
+    "sample_size": "n=886",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.11.30.26369059",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbiota"
+    ]
+  }
+]

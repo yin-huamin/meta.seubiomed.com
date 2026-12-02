@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "items": {
     "pmid:24926861": {
       "uid": "pmid:24926861",
@@ -17375,6 +17375,104 @@
       "method": "llm",
       "date": "2026-12-01",
       "source": "pubmed"
+    },
+    "doi:10.64898/2026.02.26.708187": {
+      "uid": "doi:10.64898/2026.02.26.708187",
+      "pmid": "",
+      "doi": "10.64898/2026.02.26.708187",
+      "title": "Prebiotic Potential of Non-digestible Oligosaccharides Isolated from Barnyard Millet (Echinochloa frumentacea ) Grain",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-01",
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "从稗子谷物提取寡糖并评估益生元潜力，属食品/农业营养研究，仅体外细胞与小鼠粪菌实验，非临床医学。",
+      "method": "llm",
+      "date": "2026-12-02",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.03.31.715617": {
+      "uid": "doi:10.64898/2026.03.31.715617",
+      "pmid": "",
+      "doi": "10.64898/2026.03.31.715617",
+      "title": "Cytobacillus pergaminensis sp. nov.: genome-based characterization of chromium tolerance and antimicrobial resistance-associated traits",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-01",
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "农业土壤来源细菌新种描述与基因组特征分析，属环境微生物学。",
+      "method": "llm",
+      "date": "2026-12-02",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.05.01.722254": {
+      "uid": "doi:10.64898/2026.05.01.722254",
+      "pmid": "",
+      "doi": "10.64898/2026.05.01.722254",
+      "title": "Haplotype-resolved genome of autotetraploid alfalfa (Medicago sativa) Regen-SY27x uncovers large scale structural variation and resistance gene dynamics",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-01",
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "四倍体紫花苜蓿单倍型基因组组装，属植物/农业基因组研究，无人类医学或微生物组方法贡献。",
+      "method": "llm",
+      "date": "2026-12-02",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.11.27.769833": {
+      "uid": "doi:10.64898/2026.11.27.769833",
+      "pmid": "",
+      "doi": "10.64898/2026.11.27.769833",
+      "title": "Temperature-dependent growth of diverse Legionella species",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-01",
+      "category": "non_medical",
+      "confidence": 0.8,
+      "reason": "建筑管道系统中军团菌温度生长研究，属环境生态，未涉及临床或新方法。",
+      "method": "llm",
+      "date": "2026-12-02",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.11.29.770060": {
+      "uid": "doi:10.64898/2026.11.29.770060",
+      "pmid": "",
+      "doi": "10.64898/2026.11.29.770060",
+      "title": "Dynamic predator phenotypes shape predator-prey interactions in microbial communities",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-01",
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "四膜虫捕食者-猎物表型动态的纯生态学研究，无人类医学或方法学贡献。",
+      "method": "llm",
+      "date": "2026-12-02",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.11.30.770289": {
+      "uid": "doi:10.64898/2026.11.30.770289",
+      "pmid": "",
+      "doi": "10.64898/2026.11.30.770289",
+      "title": "Morphogenomic description of Zonothrix hydroi (Galeb, 1878) (Nematoda: Thelastomatoidea: Pseudonymidae) from the lesser silver water beetle Hydrochara caraboides (Linnaeus, 1758) (Coleoptera: Hydrophilidae) in Sweden",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-02",
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "研究水生甲虫肠道线虫的形态与基因组，属昆虫/动物寄生虫生态，无人类医学或通用方法贡献",
+      "method": "llm",
+      "date": "2026-12-02",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.01.768749": {
+      "uid": "doi:10.64898/2026.12.01.768749",
+      "pmid": "",
+      "doi": "10.64898/2026.12.01.768749",
+      "title": "Detecting Lipid Biosynthesis in an Atacama Salar by In Situ Lipid Stable Isotope Probing",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-01",
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "火星类似物盐湖沉积物的原位脂质同位素探针研究，属环境/天体生物学，无人类医学或生信方法贡献。",
+      "method": "llm",
+      "date": "2026-12-02",
+      "source": "biorxiv"
     }
   }
 }
