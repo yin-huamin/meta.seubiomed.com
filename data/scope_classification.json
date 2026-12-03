@@ -152218,7 +152218,1157 @@
       "classified_at": "2026-12-02",
       "prompt_version": "scope-v1",
       "model": "deepseek-chat"
+    },
+    "pmid:43128209": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "土壤抗生素抗性组生物地理研究，属环境耐药监测，无人类医学证据或新方法贡献。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "antibiotic resistance",
+          "metagenome-assembled",
+          "mobilome"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "soil"
+        ],
+        "strong_body": [
+          "soil"
+        ],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "a02c928c1ddd3c09",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43128160": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "针对耐药菌（MRSA等）的非抗生素抗菌材料平台，属临床耐药相关研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "human",
+          "mrsa"
+        ],
+        "human_title": [],
+        "method": [
+          "antimicrobial resistance",
+          "platform"
+        ],
+        "method_title": [
+          "platform"
+        ],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "40197098cdd23a37",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43128245": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "农业微生物生物技术综述，聚焦作物田间应用，非人类医学。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "agricultur\\w*"
+        ],
+        "strong_body": [
+          "agricultur\\w*",
+          "crop",
+          "ecosystem"
+        ],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "7239ed0a1212ed02",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43120693": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "肠道菌群β-葡萄糖醛酸酶介导毒素肠肝循环与毒性，属人体/宿主微生态与健康研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ferment\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "531f94c44fd4a046",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43120668": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "人类队列（TwinsUK等）中支链氨基酸与宿主遗传、肌肉及肠道菌群关联研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adult",
+          "cohort",
+          "fecal",
+          "gut microb\\w*",
+          "human",
+          "humans",
+          "stool"
+        ],
+        "human_title": [
+          "fecal",
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "4ba63c500700ebdb",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1038/s41588-026-02858-7": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "人类组织线粒体突变与衰老研究，属人类医学相关。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adult",
+          "blood",
+          "human"
+        ],
+        "human_title": [
+          "human"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "3d7c8653c60a7f0a",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:40949951": {
+      "category": "non_medical",
+      "confidence": 0.8,
+      "reason": "原索动物生殖干细胞与衰老研究，非人类医学，虽提及哺乳动物趋势但主体为模式生物基础研究。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "genome assembly",
+          "method"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "7d3a342a52b28045",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1186/s13059-026-04370-x": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "奶牛犊肠道微生物组发育研究，属畜牧兽医范畴。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "gut microb\\w*"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [
+          "framework",
+          "resource"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "calf"
+        ],
+        "strong_body": [
+          "calf",
+          "calves",
+          "ruminant"
+        ],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "6fe46c60d2d67797",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1038/s41467-026-79820-y": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "针对铜绿假单胞菌NQR的抑制剂筛选与毒力因子研究，属临床病原与抗菌药物研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "antimicrobial resistance"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "58e274e1dc7b2e71",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1186/s40168-026-02588-2": {
+      "category": "medical",
+      "confidence": 0.8,
+      "reason": "斑马鱼模型中芽孢杆菌促生长机制研究，属动物/水产基础研究，非人类医学。 | rule: human title anchor",
+      "flags": [
+        "human_anchor_override"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gnotobiotic",
+          "gut microb\\w*",
+          "human",
+          "zebrafish"
+        ],
+        "human_title": [
+          "zebrafish"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "animals"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "2ca507cdc6fa19f8",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.01.769425": {
+      "category": "non_medical",
+      "confidence": 0.8,
+      "reason": "研究古菌遗传密码重分配与翻译终止机制，属基础微生物学/进化研究，无人类医学或生物信息学工具贡献。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "human"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "c1b8e47ca0188bbd",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1101/2025.09.09.675276": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "台湾樱花钩吻鲑保护基因组学研究，属野生动物保护与生态学，非人类医学。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "genome assembly"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "631ff7fa8e500d57",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.01.07.698065": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "大鼠模型研究膳食AGEs经肠菌影响记忆功能，属人类疾病动物模型与人体微生态相关。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adolescen\\w*",
+          "fecal",
+          "gut microb\\w*",
+          "obesity"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "food"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "db60487b0b4efce7",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.02.770798": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "研究抗锥虫药物耐药与存活基因，针对人类非洲锥虫病和恰加斯病治疗。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "human"
+        ],
+        "human_title": [],
+        "method": [
+          "tool"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "098bf54bf411698b",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.02.770752": {
+      "category": "bioinformatics_method",
+      "confidence": 0.9,
+      "reason": "提出霍乱弧菌基因组监测平台及高精度分型方案（PopPUNK数据库、Geno7PET工具），属生物信息学工具/数据库贡献。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "amr\\b",
+          "antimicrobial resistance",
+          "database",
+          "methods",
+          "platform",
+          "resource",
+          "tool"
+        ],
+        "method_title": [
+          "platform"
+        ],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "75e33a302a2ef6df",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.02.26368190": {
+      "category": "medical",
+      "confidence": 0.98,
+      "reason": "帕金森病RAB29变异的人群遗传关联与功能研究，属人类临床遗传学。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "clinical",
+          "parkinson",
+          "participants",
+          "patient",
+          "patient-derived"
+        ],
+        "human_title": [
+          "parkinson"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "d4918ef48addbf18",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.01.26369439": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "沙特医院无菌体液培养分离株12年耐药监测，属临床病原耐药研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "hospital",
+          "patient",
+          "patients"
+        ],
+        "human_title": [],
+        "method": [
+          "antimicrobial resistance"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "1effab6e57fee12a",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.01.770705": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "研究阴道微生态与白色念珠菌感染，使用人源阴道上皮细胞和临床分离株，属人体微生态与感染研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "human",
+          "vaginal microb\\w*"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environment"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "283231eae21bb10e",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.02.770445": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "研究肠道杯状细胞生物钟与黏液屏障，使用小鼠模型和肠道菌群，属人类健康相关动物模型。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*",
+          "mice"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environment"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "53f5ca323f3b9db2",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.30.770358": {
+      "category": "medical",
+      "confidence": 0.8,
+      "reason": "研究结肠黏液屏障与病毒/细菌囊泡转运，使用小鼠组织和人源细胞模型，涉及宿主-微生物互作与健康。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "human",
+          "murine",
+          "sars-cov-2"
+        ],
+        "human_title": [],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "animals"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "94cddabc1eff10b1",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.01.770601": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "鉴定肠道菌群代谢人体类固醇DHEA的酶，并在人类肠道宏基因组及PMOS患者中分析，属人体微生态与疾病相关。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*",
+          "human"
+        ],
+        "human_title": [
+          "human"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "df0f90b84a0c5f49",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.30.770279": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "使用CFTR敲除大鼠模型研究囊性纤维化肠道黏液屏障与菌群失调，属人类疾病动物模型。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "rat model"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "e95738f282a02f58",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.30.769924": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "开发塑料生物降解高通量检测装置，研究对象为环境微生物与聚合物降解，无人类医学或通用组学方法贡献。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "pipeline"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "87bcc391a029c103",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.01.770556": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "开发荧光探针快速检测抗生素活性与耐药，针对临床细菌感染与耐药表型，属临床耐药研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical"
+        ],
+        "human_title": [],
+        "method": [
+          "antibiotic resistance",
+          "methods",
+          "platform"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "a90e2573f94885d4",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.29.769400": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "研究肝癌索拉非尼耐药机制及中药干预，使用患者队列、细胞和异种移植模型，属人类肿瘤临床研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "clinical",
+          "patients",
+          "serum",
+          "tumou?r"
+        ],
+        "human_title": [
+          "cancer"
+        ],
+        "method": [
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "ebccd456037150c7",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1101/2025.04.10.648170": {
+      "category": "bioinformatics_method",
+      "confidence": 0.6,
+      "reason": "提出即插即用TEER升级的器官芯片系统用于实时监测屏障动态，属检测平台/工具开发，虽非纯组学但为可复用技术方法。",
+      "flags": [
+        "weak_method",
+        "low_confidence"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "platform"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "798bd9e4e0bfda56",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.09.23.753769": {
+      "category": "bioinformatics_method",
+      "confidence": 0.85,
+      "reason": "提出基于AI结构预测和电场分析快速分类β-内酰胺酶活性的计算流程，属耐药方向的可复用算法工具。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "antibiotic resistance",
+          "protocol"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "c934ec0e98f3f09f",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1038/s41467-026-79968-7": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "开发靶向蛋白降解平台并在患者来源异种移植肿瘤模型和小鼠银屑病模型中验证，属人类疾病模型与治疗研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "murine",
+          "patient",
+          "patient-derived",
+          "psoriasis",
+          "tumou?r",
+          "xenograft"
+        ],
+        "human_title": [],
+        "method": [
+          "platform"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "e9ff339279c21bd3",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1038/s41467-026-79980-x": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "讨论拉美和加勒比地区抗菌药物耐药的健康与经济负担及临床监测，属人类医学相关。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "amr\\b",
+          "antimicrobial resistance",
+          "resource"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "7bf1ba35872b532c",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1186/s40168-026-02592-6": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "研究海水钢材腐蚀表面的硫酸盐还原原核生物与生物地球化学循环，属环境微生物生态，无医学证据或新方法贡献。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "metagenome-assembled",
+          "method"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "seawater"
+        ],
+        "strong_body": [
+          "biogeochem\\w*",
+          "marine",
+          "seawater"
+        ],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "14d72724a536ba54",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1038/s41467-026-79670-8": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "研究早产儿鼻咽微生物组、抗生素暴露与NICU疫情，属人体微生态与临床研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "infants",
+          "preterm"
+        ],
+        "human_title": [
+          "infants",
+          "preterm"
+        ],
+        "method": [
+          "machine learning"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "f9f9ddaa6e3ea0ed",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1038/s41467-026-79839-1": {
+      "category": "bioinformatics_method",
+      "confidence": 0.95,
+      "reason": "提出LTPlus数据库及OPUcheck工具，用于16S rRNA系统发育与多样性分析，属生物信息学数据库/工具。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "database",
+          "pipeline",
+          "tool"
+        ],
+        "method_title": [
+          "pipeline"
+        ],
+        "strong_title": [],
+        "strong_body": [
+          "tree"
+        ],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "b7050baa27d60d8e",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1186/s40168-026-02590-8": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "研究鹿茸生长与肠道微生物及叶酸代谢，属动物/畜牧研究，虽涉及人软骨细胞但非人类医学主体。 | rule: human title anchor",
+      "flags": [
+        "human_anchor_override"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "fecal",
+          "gut microb\\w*",
+          "human",
+          "serum"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "0f3d8a2815ffd7c1",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.01.769973": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "研究肠道菌Adlercreutzia equolifaciens通过胆汁酸水解酶缓解小鼠结肠炎，并结合人类IBD队列，属人类疾病模型与人体微生态。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cohort",
+          "colitis",
+          "fecal",
+          "gnotobiotic",
+          "human",
+          "ibd",
+          "mice",
+          "murine",
+          "patients",
+          "ulcerative colitis"
+        ],
+        "human_title": [
+          "colitis"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "737a371d75c431af",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.30.770197": {
+      "category": "bioinformatics_method",
+      "confidence": 0.95,
+      "reason": "提出effectorVAR流程用于真菌植物病原效应子多样性与进化分析，属生物信息学工具。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "annotation",
+          "genome assembly",
+          "pipeline",
+          "workflow"
+        ],
+        "method_title": [
+          "pipeline"
+        ],
+        "strong_title": [],
+        "strong_body": [
+          "plant",
+          "trees"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "465da3315ca9f52f",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.30.770414": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "研究儿童牙菌斑生物膜的抗菌耐受与耐药组，属人体样本与临床耐药研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "children",
+          "clinical",
+          "patient",
+          "patients"
+        ],
+        "human_title": [
+          "patient"
+        ],
+        "method": [
+          "antimicrobial resistance",
+          "resistome"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "d1272877a127c1e7",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.01.770418": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "研究南极海冰升温与淡化对DNA/RNA病毒组的影响，属环境病毒生态，无医学或方法学贡献。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "12d98a41398ce9ef",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43120054": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: rice",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "rice"
+        ],
+        "strong_body": [
+          "agricultur\\w*",
+          "crop",
+          "plant",
+          "plant growth",
+          "plants",
+          "rice",
+          "root microbiome",
+          "root-associated"
+        ],
+        "weak_body": []
+      },
+      "title_hash": "8373fe7f3c226266",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "rule"
+    },
+    "doi:10.1038/s41586-026-11359-w": {
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "多个非医学主题信号: ecolog\\w*, permafrost, soil, terrestrial",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "permafrost",
+          "soil"
+        ],
+        "weak_body": [
+          "ecolog\\w*",
+          "terrestrial"
+        ]
+      },
+      "title_hash": "f6f0f04109011ab6",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "rule"
+    },
+    "doi:10.64898/2026.10.03.756322": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: sediment",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "sediment"
+        ],
+        "strong_body": [
+          "sediment"
+        ],
+        "weak_body": []
+      },
+      "title_hash": "7ed2fa833d8c4e73",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "rule"
+    },
+    "doi:10.64898/2026.06.19.733386": {
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "多个非医学主题信号: agricultur\\w*, forest, soil, soil microb\\w*",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "agricultur\\w*",
+          "forest",
+          "soil",
+          "soil microb\\w*"
+        ],
+        "weak_body": []
+      },
+      "title_hash": "490223b1253b19f0",
+      "classified_at": "2026-12-03",
+      "prompt_version": "scope-v1",
+      "model": "rule"
     }
   },
-  "updated": "2026-12-02"
+  "updated": "2026-12-03"
 }

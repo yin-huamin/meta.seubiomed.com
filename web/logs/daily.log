@@ -1,170 +1,159 @@
-2026-12-02 20:00:03 [INFO] ▶ 开始每日更新...
-2026-12-02 20:00:03 [INFO] ===== 开始每日更新 2026-12-02 =====
-2026-12-02 20:00:03 [INFO] 需要补全 PubMed 数据: ['2026-12-02']
-2026-12-02 20:00:03 [INFO] 
+2026-12-03 20:00:03 [INFO] ▶ 开始每日更新...
+2026-12-03 20:00:03 [INFO] ===== 开始每日更新 2026-12-03 =====
+2026-12-03 20:00:03 [INFO] 需要补全 PubMed 数据: ['2026-12-03']
+2026-12-03 20:00:03 [INFO] 
 ==================================================
-抓取 PubMed 2026-12-02
+抓取 PubMed 2026-12-03
 ==================================================
-2026-12-02 20:00:05 [INFO] 已加载期刊过滤表: 1016 个期刊（IF>=5 + JCR Q1/Q2 + 中科院1/2区，来自 journal_info.tsv）
-2026-12-02 20:00:05 [INFO] 已有 5414 篇文献记录，不再重复检索
-2026-12-02 20:00:05 [INFO] 正在搜索 2026/12/02 的新论文...
-2026-12-02 20:00:07 [INFO] 搜索到 14 篇 PMID
-2026-12-02 20:00:07 [INFO]   其中新增 14 篇（过滤已有 0 篇）
-2026-12-02 20:00:11 [INFO]   内容过滤: 排除 1 篇，保留 13 篇
-2026-12-02 20:00:11 [INFO]   期刊过滤: 排除 12 篇，保留 1 篇
-2026-12-02 20:00:11 [INFO] 
-2026-12-02 20:00:11 [INFO] ================================================================================
-2026-12-02 20:00:11 [INFO]   📋 本次搜索论文汇总（共 14 篇）
-2026-12-02 20:00:11 [INFO] ================================================================================
-2026-12-02 20:00:11 [INFO]   ✅ 已收录 (1 篇):
-2026-12-02 20:00:11 [INFO]     [1] PMID 43119953 | Signal transduction and targeted therapy
-2026-12-02 20:00:11 [INFO]         Helicobacter pylori: pathogenesis, antimicrobial resistance and precision eradication strategies.
-2026-12-02 20:00:11 [INFO]   🚫 内容过滤排除 (1 篇):
-2026-12-02 20:00:11 [INFO]     [1] PMID 43119882 | Environmental science & technology
-2026-12-02 20:00:11 [INFO]         Tire Wear Particles Remobilize Nutrients and Perturb Coupled Iron-Carbon-Phosphorus Cycles in Wetland Sediments: Modulation by Iron Minerals and Hydrological Regimes.
-2026-12-02 20:00:11 [INFO]         原因: 标题命中非医学主题: wetland
-2026-12-02 20:00:11 [INFO]   📵 期刊过滤排除 (12 篇):
-2026-12-02 20:00:11 [INFO]     [1] PMID 41497903 | Antimicrobial stewardship & healthcare epidemiology : ASHE
-2026-12-02 20:00:11 [INFO]         Enhancing antimicrobial stewardship through IT-enabled audits: a quasi-experimental study in urology.
-2026-12-02 20:00:11 [INFO]         原因: 期刊不在 journal_info.tsv 中: Antimicrobial stewardship & healthcare epidemiology : ASHE
-2026-12-02 20:00:11 [INFO]     [2] PMID 42600385 | International journal of food microbiology
-2026-12-02 20:00:11 [INFO]         Emergence of an optrA-positive Enterococcus faecalis ST699 lineage in animal-derived foods in Beijing, China.
-2026-12-02 20:00:11 [INFO]         原因: 期刊不在 journal_info.tsv 中: International journal of food microbiology
-2026-12-02 20:00:11 [INFO]     [3] PMID 43121110 | Genetics
-2026-12-02 20:00:11 [INFO]         ZFIN 2026: Updates to Gene Annotation Pipelines, GRCz12tu, and JBrowse2.
-2026-12-02 20:00:11 [INFO]         原因: 期刊不在 journal_info.tsv 中: Genetics
-2026-12-02 20:00:11 [INFO]     [4] PMID 42667764 | International journal of food microbiology
-2026-12-02 20:00:11 [INFO]         From buffalo to human: Klebsiella pneumoniae in high-somatic cell count milk as an overlooked link in the one health chain.
-2026-12-02 20:00:11 [INFO]         原因: 期刊不在 journal_info.tsv 中: International journal of food microbiology
-2026-12-02 20:00:11 [INFO]     [5] PMID 43117720 | Reviews in the neurosciences
-2026-12-02 20:00:11 [INFO]         Identifying the diagnostic and prognostic biomarkers of the disorders of consciousness: a scoping review.
-2026-12-02 20:00:11 [INFO]         原因: 期刊不在 journal_info.tsv 中: Reviews in the neurosciences
-2026-12-02 20:00:11 [INFO]     [6] PMID 42685492 | International journal of food microbiology
-2026-12-02 20:00:11 [INFO]         Comparative genomic epidemiology of food- and patient-derived diarrheagenic Escherichia coli from sentinel surveillance in Southeast China.
-2026-12-02 20:00:11 [INFO]         原因: 期刊不在 journal_info.tsv 中: International journal of food microbiology
-2026-12-02 20:00:11 [INFO]     [7] PMID 43120648 | Journal of agricultural and food chemistry
-2026-12-02 20:00:11 [INFO]         Gut Commensal Bacteroides nordii AM11-02-31 Attenuates Obesity-Related Metabolic Syndrome in Association with Remodeled Gut Microbiota and Linoleic Acid Metabolism.
-2026-12-02 20:00:11 [INFO]         原因: 期刊不在 journal_info.tsv 中: Journal of agricultural and food chemistry
-2026-12-02 20:00:11 [INFO]     [8] PMID 42679774 | International journal of food microbiology
-2026-12-02 20:00:11 [INFO]         The convergent threat of ESBL, carbapenemase, and MCR resistance determinants in the Hong Kong food chain: A cross-sectional surveillance study.
-2026-12-02 20:00:11 [INFO]         原因: 期刊不在 journal_info.tsv 中: International journal of food microbiology
-2026-12-02 20:00:11 [INFO]     [9] PMID 43114725 | Clinical chemistry and laboratory medicine
-2026-12-02 20:00:11 [INFO]         Beyond lipid emulsifiers - bile acids as endocrine regulators in health and disease.
-2026-12-02 20:00:11 [INFO]         原因: 期刊不在 journal_info.tsv 中: Clinical chemistry and laboratory medicine
-2026-12-02 20:00:11 [INFO]     [10] PMID 43119752 | Proceedings. Biological sciences
-2026-12-02 20:00:11 [INFO]         The holobiont is not a useful model for most host-microbiome interactions.
-2026-12-02 20:00:11 [INFO]         原因: 期刊不在 journal_info.tsv 中: Proceedings. Biological sciences
-2026-12-02 20:00:11 [INFO]     [11] PMID 42585873 | International journal of food microbiology
-2026-12-02 20:00:11 [INFO]         Mechanized Qu-making may contribute to lactic acid bacteria overproliferation in Hongqu rice wine brewing: Insights into microbial dysbiosis and flavor quality deterioration.
-2026-12-02 20:00:11 [INFO]         原因: 期刊不在 journal_info.tsv 中: International journal of food microbiology
-2026-12-02 20:00:11 [INFO]     [12] PMID 43120157 | Veterinary research communications
-2026-12-02 20:00:11 [INFO]         Dietary mannan-oligosaccharides and β-glucans mitigate the adverse effects of Salmonella Enteritidis challenge on performance, health status, and intestinal integrity in Turkeys.
-2026-12-02 20:00:11 [INFO]         原因: 期刊不在 journal_info.tsv 中: Veterinary research communications
-2026-12-02 20:00:11 [INFO] ================================================================================
-2026-12-02 20:00:11 [INFO] 
-2026-12-02 20:00:12 [INFO] 已保存 1 篇新论文 → D:\project\meta-seubiomed\data\daily\2026-12-02.json
-2026-12-02 20:00:12 [INFO] 
+2026-12-03 20:00:05 [INFO] 已加载期刊过滤表: 1016 个期刊（IF>=5 + JCR Q1/Q2 + 中科院1/2区，来自 journal_info.tsv）
+2026-12-03 20:00:05 [INFO] 已有 5418 篇文献记录，不再重复检索
+2026-12-03 20:00:05 [INFO] 正在搜索 2026/12/03 的新论文...
+2026-12-03 20:00:09 [INFO] 搜索到 6 篇 PMID
+2026-12-03 20:00:09 [INFO]   其中新增 6 篇（过滤已有 0 篇）
+2026-12-03 20:00:11 [INFO]   内容过滤: 排除 0 篇，保留 6 篇
+2026-12-03 20:00:11 [INFO]   期刊过滤: 排除 3 篇，保留 3 篇
+2026-12-03 20:00:11 [INFO] 
+2026-12-03 20:00:11 [INFO] ================================================================================
+2026-12-03 20:00:11 [INFO]   📋 本次搜索论文汇总（共 6 篇）
+2026-12-03 20:00:11 [INFO] ================================================================================
+2026-12-03 20:00:11 [INFO]   ✅ 已收录 (3 篇):
+2026-12-03 20:00:11 [INFO]     [1] PMID 43128209 | Advanced science (Weinheim, Baden-Wurttemberg, Germany)
+2026-12-03 20:00:11 [INFO]         Unveiling Plasmids and Insertion Sequences as Dominant Mediators of Soil Antibiotic Resistomes.
+2026-12-03 20:00:11 [INFO]     [2] PMID 43128160 | Journal of materials chemistry. B
+2026-12-03 20:00:11 [INFO]         Self-powered nanopillar PMMA platform for mechanoelectrical antibacterial treatment.
+2026-12-03 20:00:11 [INFO]     [3] PMID 43128245 | Advanced science (Weinheim, Baden-Wurttemberg, Germany)
+2026-12-03 20:00:11 [INFO]         The Promise and the Paradox of Agricultural Microbial Biotechnology: Three Decades of Failure Modes, a Convergence Roadmap, and the Path to Lasting Field Success.
+2026-12-03 20:00:11 [INFO]   📵 期刊过滤排除 (3 篇):
+2026-12-03 20:00:11 [INFO]     [1] PMID 43127094 | Clinical oral investigations
+2026-12-03 20:00:11 [INFO]         Phenotypic adaptation to chlorhexidine digluconate in antibiotic-resistant Enterococcus spp.
+2026-12-03 20:00:11 [INFO]         原因: 期刊不在 journal_info.tsv 中: Clinical oral investigations
+2026-12-03 20:00:11 [INFO]     [2] PMID 43127632 | BMC research notes
+2026-12-03 20:00:11 [INFO]         Digging in the dirt - quantification and identification of bacteria in hybrid domestic cleaning robots.
+2026-12-03 20:00:11 [INFO]         原因: 期刊不在 journal_info.tsv 中: BMC research notes
+2026-12-03 20:00:11 [INFO]     [3] PMID 43127887 | Zhonghua kou qiang yi xue za zhi = Zhonghua kouqiang yixue zazhi = Chinese journal of stomatology
+2026-12-03 20:00:11 [INFO]         [Research progress in animal models of dental caries].
+2026-12-03 20:00:11 [INFO]         原因: 期刊不在 journal_info.tsv 中: Zhonghua kou qiang yi xue za zhi = Zhonghua kouqiang yixue zazhi = Chinese journal of stomatology
+2026-12-03 20:00:11 [INFO] ================================================================================
+2026-12-03 20:00:11 [INFO] 
+2026-12-03 20:00:12 [INFO] 已保存 3 篇新论文 → D:\project\meta-seubiomed\data\daily\2026-12-03.json
+2026-12-03 20:00:12 [INFO] 
 ==================================================
 期刊与预印本抓取
 ==================================================
-2026-12-02 20:00:12 [INFO] 期刊 13 本 / ISSN 23 个，窗口 2026-11-30 ~ 2026-12-02
-2026-12-02 20:00:12 [INFO] Europe PMC ISSN 批次 1: 0017-5749 ... 2058-5276
-2026-12-02 20:00:53 [ERROR] OpenAlex 批次失败: 请求失败 https://api.openalex.org/works?filter=primary_location.source.issn%3A0017-5749%7C0028-0836%7C0036-8075%7C0092-8674%7C1061-4036%7C1087-0156%7C1095-9203%7C1097-4172%7C1465-6906%7C1468-3288%7C1474-760X%7C1476-4687%7C1546-1696%7C1546-1718%7C1548-7091%7C1548-7105%7C1931-3128%7C1934-6069%7C1949-0976%7C1949-0984%7C2041-1723%7C2049-2618%7C2058-5276%2Cfrom_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-02%2Ctype%3Aarticle%7Creview&sort=publication_date%3Adesc&per-page=200&cursor=%2A&select=id%2Cdoi%2Cids%2Ctitle%2Cpublication_date%2Ctype%2Cprimary_location%2Cabstract_inverted_index%2Cauthorships&mailto=yinhm17%40126.com: HTTP Error 429: Too Many Requests
-2026-12-02 20:00:53 [INFO] 统计: {'epmc': 22, 'openalex': 0, 'topic_skip': 17, 'excluded': 0, 'existing': 2, 'wrong_journal': 0} | 主题命中待入库 3 篇
-2026-12-02 20:00:53 [INFO] 写入 2026-12-02.json: 新增 3 篇（本地去重后）
-2026-12-02 20:00:53 [INFO] 预印本窗口 2026-11-30 ~ 2026-12-02，servers=['biorxiv', 'medrxiv']，categories=[]
-2026-12-02 20:00:53 [INFO]   biorxiv
-2026-12-02 20:04:52 [INFO]   medrxiv
-2026-12-02 20:05:28 [INFO] 统计: {'seen': 956, 'topic_skip': 893, 'existing': 22, 'excluded': 21, 'published_dup': 0} | 主题命中 20 篇
-2026-12-02 20:05:28 [INFO] 写入 2026-12-02.json: 新增 20 篇（本地去重后）
-2026-12-02 20:05:28 [INFO] 
+2026-12-03 20:00:12 [INFO] 期刊 13 本 / ISSN 23 个，窗口 2026-12-01 ~ 2026-12-03
+2026-12-03 20:00:12 [INFO] Europe PMC ISSN 批次 1: 0017-5749 ... 2058-5276
+2026-12-03 20:00:38 [INFO] 统计: {'epmc': 48, 'openalex': 125, 'topic_skip': 154, 'excluded': 0, 'existing': 1, 'wrong_journal': 0} | 主题命中待入库 15 篇
+2026-12-03 20:00:38 [INFO] 写入 2026-12-03.json: 新增 15 篇（本地去重后）
+2026-12-03 20:00:38 [INFO] 预印本窗口 2026-12-01 ~ 2026-12-03，servers=['biorxiv', 'medrxiv']，categories=[]
+2026-12-03 20:00:38 [INFO]   biorxiv
+2026-12-03 20:05:22 [INFO]   medrxiv
+2026-12-03 20:05:55 [INFO] 统计: {'seen': 831, 'topic_skip': 777, 'existing': 18, 'excluded': 13, 'published_dup': 0} | 主题命中 23 篇
+2026-12-03 20:05:55 [INFO] 写入 2026-12-03.json: 新增 23 篇（本地去重后）
+2026-12-03 20:05:55 [INFO] 
 ==================================================
-处理 2026-12-02：主题分类 + AI 摘要
+处理 2026-12-03：主题分类 + AI 摘要
 ==================================================
-2026-12-02 20:05:28 [INFO] 待处理记录 24 篇（source=daily, date=2026-12-02)
-2026-12-02 20:05:29 [INFO] 共 24 篇：复用 0 篇，规则排除 0 篇，待 LLM 24 篇
-2026-12-02 20:05:29 [INFO] LLM 批次数 3，并发 4，模型 deepseek-chat
-2026-12-02 20:05:32 [INFO] 进度 3/3 批，已完成 24 篇
-2026-12-02 20:05:33 [INFO] 分类分布: {'non_medical': 7, 'medical': 10, 'bioinformatics_method': 7}
-2026-12-02 20:05:33 [INFO] 决策: {'exclude': 7, 'keep': 17} | 低置信度 0 | LLM失败 0 | 人工覆盖 0
-2026-12-02 20:05:33 [INFO] 排除样例（前 7 条）:
-2026-12-02 20:05:33 [INFO]   doi:10.64898/2026.11.30.770289 | non_medical 0.95 | 研究水生甲虫肠道线虫的形态与基因组，属昆虫/动物寄生虫生态，无人类医学或通用方法贡献
-2026-12-02 20:05:33 [INFO]   doi:10.64898/2026.11.29.770060 | non_medical 0.95 | 四膜虫捕食者-猎物表型动态的纯生态学研究，无人类医学或方法学贡献。
-2026-12-02 20:05:33 [INFO]   doi:10.64898/2026.11.27.769833 | non_medical 0.80 | 建筑管道系统中军团菌温度生长研究，属环境生态，未涉及临床或新方法。
-2026-12-02 20:05:33 [INFO]   doi:10.64898/2026.03.31.715617 | non_medical 0.85 | 农业土壤来源细菌新种描述与基因组特征分析，属环境微生物学。
-2026-12-02 20:05:33 [INFO]   doi:10.64898/2026.12.01.768749 | non_medical 0.95 | 火星类似物盐湖沉积物的原位脂质同位素探针研究，属环境/天体生物学，无人类医学或生信方法贡献。
-2026-12-02 20:05:33 [INFO]   doi:10.64898/2026.02.26.708187 | non_medical 0.85 | 从稗子谷物提取寡糖并评估益生元潜力，属食品/农业营养研究，仅体外细胞与小鼠粪菌实验，非临床医学。
-2026-12-02 20:05:33 [INFO]   doi:10.64898/2026.05.01.722254 | non_medical 0.95 | 四倍体紫花苜蓿单倍型基因组组装，属植物/农业基因组研究，无人类医学或微生物组方法贡献。
-2026-12-02 20:05:33 [INFO] 排除清单 1248 篇 -> D:\project\meta-seubiomed\data\excluded_pmids.json
-2026-12-02 20:05:33 [INFO] 复核队列 12 行 -> D:\project\meta-seubiomed\data\scope_review.tsv
-2026-12-02 20:05:33 [INFO] 已从 daily 移除 7 篇排除项
-2026-12-02 20:05:33 [INFO] 共需处理 1 个文件
-2026-12-02 20:05:33 [INFO] 处理: 2026-12-02.json
-2026-12-02 20:05:33 [INFO]   [1/17] PMID 43119953 | Helicobacter pylori: pathogenesis, antimicrobial resistance 
-2026-12-02 20:05:39 [INFO]   [2/17] PMID 43112839 | An engineered probiotic synthesizes stercobilinogen for MASH
-2026-12-02 20:05:52 [INFO]   [3/17] PMID 43112837 | Gut microbial enzyme activity reveals MASH-protective metabo
-2026-12-02 20:06:00 [INFO]   [4/17] PMID 43112835 | Fermentation-independent and microbiome-linked individualize
-2026-12-02 20:06:11 [INFO]   [5/17] PMID  | TB-AMR-Bench: A Systematic Benchmark of Machine Learning and
-2026-12-02 20:06:19 [INFO]   [6/17] PMID  | Read-level sequence representations retain sample informatio
-2026-12-02 20:06:27 [INFO]   [7/17] PMID  | Co-selection between antibiotic resistance, colibactin produ
-2026-12-02 20:06:41 [INFO]   [8/17] PMID  | Gut Commensal Pathobionts Determine Colitis Response to Diet
-2026-12-02 20:06:51 [INFO]   [9/17] PMID  | Inference of complex demographic history using composite lik
-2026-12-02 20:06:56 [INFO]   [10/17] PMID  | PCR-free, targeted genomic sequencing using Dynamically opti
-2026-12-02 20:07:12 [INFO]   [11/17] PMID  | Community-wide adaptive evolution of gut bacteria during die
-2026-12-02 20:07:19 [INFO]   [12/17] PMID  | A chromosome-scale genome assembly of the Swiss Lolium multi
-2026-12-02 20:07:27 [INFO]   [13/17] PMID  | G-ALN: a GPU-accelerated BWA-aln algorithm for palaeogenomic
-2026-12-02 20:07:40 [INFO]   [14/17] PMID  | Sodium Butyrate Supplementation Protects Against Pathologica
-2026-12-02 20:07:49 [INFO]   [15/17] PMID  | Conserved DNA Motifs Capable of Forming G-quadruplexes in Ba
-2026-12-02 20:08:03 [INFO]   [16/17] PMID  | SOAPnuke3: fast and memory-efficient FASTQ preprocessing
-2026-12-02 20:08:08 [INFO]   [17/17] PMID  | Gut microbiota composition and social-emotional and behaviou
-2026-12-02 20:08:19 [INFO]   ✓ 已更新 2026-12-02.json（共 17 篇，本次处理 17 篇）
-2026-12-02 20:08:19 [INFO] 
+2026-12-03 20:05:56 [INFO] 待处理记录 41 篇（source=daily, date=2026-12-03)
+2026-12-03 20:05:56 [INFO] 共 41 篇：复用 0 篇，规则排除 4 篇，待 LLM 37 篇
+2026-12-03 20:05:56 [INFO] LLM 批次数 4，并发 4，模型 deepseek-chat
+2026-12-03 20:05:59 [INFO] 进度 4/4 批，已完成 41 篇
+2026-12-03 20:05:59 [INFO] 分类分布: {'non_medical': 13, 'medical': 23, 'bioinformatics_method': 5}
+2026-12-03 20:05:59 [INFO] 决策: {'exclude': 13, 'keep': 28} | 低置信度 1 | LLM失败 0 | 人工覆盖 0
+2026-12-03 20:05:59 [INFO] 排除样例（前 13 条）:
+2026-12-03 20:05:59 [INFO]   pmid:43120054 | non_medical 0.90 | 标题命中非医学主题: rice
+2026-12-03 20:05:59 [INFO]   doi:10.1038/s41586-026-11359-w | non_medical 0.85 | 多个非医学主题信号: ecolog\w*, permafrost, soil, terrestrial
+2026-12-03 20:05:59 [INFO]   doi:10.64898/2026.10.03.756322 | non_medical 0.90 | 标题命中非医学主题: sediment
+2026-12-03 20:05:59 [INFO]   doi:10.64898/2026.06.19.733386 | non_medical 0.85 | 多个非医学主题信号: agricultur\w*, forest, soil, soil microb\w*
+2026-12-03 20:05:59 [INFO]   pmid:43128209 | non_medical 0.90 | 土壤抗生素抗性组生物地理研究，属环境耐药监测，无人类医学证据或新方法贡献。
+2026-12-03 20:05:59 [INFO]   pmid:43128245 | non_medical 0.90 | 农业微生物生物技术综述，聚焦作物田间应用，非人类医学。
+2026-12-03 20:05:59 [INFO]   pmid:40949951 | non_medical 0.80 | 原索动物生殖干细胞与衰老研究，非人类医学，虽提及哺乳动物趋势但主体为模式生物基础研究。
+2026-12-03 20:05:59 [INFO]   doi:10.1186/s13059-026-04370-x | non_medical 0.90 | 奶牛犊肠道微生物组发育研究，属畜牧兽医范畴。
+2026-12-03 20:05:59 [INFO]   doi:10.64898/2026.12.01.769425 | non_medical 0.80 | 研究古菌遗传密码重分配与翻译终止机制，属基础微生物学/进化研究，无人类医学或生物信息学工具贡献。
+2026-12-03 20:05:59 [INFO]   doi:10.1101/2025.09.09.675276 | non_medical 0.95 | 台湾樱花钩吻鲑保护基因组学研究，属野生动物保护与生态学，非人类医学。
+2026-12-03 20:05:59 [INFO]   doi:10.64898/2026.11.30.769924 | non_medical 0.90 | 开发塑料生物降解高通量检测装置，研究对象为环境微生物与聚合物降解，无人类医学或通用组学方法贡献。
+2026-12-03 20:05:59 [INFO]   doi:10.1186/s40168-026-02592-6 | non_medical 0.90 | 研究海水钢材腐蚀表面的硫酸盐还原原核生物与生物地球化学循环，属环境微生物生态，无医学证据或新方法贡献。
+2026-12-03 20:05:59 [INFO]   doi:10.64898/2026.12.01.770418 | non_medical 0.90 | 研究南极海冰升温与淡化对DNA/RNA病毒组的影响，属环境病毒生态，无医学或方法学贡献。
+2026-12-03 20:05:59 [INFO] 排除清单 1261 篇 -> D:\project\meta-seubiomed\data\excluded_pmids.json
+2026-12-03 20:05:59 [INFO] 复核队列 17 行 -> D:\project\meta-seubiomed\data\scope_review.tsv
+2026-12-03 20:05:59 [INFO] 已从 daily 移除 13 篇排除项
+2026-12-03 20:05:59 [INFO] 共需处理 1 个文件
+2026-12-03 20:05:59 [INFO] 处理: 2026-12-03.json
+2026-12-03 20:05:59 [INFO]   [1/28] PMID 43128160 | Self-powered nanopillar PMMA platform for mechanoelectrical 
+2026-12-03 20:06:07 [INFO]   [2/28] PMID 43120693 | Targeting gut microbial β-glucuronidase interrupts Acetatifa
+2026-12-03 20:06:15 [INFO]   [3/28] PMID 43120668 | Circulating, fecal and intramuscular branched-chain amino ac
+2026-12-03 20:06:28 [INFO]   [4/28] PMID  | Mitochondrial mutation, drift and selection during human dev
+2026-12-03 20:06:36 [INFO]   [5/28] PMID  | Identification of inhibitors of the Pseudomonas aeruginosa N
+2026-12-03 20:06:41 [INFO]   [6/28] PMID  | Bacillus velezensis peptidoglycan-derived muropeptide promot
+2026-12-03 20:06:46 [INFO]   [7/28] PMID  | Repurposing viral entry machinery for potent and selective p
+2026-12-03 20:06:51 [INFO]   [8/28] PMID  | Mind the Gap: Data disparities on antimicrobial resistance i
+2026-12-03 20:06:57 [INFO]   [9/28] PMID  | Postnatal antibiotic exposure and a NICU outbreak drive naso
+2026-12-03 20:07:02 [INFO]   [10/28] PMID  | A pipeline for improved 16S rRNA gene-based phylogeny and di
+2026-12-03 20:07:05 [INFO]   [11/28] PMID  | Folate-associated gut microbial and metabolic alterations su
+2026-12-03 20:07:14 [INFO]   [12/28] PMID  | Mucosa-associated Adlercreutzia equolifaciens attenuates col
+2026-12-03 20:07:20 [INFO]   [13/28] PMID  | effectorVAR: a pipeline for tracking effector diversity and 
+2026-12-03 20:07:26 [INFO]   [14/28] PMID  | Patient-specific antimicrobial tolerance and resistome diver
+2026-12-03 20:07:33 [INFO]   [15/28] PMID  | A Lactobacillus crispatus-dominated microbiota protects vagi
+2026-12-03 20:07:40 [INFO]   [16/28] PMID  | The goblet cell intrinsic circadian clock drives temporal co
+2026-12-03 20:07:50 [INFO]   [17/28] PMID  | Colonic mucus architecture and particle-specific interaction
+2026-12-03 20:07:57 [INFO]   [18/28] PMID  | Dehydroepiandrosterone, one of the most abundant steroids in
+2026-12-03 20:08:02 [INFO]   [19/28] PMID  | Loss of CFTR disrupts host-microbial regulation of colonic m
+2026-12-03 20:08:11 [INFO]   [20/28] PMID  | A fluorogenic probe for rapid detection of antibiotic activi
+2026-12-03 20:08:17 [INFO]   [21/28] PMID  | Serglycin's role in Sorafenib Resistance and Is Counteracted
+2026-12-03 20:08:28 [INFO]   [22/28] PMID  | A plug-and-play transepithelial/transendothelial electric re
+2026-12-03 20:08:34 [INFO]   [23/28] PMID  | Rapid classification of β-lactamase activity through AI-base
+2026-12-03 20:08:46 [INFO]   [24/28] PMID  | Consumption of processed foods impairs memory function throu
+2026-12-03 20:08:56 [INFO]   [25/28] PMID  | Forward genetic analysis of anti-trypanosomal nitroaromatic 
+2026-12-03 20:09:07 [INFO]   [26/28] PMID  | A genomic surveillance platform and high-precision typing sc
+2026-12-03 20:09:14 [INFO]   [27/28] PMID  | RAB29 p.Arg175Lys in Parkinson's disease
+2026-12-03 20:09:23 [INFO]   [28/28] PMID  | Rising Carbapenem Non-Susceptibility and Difficult-to-Treat 
+2026-12-03 20:09:29 [INFO]   ✓ 已更新 2026-12-03.json（共 28 篇，本次处理 28 篇）
+2026-12-03 20:09:29 [INFO] 
 Step: 整合数据
-2026-12-02 20:08:20 [INFO] 累积基础 4457 篇 + daily 新增 37 篇 = 共 4494 篇（排除清单跳过 0 篇）
-2026-12-02 20:08:20 [INFO] Journal lookup loaded: 2154 names, 3083 ISSNs
-2026-12-02 20:08:20 [INFO] 分区过滤: 排除 20 篇（IF<5 或 JCR Q3/Q4 或 CAS 3/4区），豁免 288 篇（预印本/可信来源），保留 4474 篇
-2026-12-02 20:08:20 [INFO] 已写入 D:\project\meta-seubiomed\web\data.json (4802 KB)
-2026-12-02 20:08:20 [INFO]   2015: 61 篇 -> 2015.json
-2026-12-02 20:08:20 [INFO]   2016: 69 篇 -> 2016.json
-2026-12-02 20:08:20 [INFO]   2017: 58 篇 -> 2017.json
-2026-12-02 20:08:20 [INFO]   2018: 77 篇 -> 2018.json
-2026-12-02 20:08:20 [INFO]   2019: 139 篇 -> 2019.json
-2026-12-02 20:08:20 [INFO]   2020: 307 篇 -> 2020.json
-2026-12-02 20:08:20 [INFO]   2021: 360 篇 -> 2021.json
-2026-12-02 20:08:20 [INFO]   2022: 455 篇 -> 2022.json
-2026-12-02 20:08:20 [INFO]   2023: 444 篇 -> 2023.json
-2026-12-02 20:08:20 [INFO]   2024: 528 篇 -> 2024.json
-2026-12-02 20:08:20 [INFO]   2025: 623 篇 -> 2025.json
-2026-12-02 20:08:20 [INFO]   2026: 1353 篇 -> 2026.json
-2026-12-02 20:08:20 [INFO] 已写入 D:\project\meta-seubiomed\web\data\index.json（12 个年份）
-2026-12-02 20:08:20 [INFO] 已写入 D:\project\meta-seubiomed\web\stats.json
-2026-12-02 20:08:20 [INFO] 已写入 D:\project\meta-seubiomed\web\memory.json
-2026-12-02 20:08:20 [INFO] 已发布日志 D:\project\meta-seubiomed\web\logs\daily.log
-2026-12-02 20:08:20 [INFO] 审计: web=4474 分片合计=4474 stats=4474
-2026-12-02 20:08:20 [INFO] ✅ 未发现排除项残留
-2026-12-02 20:08:20 [INFO] 
+2026-12-03 20:09:31 [INFO] 累积基础 4474 篇 + daily 新增 48 篇 = 共 4522 篇（排除清单跳过 0 篇）
+2026-12-03 20:09:31 [INFO] Journal lookup loaded: 2154 names, 3083 ISSNs
+2026-12-03 20:09:31 [INFO] 分区过滤: 排除 20 篇（IF<5 或 JCR Q3/Q4 或 CAS 3/4区），豁免 315 篇（预印本/可信来源），保留 4502 篇
+2026-12-03 20:09:31 [INFO] 已写入 D:\project\meta-seubiomed\web\data.json (4836 KB)
+2026-12-03 20:09:31 [INFO]   2015: 61 篇 -> 2015.json
+2026-12-03 20:09:31 [INFO]   2016: 69 篇 -> 2016.json
+2026-12-03 20:09:31 [INFO]   2017: 58 篇 -> 2017.json
+2026-12-03 20:09:31 [INFO]   2018: 77 篇 -> 2018.json
+2026-12-03 20:09:31 [INFO]   2019: 139 篇 -> 2019.json
+2026-12-03 20:09:31 [INFO]   2020: 307 篇 -> 2020.json
+2026-12-03 20:09:31 [INFO]   2021: 360 篇 -> 2021.json
+2026-12-03 20:09:31 [INFO]   2022: 455 篇 -> 2022.json
+2026-12-03 20:09:31 [INFO]   2023: 444 篇 -> 2023.json
+2026-12-03 20:09:31 [INFO]   2024: 528 篇 -> 2024.json
+2026-12-03 20:09:31 [INFO]   2025: 623 篇 -> 2025.json
+2026-12-03 20:09:31 [INFO]   2026: 1381 篇 -> 2026.json
+2026-12-03 20:09:31 [INFO] 已写入 D:\project\meta-seubiomed\web\data\index.json（12 个年份）
+2026-12-03 20:09:31 [INFO] 已写入 D:\project\meta-seubiomed\web\stats.json
+2026-12-03 20:09:31 [INFO] 已写入 D:\project\meta-seubiomed\web\memory.json
+2026-12-03 20:09:31 [INFO] 已发布日志 D:\project\meta-seubiomed\web\logs\daily.log
+2026-12-03 20:09:31 [INFO] 审计: web=4502 分片合计=4502 stats=4502
+2026-12-03 20:09:31 [INFO] ✅ 未发现排除项残留
+2026-12-03 20:09:31 [INFO] 
 ==================================================
-2026-12-02 20:08:20 [INFO] ===== 完成！共 4474 篇文献 =====
-2026-12-02 20:08:20 [INFO] 已补全 1 天的 PubMed 数据
-2026-12-02 20:08:20 [INFO] ==================================================
-2026-12-02 20:08:20 [INFO] ✓ 每日更新完成
-2026-12-02 20:08:20 [INFO] ▶ 开始整合数据...
-2026-12-02 20:08:20 [INFO] 累积基础 4474 篇 + daily 新增 20 篇 = 共 4494 篇（排除清单跳过 0 篇）
-2026-12-02 20:08:20 [INFO] Journal lookup loaded: 2154 names, 3083 ISSNs
-2026-12-02 20:08:20 [INFO] 分区过滤: 排除 20 篇（IF<5 或 JCR Q3/Q4 或 CAS 3/4区），豁免 288 篇（预印本/可信来源），保留 4474 篇
-2026-12-02 20:08:21 [INFO] 已写入 D:\project\meta-seubiomed\web\data.json (4802 KB)
-2026-12-02 20:08:21 [INFO]   2015: 61 篇 -> 2015.json
-2026-12-02 20:08:21 [INFO]   2016: 69 篇 -> 2016.json
-2026-12-02 20:08:21 [INFO]   2017: 58 篇 -> 2017.json
-2026-12-02 20:08:21 [INFO]   2018: 77 篇 -> 2018.json
-2026-12-02 20:08:21 [INFO]   2019: 139 篇 -> 2019.json
-2026-12-02 20:08:21 [INFO]   2020: 307 篇 -> 2020.json
-2026-12-02 20:08:21 [INFO]   2021: 360 篇 -> 2021.json
-2026-12-02 20:08:21 [INFO]   2022: 455 篇 -> 2022.json
-2026-12-02 20:08:21 [INFO]   2023: 444 篇 -> 2023.json
-2026-12-02 20:08:21 [INFO]   2024: 528 篇 -> 2024.json
-2026-12-02 20:08:21 [INFO]   2025: 623 篇 -> 2025.json
-2026-12-02 20:08:21 [INFO]   2026: 1353 篇 -> 2026.json
-2026-12-02 20:08:21 [INFO] 已写入 D:\project\meta-seubiomed\web\data\index.json（12 个年份）
-2026-12-02 20:08:21 [INFO] 已写入 D:\project\meta-seubiomed\web\stats.json
-2026-12-02 20:08:21 [INFO] 已写入 D:\project\meta-seubiomed\web\memory.json
+2026-12-03 20:09:31 [INFO] ===== 完成！共 4502 篇文献 =====
+2026-12-03 20:09:31 [INFO] 已补全 1 天的 PubMed 数据
+2026-12-03 20:09:31 [INFO] ==================================================
+2026-12-03 20:09:31 [INFO] ✓ 每日更新完成
+2026-12-03 20:09:32 [INFO] ▶ 开始整合数据...
+2026-12-03 20:09:32 [INFO] 累积基础 4502 篇 + daily 新增 20 篇 = 共 4522 篇（排除清单跳过 0 篇）
+2026-12-03 20:09:32 [INFO] Journal lookup loaded: 2154 names, 3083 ISSNs
+2026-12-03 20:09:32 [INFO] 分区过滤: 排除 20 篇（IF<5 或 JCR Q3/Q4 或 CAS 3/4区），豁免 315 篇（预印本/可信来源），保留 4502 篇
+2026-12-03 20:09:32 [INFO] 已写入 D:\project\meta-seubiomed\web\data.json (4836 KB)
+2026-12-03 20:09:32 [INFO]   2015: 61 篇 -> 2015.json
+2026-12-03 20:09:32 [INFO]   2016: 69 篇 -> 2016.json
+2026-12-03 20:09:32 [INFO]   2017: 58 篇 -> 2017.json
+2026-12-03 20:09:32 [INFO]   2018: 77 篇 -> 2018.json
+2026-12-03 20:09:32 [INFO]   2019: 139 篇 -> 2019.json
+2026-12-03 20:09:32 [INFO]   2020: 307 篇 -> 2020.json
+2026-12-03 20:09:32 [INFO]   2021: 360 篇 -> 2021.json
+2026-12-03 20:09:32 [INFO]   2022: 455 篇 -> 2022.json
+2026-12-03 20:09:32 [INFO]   2023: 444 篇 -> 2023.json
+2026-12-03 20:09:32 [INFO]   2024: 528 篇 -> 2024.json
+2026-12-03 20:09:32 [INFO]   2025: 623 篇 -> 2025.json
+2026-12-03 20:09:32 [INFO]   2026: 1381 篇 -> 2026.json
+2026-12-03 20:09:32 [INFO] 已写入 D:\project\meta-seubiomed\web\data\index.json（12 个年份）
+2026-12-03 20:09:32 [INFO] 已写入 D:\project\meta-seubiomed\web\stats.json
+2026-12-03 20:09:32 [INFO] 已写入 D:\project\meta-seubiomed\web\memory.json
