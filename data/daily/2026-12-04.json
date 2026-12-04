@@ -1,0 +1,726 @@
+[
+  {
+    "uid": "pmid:43124165",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43124165/",
+    "pmid": "43124165",
+    "title": "Molecular insights into vectorial phosphorylation-coupled sugar transport in the bacterial phosphotransferase system.",
+    "doi": "10.1126/sciadv.aei2225",
+    "journal": "Science advances",
+    "issn": "2375-2548",
+    "journal_issn": "2375-2548",
+    "pub_date": "2026-12-04",
+    "authors": "Lin Xiang; Chen Zhilin; Zhong Yiyang; Zhang Jinru",
+    "abstract": "Phosphorylation-coupled sugar transport is a fundamental process in bacterial physiology, controlled by the phosphoenolpyruvate-sugar phosphotransferase system (PTS). This primary sugar uptake system couples sugar transport to phosphorylation and plays crucial roles in sugar metabolism, virulence, and antimicrobial resistance. The core component of the PTS is the membrane-bound enzyme II (EII) complex, which comprises cytoplasmic and transmembrane domains responsible for transferring a phosphate group to the sugar at the membrane-cytoplasmic interface. However, the molecular mechanism of this vectorial phosphorylation event has remained elusive because of the lack of a full EII complex structure. Here, we report the cryo-electron microscopy (cryo-EM) structures of the canonical EII complex, the mannitol permease (MtlA), in complex with mannitol and mannitol-1-phosphate. Our study reveals the mannitol transport pathway from the membrane to the cytoplasm and identifies key residues responsible for sugar phosphorylation, thereby elucidating the cooperative mechanism between the transmembrane and cytoplasmic domains. Guided by the structures, we investigate the role of phosphorylation-coupled sugar transport in sugar metabolism and further demonstrate its involvement in modulating antibiotic efficacy. Our findings provide a framework for understanding the general mechanism and physiological role of phosphorylation-coupled sugar transport in bacteria.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "mesh_terms": [
+      "Phosphorylation",
+      "Phosphoenolpyruvate Sugar Phosphotransferase System",
+      "Biological Transport",
+      "Mannitol",
+      "Cryoelectron Microscopy",
+      "Escherichia coli Proteins",
+      "Escherichia coli",
+      "Models, Molecular",
+      "Phosphotransferases",
+      "Monosaccharide Transport Proteins",
+      "Sugars"
+    ],
+    "keywords": [],
+    "summary_zh": "本研究用冷冻电镜解析MtlA-EII复合物结构，揭示甘露醇转运与磷酸化机制，并发现其影响抗生素疗效。",
+    "innovation": "报道经典EII复合物MtlA与甘露醇及甘露醇-1-磷酸结合的冷冻电镜结构 | 揭示甘露醇跨膜转运通路及糖磷酸化关键残基 | 阐明跨膜域与胞质域协同机制并关联抗生素疗效",
+    "limitation": "未描述",
+    "study_object": "细菌 + EII复合物（甘露醇通透酶MtlA）蛋白样本 + 冷冻电镜",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-04"
+  },
+  {
+    "uid": "pmid:43133712",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43133712/",
+    "pmid": "43133712",
+    "title": "State-of-the-Art Review: H. pylori.",
+    "doi": "10.1093/cid/ciag692",
+    "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+    "issn": "1537-6591",
+    "journal_issn": "1537-6591",
+    "pub_date": "2026-12-04",
+    "authors": "Linfield Rebecca Y; Rojansky Rebecca; Hawkins Marten R; Goldenberg David E",
+    "abstract": "Since its discovery 45 years ago, Helicobacter pylori, a gram-negative curved bacterium, has been found to cause a wide spectrum of diseases, including peptic ulcer disease and gastric adenocarcinoma. Testing and treatment are indicated for dyspepsia, peptic ulcer disease, and gastric cancer, whereas screening for gastric cancer prevention may be indicated in high-risk populations. Given rising rates of antimicrobial resistance, for initial treatment, we recommend taking a detailed antibiotic history and consulting regional antibiograms, along with considering other factors such as antibiotic allergies. For treatment failure, goals of treatment should be reassessed; if further treatment is desired, prior adherence should be evaluated and susceptibilities sent. In selected cases, consider endoscopic surveillance instead of retreatment.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "mesh_terms": [],
+    "keywords": [
+      "Helicobacter pylori",
+      "bacterial drug resistance",
+      "cancer screening",
+      "peptic ulcers",
+      "treatment failure"
+    ],
+    "summary_zh": "综述幽门螺杆菌相关疾病、检测治疗指征及耐药背景下初始与治疗失败的管理策略。",
+    "innovation": "未描述",
+    "limitation": "未描述",
+    "study_object": "人类 + 未描述 + 文献综述",
+    "disease": "消化不良、消化性溃疡病、胃腺癌、胃癌",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-04"
+  },
+  {
+    "uid": "pmid:43134082",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43134082/",
+    "pmid": "43134082",
+    "title": "VMH 2.0: a knowledge base connecting human and microbial metabolism with nutrition, drugs, and disease.",
+    "doi": "10.1093/nar/gkag1243",
+    "journal": "Nucleic acids research",
+    "issn": "1362-4962",
+    "journal_issn": "1362-4962",
+    "pub_date": "2026-12-04",
+    "authors": "Chenna Sandeep; Pasha Umera Wajeed; Alwer Saleh; Blazuk Stacey; Cooney Joanne et al.",
+    "abstract": "The Virtual Metabolic Human (VMH 2.0, https://vmh.life) has been rebuilt as an interconnected knowledge base of human and microbial metabolism, nutrition, drugs, and disease. Since the 2019 release, the human resource has moved from a single generic reconstruction to sex-specific, organ-resolved whole-body models of adults and infants. The microbial resource has grown 300-fold to over 255 000 reconstructions, each with predicted secretion and uptake fluxes, complemented by 14 451 sample-specific microbiome community models. The disease resource expanded 50-fold to 14 308 disease entities linked to 20 479 Human Phenotype Ontology terms, biomarkers, 2457 clinical case reports, and 44 inherited-metabolic-disease maps. The nutrition resource nearly doubled to 19 906 food items. A new drug layer adds 3575 drugs, microbial drug metabolism, and experimental drug-microbe growth data. Every entry is cross-linked within the VMH and to external databases. Search extends beyond keywords to molecular structure, mass spectra, and a conversational assistant that answers questions by querying the database. Analysis workflows run within the platform, including metabolomics upload and microbiome capability queries. Registered users can refine VMH content in a quality-controlled curation area. A redesigned REST API, a new SPARQL endpoint, and downloads in standard formats strengthen FAIR practice. VMH 2.0 serves systems biologists, (micro-)biologists, clinicians, and bioinformaticians alike.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "mesh_terms": [],
+    "keywords": [],
+    "summary_zh": "重建VMH 2.0知识库，整合人类与微生物代谢、营养、药物和疾病数据，并支持检索与分析。",
+    "innovation": "从单一通用人体重建升级为性别特异、器官分辨的成人与婴儿全身模型 | 微生物资源扩展300倍至超过255000个重建，并提供14451个样本特异性微生物群落模型 | 新增药物层，整合3575种药物、微生物药物代谢和实验药物-微生物生长数据",
+    "limitation": "未描述",
+    "study_object": "人类与微生物代谢；成人和婴儿全身模型及样本特异性微生物群落模型；知识库构建",
+    "disease": "遗传性代谢病",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-04"
+  },
+  {
+    "uid": "pmid:43130305",
+    "source": "europepmc",
+    "pmid": "43130305",
+    "doi": "10.1080/19490976.2026.2769718",
+    "title": "Gut Klebsiella pneumoniae drives distant cancer progression via metabolic reprogramming and disruption of the gut-macrophage axis",
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-03",
+    "authors": "Hu Z; Wang J; Zhang Z; Wang Y; He G et al.",
+    "abstract": "The impact of antibiotic-induced gut dysbiosis on distant cancer progression remains unclear. After broad-spectrum antibiotic exposure, higher fecal Klebsiella pneumoniae abundance was associated with faster subcutaneous Lewis lung carcinoma tumor growth, and prospective colonization accelerated tumor growth in mice. Metabolomic profiling revealed that prostaglandin J2 (PGJ2) showed the most pronounced difference among downstream products of arachidonic acid metabolism, while single-cell profiles suggested that expression of Hpgds, the gene encoding hematopoietic prostaglandin D synthase (HPGDS), was enriched in macrophages. In organoid-based co-cultures, Klebsiella pneumoniae exposure reduced macrophage HPGDS and PGJ2. These changes were accompanied by increased PPARγ Ser273 phosphorylation, reduced PPARγ-RXRα complex formation and nuclear localization, and faster cell-cycle progression in cancer cells. These changes ultimately drove tumor resistance to the PPARγ agonist rosiglitazone. Klebsiella pneumoniae colonization lowered tryptophan availability in vivo and in vitro, and structural modeling suggested an HPGDS binding pose for L-tryptophan. Surface plasmon resonance detected binding, and cellular assays showed increased HPGDS stability with tryptophan. Supplementation with tryptophan and imipenem restored HPGDS expression and reduced tumor burden in germ-free mice mono-colonized with Klebsiella pneumoniae. Together, these findings reveal how gut Klebsiella pneumoniae remodels the tumor microenvironment, uncover a potential mechanism of PPARγ agonist resistance, and suggest novel therapeutic strategies to counteract microbiota-driven tumor progression.",
+    "pub_types": [
+      "IM",
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "用抗生素诱导菌群失调小鼠模型，发现肺炎克雷伯菌经色氨酸-HPGDS-PGJ2轴促进远端肺癌生长并致PPARγ激动剂耐药。",
+    "innovation": "揭示肠道肺炎克雷伯菌经色氨酸/HPGDS/PGJ2代谢重编程驱动远端肿瘤生长 | 阐明菌群驱动PPARγ激动剂耐药的潜在机制 | 提出补充色氨酸联合亚胺培南逆转菌群促瘤作用的治疗策略",
+    "limitation": "证据主要来自小鼠模型与体外共培养体系，尚未在人体中验证",
+    "study_object": "小鼠肠道 + 粪便及皮下Lewis肺癌模型 + 代谢组学、单细胞测序与类器官共培养",
+    "disease": "Lewis肺癌（皮下肿瘤模型）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43130305/",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.1038/s41467-026-80177-5",
+    "source": "openalex",
+    "pmid": "",
+    "doi": "10.1038/s41467-026-80177-5",
+    "title": "Impact of pea-based meals on the duodenal microbiome, luminal metabolite and gut hormone responses: a randomised controlled trial",
+    "journal": "Nature Communications",
+    "issn": "2041-1723",
+    "journal_issn": "2041-1723",
+    "pub_date": "2026-12-03",
+    "authors": "Frederick J. Warren; Katerina Petropoulou; Hannah C. Harris; Akshay Bisht; Cecia Barbas-Bernardos et al.",
+    "abstract": "The human duodenum harbours a complex, dynamic microbial community that is challenging to study due to inaccessibility, particularly postprandially when nutrient-rich chyme and fluctuating metabolites create unique microbial niches. We conducted a randomised, controlled, double-blind, four-way crossover study (ISRCTN registration: ISRCTN13747085) in which 12 healthy adults consumed pea-based meals from two genotypes (RR, round seeded or rr, wrinkled seeded), either as cooked whole peas or cooked pea flour with intubation allowing post-prandial sampling of the duodenum aimed to detect changes in postprandial glycaemia. In the present study, we extend this analysis to investigate the microbiome of the duodenum using shotgun metagenomic sequencing. Food structure significantly affected postprandial bacterial composition, with saccharolytic oral taxa increasing after meals with intact structure. Alpha diversity was influenced by structure type (P = 0.025), with whole pea seeds promoting greater diversity than pea flour. Network analysis revealed complex interactions between the duodenal microbiome, luminal metabolites and gut hormones, with most microbial associations linked to glucose-dependent insulinotropic polypeptide (GIP) rather than glucagon-like peptide-1 (GLP-1). Metabolic profiling showed meal-dependent changes in amino acid metabolism, including shifts in D/L amino acid ratios over time consistent with microbial metabolism. The duodenal microbiome showed close phylogenetic relationships with the oral microbiome, with composition influenced by food structuring and swallowing. These findings reveal dynamic microbe-metabolite interplay in the human duodenum during digestion and its relationship to gut hormone responses.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "随机双盲四交叉试验结合宏基因组测序，发现豌豆餐食结构影响健康成人十二指肠菌群及其与代谢物、肠激素的互作。",
+    "innovation": "利用插管实现餐后十二指肠采样并结合鸟枪法宏基因组测序 | 揭示食糜结构对餐后十二指肠菌群及微生物-代谢物-肠激素网络的影响 | 发现十二指肠菌群与口腔菌群系统发育关系密切并受食物结构和吞咽影响",
+    "limitation": "样本量较小（12名健康成人） | 十二指肠采样因可及性受限",
+    "study_object": "健康成人十二指肠食糜（插管采样）+ 鸟枪法宏基因组测序",
+    "disease": "健康",
+    "sample_size": "n=12（12名健康成人）",
+    "ai_done": true,
+    "url": "https://doi.org/10.1038/s41467-026-80177-5",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbial community",
+      "microbiom\\w*",
+      "shotgun metagenomic"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.02.770897",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.02.770897",
+    "title": "A chemical transcriptomic atlas reveals microbiome-derived small molecules as modulators of host stress responses",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-03",
+    "authors": "Maier; N. K.; Lee; H.; Mooney; S. E.; Ding; Y.; Dang et al.",
+    "abstract": "Small molecules derived from gut bacteria collectively mediate many effects of the microbiome on human health, but the specific biological roles of most such molecules remain unknown. Here, we develop a high-throughput chemical transcriptomics pipeline and record transcriptional responses to a curated library of ~380 microbiome-derived small molecules in human liver, colon, and immune cells. These responses reveal numerous bioactivities, including modulation of stress responses in host cells by a structurally diverse set of small molecules acting through distinct mechanisms. Among these molecules, we pinpoint catechol, a microbial metabolite of dietary phytochemicals that is present at micromolar concentrations in humans, as a potent inducer of the unfolded protein response (UPR). By identifying a substrate that gut microbes convert to catechol and manipulating catechol production in mice, we demonstrate that elevated production is sufficient to induce the UPR. Finally, we identify a gut bacterial enzyme that produces catechol and link abundance of this enzyme to inflammation in Crohn's disease. Together, our findings define modulation of stress responses as a major route by which microbiome-derived small molecules influence host biology and establish enabling resources for mechanistic interrogation of host-microbiome interactions.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "建立高通量化学转录组学流程，检测约380种肠道菌小分子，发现儿茶酚诱导UPR且其产生酶与克罗恩病炎症相关。",
+    "innovation": "建立高通量化学转录组学流程并检测约380种微生物来源小分子 | 发现儿茶酚是UPR的强诱导剂，并通过小鼠实验证明其产量升高足以诱导UPR | 鉴定产生儿茶酚的肠道细菌酶，并将其丰度与克罗恩病炎症相关联",
+    "limitation": "未描述",
+    "study_object": "人肝细胞、结肠细胞、免疫细胞及小鼠 + 肠道菌来源小分子 + 高通量化学转录组学",
+    "disease": "克罗恩病",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.02.770897",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.02.770823",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.02.770823",
+    "title": "Conjugation machinery divergence defines F-like plasmid species",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-03",
+    "authors": "Matlock; W.; Frankel; G.; Lipworth; S.; MacLean; R. C.; Mulkern et al.",
+    "abstract": "Conjugation mediates plasmid transfer between bacterial species, driving the horizontal spread of traits like antimicrobial resistance (AMR). Divergence in conjugation machinery might restrict access to the wider gene pool, thereby shaping plasmid diversity. We tested this by reconstructing the evolutionary history of F-like type IV secretion systems (T4SSF) in a collection of 1,690 Enterobacterales bloodstream infection isolates, identifying 993 T4SSF among 4,190 plasmids. Phylogenetic reconciliation of 25 conjugative genes suggested that T4SSF spread from Escherichia to Klebsiella repeatedly, but only one such transfer gave rise to a divergent lineage, which we termed the pKpQIL-like clade. This clade had a separate conjugative gene pool, with 82.2% of inferred gene transfers internal; every gene was a clade-specific allele. Consistent with this separation, the wider plasmid gene content tracked T4SSF relatedness after accounting for host phylogeny (partial R2 = 0.483). The pKpQIL-like clade's founding branch carried 78 inferred gene gains against 2 losses, suggesting that establishing in a new host genus demanded substantial adaptation. Its plasmids also carried 8.9-fold fewer length-adjusted AMR genes than the remainder. We propose that the conjugative protein TraN, which mediates recipient specificity, contributed to this separation. As the only carriers of the Klebsiella-specific variant, the clade had uniquely restricted its host range. Moreover, across 5,566 plasmids from public database sequences, we found that plasmid clusters nearly always carried a single TraN variant (homogeneity 0.997). We argue that conjugation machinery divergence delimits the units within which plasmids exchange genes, and that F-like plasmids speciated on establishing in Klebsiella.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genetics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "检验接合机器分化是否塑造质粒多样性，重建F样T4SS进化史，发现Klebsiella分支形成独立基因库并限制宿主范围。",
+    "innovation": "重建F样T4SS在肠杆菌目中的进化历史并识别pKpQIL样分支 | 揭示该分支具有独立接合基因库、Klebsiella特异性TraN变体和受限宿主范围 | 在5,566个公共质粒中验证质粒簇TraN变体高度均一（0.997）",
+    "limitation": "未描述",
+    "study_object": "肠杆菌目血流感染分离株及质粒；F样T4SS系统发育重建与比较基因组分析",
+    "disease": "血流感染",
+    "sample_size": "1,690株分离株（4,190个质粒）；公共数据库5,566个质粒",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.02.770823",
+    "topic_hits": [
+      "amr\\b",
+      "antimicrobial resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.01.768588",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.01.768588",
+    "title": "Evolutionary Pressure for Alcohol Drinking Reshapes the Immune System and the Gut Microbiome",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-03",
+    "authors": "Motovilov; K.; Bazzi; S.; Souto Peirera Nuncio; A.; Petershack; M.; Pettit et al.",
+    "abstract": "As of 2023, 28.9 million people in the United States (US) have alcohol use disorder (AUD), making AUD a leading preventable cause of disability and death in the US. Binge drinking and drinking to intoxication are hallmarks of AUD that can be modeled using mice, but few mouse strains are capable of voluntarily drinking to high blood ethanol concentrations (BECs), comparable to those seen in humans with AUD. The High Drinking in the Dark (iHDID) mouse lines were developed as a genetic model for drinking to intoxication through selective breeding based on performance in the drinking in the dark (DID) procedure. Although gene expression signatures and compound testing have identified a role for brain immune signaling in iHDID binge-like drinking, little is known about how selective breeding may have affected their genetics, immunity, and gut microbiome. To address this question, we conducted whole genome sequencing, immune profiling, and 16S rRNA sequencing of fecal samples. Whole genome sequencing demonstrated multiple insertion and deletion mutations that were enriched in pathways involved in immune function, in both iHDID-1 and iHDID-2 mice. We also found perturbations in immune cell composition, serum cytokine concentrations, and behavioral responses following immune challenge in the iHDID mouse lines. Finally, we observed that iHDID mice have heightened alpha diversity and distinct shifts in gut microbial composition. Overall, our results demonstrate that iHDID mice have key mutations in immune genes which correlate with functional changes in the adaptive and innate immune systems, as well as gut microbial composition and diversity. Our findings suggest underlying differences in immunity and gut microbial composition may play a role in the risk of developing AUD and other substance use disorders.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "systems biology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究iHDID小鼠选育对遗传、免疫和肠道菌群的影响，整合多组学分析，发现免疫基因突变与菌群改变相关。",
+    "innovation": "采用iHDID遗传选育小鼠模型研究饮酒至醉 | 整合全基因组测序、免疫谱分析和粪便16S rRNA测序 | 发现免疫功能通路突变与适应性/先天免疫及肠道菌群组成和多样性变化相关",
+    "limitation": "未描述",
+    "study_object": "小鼠（iHDID-1和iHDID-2品系）/粪便样本/全基因组测序、免疫谱分析、16S rRNA测序",
+    "disease": "酒精使用障碍（AUD）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.01.768588",
+    "topic_hits": [
+      "16s rrna",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.02.770830",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.02.770830",
+    "title": "NLRP6 controls West Nile virus infection in mice",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-03",
+    "authors": "Geng; T.; Wang; Z.; Feng; B.; Fikrig; E.; WANG et al.",
+    "abstract": "The NLR family pyrin domain containing 6 (NLRP6) may regulate host defense against microbial pathogens in an inflammasome-dependent and -independent manner. It restricts RNA virus infection in the intestine and liver by inducing inflammasome signaling and type I/III interferons (IFN-I/III). However, the role of NLRP6 in systemic viral infection has not been reported. Here, we report a crucial role for NLRP6 in controlling West Nile virus (WNV) infection systemically. Nlrp6-/- mice succumbed to lethal WNV infection more rapidly than wild-type mice, with/without prior co-housing to equilibrate intestinal microbiota. Knockout of caspase-1 (Casp1-/- ) rendered mice more susceptible too. Nlrp6-/- mice presented higher viral loads in the peripheral tissues and brain, lower expression of IFN-I mRNA in the blood leukocytes on Day 1 after infection, but higher on Day 3 and after. These results suggest that NLRP6 controls systemic WNV infection via both the inflammasome signaling and early IFN-I responses.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "immunology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究NLRP6在系统性西尼罗病毒感染中的作用，发现其通过炎症小体和早期I型干扰素反应控制感染。",
+    "innovation": "首次报道NLRP6在系统性西尼罗病毒感染中的关键作用 | 揭示NLRP6通过炎症小体信号和早期I型干扰素反应控制系统性病毒感染",
+    "limitation": "未描述",
+    "study_object": "小鼠 + 外周组织、脑及血液白细胞 + 基因敲除小鼠病毒感染模型",
+    "disease": "西尼罗病毒感染",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.02.770830",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.02.770770",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.02.770770",
+    "title": "Complementary Phages with Overlapping Host Ranges but Distinct Resistance Phenotypes Suppress Resistance Emergence in Vibrio parahaemolyticus",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-03",
+    "authors": "Imdad; M. J.; Khalid; H.; Li; H.; Zhu; L.; Zhao et al.",
+    "abstract": "Excessive use of antibiotics in aquaculture and animal food production has increased concerns over antibiotic resistance. This highlights the potential of bacteriophages as promising antimicrobial alternatives. However, narrow host range and phage resistance remain important limitations. Here, we characterized two lytic phages, PK_4 and PK_10, active against clinically relevant ST3 O3:K6 Vibrio parahaemolyticus isolates. Both phages effectively lysed all 18 ST3 O3:K6 V. parahaemolyticus isolates included in the analysis. Notably, despite overlapping host ranges, PK_4 and PK_10 showed no cross-resistance; resistant variants to PK_4 remained susceptible to PK_10 and vice versa, suggesting distinct routes to resistance. The phage cocktail performed significantly better in controlling phage resistance than individual treatments, thereby substantially increasing the depth of phage activity. Resistance-associated mutations against both phages repeatedly implicated genes within the same approximately 28.6-kb KL6-associated surface-polysaccharide region, suggesting the potential involvement of this genetic locus in resistance emergence to PK_4 and PK_10. Comparative genomic analysis of clinical isolates revealed lineage-associated variation within this region between susceptible and resistant isolates. Comparative genomics and taxonomic analyses revealed a close relationship of PK_4 to a previously discovered phage lineage reported in 2014, whereas PK_10 was genomically distinct, fulfilling the criteria for a novel genus. The presence of a putative depolymerase suggested polysaccharide-degrading activity for PK_10. Together, these findings support this complementary phage combination as a promising strategy for the biocontrol of ST3 O3:K6 V. parahaemolyticus while limiting resistance emergence.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "（待生成）",
+    "innovation": "（待生成）",
+    "limitation": "（待生成）",
+    "study_object": "（待生成）",
+    "disease": "（待生成）",
+    "sample_size": "（待生成）",
+    "ai_done": false,
+    "url": "https://doi.org/10.64898/2026.12.02.770770",
+    "topic_hits": [
+      "antibiotic resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.02.770816",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.02.770816",
+    "title": "Accelerating Metagenomics-Based Pathogen Surveillance with Agentic Algorithm Optimization",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-03",
+    "authors": "Lim; P. L. J.; Reddy; B. K.; Mason; J.; Cowen-Rivers; A. I.; Buchfink et al.",
+    "abstract": "Metagenomic next-generation sequencing (mNGS) enables threat-agnostic detection of known, divergent, and novel pathogens, yet its widespread adoption for clinical and public health surveillance is constrained in part by the computational cost and latency of bioinformatic analysis. Accelerating the heavily hand-tuned tools at the core of mNGS analysis pipelines has traditionally required scarce low-level systems expertise. Here, we use large language models embedded in agentic harnesses to accelerate three cornerstone tools used for pathogen surveillance: DIAMOND for translated sequence alignment, Flye for de novo long-read assembly, and minimap2 for nucleotide alignment. Output-invariant optimizations reduced DIAMOND wall-clock runtime on short-read datasets by a mean of 60.2% in --fast mode with byte-identical outputs, and reduced mean Flye wall-clock runtime by 11.2% with assembly quality indistinguishable from baseline run-to-run variation. Combined with three optimizations discovered through evolutionary search, DIAMOND long-read mean runtime decreased by up to 62.7% relative to the original implementation in --fast mode, while preserving concordant top alignments for a mean of 99.4% of reads. Additionally, evolutionary search discovered an adaptive anchor-pruning heuristic for minimap2 that reduced mean wall-clock runtime on held-out PacBio HiFi and ONT R10.4.1 metagenomic datasets by 9.6-15.6% and 5.4-9.3%, respectively, while preserving the primary mapping location of confidently mapped reads (99.5-99.6% for HiFi; 98.5-99.3% for ONT across index chunk sizes). All proposed code changes have been merged into their upstream repositories, making these contributions available to existing surveillance pipelines. We release our prompts, configurations, and guidelines for contributors and maintainers, and call on the community to pursue an order-of-magnitude reduction in the computational burden of mNGS-based pathogen surveillance.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "（待生成）",
+    "innovation": "（待生成）",
+    "limitation": "（待生成）",
+    "study_object": "（待生成）",
+    "disease": "（待生成）",
+    "sample_size": "（待生成）",
+    "ai_done": false,
+    "url": "https://doi.org/10.64898/2026.12.02.770816",
+    "topic_hits": [
+      "long-read assembly",
+      "metagenom\\w*",
+      "metagenomic next-generation",
+      "mngs"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.03.768610",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.03.768610",
+    "title": "Dissemination of CagA-specific CD8+ T cells from the stomach to the gut mucosa promotes H. pylori-associated colorectal carcinogenesis",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-03",
+    "authors": "Engelsberger; V.; Koch; M. R. A.; Hafner; L.; Heiduk; N.; Simeth et al.",
+    "abstract": "Helicobacter pylori (Hp) infection is the leading infectious cause of gastric cancer and also increases colorectal cancer (CRC) risk, yet how a stomach-restricted pathogen promotes tumors in a distant organ is unknown. Here, we show in CRC-prone mice that Hp-mediated intestinal tumorigenesis is largely dependent on CagA. Gastric infection elicits an oligoclonal CagA-specific CD8+ T cell response that disseminates to the gut in a microbiota-independent manner, where these clones persist even after antibiotic eradication. Simultaneously, non-CagA-specific CD8+ T cells with a pro-inflammatory effector signature accumulated, disrupting epithelial homeostasis. Depleting CD8+ T cells normalized these changes, including tumor burden, and blocking 4{beta}7-mediated homing early during infection reduced CagA-specific T cell infiltration, epithelial alterations, and tumor burden. Human colon biopsies showed the same CagA-associated immune and epithelial alterations. Thus, a localized infection in the stomach imprints antigen-specific CD8+ T cell populations that disseminate to a distant mucosa, where they initiate pro-tumorigenic inflammation.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "immunology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "在易患结直肠癌小鼠中揭示幽门螺杆菌CagA特异性CD8+T细胞从胃迁移至肠黏膜并促进肿瘤发生。",
+    "innovation": "揭示CagA特异性CD8+T细胞从胃播散至肠黏膜促进Hp相关结直肠癌 | 该播散不依赖菌群且抗生素清除后仍持续 | 早期阻断4β7归巢可减少T细胞浸润和肿瘤负荷",
+    "limitation": "未描述",
+    "study_object": "结直肠癌易感小鼠与人类结肠活检样本；CD8+T细胞及肿瘤表型分析",
+    "disease": "幽门螺杆菌感染、胃癌、结直肠癌",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.03.768610",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.02.770970",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.02.770970",
+    "title": "Culture-based genomic characterisation of oral Enterobacterales in clozapine-treated adults with treatment-resistant schizophrenia",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-03",
+    "authors": "McDonagh; F.; Mangalam Lonappan; A.; Tumeo; A.; Farrell; M. L.; Murray et al.",
+    "abstract": "Viable oral Enterobacterales are poorly characterised in people with treatment-resistant schizophrenia who receive clozapine. We conducted a cross-sectional study of 45 adults attending an outpatient service at University Hospital Galway, Ireland. We cultured a single saliva sample from each participant and characterised recovered isolates using antimicrobial susceptibility testing and whole-genome sequencing. Enterobacterales were recovered from 23 of 45 participants (51.1%, 95% Wilson confidence interval 37.0% to 65.0%). We recovered 26 isolates representing 15 species across eight genera and sequenced 25. The Klebsiella oxytoca species complex was the most frequently recovered group, accounting for eight isolates. Among the 25 isolates with recorded susceptibility results, two showed resistance to cefotaxime, including one that also showed resistance to ceftazidime. These findings describe viable oral Enterobacterales recovered from a defined outpatient cohort.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究培养并测序45名氯氮平治疗难治性精神分裂症患者的唾液，描述口腔肠杆菌目及耐药特征。",
+    "innovation": "对接受氯氮平治疗的难治性精神分裂症患者口腔可存活肠杆菌目进行培养结合全基因组测序表征 | 联合抗菌药敏试验描述分离株耐药特征",
+    "limitation": "单中心横断面研究，仅采集单份唾液样本",
+    "study_object": "接受氯氮平治疗的难治性精神分裂症成人/唾液样本/培养、抗菌药敏试验和全基因组测序",
+    "disease": "难治性精神分裂症（接受氯氮平治疗）",
+    "sample_size": "n=45名成人（每人1份唾液样本）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.02.770970",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.1101/2025.02.01.636056",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.1101/2025.02.01.636056",
+    "title": "Longitudinal structural variant phylogenies define tumor evolution under therapeutic selection pressure in metastatic prostate cancer",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-03",
+    "authors": "Liu; Y.; Lai; J.; Yang; Y.; Markowski; M. C.; Antonarakis et al.",
+    "abstract": "Therapeutic pressure selects tumor subclones with distinct genomic architectures. In metastatic castration-resistant prostate cancer (mCRPC), structural variants (SVs) are central to this process but harder than point mutations to model in clonal reconstruction from bulk sequencing. We present SVCFit, which estimates individual SV cellular fractions, identifies SV-defined clones, estimates their cancer cell fractions and reconstructs tumor evolution trees. It uses junction and reference reads, zygosity and local copy number. In simulations, SVCFit had smaller subclonal estimation error than SVclone, an existing method for estimating SV cellular fractions, in 48 of 61 conditions and recovered the correct tree in 82 of 100 longitudinal cases. Applied to longitudinal whole-genome sequencing from 11 patients with mCRPC receiving bipolar androgen therapy on the COMBAT trial, SVCFit revealed contraction of highly rearranged subclones and expansion of populations carrying distinct structural alterations. COMBAT is registered at ClinicalTrials.gov (NCT03554317; first posted 13 June 2018).",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究提出SVCFit，基于纵向全基因组测序重构mCRPC结构变异克隆与演化树，揭示治疗压力下亚克隆收缩与扩张。",
+    "innovation": "提出SVCFit，整合断裂点/参考读段、合子性和局部拷贝数估计单个结构变异细胞比例并重建结构变异定义的克隆演化树 | 在模拟中较SVclone降低亚克隆估计误差，并在多数纵向病例中恢复正确演化树",
+    "limitation": "未描述",
+    "study_object": "转移性去势抵抗性前列腺癌患者 + 纵向全基因组测序样本 + 结构变异克隆演化重建（SVCFit）",
+    "disease": "转移性去势抵抗性前列腺癌（mCRPC）",
+    "sample_size": "11例mCRPC患者；模拟数据61种条件、100例纵向病例",
+    "ai_done": true,
+    "url": "https://doi.org/10.1101/2025.02.01.636056",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.03.771057",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.03.771057",
+    "title": "Human vaginal epithelial organoids for biotherapeutic development against uropathogens",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-04",
+    "authors": "Ottinger; S.; Robertson; C. M.; Rivera Tostado; A.; Kambal; A.; Larson et al.",
+    "abstract": "Microbes play both beneficial and pathogenic roles at the vaginal mucosa. Lack of health-associated Lactobacillus species can permit colonization by pathobionts such as uropathogenic E. coli (UPEC), the leading cause of urinary tract infections. Despite the promise of Lactobacillus-containing products for preventing pathogen vaginal colonization, variable clinical efficacy suggests that key protective features may be missing. Here, we developed human vaginal and cervical epithelial organoids from non-invasive sampling from the same donors. We further used vaginal epithelial organoids as a platform to identify vaginal Lactobacillus strains or consortia that protect against pathogen colonization. By integrating organoids with in vitro microbial community models, we identified individual strains that inhibited UPEC through both direct antimicrobial activity and host-mediated mechanisms. Combining these active strains into defined microbial communities further enhanced anti-pathogen activity in vaginal organoids but not in a murine model. Together, these findings illustrate how human organoid and microbial community methodologies can be leveraged to design vaginal live biotherapeutics with potential for higher potency to displace uropathogens from the human vaginal mucosa.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "构建人阴道/宫颈上皮类器官，结合微生物群落模型筛选抗UPEC阴道乳杆菌，发现菌群联合在类器官中增强保护。",
+    "innovation": "从同一供者非侵入性采样建立人阴道和宫颈上皮类器官 | 将类器官与体外微生物群落模型整合筛选保护性阴道乳杆菌 | 发现菌群联合在阴道类器官中增强抗UPEC活性而小鼠模型未增强",
+    "limitation": "菌群联合的抗UPEC增强效应在小鼠模型中未观察到，提示人体类器官与小鼠模型结果存在差异",
+    "study_object": "人 + 阴道/宫颈上皮类器官 + 类器官与体外微生物群落模型",
+    "disease": "尿路感染（UPEC感染）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.03.771057",
+    "topic_hits": [
+      "microbial communities",
+      "microbial community"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.02.770947",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.02.770947",
+    "title": "Inferred gut microbial network topology does not improve infection prediction beyond species richness in Gambian toddlers",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-04",
+    "authors": "Ofordile; O. N.",
+    "abstract": "Interaction networks have been proposed to explain why diverse gut communities resist infection, but the idea has rarely been tested against species richness, the simplest alternative. We asked whether features of an inferred species-association network predict infection beyond richness in 452 Gambian toddlers from the IHAT-GUT trial, using 16S rRNA gene profiles from days 1, 15 and 85 and dated infection records. We framed the question as four operational criteria of a distributed adaptive system (history-dependent state, state-dependent response, anticipatory buffering and self-repair) and examined those that three timepoints allow. In cross-validated models, network features did not improve infection prediction over richness (change in AUC -0.015 to +0.010). Edge density, mean degree and module evenness were strongly collinear with richness (R-squared 0.47-0.50 at day 85; richness variance inflation factor 12.5), but hub fraction and hub-removal robustness were nearly independent of it (R-squared of 0.04 or less) and were also uninformative, as were network features orthogonalized to richness. Networks did not differ between never-ill and ill children, composition showed no distinct states or hysteresis, and Prevotella stercorea was not a network hub. Most of the compositional difference between never-ill and ill children was attributable to richness. These exploratory, low-power results do not refute an interaction-topology account, but they show where it would have to outperform richness and define the longitudinal and perturbation data needed to test it.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "在452名冈比亚幼儿中检验推断肠道微生物网络特征能否在物种丰富度之外预测感染，结果未能改善。",
+    "innovation": "将推断物种关联网络特征与物种丰富度直接比较预测感染 | 用分布式适应系统的四项操作标准框架检验 | 结合三个时间点16S rRNA数据与感染记录进行交叉验证",
+    "limitation": "探索性、低统计功效 | 仅三个时间点，只能检验部分标准",
+    "study_object": "冈比亚幼儿 + 肠道微生物样本 + 16S rRNA基因测序",
+    "disease": "感染（患病/未患病）",
+    "sample_size": "452名冈比亚幼儿",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.02.770947",
+    "topic_hits": [
+      "16s rrna"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.04.14.26350823",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.04.14.26350823",
+    "title": "Accumulation of Benzalkonium Chloride from Disinfectants in Dust Associated with Increased Microbial Tolerance",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-03",
+    "authors": "Yu; J.; Tillema; S.; Akel; M.; Shuai; W.; Aron et al.",
+    "abstract": "Benzalkonium chloride (BAC) is widely used as a disinfectant in cleaning products and is frequently detected in indoor dust, yet its relationship with microbial BAC tolerance in residential environments remains poorly understood. In this study, we assessed dust samples, along with information on cleaning product use, from 24 pregnant participants. Dust samples were analyzed for BAC concentration and microbial tolerance. Different chain lengths of BAC (C12, C14, and C16) were quantified using liquid chromatography tandem mass spectrometry (LC MS/MS). Bacterial isolates were evaluated for BAC tolerance using minimum inhibitory concentration (MIC) assays, and selected isolates using whole-genome sequencing to investigate potential genetic determinants of tolerance. BAC was ubiquitously detected, with C12 and C14 being dominant. Higher BAC concentrations were associated with reported disinfectant use and increased microbial tolerance. Genomic analyses further indicated that genes associated with efflux systems were prominent among the putative genetic determinants of BAC tolerance. These findings suggest that indoor antimicrobial use may promote microbial resistance, highlighting potential exposure risks in indoor environments and the need for further investigation into health and ecological impacts.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "public and global health"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "对24名孕妇住宅灰尘中苯扎氯铵及微生物耐受性进行分析，发现BAC普遍存在且浓度与消毒剂使用和耐受性升高相关。",
+    "innovation": "同时量化住宅灰尘中C12、C14和C16三种链长BAC并评估细菌分离株的MIC耐受性 | 结合全基因组测序提示外排系统基因可能是BAC耐受的遗传决定因素",
+    "limitation": "健康与生态影响尚未评估，需进一步研究 | 样本量仅24名孕妇，代表性有限",
+    "study_object": "24名孕妇住宅室内灰尘及细菌分离株；LC-MS/MS、MIC和全基因组测序",
+    "disease": "妊娠",
+    "sample_size": "24名孕妇",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.04.14.26350823",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.02.26369364",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.02.26369364",
+    "title": "Successive and transient states with unique microbial and host signatures underlie CPE decolonization and global gut microbiome recovery",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-03",
+    "authors": "Gounot; J.-S. E. E.; On; Y. Y.; Pohan; C.; Tin; J. Y.; Jaffar et al.",
+    "abstract": "Carbapenemase-producing Enterobacterales (CPE) are a critical-priority threat to global healthcare, combining increasing resistance to last-resort carbapenem antibiotics with rapid dissemination across gut commensals. Despite intensive efforts to develop decolonization strategies, how CPE carriage resolves spontaneously in the human gut remains undefined, leaving a gap with important translational implications. Using nearly 800 longitudinally sampled stool metagenomes from individuals with well-documented colonization status for CPE, we describe here how CPE clearance tracks gut microbiome recovery. This analysis reveals a microbiome recovery network with distinct trajectories and comprising multiple successive states, each defined by unique microbial compositions, functional profiles, and host-associated signatures. Although high gut microbiome diversity is rapidly re-established during early recovery states, we show that only the stable endpoint states in these trajectories have high CPE decolonization rates. Conversely, intermediate states account for a disproportionate share of samples from individuals with long-term colonization and show significantly elevated gut inflammation levels. Using this framework, we identified a microbial guild associated with K. pneumoniae decolonization and gut microbiome recovery, characterized by a high prevalence of Blautia species. Functional analyses highlighted anti-inflammatory polyamines as a hallmark of later stages of recovery associated with Blautia species, indicative of bacterial contributions to modulating host inflammation and enabling stable states with resistance to CPE colonization. Expanding our recovery trajectories analysis to a global set of 4,834 metagenomes validated the ubiquity of these recovery stages across cohorts and conditions, and further identified microbial taxa and functions associated with stable states. Together, these findings provide a comprehensive view of gut microbiome dynamics and recovery underlying CPE decolonization, underscoring the need to consider both microbial ecology and host factors when designing interventions promoting AMR decolonization.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "public and global health"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "基于近800份纵向粪便宏基因组，发现CPE清除伴随肠道菌群多阶段恢复，稳定终点态清除率高并与布劳特氏菌属及多胺相关。",
+    "innovation": "构建CPE清除与肠道菌群恢复的多阶段轨迹框架，区分连续/瞬态与稳定终点状态 | 发现与肺炎克雷伯菌清除及菌群恢复相关的布劳特氏菌属菌群和抗炎多胺功能标志 | 在4,834份全球宏基因组中验证恢复阶段跨队列、跨条件的普遍性",
+    "limitation": "未描述",
+    "study_object": "人类碳青霉烯酶产生肠杆菌目定植者/肠道 + 粪便样本 + 纵向宏基因组测序",
+    "disease": "碳青霉烯酶产生肠杆菌目定植；肠道炎症",
+    "sample_size": "近800份纵向粪便宏基因组；全球验证集4,834份宏基因组",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.02.26369364",
+    "topic_hits": [
+      "amr\\b",
+      "metagenom\\w*",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.01.26369425",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.01.26369425",
+    "title": "Histoid Leprosy: A Retrospective Study of the Clinical and Laboratory Evolution of Patients Diagnosed and Treated at a Tertiary Referral Center in the Brazilian Amazon (1990-2010)",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-03",
+    "authors": "Petillo; T. M. L.; Petillo; N. S. L.; Pedrosa; V. L.; Schettini; A. P. M.; Maroja et al.",
+    "abstract": "Background: Histoid leprosy is a rare, highly bacilliferous clinical and histopathological variant of lepromatous leprosy, historically linked to dapsone resistance and disease relapse, though de novo cases also occur. Epidemiological and longitudinal outcome data on this variant in the Brazilian Amazon remain scarce. Objective: To describe the clinical, epidemiological, bacilloscopic, and histopathological profile, as well as reactional episodes and relapse outcomes, among patients diagnosed with histoid leprosy at a tertiary referral center in Manaus, Brazil, over a 20-year period. Methods: This retrospective, observational, descriptive study reviewed histopathology laboratory logs and medical records of all patients with clinical suspicion or histopathological confirmation of histoid leprosy at Fundacao de Dermatologia Tropical e Venereologia Alfredo da Matta (FUAM) between 1990 and 2010. Results: Thirty-two patients were identified (mean age: 38.0 years), with marked male predominance (87.5%; n = 28) compared to females (12.5%; n = 4). Histopathological confirmation of histoid leprosy was established in 65.6% (n = 21), while 34.4% (n = 11) exhibited classic lepromatous leprosy histology. Fourteen patients (43.8%) presented de novo at initial diagnosis, whereas 18 (56.2%) had a prior history of leprosy treatment, with a mean interval of 6.5 years (range: 1-23 years) between discharge and histoid presentation. At diagnosis (n = 24 recorded), the mean bacillary index (BI) was 3.81 (range: 0-5.75), declining substantially by treatment discharge (n = 19 recorded; 73.7% with BI <= 2.5). Leprosy reactions occurred in 53.1% (n = 17) of patients, predominantly Type 2 erythema nodosum leprosum (43.8%; n = 14). Standard multibacillary multidrug therapy achieved clinical resolution in nearly all patients, with confirmed drug resistance documented in only one case. Conclusion: Histoid leprosy accounted for 32 cases over two decades in this endemic referral center, affecting predominantly adult males and presenting both as late post-treatment relapse and de novo disease. Standard multibacillary multidrug therapy remains effective, underscoring the importance of vigilant post-discharge surveillance and dermatopathological confirmation.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "dermatology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "回顾巴西马瑙斯20年组织样麻风病例，描述临床、实验室特征及复发反应，标准多菌型联合化疗有效。",
+    "innovation": "补充巴西亚马孙地区组织样麻风20年临床与实验室演变数据 | 同时描述新发与治疗后复发两种表现及反应/复发结局",
+    "limitation": "单中心回顾性描述性研究，部分实验室数据记录不完整（如诊断时BI仅n=24、出院时n=19）",
+    "study_object": "人类（巴西亚马孙马瑙斯三级转诊中心患者） + 病历和组织病理实验室记录 + 回顾性观察及组织病理/杆菌镜检",
+    "disease": "组织样麻风；瘤型麻风；2型麻风结节性红斑",
+    "sample_size": "n=32例患者（1990-2010年）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.01.26369425",
+    "topic_hits": [
+      "drug resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.02.26369349",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.02.26369349",
+    "title": "Development and Validation of WHO-Traceable Secondary Reference Reagents for NAAT-Based Diagnosis of Dengue Virus Serotypes 1-4",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-03",
+    "authors": "Bholay; S.; Ganesan; K.; Nanda; P.; Wangchuk; J.; Sharma et al.",
+    "abstract": "Communicable disease diagnostics forms an indispensable part of global healthcare. To enable comparison and maintain reproducibility across diagnostic laboratories, the development of traceable reference material is essential. The World Health Organization (WHO) has produced and characterised primary reference standards for pathogens of global significance through extensive inter-laboratory comparisons, assigning each standard a defined unitage, which allows cross-platform analysis of test data. However, limited availability and lack of representation of local variants limit the widespread use of these primary standards, prompting the need for country-specific secondary reference reagents which are directly calibrated to the WHO primary standards, ensuring traceability. Here, we report the development and characterisation of Indigenous Secondary Reference Reagents, traceable to the primary WHO Reference Reagents for the four Dengue virus serotypes (DENV-1-4), undertaken by the Centre for Cellular and Molecular Platforms (C-CAMP) in collaboration with the National Centre for Biological Sciences (NCBS) under the Indigenisation of Diagnostics (InDx) Program. Each reagent was produced from an Indian clinical isolate, characterised by whole-genome sequencing, and assessed for fill homogeneity and thermal stability. In a collaborative study across six independent laboratories, the reagents were assigned Units/mL (U/mL) values of 154,657 (DENV-1), 136,339 (DENV-2), 29,992 (DENV-3) and 45,874 (DENV-4), with inter-laboratory geometric coefficients of variation of 43-75%. These standards address the lack of local variant representation and fulfil the demand for indigenously produced, calibrated, and well-characterised references that will help in accurate diagnosis and strengthen dengue surveillance nationally.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "infectious diseases"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发并验证溯源WHO的登革病毒1–4型本地化参考品，经6家实验室协作定值，支撑NAAT诊断与监测。",
+    "innovation": "基于印度临床分离株制备登革病毒1–4型本地化参考品，直接溯源WHO一级参考品 | 对参考品进行全基因组测序、分装均一性和热稳定性评估 | 通过6家独立实验室协作完成U/mL定值",
+    "limitation": "实验室间几何变异系数为43–75%，提示跨实验室定量结果存在一定变异",
+    "study_object": "登革病毒1–4型/印度临床分离株/NAAT（核酸检测）",
+    "disease": "登革热（登革病毒1–4型感染）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.02.26369349",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.02.26369545",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.02.26369545",
+    "title": "Evaluation of Outpatient Antibiotic Prescribing Patterns Using the 2023 WHO AWaRe Classification in a Tertiary Care Teaching Hospital in Sana'a, Yemen: A Cross-Sectional Study",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-04",
+    "authors": "Alamrani; B.; Abdulmalik; A.; Dammona; J.; AbdulMughni; G.; Abdulaziz et al.",
+    "abstract": "Background and Aims Antimicrobial resistance (AMR) is an huge global public health problem that affects conflict-affected low- and middle-income countries (LMICs) such as Yemen. The World Health Organization (WHO) Access, Watch, Reserve (AWaRe) classification is an essential framework for antimicrobial stewardship (AMS) and monitoring prescribing pattern. This study aimed to evaluate outpatient antibiotic prescribing patterns at a tertiary care teaching hospital in Sana'a, Yemen, using the WHO/International Network for Rational Use of Drugs (INRUD) core prescribing indicators and the 2023 WHO AWaRe classification. Methods A retrospective, cross-sectional study was conducted across all outpatient departments of the Science and Technology Hospital in Sana'a, Yemen, All patient encounters from December 1 to December 31, 2022 were included. Prescriptions were studied using the WHO/INRUD core prescribing indicators and and also according to the 2023 WHO AWaRe classification (WHO/MHP/HPS/EML/2023.04). Discrepancy in AWaRe prescribing pattern between pediatric (<18 years) and non-pediatric ([&ge;]18 years) patients were evaluated using Pearson's Chi-square ({chi}2) test and odds ratios (OR). Results A total of 10,686 outpatient encounters and 27,533 prescribed drug, of which 4,333 (15.7% of all prescribed medications) were systemic antibiotics. According to WHO/INRUD polypharmacy, an average of 2.58 drugs per encounter (vs. the WHO standard of <2.0), however low rates of generic prescribing (5.0% vs. 100%) and suboptimal prescribing from the National Essential Medicines List (76.0% vs. 100%), while injections accounted for 10.0% (within the <20% threshold). Among the 4,333 prescribed antibiotics (comprising 4,273 AWaRe-classified prescriptions and 60 [1.4%] unclassified prescriptions), 2,443 (56.4% of total; 57.2% of classified belonged to the Access group, falling short of the WHO global target of [&ge;]60%. A substantial 1,772 prescriptions (40.9% of total; 41.5% of classified were from the Watch group, 38 (0.9%) were from the Reserve group, and 20 (0.5%) were Not Recommended. In subgroup analysis, Watch group prescribing was significantly higher in pediatric patients (64.5%, 236/366) compared to non-pediatric patients (38.7% of total, 1,536/3,967; 39.3% of classified, 1,536/3,907; {chi}2=86.29, p<0.0001, OR=2.80). Conclusion Outpatient prescribing in this tertiary center is characterized by a deficit, by an over-use of broad-spectrum Watch group antibiotics--particularly among children, who had nearly three-fold higher odds of receiving Watch agents--combined with polypharmacy and absent of generic prescribing. Urgent interventions, prescriber education, and regulatory enforcement of national essential medicine policies are required to curb AMR in Yemen.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "pharmacology and therapeutics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "采用2023 WHO AWaRe分类的横断面研究评估也门某三级医院门诊抗生素处方，发现Watch类尤其儿童使用过多且多重用药。",
+    "innovation": "采用2023 WHO AWaRe分类评估门诊抗生素处方模式 | 比较儿童与非儿童患者AWaRe处方差异",
+    "limitation": "单中心回顾性研究，仅纳入2022年12月一个月数据",
+    "study_object": "也门萨那三级教学医院门诊患者 + 门诊处方/就诊记录 + 回顾性横断面处方分析（WHO/INRUD指标与2023 WHO AWaRe分类）",
+    "disease": "无",
+    "sample_size": "10,686次门诊就诊；27,533条处方药物；4,333种全身用抗生素",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.02.26369545",
+    "topic_hits": [
+      "amr\\b",
+      "antimicrobial resistance"
+    ]
+  }
+]

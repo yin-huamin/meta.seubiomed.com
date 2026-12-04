@@ -4173,3 +4173,13 @@ pmid:40949951	40949951	exclude	non_medical	0.80		Germline stem cell isolation, l
 pmid:43120054	43120054	exclude	non_medical	0.90		Root microbiota enhance rice salt tolerance via a specific bacterial metabolite	Nature genetics	标题命中非医学主题: rice
 pmid:43128209	43128209	exclude	non_medical	0.90		Unveiling Plasmids and Insertion Sequences as Dominant Mediators of Soil Antibiotic Resistomes.	Advanced science (Weinheim, Baden-Wurtte	土壤抗生素抗性组生物地理研究，属环境耐药监测，无人类医学证据或新方法贡献。
 pmid:43128245	43128245	exclude	non_medical	0.90		The Promise and the Paradox of Agricultural Microbial Biotechnology: Three Decades of Failure Modes, a Convergence Roadmap, and the Path to 	Advanced science (Weinheim, Baden-Wurtte	农业微生物生物技术综述，聚焦作物田间应用，非人类医学。
+doi:10.1038/s41588-026-02850-1		exclude	non_medical	0.90		An ancient fusion gene harboring kinase and transcription factor domains confers stem rust resistance in wheat	Nature Genetics	标题命中非医学主题: wheat
+doi:10.1101/2025.02.01.636056		keep	bioinformatics_method	0.85	weak_method	Longitudinal structural variant phylogenies define tumor evolution under therapeutic selection pressure in metastatic prostate cancer	bioRxiv	提出SVCFit工具重建肿瘤结构变异克隆演化，主要贡献为算法工具
+doi:10.64898/2026.12.01.26369366		exclude	non_medical	0.80		Host-community turnover tracks clearance of the non-van antibiotic resistome across the oxic-to-methanogenic transition in two full-scale an	medRxiv	污水污泥厌氧消化中耐药组去除研究，属环境耐药监测，未提出新检测方法
+doi:10.64898/2026.12.01.770295		exclude	non_medical	0.90		Silica bead drying as a suitable preservation method for animal microbiome- and diet metabarcoding	bioRxiv	野生动物粪便保存方法研究，属动物/生态领域，无人类医学或生信工具贡献
+doi:10.64898/2026.12.02.770904		exclude	non_medical	0.90		Phylogenetically diverse fungi harbor plant- and algal-derived plastids	bioRxiv	标题命中非医学主题: plant
+doi:10.64898/2026.12.03.771070		exclude	non_medical	0.90		Superworm gut-mouthpart microbiomes and community differentiation in polyethylene enrichments	bioRxiv	昆虫肠道微生物与聚乙烯降解研究，属昆虫/环境生态，无医学或工具贡献
+doi:10.64898/2026.12.03.771072		exclude	non_medical	0.85		Two novel marafiviruses and a divergent waikavirus associated with yerba mate (Ilex paraguariensis)	bioRxiv	多个非医学主题信号: crop, tree
+pmid:42706918	42706918	exclude	non_medical	0.97		Haplotype-specific expression of a terpene synthase underlies linalool variation in the grapevine cultivar Riesling.	Journal of experimental botany	葡萄藤萜类合成酶遗传研究，属植物学，无人类医学或生信工具贡献。
+pmid:43124193	43124193	exclude	non_medical	0.97		Short tandem repeats facilitate local adaptation in bumblebee.	Science advances	熊蜂短串联重复与局部适应研究，属昆虫生态进化。
+pmid:43134082	43134082	keep	bioinformatics_method	0.95	weak_method	VMH 2.0: a knowledge base connecting human and microbial metabolism with nutrition, drugs, and disease.	Nucleic acids research	VMH 2.0为人类与微生物代谢知识库/数据库资源。
