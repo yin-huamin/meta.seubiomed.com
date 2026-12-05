@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "items": {
     "pmid:24926861": {
       "uid": "pmid:24926861",
@@ -17767,6 +17767,62 @@
       "method": "llm",
       "date": "2026-12-04",
       "source": "pubmed"
+    },
+    "doi:10.64898/2026.12.02.769372": {
+      "uid": "doi:10.64898/2026.12.02.769372",
+      "pmid": "",
+      "doi": "10.64898/2026.12.02.769372",
+      "title": "Hierarchical trait filtering shapes bacterial communities across different strata of the oak phyllosphere",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-04",
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "研究橡树叶际细菌群落的环境过滤，属植物/生态研究，无医学证据或新方法贡献。",
+      "method": "llm",
+      "date": "2026-12-05",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.02.770803": {
+      "uid": "doi:10.64898/2026.12.02.770803",
+      "pmid": "",
+      "doi": "10.64898/2026.12.02.770803",
+      "title": "Core and specialized root exudates define chemical niches for microbiome assembly across plant functional groups",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-04",
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "研究覆盖作物根系分泌物塑造根际微生物组，属植物/农业生态研究。",
+      "method": "llm",
+      "date": "2026-12-05",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.02.770919": {
+      "uid": "doi:10.64898/2026.12.02.770919",
+      "pmid": "",
+      "doi": "10.64898/2026.12.02.770919",
+      "title": "XX/XY chimerism of two full-sibling genomes detected by whole-genome and bisulfite sequencing of buccal swabs from a dog",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-04",
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "犬XX/XY嵌合体全基因组与亚硫酸氢盐测序病例报告，属兽医/动物遗传研究，无人类医学或方法学贡献。",
+      "method": "llm",
+      "date": "2026-12-05",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.03.771095": {
+      "uid": "doi:10.64898/2026.12.03.771095",
+      "pmid": "",
+      "doi": "10.64898/2026.12.03.771095",
+      "title": "A novel approach to identify aquatic pollutants that could select for antimicrobial resistance: compound prioritisation for environmental risk assessment research",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-04",
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "针对水生环境污染物筛选耐药选择风险，属环境耐药风险评估，非临床或人源研究。",
+      "method": "llm",
+      "date": "2026-12-05",
+      "source": "biorxiv"
     }
   }
 }

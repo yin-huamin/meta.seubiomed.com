@@ -154196,7 +154196,625 @@
       "classified_at": "2026-12-04",
       "prompt_version": "scope-v1",
       "model": "rule"
+    },
+    "doi:10.64898/2026.12.02.770900": {
+      "category": "bioinformatics_method",
+      "confidence": 0.95,
+      "reason": "提出ABRomicsKG知识图谱工具，用于整合耐药多模态数据，属于可复用生物信息学数据库/方法贡献。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "human"
+        ],
+        "human_title": [],
+        "method": [
+          "antibiotic resistance",
+          "antimicrobial resistance",
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "animal",
+          "aquatic",
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "454c5ac6b653e9c8",
+      "classified_at": "2026-12-05",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1101/2025.09.22.677729": {
+      "category": "bioinformatics_method",
+      "confidence": 0.9,
+      "reason": "提出基于深度变分自编码器的单细胞时间序列表示学习方法，属于可复用算法工具，虽测试数据为细菌但方法通用。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "mother"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "b64f67b0f28a113d",
+      "classified_at": "2026-12-05",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.02.769372": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "研究橡树叶际细菌群落的环境过滤，属植物/生态研究，无医学证据或新方法贡献。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "phyllosphere"
+        ],
+        "strong_body": [
+          "leaf",
+          "leaves",
+          "phyllosphere",
+          "plant",
+          "tree"
+        ],
+        "weak_body": [
+          "animal",
+          "ecolog\\w*",
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "6d73be4a921d423e",
+      "classified_at": "2026-12-05",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.03.771094": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "构建健康婴儿肠道宏基因组数据库，研究人体早期肠道菌群与病原定植，属人体微生态。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*",
+          "human",
+          "infant",
+          "infants"
+        ],
+        "human_title": [
+          "infant"
+        ],
+        "method": [
+          "database",
+          "resource"
+        ],
+        "method_title": [
+          "resource"
+        ],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environment"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "c86abe5f1c686db0",
+      "classified_at": "2026-12-05",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.03.771095": {
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "针对水生环境污染物筛选耐药选择风险，属环境耐药风险评估，非临床或人源研究。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "amr\\b",
+          "antimicrobial resistance",
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "aquatic",
+          "environment",
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "12ff30794d095f1d",
+      "classified_at": "2026-12-05",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.03.768039": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "古DNA研究中世纪鼠疫耶尔森菌及多种人类病原体，属人类疾病历史与病原研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "hepatitis",
+          "human"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "098f62d142c5dce3",
+      "classified_at": "2026-12-05",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.02.770803": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "研究覆盖作物根系分泌物塑造根际微生物组，属植物/农业生态研究。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "resource"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "plant"
+        ],
+        "strong_body": [
+          "crop",
+          "crops",
+          "plant",
+          "rhizosphere",
+          "soil"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "5d299ffa6c883052",
+      "classified_at": "2026-12-05",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.03.771104": {
+      "category": "bioinformatics_method",
+      "confidence": 0.85,
+      "reason": "提出microDBiT-FFPE空间转录组工作流，用于FFPE组织中宿主与微生物RNA分析，属新方法工具。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "colitis",
+          "gnotobiotic",
+          "human",
+          "mice"
+        ],
+        "human_title": [],
+        "method": [
+          "framework",
+          "method",
+          "resource",
+          "workflow"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "e894162f8b3bdd23",
+      "classified_at": "2026-12-05",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.05.03.722494": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "研究质膜囊泡抑制流感病毒感染，属人类抗病毒临床前研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "human",
+          "influenza",
+          "plasma"
+        ],
+        "human_title": [
+          "influenza",
+          "plasma"
+        ],
+        "method": [
+          "method",
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "d13ea14ef357f464",
+      "classified_at": "2026-12-05",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.03.771133": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "研究健康肠道微生物组对肺炎克雷伯菌定植的抵抗，涉及人源数据与病原定植，属人体微生态。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*",
+          "human",
+          "murine"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*",
+          "environmental",
+          "ferment\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "4fff23e053ef853c",
+      "classified_at": "2026-12-05",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.03.771285": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "研究益生元对老年人（含轻度认知障碍）肠道微生物组的重塑，属人体微生态与临床相关。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adult",
+          "adults",
+          "gut microb\\w*"
+        ],
+        "human_title": [
+          "adult",
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ferment\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "4519ef10b76c7537",
+      "classified_at": "2026-12-05",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.03.770916": {
+      "category": "medical",
+      "confidence": 0.8,
+      "reason": "研究大肠杆菌SOS反应与酸耐受小RNA，涉及宿主内生存与耐药/毒力，属临床微生物基础研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "human"
+        ],
+        "human_title": [],
+        "method": [
+          "antibiotic resistance"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "8ad8e1a321edb23b",
+      "classified_at": "2026-12-05",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42667915": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "针对临床耐药病原的金属β-内酰胺酶抑制剂研究，含小鼠感染模型体内疗效。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "murine"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "0878f9831e53ddb6",
+      "classified_at": "2026-12-05",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42822705": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "综述外泌体纳米药物递送抗菌及应对耐药，属人类临床抗感染范畴。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "immunotherapy"
+        ],
+        "human_title": [],
+        "method": [
+          "amr\\b",
+          "antimicrobial resistance",
+          "methods",
+          "platform"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "6304888a1d2850c3",
+      "classified_at": "2026-12-05",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42815656": {
+      "category": "medical",
+      "confidence": 0.8,
+      "reason": "综述纳米颗粒与肠道菌群-脑轴用于口服脑部递送，涉及人体微生态与CNS疾病治疗。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "human"
+        ],
+        "human_title": [],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "a02bc9178a9207ec",
+      "classified_at": "2026-12-05",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42822706": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "综述抗菌肽经鼻脑递送治疗CNS感染，属人类临床抗感染治疗。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "clinical"
+        ],
+        "human_title": [],
+        "method": [
+          "amr\\b",
+          "antimicrobial resistance"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "c8245da5aeaee57d",
+      "classified_at": "2026-12-05",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43139811": {
+      "category": "medical",
+      "confidence": 0.75,
+      "reason": "综述DECTIN-1在免疫、感染、微生物组稳态及疾病中的作用，与人类健康相关。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "a1d4cbbeb36cdbf7",
+      "classified_at": "2026-12-05",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42586022": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "针对临床多重耐药肠杆菌的外排泵抑制剂优化，属临床耐药研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "bceb1f68b68d1944",
+      "classified_at": "2026-12-05",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42594676": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "抗菌碳量子点抑制生物膜并促进感染伤口愈合，含临床MRSA及小鼠模型。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "mouse",
+          "mrsa"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "bdcccc721aa4c611",
+      "classified_at": "2026-12-05",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43133156": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "结直肠癌队列中脆弱拟杆菌丰度与T细胞浸润的预后关联，属人类临床肿瘤微生态研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "cohort",
+          "colorectal",
+          "immunotherapy",
+          "tumou?r"
+        ],
+        "human_title": [
+          "cancer",
+          "colorectal"
+        ],
+        "method": [
+          "machine learning",
+          "method"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "143956fb506c21f4",
+      "classified_at": "2026-12-05",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43133157": {
+      "category": "medical",
+      "confidence": 0.8,
+      "reason": "TGR5敲除大鼠模型研究肠道-代谢-免疫轴性别差异，属人类疾病动物模型相关。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "fecal"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "4905919ba07020ce",
+      "classified_at": "2026-12-05",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.02.770919": {
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "犬XX/XY嵌合体全基因组与亚硫酸氢盐测序病例报告，属兽医/动物遗传研究，无人类医学或方法学贡献。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "blood",
+          "cohort"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "animals"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "eeff9e76649aa9af",
+      "classified_at": "2026-12-05",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
     }
   },
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
 }

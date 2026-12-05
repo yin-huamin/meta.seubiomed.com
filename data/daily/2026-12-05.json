@@ -1,0 +1,710 @@
+[
+  {
+    "uid": "pmid:42667915",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42667915/",
+    "pmid": "42667915",
+    "title": "N-Terminal polarity reversal of cysteine-terminated peptides: A strategy to develop potent metallo-β-lactamase inhibitors with in vivo efficacy.",
+    "doi": "10.1016/j.ejmech.2026.119261",
+    "journal": "European journal of medicinal chemistry",
+    "issn": "1768-3254",
+    "journal_issn": "1768-3254",
+    "pub_date": "2026-12-05",
+    "authors": "Yu Jiameng; Chen Ziying; Zhang Bing; Zhang Tao; Ji Bo et al.",
+    "abstract": "The emergence of metallo-β-lactamase (MBL)-producing pathogens poses a critical threat to the efficacy of β-lactam antibiotics, with no clinically approved inhibitors currently available. Here, we report a rational design strategy for potent MBL inhibitors based on a \"polarity reversal\" of the N-terminus of cysteine-terminated peptides. A series of N-terminally protected di- and tripeptides were synthesized and evaluated. Two lead compounds, Fmoc-FFC and Fmoc-MC, emerged as potent, competitive inhibitors of clinically relevant MBLs, including NDM-1, VIM-2, and IMP-1, with Ki values in the low micromolar range. These compounds demonstrated remarkable synergistic activity with meropenem, restoring its potency against MBL-producing E. coli by up to 1024-fold. Both inhibitors exhibited excellent biocompatibility with minimal cytotoxicity and hemolytic activity. Crucially, in a murine systemic infection model, co-administration of Fmoc-FFC with meropenem achieved a 100% survival rate, compared to 0% for monotherapy. This work validates the N-terminal polarity reversal as a powerful strategy for developing MBL inhibitors and presents Fmoc-FFC as a promising lead candidate for combating infections caused by multi-drug resistant superbugs.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "mesh_terms": [
+      "beta-Lactamase Inhibitors",
+      "Animals",
+      "beta-Lactamases",
+      "Mice",
+      "Escherichia coli",
+      "Cysteine",
+      "Microbial Sensitivity Tests",
+      "Anti-Bacterial Agents",
+      "Structure-Activity Relationship",
+      "Dose-Response Relationship, Drug",
+      "Peptides",
+      "Molecular Structure",
+      "Humans"
+    ],
+    "keywords": [
+      "Antimicrobial resistance",
+      "Metallo-β-lactamase inhibitor",
+      "NDM-1",
+      "Peptide"
+    ],
+    "summary_zh": "本研究通过N端极性反转设计肽类MBL抑制剂，获得Fmoc-FFC，并证实其体内外增效美罗培南。",
+    "innovation": "提出基于半胱氨酸末端肽N端“极性反转”的MBL抑制剂理性设计策略 | 获得Fmoc-FFC和Fmoc-MC两种低微摩尔级竞争性抑制剂，可抑制NDM-1、VIM-2和IMP-1 | Fmoc-FFC与美罗培南联用在小鼠系统性感染模型中实现100%生存率",
+    "limitation": "未描述",
+    "study_object": "小鼠 + 系统性感染模型 + 多肽合成与体外/体内药效评价",
+    "disease": "产金属β-内酰胺酶病原体感染（包括产MBL大肠杆菌感染及多重耐药超级细菌感染）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-05"
+  },
+  {
+    "uid": "pmid:42822705",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42822705/",
+    "pmid": "42822705",
+    "title": "A review of exosomes as nanomedicine for antimicrobial delivery and combating antimicrobial resistance.",
+    "doi": "10.1016/j.ijpharm.2026.127492",
+    "journal": "International journal of pharmaceutics",
+    "issn": "1873-3476",
+    "journal_issn": "1873-3476",
+    "pub_date": "2026-12-05",
+    "authors": "Choonara Yahya E; Mnqiwu Khumblani; Chougule Mahavir Bhupal; Kashikar Rama; Aggarwal Ananya et al.",
+    "abstract": "Exosomes are nanoscale vesicles derived from cell membranes with crucial roles in physiological and disease-specific processes. EVs may offer biological compatibility and cell-interactive surfaces, but these properties are source-, process-, cargo-, and route-dependent and should not be assumed to be superior to liposomes or other synthetic carriers. These unique properties make exosomes highly attractive platforms for drug delivery, diagnostics, and therapeutic applications, as they combine natural stability with functional versatility in cellular communication and disease modulation. This review consolidates current advances in exosome biology, including their biogenesis, isolation, characterization, and engineering for antimicrobial applications. Commonly used isolation methods for exosomes include ultra-centrifugation, chromatography, immune-affinity capture, ultrafiltration, and polymeric precipitation, with newer microfluidic-based techniques also being explored. Strategies for drug incorporation are classified into passive methods (e.g., incubation and diffusion) and active techniques (including electroporation, sonication, extrusion, chimeric modification, and endogenous loading). EV-based systems may help address selected antimicrobial resistance (AMR) challenges by enabling delivery of antibiotics, antimicrobial peptides, and biologics, thereby improving their stability and site-specific activity. In addition to their role as drug carriers, exosomes can influence immune responses through antigen presentation and activate immune cells, including dendritic cells, macrophages, and T lymphocytes. Despite their many potential advantages and trade-offs, exosomes still face several hurdles that limit their broad clinical application, including suboptimal drug-loading efficiency, rapid systemic clearance, variability between production batches, and challenges in large-scale manufacturing. Nonetheless, exosomes are increasingly recognized as a versatile nanomedicine platform with dual functionality for site-specific drug delivery and immunotherapy. They can transport diverse therapeutic molecules while maintaining high biocompatibility, highlighting their potential in addressing AMR. To advance clinical translation, further efforts are required to optimize loading strategies, establish scalable production systems, and ensure comprehensive safety evaluation. Leveraging exosome-based systems for antimicrobial and biologic delivery may open new avenues for addressing the global burden of antimicrobial resistance and advancing precision nanomedicine.",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "article_type": "综述",
+    "mesh_terms": [
+      "Exosomes",
+      "Humans",
+      "Nanomedicine",
+      "Animals",
+      "Anti-Infective Agents",
+      "Drug Delivery Systems",
+      "Drug Resistance, Microbial",
+      "Drug Carriers"
+    ],
+    "keywords": [
+      "Antimicrobial resistance",
+      "Diagnostics",
+      "Exosomes",
+      "Nanomedicine",
+      "Nanovesicles",
+      "Targeted drug delivery"
+    ],
+    "summary_zh": "综述外泌体作为抗菌递送纳米平台，梳理分离、载药与工程化策略及其免疫调节作用，指出其应对耐药潜力与转化瓶颈。",
+    "innovation": "系统整合外泌体用于抗菌递送和抗耐药的应用进展 | 归纳被动与主动载药及工程化改造策略 | 强调定点药物递送与免疫调节的双重功能",
+    "limitation": "载药效率欠佳、全身清除快、批次间变异及规模化生产困难 | 临床转化仍需优化载药策略、建立可扩展生产体系并开展全面安全性评价",
+    "study_object": "外泌体/细胞外囊泡 + 抗菌药物递送 + 纳米医学综述",
+    "disease": "抗菌药物耐药（AMR）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-05"
+  },
+  {
+    "uid": "pmid:42815656",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42815656/",
+    "pmid": "42815656",
+    "title": "Nanoparticles and the gut-microbiome: a dual strategy for oral brain delivery.",
+    "doi": "10.1016/j.ijpharm.2026.127477",
+    "journal": "International journal of pharmaceutics",
+    "issn": "1873-3476",
+    "journal_issn": "1873-3476",
+    "pub_date": "2026-12-05",
+    "authors": "Negahdari Rosa; Pouyanfar Niki; Masoudifar Reyhane; Aftabi Parnia; Fendereski Faegheh et al.",
+    "abstract": "The blood-brain barrier (BBB) remains a major physiological challenge in the treatment of central nervous system (CNS) disorders. Most existing drug delivery strategies primarily focus on overcoming the BBB itself, while largely neglecting upstream barriers encountered during oral administration, including the intestinal mucus layer and microbiome-derived metabolism (MDM). In this review, we propose a broader conceptual framework in which the BBB is viewed as an integral component of a continuous and dynamic system shaped by the gut-microbiota-brain axis. Herein, current oral-to-brain delivery platforms are critically evaluated, ranging from synthetic organic and inorganic nanoparticles to emerging pathogen-inspired systems, with particular emphasis on bacterial extracellular vesicles (BEVs). Owing to their biological origin, BEVs exhibit intrinsic barrier-navigation capabilities, enabling efficient translocation across intestinal and cerebral interfaces. However, effective CNS drug delivery also requires consideration of inter-individual variability in microbiome composition and metabolic function, which can profoundly influence drug bioavailability and efficacy. By integrating advances in synthetic biology and human-relevant organ-on-chip platforms, this review highlights emerging strategies to address microbiome-driven variability and improve translational predictability. Collectively, these approaches support the development of next-generation oral CNS therapeutics that move beyond standardized formulations toward precision microbiome-pharmacology, with potential implications for the treatment of neurodegenerative and neuropsychiatric disorders.",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "article_type": "综述",
+    "mesh_terms": [
+      "Humans",
+      "Administration, Oral",
+      "Animals",
+      "Nanoparticles",
+      "Blood-Brain Barrier",
+      "Drug Delivery Systems",
+      "Gastrointestinal Microbiome",
+      "Brain",
+      "Central Nervous System Agents"
+    ],
+    "keywords": [
+      "Bacterial extracellular vesicles",
+      "Blood-brain barrier",
+      "Drug delivery",
+      "Gut-microbiota-brain axis",
+      "Mucus-penetrating",
+      "Pharmacomicrobiomics"
+    ],
+    "summary_zh": "综述提出血脑屏障属肠-微生物-脑轴连续系统，评述口服纳米颗粒及细菌囊泡递送策略与微生物组变异挑战。",
+    "innovation": "提出将血脑屏障视为肠-微生物-脑轴连续动态系统的一部分 | 重点评述细菌胞外囊泡等病原体启发递送系统的屏障穿越能力 | 整合合成生物学与器官芯片平台以应对微生物组驱动的个体差异",
+    "limitation": "综述文章，无原始实验数据",
+    "study_object": "宿主肠道微生物组与中枢神经系统；口服纳米颗粒/细菌胞外囊泡递送平台；综述",
+    "disease": "中枢神经系统疾病、神经退行性疾病、神经精神疾病",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-05"
+  },
+  {
+    "uid": "pmid:42822706",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42822706/",
+    "pmid": "42822706",
+    "title": "Antimicrobial peptides for central nervous system infections: potential of nose-to-brain delivery and current challenges.",
+    "doi": "10.1016/j.ijpharm.2026.127471",
+    "journal": "International journal of pharmaceutics",
+    "issn": "1873-3476",
+    "journal_issn": "1873-3476",
+    "pub_date": "2026-12-05",
+    "authors": "Campus Cinzia; Serri Carla; Roldo Marta; Giunchedi Paolo; Gavini Elisabetta et al.",
+    "abstract": "Antimicrobial resistance (AMR) in central nervous system (CNS) infections remains one of the major therapeutic challenges, as conventional antibiotics often fail to achieve adequate brain exposure. Antimicrobial peptides (AMPs) are attractive candidates because of their broad-spectrum activity and low propensity to induce resistance; however, their clinical translation is limited by proteolytic instability, cationic toxicity, and poor blood-brain barrier (BBB) permeability. This review examines intranasal (IN) nose-to-brain (N-to-B) delivery as a non-invasive strategy to enable direct CNS targeting of AMPs. We outline the anatomical basis of nasal transport, the main formulation approaches, including nanocarriers (NCs), mucoadhesive hydrogels, and dry powders, and the role of surface engineering in improving peptide stability, mucosal residence, and neuronal uptake. Preclinical evidence from peptide delivery systems supports the feasibility of this route, but dedicated in vivo studies in CNS infection models are still missing. Safety, scalability, regulatory constraints, and dose reproducibility remain key translational barriers. Overall, an integrated strategy combining peptide engineering with advanced delivery platforms may accelerate the development of IN AMP-based therapies for resistant CNS infections.",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "article_type": "综述",
+    "mesh_terms": [
+      "Humans",
+      "Animals",
+      "Antimicrobial Peptides",
+      "Administration, Intranasal",
+      "Central Nervous System Infections",
+      "Drug Delivery Systems",
+      "Blood-Brain Barrier",
+      "Brain",
+      "Nasal Mucosa"
+    ],
+    "keywords": [
+      "Antimicrobial peptides",
+      "Antimicrobial resistance",
+      "Bioavailability",
+      "Drug delivery",
+      "Nose-to-brain"
+    ],
+    "summary_zh": "综述探讨抗菌肽经鼻-脑递送治疗中枢神经系统感染的潜力，指出临床转化仍受稳定性、毒性、渗透性及体内证据缺乏限制。",
+    "innovation": "系统评估抗菌肽经鼻-脑递送用于中枢神经系统感染的非侵入性靶向策略 | 归纳纳米载体、黏膜黏附水凝胶和干粉等制剂及表面工程策略 | 提出肽工程与先进递送平台整合以加速转化",
+    "limitation": "缺乏针对中枢神经系统感染模型的专门体内研究 | 安全性、可扩展性、监管约束和剂量可重复性仍是转化障碍",
+    "study_object": "中枢神经系统感染；样本类型未描述；鼻-脑递送与纳米载体技术（综述）",
+    "disease": "中枢神经系统感染",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-05"
+  },
+  {
+    "uid": "pmid:43139811",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139811/",
+    "pmid": "43139811",
+    "title": "Beyond anti-fungal defence: the expanding roles of DECTIN-1 in immunity and disease.",
+    "doi": "10.1038/s42003-026-11528-7",
+    "journal": "Communications biology",
+    "issn": "2399-3642",
+    "journal_issn": "2399-3642",
+    "pub_date": "2026-12-05",
+    "authors": "Turnbull Cynthia",
+    "abstract": "DECTIN-1 is one of the most complex and versatile pattern recognition receptors (PPRs) bridging adaptive and innate immunology. While predominantly expressed by innate immune cells (e.g., dendritic cells, neutrophils, macrophages, monocytes and microglia), it is also found on adaptive immune cells (B cells, CD4+ T cells and γδ T cells) and non-immune cells including epithelial cells. Initially described as the \"master β-glucan receptor\" critical for anti-fungal immunity, DECTIN-1 is now known to bind to additional microbial ligands (e.g. α-glucans) and non-microbial endogenous ligands. This enables the induction of both pro- and anti-inflammatory responses and the involvement of DECTIN-1 in diverse pathologies including fungal and bacterial infection, autoimmunity, cancer and metabolic disease. This review summarises known ligands and signalling pathways of DECTIN-1, explores its multifaceted roles in infection, microbiome homeostasis and non-infectious disease, and discusses emerging research concerning its direct influence on adaptive immunity.",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "article_type": "综述",
+    "mesh_terms": [],
+    "keywords": [],
+    "summary_zh": "综述DECTIN-1的配体与信号通路及其在感染、微生物组稳态和非感染性疾病中的多重作用。",
+    "innovation": "系统总结DECTIN-1超越抗真菌防御的多重配体与信号通路 | 探讨其在感染、微生物组稳态及非感染性疾病中的多面角色 | 关注其对适应性免疫的直接影响",
+    "limitation": "未描述",
+    "study_object": "DECTIN-1受体；固有免疫细胞、适应性免疫细胞及上皮细胞；综述",
+    "disease": "真菌和细菌感染、自身免疫、癌症、代谢性疾病",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-05"
+  },
+  {
+    "uid": "pmid:42586022",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42586022/",
+    "pmid": "42586022",
+    "title": "Enhancing antibiotic activity against Escherichia coli and Klebsiella pneumoniae with optimised pyridylpiperazine AcrAB-TolC efflux pump inhibitors.",
+    "doi": "10.1016/j.ejmech.2026.119200",
+    "journal": "European journal of medicinal chemistry",
+    "issn": "1768-3254",
+    "journal_issn": "1768-3254",
+    "pub_date": "2026-12-05",
+    "authors": "Meurillon Virginie; Jiménez-Castellanos Juan-Carlos; Vieira Da Cruz Anais; Sobieski Cécilia; Lèbre Léa et al.",
+    "abstract": "Multidrug-resistant Enterobacterales, including Escherichia coli and Klebsiella pneumoniae, are classified as critical priority pathogens by the World Health Organization. A major contributor to resistance in these Gram-negative bacteria is the overexpression of the broad-spectrum RND-efflux pump AcrAB-TolC. To counteract efflux-mediated resistance, a series of pyridylpiperazine inhibitors was previously reported and we demonstrated that these compounds bind to a novel allosteric pocket within the transmembrane domain of AcrB in both E. coli and K. pneumoniae. Here, we synthesised 28 new analogues to explore structure-activity relationships around the benzylamine moiety, with the aim of improving the drug-like properties of the starting compound 4 (BDM91531). Replacement of the benzylamine group at position 6 of the quinoline scaffold resulted in compounds with slightly lower potency, but with the beneficial absence of intrinsic antibacterial activity and reduced cytotoxicity. Studies using E. coli AcrB mutants confirmed the previously proposed binding mode of this chemical series. Evaluation of physico-chemical properties and microsomal stability enabled the identification of compound 35 (BDM92641), bearing a thiazole ring, which displayed favourable physico-chemical and in vitro pharmacokinetic properties. Notably, this compound potentiates the activity of several antibiotic classes against E. coli and K. pneumoniae. Overall, this work provides deeper insight into the structure-activity relationships of pyridylpiperazine-based efflux pump inhibitors and represents a significant step toward their future in vivo validation as antibiotic adjuvants.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "mesh_terms": [
+      "Escherichia coli",
+      "Klebsiella pneumoniae",
+      "Anti-Bacterial Agents",
+      "Structure-Activity Relationship",
+      "Piperazines",
+      "Microbial Sensitivity Tests",
+      "Molecular Structure",
+      "Escherichia coli Proteins",
+      "ATP-Binding Cassette, Sub-Family C Proteins",
+      "Membrane Transport Proteins",
+      "Dose-Response Relationship, Drug",
+      "Carrier Proteins"
+    ],
+    "keywords": [
+      "AcrAB-TolC",
+      "Antibiotic potentiator",
+      "Antimicrobial resistance",
+      "E. coli",
+      "Efflux pump inhibitor",
+      "K. pneumoniae",
+      "Structure-activity and structure-property relationships"
+    ],
+    "summary_zh": "合成28个吡啶基哌嗪类似物优化AcrAB-TolC抑制剂，化合物35可增强多类抗生素对大肠埃希菌和肺炎克雷伯菌活性。",
+    "innovation": "合成28个新类似物并解析苯甲胺区构效关系 | 获得无内在抗菌活性且细胞毒性降低的衍生物 | 鉴定化合物35（BDM92641）具良好理化及体外药代性质，并能增强多类抗生素活性",
+    "limitation": "研究限于体外评价，尚需体内验证",
+    "study_object": "体外细菌（大肠埃希菌、肺炎克雷伯菌）；化合物筛选与药理学评价；AcrAB-TolC外排泵抑制及抗生素增效",
+    "disease": "多重耐药（大肠埃希菌和肺炎克雷伯菌）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-05"
+  },
+  {
+    "uid": "pmid:42594676",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42594676/",
+    "pmid": "42594676",
+    "title": "Quaternary ammonium-functionalized carbon quantum dots with low drug resistance inhibit biofilm formation and accelerate infected wound healing.",
+    "doi": "10.1016/j.ejmech.2026.119205",
+    "journal": "European journal of medicinal chemistry",
+    "issn": "1768-3254",
+    "journal_issn": "1768-3254",
+    "pub_date": "2026-12-05",
+    "authors": "Wu Lina; Feng Xianquan; Gao Yaoran; Wu Jinyuan; Liu Ailin et al.",
+    "abstract": "The growing threat of bacterial adaptive resistance against nanomaterials necessitates an in-depth understanding of the molecular mechanisms underlying nano-bactericidal effects. Carbon quantum dots (CQDs) have emerged as promising functional nanomaterials for bioimaging, biosensing and biomedical detection, whereas high-performance CQDs eliminating drug-resistant bacterial infections remain greatly limited. Herein, quaternized tartaric acid-based carbon quantum dots (TDAQDs) with prominent antibacterial potency and strong ability to restrict bacterial drug resistance were synthesized using tartaric acid and diallyldimethylammonium chloride (DDA). The average particle diameter (1.21 nm), zeta potential measurement (+35.5 mV), and the MIC (at 5 μg/mL for S. aureus and clinical multidrug-resistant MRSA, and 15 μg/mL for E. coli) were the core quantitative physicochemical and biological parameters of TDAQDs. TDAQDs bind to bacteria through electrostatic interaction and induce reactive oxygen species overproduction, which disrupts bacterial membrane structure and triggers massive cytoplasmic leakage. TMT-based quantitative proteomics analysis revealed that TDAQDs markedly disturbed core biological pathways of S. aureus, including ribosome function, RNA degradation and substance metabolism, while suppressing ABC transporter-associated bacterial pathogenic processes. In vivo wound healing quantification illustrated superior therapeutic performance (91.35% and 88.88% for S. aureus and E. coli-infected wounds), confirming prominent infection elimination and accelerated skin regeneration in TDAQDs-treated groups. In vitro and in vivo biosafety tests verified the good biocompatibility of TDAQDs with negligible cytotoxicity to H9C2 cells, erythrocytes and major mouse organs. Collectively, these findings establish TDAQDs as a robust, biocompatible nanoplatform that simultaneously combats drug-resistant bacteria and mitigates resistance evolution, representing a meaningful step toward developing next-generation antimicrobial strategies to address the global crisis of antibiotic failure.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "mesh_terms": [
+      "Carbon Quantum Dots",
+      "Anti-Bacterial Agents",
+      "Animals",
+      "Wound Healing",
+      "Microbial Sensitivity Tests",
+      "Quaternary Ammonium Compounds",
+      "Biofilms",
+      "Mice",
+      "Escherichia coli",
+      "Staphylococcus aureus",
+      "Methicillin-Resistant Staphylococcus aureus",
+      "Humans",
+      "Molecular Structure",
+      "Dose-Response Relationship, Drug",
+      "Structure-Activity Relationship",
+      "Quantum Dots",
+      "Drug Resistance, Bacterial"
+    ],
+    "keywords": [
+      "Antimicrobial resistance",
+      "Carbon quantum dots",
+      "Quantitative proteomics",
+      "Quaternary ammonium functionalization"
+    ],
+    "summary_zh": "合成季铵化酒石酸碳量子点TDAQDs，通过破坏膜和ROS抗菌，并在小鼠感染伤口中促愈合。",
+    "innovation": "构建低耐药季铵化酒石酸碳量子点TDAQDs | 结合TMT定量蛋白组学揭示抗菌分子机制 | 在体内感染伤口模型验证抗菌促愈合及生物安全性",
+    "limitation": "未描述",
+    "study_object": "小鼠感染伤口模型及金黄色葡萄球菌/大肠杆菌；季铵化碳量子点（TDAQDs）纳米抗菌材料",
+    "disease": "感染伤口",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-05"
+  },
+  {
+    "uid": "pmid:43133156",
+    "source": "europepmc",
+    "pmid": "43133156",
+    "doi": "10.1080/19490976.2026.2770324",
+    "title": "Prognostic role of helper T-cell infiltrates differs by Bacteroides fragilis abundance in colorectal cancer",
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-03",
+    "authors": "Ugai S; Takashima Y; Matsuda K; Miyahara S; Thomas CE et al.",
+    "abstract": "Considering the importance of T lymphocytes and <i>Bacteroides fragilis</i> in the colorectal cancer (CRC) microenvironment, we hypothesized that the prognostic association of T-cell infiltration might differ by <i>Bacteroides fragilis</i> abundance in CRC. Tissue <i>B. fragilis</i> overall and enterotoxigenic <i>B. fragilis</i> were quantified by PCR in 827 CRC cases using the prospective cohort incident-tumor biobank method (PCIBM) that enabled inverse probability weighting adjustment for selection bias within 4,606 incident CRCs. In situ single-cell analyzes using multispectral immunofluorescence [for CD3, CD4, CD8, PTPRC (CD45RA, CD45RO), FOXP3, KRT (keratin), MKI67 (Ki-67), DAPI] integrated with machine learning enabled T-cell profiling. Multivariable-adjusted CRC-specific mortality hazard ratios (with 95% confidence intervals; comparing the highest vs. lowest quartile of stromal CD3<sup>+</sup>CD4<sup>+</sup> cell density) were 0.14 (0.073-0.27), 0.36 (0.16-0.80), and 0.67 (0.28-1.64) for <i>B. fragilis</i>-negative, -low, and -high tumors, respectively (<i>P</i> <sub>interaction</sub> = 0.0027). The corresponding hazard ratios for stromal CD3<sup>+</sup>CD4<sup>+</sup>CD45RO<sup>+</sup> cells were 0.21 (0.11-0.37), 0.29 (0.13-0.66), and 0.70 (0.29-1.66) for <i>B. fragilis</i>-negative, -low, and -high tumors, respectively (<i>P</i> <sub>interaction</sub> = 0.0030). This PCIBM-based study suggests that the prognostic associations of helper T cells may differ according to <i>B. fragilis</i> abundance, highlighting the importance of host-tumor-microbial interactions. Further studies are required to determine whether <i>B. fragilis</i> may serve as a clinically useful biomarker for immunotherapy response prediction.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "Immune response",
+      "Adenocarcinoma",
+      "Microbiota",
+      "Translational Research",
+      "Tumor Microenvironment"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "基于827例结直肠癌队列，结合PCR和多重免疫荧光分析，发现辅助T细胞浸润的预后关联随脆弱拟杆菌丰度而异。",
+    "innovation": "发现辅助T细胞浸润的预后关联随肿瘤内脆弱拟杆菌丰度不同而异 | 采用PCIBM法结合逆概率加权校正选择偏倚 | 整合多重免疫荧光单细胞分析与机器学习进行T细胞分析",
+    "limitation": "需进一步研究验证脆弱拟杆菌能否作为免疫治疗反应预测的临床生物标志物",
+    "study_object": "人类结直肠癌患者肿瘤组织 + PCR与多重免疫荧光",
+    "disease": "结直肠癌",
+    "sample_size": "827例结直肠癌病例；队列4,606例结直肠癌",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43133156/",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "pmid:43133157",
+    "source": "europepmc",
+    "pmid": "43133157",
+    "doi": "10.1080/19490976.2026.2769721",
+    "title": "Combinatorial multi-omics and physiological profiling of gastrointestinal, immune, and metabolic features reveal sex differences in TGR5-deficient rats",
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-03",
+    "authors": "Aryal S; Mell B; Tummala R; Manandhar I; Akinola OM et al.",
+    "abstract": "Takeda G-protein coupled receptor 5 (TGR5) is a bile acid receptor, which is ubiquitously expressed, including in the gut. Previous studies have reported that TGR5 regulates gut physiology, metabolism, and immunity, but whether these functions of TGR5 vary between the sexes is less apparent. Here, we used the <i>Tgr5</i> knockout (<i>Tgr5</i>KO) Dahl-salt-sensitive rat (S) model and a multi-omics approach to investigate gastrointestinal, metabolic, and immune features in female and male rats. Female <i>Tgr5</i>KO rats exhibited significantly lower fecal butyrate, propionate, and total short-chain fatty acid concentrations compared with controls. Female <i>Tgr5</i>KO rats also had significantly increased <i>p</i>-tolyl glucuronide, which was not evident in males. Male <i>Tgr5</i>KO rats showed significantly delayed total gut transit time, which was not evident in females. Immune cell counts revealed increased circulating CD8<sup>+</sup> T-cell populations and reduced CD45RA<sup>+</sup> B-cell populations in both sexes, with additional alterations in CD4<sup>+</sup> T-cell populations observed in males. Expression of selected pro- and anti-inflammatory cytokine transcripts was reduced in the proximal colon of <i>Tgr5</i>KO males. Transcriptomic analyses of proximal colon tissue identified alterations in pathway enrichment associated with lipid and cholesterol metabolism in females and immune regulation, extracellular matrix organization, and focal adhesion in males. Proteomic and lipidomic analyses suggested additional alterations in molecular patterns within each sex. These findings suggest that TGR5 deficiency is associated with sex-specific disparities in fecal microbial metabolite concentrations, gastrointestinal physiology, and immune cell composition. Overall, these results are consistent with TGR5 to serve as a sex-dimorphic regulator of the gut-metabolic-immune axis.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "Sex difference",
+      "Proteomics",
+      "Metabolomics",
+      "Gut Microbiota",
+      "Rna-seq",
+      "Lipidomics"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "利用Tgr5KO Dahl盐敏感大鼠多组学分析，揭示TGR5缺陷对肠-代谢-免疫特征的性别差异。",
+    "innovation": "采用Tgr5KO Dahl盐敏感大鼠及多组学方法同时比较雌雄胃肠道、代谢和免疫特征 | 发现TGR5缺陷相关的性别特异性粪便微生物代谢物、肠道转运和免疫细胞组成差异 | 支持TGR5作为肠-代谢-免疫轴的性别二态性调节因子",
+    "limitation": "未描述",
+    "study_object": "雌雄Tgr5KO Dahl盐敏感大鼠；粪便、近端结肠组织、循环免疫细胞；多组学与生理表型分析",
+    "disease": "TGR5缺陷（Tgr5KO）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43133157/",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.03.771094",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.03.771094",
+    "title": "A global infant gut metagenomic resource identifies factors shaping the early-life microbiota",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-04",
+    "authors": "Tiffany; C.; Carr; A. V.; Tanes; C. E.; Gibbons; S. M.; Zackular et al.",
+    "abstract": "The gut microbiota is a key driver of development during early life, but the rules shaping microbial colonization and succession during this critical window are not well established. To address this knowledge gap, we created a database of healthy human infant gut metagenomic data from 12 countries, termed metaGLOBES, with metadata on age, diet, and host environment. Using metaGLOBES, we identified healthcare access and quality, a proxy variable for the host environment, as the best predictor of community structure and function. metaGLOBES determined that pathogen colonization is common in infants; however, bacterial pathogen prevalence differed across populations. Computational modeling revealed distinct predicted gut metabolic environments across populations, but in silico invasion assays suggested uniform susceptibility to pathogen colonization, implying that differential pathogen prevalence could be explained by exposure. This work provides a vital resource for infant microbiota research and demonstrates the host environment shapes the early life gut microbiome.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "构建12国健康婴儿肠道宏基因组数据库metaGLOBES，发现医疗可及性与质量是菌群结构功能的最佳预测因素。",
+    "innovation": "创建覆盖12个国家的健康婴儿肠道宏基因组数据库metaGLOBES，整合年龄、饮食和宿主环境元数据 | 发现医疗可及性与质量（宿主环境代理变量）是群落结构与功能的最佳预测因子 | 结合计算建模与in silico侵袭实验，提示病原体定植率的人群差异可由暴露而非易感性解释",
+    "limitation": "未描述",
+    "study_object": "人类婴儿 + 肠道粪便样本 + 宏基因组测序",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.03.771094",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.03.768039",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.03.768039",
+    "title": "Bruges-la-Morte: The second plague pandemic in a medieval metropolis",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-04",
+    "authors": "Poulain; M.; Gaul; E.; Speecke; M.; Dolman; N.; Wittebroodt et al.",
+    "abstract": "Ancient DNA research has substantially advanced our understanding of the second plague pandemic. Yet, significant geographic gaps in the archaeogenetic record limit the reconstruction of the pandemic's spatiotemporal dynamics, such as the geographic reach of individual outbreaks and the routes through which the disease spread. Here, we present nine Yersinia pestis genome-wide datasets from medieval and early modern Bruges, providing the first high-coverage data from Belgium. Metagenomic screening of individuals from two parish cemeteries revealed the presence of multiple pathogens in this medieval metropole, including Treponema pallidum, Escherichia coli, human parvovirus B19 and hepatitis B virus. Notably, we detect a high frequency of Y. pestis infection, reaching 25% in one cemetery, despite sampling being restricted to attritional burial contexts. The recovered genomes comprised four distinct strains, enabling their association with multiple outbreaks in Bruges spanning approximately two centuries. In addition, the analysis of previously unrecognized archival sources provides the first quantitative data on medieval plague mortality in the city. These records reveal multiple mortality peaks during the 14th and 15th centuries but provide no evidence for sex selectivity or a consistent overrepresentation of younger individuals, the latter contrasting with what has previously been observed for some European epidemic cemeteries associated with the second plague pandemic. Together, this study integrates genomic, archival, and archaeological evidence to reveal the temporal, spatial, and social dimensions of plague recurrence in a major medieval commercial center.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genomics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究对布鲁日中世纪两处教区墓地个体行古DNA与宏基因组筛查，获9份鼠疫菌全基因组，结合档案和考古揭示约两个世纪鼠疫复发。",
+    "innovation": "首次提供比利时高覆盖度的鼠疫耶尔森菌古基因组数据 | 在仅限损耗性埋葬背景的采样中仍检测到单墓地高达25%的鼠疫感染率，并识别4个不同菌株关联约两个世纪的多次暴发 | 首次利用未充分认识的档案来源提供该城中世纪鼠疫死亡率的定量数据，并整合基因组、档案与考古证据",
+    "limitation": "采样仅限于损耗性埋葬背景（attritional burial contexts）；古DNA记录的地理空白仍限制大流行时空动态重建",
+    "study_object": "中世纪布鲁日人类（两处教区墓地个体遗骸）+ 古DNA/宏基因组筛查与全基因组测序",
+    "disease": "鼠疫（鼠疫耶尔森菌感染）",
+    "sample_size": "9份鼠疫耶尔森菌全基因组数据集；个体样本量未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.03.768039",
+    "topic_hits": [
+      "metagenom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.03.771104",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.03.771104",
+    "title": "Spatially resolved host and microbial RNA profiling in FFPE tissues",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-04",
+    "authors": "Liu; Y.; He; S.; Li; G.; Gao; F.; Song et al.",
+    "abstract": "Archived formalin-fixed, paraffin-embedded (FFPE) tissues provide an important resource for studying host-microbiome relationships, but recovering spatially resolved microbial transcripts from fixed specimens remains challenging. Here, we developed microDBiT-FFPE, a deterministic microfluidic barcoding workflow that combines bacterial cell-wall permeabilization, in situ RNA polyadenylation, oligo(dT)- and random-primed capture, and rRNA depletion to profile host and microbial RNAs within the same FFPE section. In colon tissue from gnotobiotic mice carrying a defined 22-species community, the method recovered host and bacterial transcripts at 50-{micro}m spatial resolution, showed concordant profiles across replicate sections, and yielded species-level RNA profiles broadly concordant with bulk metagenomic measurements. Gene-level maps revealed spatial heterogeneity in bacterial RNA signals and their correlations with host transcripts. Application to a dextran sulfate sodium colitis model captured differences in microbial RNA distributions and host transcriptional programs between control and treated sections. We also profiled host and microbial RNAs in two archived human colon specimens. The microDBiT-FFPE workflow extends joint host-microbiome transcript analysis to preserved tissues and provides a framework for investigating microbial transcriptional patterns in their anatomical context.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genomics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发microDBiT-FFPE，在FFPE组织中空间分辨检测宿主与微生物RNA，并验证于小鼠结肠及人类标本。",
+    "innovation": "确定性微流控条码流程整合细菌细胞壁透化、原位RNA多聚腺苷酸化、oligo(dT)/随机引物捕获和rRNA去除，在同一FFPE切片中分析宿主与微生物RNA | 在FFPE组织中实现50微米空间分辨率的宿主和细菌转录本检测 | 将联合宿主-微生物转录分析拓展至存档保存组织",
+    "limitation": "未描述",
+    "study_object": "小鼠结肠组织和人类结肠FFPE标本；microDBiT-FFPE空间转录组技术",
+    "disease": "DSS诱导结肠炎模型",
+    "sample_size": "2例存档人类结肠标本",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.03.771104",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.05.03.722494",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.05.03.722494",
+    "title": "Host cell plasma membrane-derived vesicles efficiently inhibit in vitro Influenza A virus infection in a size-dependent manner",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-04",
+    "authors": "Qazi; B.; Vishwakarma; V.; Kumar; V.; Pant; G.; Mitra et al.",
+    "abstract": "The influenza virus poses a significant global health threat due to its continuous evolution, immune evasion, and zoonotic spillover. The rise of drug resistance, reduced susceptibility to existing antiviral medications, and the limited effectiveness of annual vaccines underscore the need for new antiviral strategies. To infect, the influenza virus binds to sialic acid (SA)- containing molecules on host cell membranes through hemagglutinin (HA). Blocking this interaction represents a promising antiviral approach. Herein, we report that SA-containing plasma membrane-derived vesicles (PMVs) efficiently inhibit in vitro Influenza A virus (IAV) infection. Using a gamut of orthogonal methods, we demonstrate that PMVs derived from A549, MDCK, and HEK293T cells competitively bind to H1N1 (WSN) and H3N2 (X-31) IAV strains, block entry and infection (~ 90 % reduction in virus-induced cytopathic effect) in human respiratory epithelial cells in a dose-dependent manner, without causing significant toxicity. When the size of the vesicles was reduced through extrusion, the antiviral activity (reduction in cytopathic effect) was enhanced, and the enhancement was found to be correlated with a size-dependent increase in hemagglutination inhibition and reduced IAV internalization. Plasma membrane-derived vesicles may serve as a novel antiviral strategy against influenza virus infections due to their simple production method and conserved SA binding site on HA.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "biochemistry"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "制备含唾液酸的质膜囊泡，体外证实其剂量依赖地阻断H1N1与H3N2感染，且尺寸减小可增强抗病毒活性。",
+    "innovation": "发现源自A549、MDCK、HEK293T细胞的含唾液酸质膜囊泡可竞争性结合H1N1（WSN）与H3N2（X-31）并阻断病毒进入，使病毒致细胞病变效应降低约90% | 通过挤出减小囊泡尺寸可增强抗病毒活性，且该增强与血凝抑制的尺寸依赖性升高及病毒内化减少相关 | 提出基于宿主质膜囊泡、制备简单且靶向HA保守唾液酸结合位点的新型抗流感策略",
+    "limitation": "研究仅为体外细胞实验，未进行体内验证",
+    "study_object": "人源宿主细胞（A549、MDCK、HEK293T）来源质膜囊泡 + 体外细胞培养与病毒学实验",
+    "disease": "甲型流感病毒感染",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.05.03.722494",
+    "topic_hits": [
+      "drug resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.03.771133",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.03.771133",
+    "title": "Gut microbial function, not community structure, shapes the Klebsiella pneumoniae fitness landscape in healthy microbiomes",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-04",
+    "authors": "Anderson; N. L.; Todd; K.; Noda; M.; Whidbey; C.; Ropa et al.",
+    "abstract": "Microbiome-based therapies can prevent infection, yet strategies to decolonize opportunistic gut pathogens remain variably effective. Here, we investigated how resident microbiome properties and Klebsiella pneumoniae (Kp) physiology jointly influence gut colonization. Across naturally varying murine microbiomes, community structure and taxonomic predictors poorly explained Kp density, a higher-order pattern also evident in a human dataset. In contrast, metatranscriptomics associated low-density colonization with fermentative metabolism and high-density colonization with a respiration-permissive functional signature. Transposon sequencing and in vivo mutant competitions revealed context-dependent requirements for respiratory and carbon-metabolic functions. Finally, gut environmental perturbation that increased Kp respiratory opportunity increased the likelihood of sustained high-density colonization, accompanied by fewer transitions back to low density. Together, our findings show that colonization resistance depends on interactions between microbial community function, intestinal environmental conditions, and pathogen fitness, highlighting functional ecology and colonization-state stability as targets for decolonization strategies.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "通过小鼠与人类肠道微生物组研究肺炎克雷伯菌定植，发现微生物功能而非群落结构决定其密度，肠道环境扰动促进高密度定植稳定。",
+    "innovation": "揭示群落功能而非分类结构预测肺炎克雷伯菌定植密度 | 结合宏转录组与转座子测序解析呼吸与碳代谢功能的情境依赖需求 | 提出定植状态稳定性作为去定植策略的新靶点",
+    "limitation": "人类数据仅用于验证群落结构的预测效果，干预与机制实验均在小鼠中进行",
+    "study_object": "小鼠肠道（并含人类肠道数据集）+ 肠道微生物组样本 + 宏转录组、转座子测序及体内突变体竞争",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.03.771133",
+    "topic_hits": [
+      "metatranscriptom\\w*",
+      "microbial community",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.03.771285",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.03.771285",
+    "title": "Prebiotic composition shapes taxonomic and functional remodeling of older-adult gut microbiomes",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-04",
+    "authors": "Zhang; A.; Figeys; D.",
+    "abstract": "Fermentable substrates can reshape older-adult gut microbiomes, but taxonomic, functional and metabolic responses may diverge. We combined ex vivo fermentation, data-independent acquisition metaproteomics and targeted metabolite profiling to assess responses of microbiomes from 16 older adults (10 with mild cognitive impairment, 6 without) to three prebiotic ingredients, tested individually and in four formulations. Treatment composition generated distinct taxonomic, functional and metabolic responses. Microbiome-level functional redundancy increased under all treatments, while taxon-resolved analyses revealed treatment-dependent changes in the microbial contributors supporting expressed functions. Overall responsiveness and PBS-cultured community profiles did not differ significantly by cognitive status, but selected formulations showed exploratory MCI-associated differences in response organization. Together, these findings highlight the distinct but complementary information provided by functional abundance, contributor organization and metabolite responses.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "结合体外发酵、宏蛋白质组与代谢组，分析16名老年人肠道菌群对益生元配方的响应，发现组成决定分类、功能及代谢差异。",
+    "innovation": "联合体外发酵、DIA宏蛋白质组与靶向代谢组多维度评估益生元响应 | 同时测试3种益生元成分单用及4种配方 | 采用分类群解析分析支持表达功能的微生物贡献者变化",
+    "limitation": "MCI相关差异为探索性发现",
+    "study_object": "老年人宿主 + 肠道菌群/体外发酵样本 + DIA宏蛋白质组与靶向代谢组",
+    "disease": "轻度认知障碍（MCI）",
+    "sample_size": "16名老年人（10例轻度认知障碍，6例无）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.03.771285",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.03.770916",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.03.770916",
+    "title": "The small noncoding RNA, GadY, of the glutamate-dependent acid response is a component of the SOS response to DNA damage in Escherichia coli",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-04",
+    "authors": "Sass; T. H.; Wimer; E.; Dominguez; E. D.; Murtha; L. A.; Sutera et al.",
+    "abstract": "The DNA damage response of bacteria allows them to persist in unfavorable environments, including in human hosts. The SOS response of Escherichia coli, controlled by LexA and RecA proteins, is a well-studied response involving over 40 genes that promotes survival, acquisition of antibiotic resistance and spread of virulence factors. We identify here through RNA Seq experiments a new member of this response, the small RNA gadY that regulates acid resistance through the glutamate-dependent acid response pathway. We show using promoter luciferase fusions that the gadY promoter is induced by ciprofloxacin (CPX), a topoisomerase II inhibitor, in a fashion dependent on RecA, LexA repressor cleavage ability and the SspA transcription factor. We identify a potential LexA binding sequence, with the LexA box consensus sequence CTGN10CAG, upstream of the gadY promoter and show it is required for DNA damage inducibility and LexA repression of expression. Purified LexA protein binds the GadY promoter region dependent on an intact LexA box. Using a GadX-GFP fusion, we show that GadY is required for induction of GadX, a positive transcriptional regulator of the glutamate-dependent acid response, in a subpopulation of cells treated with CPX. We hypothesize that induction of GadY during replication stress promoted by DNA damage enables cells to more rapidly and robustly respond to acid challenges that might otherwise damage unreplicated DNA.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genetics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究通过RNA Seq等发现大肠杆菌小RNA GadY受SOS反应调控，并参与DNA损伤下GadX诱导和酸应答。",
+    "innovation": "发现GadY是SOS/DNA损伤反应的新成员 | 鉴定gadY启动子上游LexA box并证明其介导DNA损伤诱导和LexA抑制 | 证明GadY在CPX处理细胞亚群中促进GadX诱导",
+    "limitation": "未描述",
+    "study_object": "大肠杆菌（Escherichia coli）；未描述样本类型；RNA Seq、启动子荧光素酶融合、GadX-GFP融合",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.03.770916",
+    "topic_hits": [
+      "antibiotic resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.02.770900",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.02.770900",
+    "title": "ABRomicsKG: integrating multimodal antibiotic resistance data across time, space, and One Health reservoirs",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-04",
+    "authors": "Quemeneur; B.; Batut; B.; Bihouee; A.; Chaffron; S.; Chiapello et al.",
+    "abstract": "Antimicrobial resistance is a major global health threat whose surveillance, under the One Health framework, requires integrating heterogeneous data across human, animal, and environmental reservoirs. However, the bioinformatics workflows used to analyse genomic and metagenomic sequences typically produce isolated, tabular outputs that are difficult to compare across samples, time, and environments. Here we present ABRomicsKG, a knowledge graph designed to represent multimodal data following the FAIR principles. We first collectively conducted a review of existing ontologies within a working group of biologists, bioinformaticians, and knowledge-graph experts, and selected a relevant subset meeting community needs. The resulting model is observation-centric and integrates both temporal and spatial dimensions. It captures the results of genomic and metagenomic analyses including quality control, taxonomic assignment, resistance-gene prediction, and supports reasoning over established ontologies. To validate the model, we selected three use cases covering several applications of the One Health approach ({\\em Acinetobacter baumannii}, ESBL-producing {\\em Escherichia coli}, and aquatic microbiomes), and qualitatively evaluated its capability to answer six biologist-defined competency questions through concrete SPARQL queries. These queries retrieve resistance genes within a given time frame or geographic area, filter predictions by quality, identify genes shared between human and animal samples, and exploit the ARO hierarchy to infer antibiotic classes likely to be ineffective. All data, source code, and a web demonstrator are openly available, providing a reusable foundation for interoperable data integration across the One Health continuum.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "构建FAIR知识图谱ABRomicsKG，整合One Health时空多模态耐药数据，并用3个用例和SPARQL查询验证。",
+    "innovation": "构建符合FAIR原则的One Health多模态抗菌素耐药知识图谱 | 采用以观测为中心并整合时空维度的本体模型 | 通过3个用例和6个能力问题的SPARQL查询验证",
+    "limitation": "模型验证为定性评估，未描述定量性能评估",
+    "study_object": "One Health框架下人类、动物及环境储库的基因组与宏基因组样本",
+    "disease": "抗菌素耐药性",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.02.770900",
+    "topic_hits": [
+      "antibiotic resistance",
+      "antimicrobial resistance",
+      "metagenom\\w*",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.1101/2025.09.22.677729",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.1101/2025.09.22.677729",
+    "title": "Representation learning of single-cell time series with deep variational autoencoders",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-04",
+    "authors": "Fraisse; A.; Borole; P.; Oyarzun; D. A.; El Karoui; M.",
+    "abstract": "Single-cell technologies have led to many insights on the function of individual cells within populations. Time series data, in particular, have become increasingly adopted to uncover the molecular basis of heterogeneity in processes such as gene regulation, growth adaptation, and drug resistance. Yet the analysis of single-cell trajectories often requires manual and application-dependent techniques to extract meaningful features that correlate with the biological processes of interest. Here, we employ representation learning to automatically encode time series into a low-dimensional feature space that can be used for downstream prediction tasks. We trained deep variational autoencoders on cell length data from Escherichia coli cells growing in a \"mother machine\" device that allows tracking single cells over long periods. We show that the learned representations preserve the structure of the data across various growth media. Using the pre-trained embeddings in tandem with supervised learning, we achieve excellent classification accuracy of drug treatment on unseen cells exposed to single and combination antibiotics. We further demonstrate the ability of the embeddings to predict continuous readouts via supervised regression, and utilise pathway-specific functional readouts of drug response for improved representation of single-cell trajectories with uni- and multivariate encoding strategies. Moreover, we demonstrate that the learned embeddings can be used to accurately classify datasets from a different laboratory and growth conditions not seen in training. Our results suggest that the autoencoder extracts meaningful information with promising generalization power. They highlight the potential of representation learning for the analysis of single-cell responses under chemical perturbations and growth conditions.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究利用深度变分自编码器对大肠杆菌单细胞时间序列进行表征学习，实现药物处理与生长条件分类及连续读出预测。",
+    "innovation": "将深度变分自编码器用于母机装置中大肠杆菌单细胞长度时间序列的低维表征学习 | 预训练嵌入结合监督学习可对未见细胞的单药及联合抗生素处理进行高精度分类 | 嵌入可跨不同实验室和未见过生长条件进行分类，显示泛化能力",
+    "limitation": "未描述",
+    "study_object": "大肠杆菌/母机装置培养 + 单细胞长度时间序列 + 深度变分自编码器",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.1101/2025.09.22.677729",
+    "topic_hits": [
+      "drug resistance"
+    ]
+  }
+]
