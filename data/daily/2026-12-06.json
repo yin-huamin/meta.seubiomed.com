@@ -1,0 +1,376 @@
+[
+  {
+    "uid": "doi:10.1186/s40168-026-02594-4",
+    "source": "openalex",
+    "pmid": "",
+    "doi": "10.1186/s40168-026-02594-4",
+    "title": "Lactobacillus intestinalis-derived phenyllactic acid ameliorates atherosclerosis and is associated with MAPK-related inflammatory signaling",
+    "journal": "Microbiome",
+    "issn": "2049-2618",
+    "journal_issn": "2049-2618",
+    "pub_date": "2026-12-04",
+    "authors": "Anlu Wang; Linghua Yu; Qiyu Liu; Mengqi Gao; Wenxiu Xu et al.",
+    "abstract": "Background Atherosclerosis (AS), a chronic inflammatory disease, is heavily influenced by the gut microbiome and its metabolites, though specific protective pathways remain largely unexplored. Results Using a prospective clinical multi-omics study, we identified significant disturbances in serum phenylalanine (PHE) metabolism and reduced Lactobacillus intestinalis (L. intestinalis) abundance in patients with AS versus healthy controls. The PHE metabolite phenyllactic acid (PLA) was positively correlated with L. intestinalis levels. To clarify the causal link and mechanism among PHE metabolism, L. intestinalis, and AS, we performed sequential functional validation. Dietary PHE supplementation attenuated plaque progression in ApoE ⁻/⁻ mice, accompanied by increased intestinal L. intestinalis and elevated plasma PLA. In vitro assays confirmed that L. intestinalis directly converts PHE into PLA. Further, L. intestinalis intervention reduced atherosclerotic lesions by increasing PLA production. Importantly, PLA administration diminished aortic plaque area, necrotic core size, and systemic inflammation in vivo. Mechanistically, PLA inhibited LPS-induced pro-inflammatory cytokine expression (IL-1β, IL-6, TNF-α) in RAW264.7 macrophages, accompanied by suppressed ERK1/2 phosphorylation. These findings define a novel protective gut-vascular axis in which L. intestinalis -derived PLA ameliorates AS associated with MAPK-related inflammatory signaling. Conclusion Our findings demonstrate that L. intestinalis -derived PLA attenuates atherosclerotic lesions and inflammatory responses. The accompanying reduction in ERK1/2 phosphorylation implicates MAPK signaling as a potential contributor to PLA’s anti-inflammatory effects. This work deepens the understanding of the gut-vascular axis in AS and provides a rationale for future clinical strategies aimed at reducing the burden of atherosclerotic cardiovascular disease. Graphical Abstract TOC: This study suggests that phenylalanine may alleviate atherosclerosis via enrichment of the gut bacterium Lactobacillus intestinalis, which generates phenyllactic acid (PLA). PLA may contribute to the attenuation of arterial plaques and systemic inflammation, potentially through modulation of the MAPK signaling pathway in macrophages. These findings indicate a protective gut-vascular axis, providing new insights for future cardiovascular disease therapies.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "通过临床多组学与小鼠实验，发现肠道乳杆菌来源苯乳酸经抑制MAPK炎症信号减轻动脉粥样硬化。",
+    "innovation": "提出L. intestinalis-PHE-PLA肠-血管保护轴 | 证实PLA通过抑制ERK1/2磷酸化减轻AS炎症 | 结合临床多组学与体内外实验进行因果验证",
+    "limitation": "未描述",
+    "study_object": "动脉粥样硬化患者与健康对照的血清、ApoE⁻/⁻小鼠主动脉/肠道及RAW264.7巨噬细胞；临床多组学与体内外功能验证",
+    "disease": "动脉粥样硬化",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.1186/s40168-026-02594-4",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.1186/s13059-026-04376-5",
+    "source": "openalex",
+    "pmid": "",
+    "doi": "10.1186/s13059-026-04376-5",
+    "title": "Advances in spatially resolved profiling of the microbiome and host environment in situ",
+    "journal": "Genome biology",
+    "issn": "1465-6906",
+    "journal_issn": "1465-6906",
+    "pub_date": "2026-12-04",
+    "authors": "Bokai Zhu; Khyati A. Meghani; James Bole Pan; Tracy Leidan Chen; Feng Shan et al.",
+    "abstract": "Microbial communities associated with human tissue have been linked to a broad range of disease, but the sequencing approaches that established those links measure a population average across a whole tissue and discard where organisms reside. Position is not incidental: conditions vary over micrometers, driving cells of the same species into different functional states and eliciting different responses from the host cells beside them. Over the past two decades a body of technology has emerged to recover that information, first by assigning identity to individual microbial cells within a tissue section, then by adding functional readouts, and more recently by capturing both microbial and host molecular states from the same coordinates, down to subcellular readouts. Probe-based imaging and de novo sequencing have both been pursued to this end, with different tradeoffs in scale, specificity and the prior knowledge each demands. Here, we review how these approaches developed, the computational problems they raise, the biological insights they have produced, and the constraints that remain barriers to be resolved as a field.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "综述空间分辨微生物组与宿主环境原位分析技术的发展、计算问题、生物学发现及尚存限制。",
+    "innovation": "系统梳理空间分辨分析从识别微生物细胞身份、增加功能读数到同坐标捕获微生物与宿主分子状态的发展 | 比较探针成像与从头测序在尺度、特异性和先验知识需求上的权衡",
+    "limitation": "摘要指出仍存在阻碍该领域发展的约束，但未具体说明",
+    "study_object": "人类组织切片 + 微生物组与宿主环境 + 空间分辨分析技术（探针成像、从头测序）",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.1186/s13059-026-04376-5",
+    "topic_hits": [
+      "microbial communities",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.06.02.729649",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.06.02.729649",
+    "title": "Phage-host interactions govern pathogen persistence in the gut microbiome",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-05",
+    "authors": "Tabi; A.; Sole; R.",
+    "abstract": "Microbiome recovery after antibiotic-induced dysbiosis is often unpredictable, and the ecological mechanisms governing successful gut microbiome restoration remain unclear. Here we introduce a novel dynamical model of bacteria-phage-pathogen interactions to examine how gut virome reshapes gut microbiome states. The model identifies pathogen eradication thresholds and shows that recovery is strongly history-dependent, with bistability allowing either clearance or persistence depending on past conditions. Phage adsorption rates strongly regulate invasion and recovery uncertainty, while microbial diversity enhances stability. Furthermore, we identify an ecological firewall mechanism in which the resident microbiome maintains a standing virome community that suppresses pathogen invasion and stabilizes healthy microbiome. These results reveal general ecological principles governing virus-mediated microbiome recovery and inform the design of virome-based therapeutic strategies.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "ecology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "建立细菌-噬菌体-病原体动力学模型，揭示肠道病毒组调控微生物组恢复的阈值、历史依赖与生态防火墙机制。",
+    "innovation": "提出细菌-噬菌体-病原体相互作用的动力学模型 | 识别病原体清除阈值及恢复的历史依赖性双稳态 | 提出驻留微生物组通过常驻病毒组抑制病原体入侵的生态防火墙机制",
+    "limitation": "基于理论动力学模型，摘要未报告实验或临床验证",
+    "study_object": "肠道环境 + 肠道微生物组（细菌-噬菌体-病原体） + 动力学模型",
+    "disease": "抗生素诱导的菌群失调",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.06.02.729649",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.1101/2025.03.21.644136",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.1101/2025.03.21.644136",
+    "title": "Whole-Genome Sequencing, Annotation and Phenotypic Taxonomic Confirmation of a Multidrug-Resistant Escherichia coli Strain Isolated from the Blood of a Sepsis Patient",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-05",
+    "authors": "Eze; P. M.; Dillon; L.; Gani; J.; Planche; T.; Ejikeugwu et al.",
+    "abstract": "Sepsis caused by multidrug-resistant (MDR) bacteria, particularly Escherichia coli, represents a major global health threat because of high morbidity, mortality, and limited therapeutic options. We characterised the phenotypic and genomic antimicrobial resistance, virulence potential, mobile genetic elements, and taxonomic identity of E. coli strain 266631E isolated from the blood of a sepsis patient. Antimicrobial susceptibility testing demonstrated resistance to multiple antibiotics, including amoxicillin, cefotaxime, ciprofloxacin, gentamicin, and tobramycin. Whole-genome sequencing identified numerous antimicrobial resistance determinants, including blaCTX-M-15 on both the chromosome and an IncF-type replicon. A complete class 1-like integron containing an intI integrase, attI site, two attC sites, and regulatory elements was detected on a conjugative plasmid, indicating potential for acquisition and horizontal dissemination of resistance determinants. Virulence profiling identified determinants associated with adherence, colonisation, iron acquisition, invasion, persistence, and immune evasion, including the pap operon, curli and ECP systems, yersiniabactin, enterobactin and Chu-mediated heme uptake, ibeC, kpsF, and tsh, consistent with extraintestinal pathogenic potential. Multilocus sequence typing assigned the isolate to ST131, a globally disseminated MDR lineage associated with extraintestinal and bloodstream infections. Genomic and 16S rRNA-based approaches yielded ambiguous species-level classification because of similarities among E. coli, E. fergusonii, and Shigella spp.; however, phenotypic differentiation on Coliform ChromoSelect Agar confirmed the isolate as E. coli. The convergence of ST131, MDR, an ExPEC-like virulence repertoire, and mobile resistance-associated elements highlights the clinical and One Health importance of integrated phenotypic, genomic, and cross-sector surveillance. Such surveillance is essential for tracking transmission pathways and limiting AMR dissemination across interconnected reservoirs.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genomics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "对脓毒症患者血液分离的MDR大肠杆菌266631E进行全基因组测序与表型鉴定，揭示其ST131及ExPEC样毒力特征。",
+    "innovation": "整合全基因组测序、耐药/毒力/移动遗传元件分析与表型分类确认，系统表征血液来源MDR大肠杆菌266631E | 发现blaCTX-M-15同时位于染色体和IncF型复制子，并在接合质粒上检出完整1类样整合子 | 用Coliform ChromoSelect Agar表型区分确认了16S rRNA和基因组方法难以区分的大肠杆菌、E. fergusonii与Shigella spp.",
+    "limitation": "基因组与16S rRNA方法因大肠杆菌、E. fergusonii和Shigella spp.相似性而出现物种级分类模糊 | 仅对单株分离株进行表征",
+    "study_object": "脓毒症患者血液分离的大肠杆菌266631E；全基因组测序、抗菌药物敏感性试验、16S rRNA分析及表型分类确认",
+    "disease": "脓毒症",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.1101/2025.03.21.644136",
+    "topic_hits": [
+      "16s rrna",
+      "amr\\b",
+      "antimicrobial resistance",
+      "integron",
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.04.771429",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.04.771429",
+    "title": "A largely predictable resistance landscape for SARS-CoV-2 main protease",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-05",
+    "authors": "Flynn; J. M.; Nachum; G. S.; Bolon; D.",
+    "abstract": "Antiviral resistance evolves through the accumulation of multiple mutations, yet most studies measure mutations individually, limiting our ability to predict resistance trajectories. Here, we systematically mapped the effects of pairwise mutation combinations on resistance to nirmatrelvir in the SARS-CoV-2 main protease (Mpro). Using a library of 4,178 double mutants derived from 95 substitutions affecting protease activity and/or drug susceptibility, we quantified enzyme function and drug tolerance using a high-throughput reporter assay. Sign epistasis was rare: mutations that increased or decreased activity or drug tolerance generally retained those effects across diverse genetic backgrounds. Consequently, the phenotypes of most double mutants were largely predictable from the properties of their constituent substitutions. Variants combining high activity and high drug tolerance were dominated by trajectories involving E166V, whereas highly resistant variants lacking E166V were uncommon and arose through rare synergistic interactions. These results reveal an unexpectedly predictable evolutionary landscape for Mpro drug resistance.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "evolutionary biology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "系统绘制SARS-CoV-2主蛋白酶双突变对nirmatrelvir耐药的影响，发现上位效应罕见、耐药景观高度可预测，E166V主导高活性高耐药轨迹。",
+    "innovation": "系统映射4,178个Mpro双突变组合对nirmatrelvir耐药性及酶功能的影响 | 发现符号上位效应罕见，双突变表型多可由单个替换性质预测 | 揭示E166V主导高活性高耐药轨迹，缺乏E166V的高耐药变体罕见且依赖稀有协同互作",
+    "limitation": "仅分析双突变组合，未覆盖更高阶突变组合",
+    "study_object": "SARS-CoV-2主蛋白酶（Mpro） | 4,178个双突变体文库 | 高通量报告基因检测",
+    "disease": "无",
+    "sample_size": "4,178个双突变体（源自95个替换）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.04.771429",
+    "topic_hits": [
+      "drug resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.01.769435",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.01.769435",
+    "title": "Interpretable multiway modelling of flux samples of genome-scale metabolic models reveals metabolic responses and interaction-associated variation in monocultures and a synthetic microbial community",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-05",
+    "authors": "Lu; Z.; Suarez-Diez; M.; Candry; P.; Saccenti; E.",
+    "abstract": "Flux sampling of genome-scale metabolic models across different conditions introduce inherently multidimensional datasets, yet they are often analyzed based on comparing fluxes through individual reactions or simplified into principal components, thereby obscuring coordinated biological responses across multiple dimensions. Here, we implemented parallel factor analysis (PARAFAC) and Coupled PARAFAC, as an interpretable framework for analysing multiway flux sampling data while preserving their original data structure. Using simulated metabolic flux datasets from genome-scale metabolic models of Escherichia coli and a synthetic community of Lactobacillus plantarum and Saccharomyces cerevisiae, we characterized coordinated metabolic response patterns, distinguished common metabolic responses from organism-specific adaptations, and linked latent components to biological processes and experimental conditions in the monoculture and co-culture systems. We suggested that organisms in cross-feeding communities may experience common ecological transitions while responding through distinct metabolic strategies. We illustrated how tensor-based multiway modelling framework can retain multidimensional structure of flux sampling data, reveal interpretable microbial metabolic responses, and generate biologically testable hypotheses from complex microbial datasets.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "systems biology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "采用PARAFAC/Coupled PARAFAC分析大肠杆菌单培养及合成群落的模拟代谢通量，揭示协调代谢响应与物种差异。",
+    "innovation": "将PARAFAC与Coupled PARAFAC用于保留通量采样多维结构的可解释多路建模 | 区分共同代谢响应与物种特异性适应，并将潜在组分关联到生物过程和实验条件 | 提出跨喂养群落中生物可能经历共同生态转变但采用不同代谢策略",
+    "limitation": "仅基于模拟代谢通量数据；摘要未提及真实实验验证",
+    "study_object": "微生物（大肠杆菌单培养；植物乳杆菌与酿酒酵母合成群落） + 模拟代谢通量样本 + 基因组尺度代谢模型通量采样与PARAFAC/Coupled PARAFAC多路建模",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.01.769435",
+    "topic_hits": [
+      "microbial community"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.03.770054",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.03.770054",
+    "title": "A Simplified Sequencing-by-Monovalent-Binding System Enabled by Kinetically Stabilized, Non-Extendable Nucleotides",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-05",
+    "authors": "Wang; H.; Yang; S.; Xu; J.; Xuan; S.; Yu et al.",
+    "abstract": "Sequencing-by-synthesis (SBS) is fundamentally constrained by the accumulation of residual \"chemical scars\" on the DNA backbone, which induce steric hindrance and progressive dephasing. Sequencing-by-binding (SBB) provides a high-fidelity alternative by decoupling base interrogation from catalytic extension, yet current implementations rely on complex multivalent architectures to overcome the transient nature of nucleotide binding. Here, we report a simplified sequencing-by-monovalent-binding (SMB) system that achieves prolonged signal persistence without the need for multivalent tethers. By synergizing a rationally engineered DNA polymerase exhibiting high intrinsic template affinity with non-extendable ,{beta}-methylene-2'-deoxynucleoside 5'-triphosphate analogs and a non-catalytic Sr2+ environment, we successfully trapped the pre-catalytic ternary complex in a closed state, extending its kinetic residence time to 100-300 seconds. Implemented on a commercial high-throughput flowcell, this scarless sequencing chemistry eliminates premature covalent incorporation, substantially suppresses prephasing kinetics, and sustains signal stability. We comprehensively validated the SMB system across diverse applications. The approach demonstrated high-fidelity base calling in both 150 bp paired-end and 300 bp single-end sequencing of an Escherichia coli (E. coli) library. The PE150 run gave a mapping rate exceeding 99.99% and 98.64% of bases at [&ge;]Q30; the SE300 run gave a mapping rate of 99.99% and 97.07% of bases at [&ge;]Q30. For human whole-genome sequencing (WGS), SMB gave consistently-if modestly-higher single nucleotide polymorphism (SNP) and insertions and deletion (InDel) concordance than established SBS chemistry, with the largest gain in InDel calling. This streamlined SMB approach establishes a versatile, cost-effective paradigm for high-accuracy sequencing-by-binding, offering a promising alternative for both routine profiling and the resolution of complex genomic architectures.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "biochemistry"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发简化SMB测序体系，用工程化聚合酶和非延伸核苷酸稳定闭合三元复合物，并在E. coli及人WGS中验证高保真测序。",
+    "innovation": "无需多价连接，仅用单价结合实现信号持久 | 工程化高亲和力DNA聚合酶、非延伸β-亚甲基-dNTP类似物和非催化Sr2+环境协同捕获闭合三元复合物，将动力学驻留时间延长至100–300秒 | 在商业化高通量flowcell上实现无疤痕测序，抑制预相位并验证E. coli与人类WGS高保真性能",
+    "limitation": "人类全基因组测序中相较SBS的SNP/InDel一致性提升有限（摘要称仅温和提高）",
+    "study_object": "E. coli文库和人类全基因组样本；SMB测序技术（商业化高通量flowcell）",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.03.770054",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.1101/2025.11.04.25339370",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.1101/2025.11.04.25339370",
+    "title": "Gut Microbial alterations and Enteric Inflammatory Markers in uncomplicated Severe Acute Malnutrition: A Case-Control Study from India",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-05",
+    "authors": "Sarin; P.; Yadav; H. P.; Ojha; R.; Banjara; S. K.; Rai et al.",
+    "abstract": "Background: The extent to which uncomplicated severe acute malnutrition (SAM) is associated with alterations in the gut microbiota and enteric inflammation in Indian children is poorly understood. We examined these associations among preschool children in southern India. Methods: In a community-based, unmatched case-control study, we recruited children aged 6-59 months from 70 Anganwadi centres in Hyderabad during 2019-20. We characterised the gut microbiota of 115 children (52 cases and 63 controls) using 16S rRNA gene sequencing. We assessed faecal myeloperoxidase (MPO), calprotectin, neopterin and secretory immunoglobulin A (sIgA) in a sex and age-matched subset of 82 children. Dietary intake was assessed using a 24-hour recall and food frequency questionnaire. Results: Children with SAM had lower microbial richness than healthy controls (median Chao1 index: 102.5 vs 114.0; p=0.010), but similar Shannon and Simpson diversity indices. Community composition differed based on Aitchison distance (p=0.001), but not Bray-Curtis dissimilarity; differences in dispersion complicated interpretation. After covariate adjustment, six genera (Limosilactobacillus, Clostridium sensu stricto 6, Campylobacter, Enhydrobacter, Sphingobium and Brevundimonas) were more abundant and three (Fusobacterium, Tyzzerella and HT002) less abundant among children with SAM (false discovery rate-adjusted q<0.05). Overall faecal inflammatory marker and sIgA concentrations did not differ significantly. Exploratory analyses showed higher MPO concentrations among children with SAM aged <36 months and lower sIgA concentrations among boys with SAM. Carbohydrate and protein intakes were lower despite similar dietary diversity. Several genera correlated with anthropometric indicators, but not dietary intake. Conclusion: Children with uncomplicated SAM had lower gut microbial richness and altered bacterial composition, even in the absence of clinically apparent infections. Evidence of accompanying enteric inflammation and altered mucosal immune responses was limited. Longitudinal studies are needed to establish the temporal and functional relevance of these alterations and inform the development of locally appropriate microbiota-directed nutritional interventions.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "pediatrics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "印度南部病例对照研究显示，非复杂性SAM患儿肠道菌群丰富度降低且组成改变，粪便炎症标志物总体无显著差异。",
+    "innovation": "在印度南部社区开展非复杂性SAM儿童病例对照研究 | 结合16S rRNA基因测序与粪便MPO、钙卫蛋白、新蝶呤和sIgA检测 | 报道SAM患儿特定菌属丰度改变及年龄或性别相关炎症或免疫差异",
+    "limitation": "病例对照设计无法确定时序和功能相关性，需纵向研究 | 群落组成差异受离散度影响，解释复杂",
+    "study_object": "儿童（宿主）+ 粪便样本 + 16S rRNA基因测序及粪便炎症标志物检测",
+    "disease": "非复杂性重度急性营养不良（SAM）",
+    "sample_size": "n=115（52例病例、63例对照）；炎症标志物子集n=82",
+    "ai_done": true,
+    "url": "https://doi.org/10.1101/2025.11.04.25339370",
+    "topic_hits": [
+      "16s rrna",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.05.08.26352648",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.05.08.26352648",
+    "title": "Exome sequencing directly implicates 82 genes in inflammatory bowel disease",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-05",
+    "authors": "Zhu; R.; Zhang; Q.; Yuan; K.; Zhang; R.; Turvey et al.",
+    "abstract": "Inflammatory bowel disease (IBD) is a chronic immune-mediated disorder of the gastrointestinal tract. Most associated genetic variants lie in non-coding regions, making it difficult to identify causal genes and decipher disease mechanisms1,2. Here we analysed low frequency coding variants detected in whole-exome and whole-genome sequencing data from 86,213 IBD cases and 478,363 controls of European genetic ancestries, using single-variant association analyses and rare-variant burden tests. Integrating with common coding variants (minor allele frequency > 0.1) from GWAS fine-mapping, we implicated 82 genes in IBD susceptibility across the allele frequency spectrum. Many newly implicated IBD genes are supported by orthogonal genomic or pleiotropic evidence, pointing to disease-related pathways and nominating targets with therapeutic relevance. We further identified allelic series and non-additive effects at key loci such as NOD2 and TYK2. These results show that large-scale sequencing can resolve disease genes and pathways that remain ambiguous from non-coding association alone, providing a more direct route from human genetics to biological insight and therapeutic hypotheses, and motivating comparable sequencing efforts in non-European populations, in which distinct sets of low-frequency and rare variants will be found.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genetic and genomic medicine"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "为解析IBD因果基因，分析86,213例患者和478,363例对照的测序及常见变异，鉴定出82个易感基因。",
+    "innovation": "跨等位基因频率整合低频编码变异与GWAS精细定位的常见编码变异，鉴定82个IBD易感基因 | 发现NOD2和TYK2等关键位点的等位基因系列及非加性效应 | 大规模测序可解析仅凭非编码关联难以明确的疾病基因和通路",
+    "limitation": "研究仅涉及欧洲遗传祖先人群，非欧洲人群需开展类似测序",
+    "study_object": "人类炎症性肠病患者与对照/未描述样本类型/全外显子组和全基因组测序",
+    "disease": "炎症性肠病（IBD）",
+    "sample_size": "86,213例IBD患者和478,363例对照",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.05.08.26352648",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.03.26369608",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.03.26369608",
+    "title": "Clinical Management and Outcomes of Molecular Antibody-Mediated Rejection Detected by Intragraft Transcriptomic Profiling in Heart Transplant Patients",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-05",
+    "authors": "Chak; J.; Vaida; F.; Lei; L.; Khan; A.; Wettersten et al.",
+    "abstract": "Introduction: Intragraft transcriptomic profiling (IGTP) was introduced to sensitively detect antibody-mediated rejection (ABMR or AMR) in heart transplant (HTx) patients. However, its longitudinal description, associated clinical outcomes, and clinician utilization remain undercharacterized. Methods: The authors retrospectively analyzed 47 for-cause IGTP tests in 35 HTx patients at a single center. The primary objective was to evaluate whether IGTP-defined molecular ABMR predicted the primary composite outcome of cardiac allograft dysfunction, all-cause death, or retransplantation. Secondary analyses examined associations of IGTP-defined molecular ABMR with donor-specific antibody (DSA), donor-derived cell-free DNA (dd-cfDNA), blood gene-expression profiling (GEP), and pathologic AMR (pAMR) as defined by the International Society for Heart and Lung Transplantation. Results: IGTP testing identified molecular ABMR in 11 patients and no rejection or injury (NRI) in 24 patients. Median follow-up was 2.7 years. Molecular ABMR was significantly associated with DSA positivity (p = 0.023), dd-cfDNA positivity (p = 0.002), and the combined pAMR+/DSA+ class (p = 0.003), but not the primary outcome (HR 0.81; 95% CI, 0.23 - 2.91; p = 0.748). Among 6 treated patients, none showed resolution of molecular ABMR. Consequently, clinicians relied on clinical assessment, cardiac allograft dysfunction evaluation, DSA, dd-cfDNA, and GEP testing to guide longitudinal management. Conclusion: In this single-center HTx cohort undergoing for-cause IGTP testing, most patients remained free from the primary outcome even as molecular ABMR did not resolve among both treated and untreated patients. However, IGTP testing may identify the high-risk pAMR+/DSA+ class, and this relationship should be further explored.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "cardiovascular medicine"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "回顾35例心脏移植患者47次移植物转录组检测，评估分子性ABMR与结局关系；其未预测主要结局且未缓解。",
+    "innovation": "对因故IGTP检测进行纵向临床结局和管理分析 | 发现分子性ABMR与DSA、dd-cfDNA及pAMR+/DSA+类别相关 | 观察到治疗患者中分子性ABMR均未缓解",
+    "limitation": "单中心回顾性研究，样本量小（35例患者/47次检测） | 仅分析因故进行的IGTP检测，可能限制外推",
+    "study_object": "心脏移植患者/移植物组织/移植物内转录组谱（IGTP）",
+    "disease": "心脏移植；抗体介导排斥反应（ABMR/AMR）",
+    "sample_size": "35例心脏移植患者，47次IGTP检测",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.03.26369608",
+    "topic_hits": [
+      "amr\\b"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.02.26369398",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.02.26369398",
+    "title": "Integrating functional annotations with cross-ancestry effect sharing for polygenic prediction",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-05",
+    "authors": "Ren; G.; Nyiha; I.; Ren; C.; Yang; J.",
+    "abstract": "Multi-ancestry polygenic prediction methods can share information during effect estimation or by combining ancestry-specific scores. We asked whether annotation-informed joint estimation improves prediction beyond combining independently fitted scores. We developed mv-SBayesRC, a multivariate extension of SBayesRC that combines functional annotation-informed mixture membership with correlated ancestry-specific effects and separate linkage-disequilibrium likelihoods. We evaluated 21 traits among participants of inferred European (EUR), African (AFR), and Admixed American (AMR) ancestry in the All of Us Research Program using data partitions that kept relatives together. Controlled comparisons for height and type 2 diabetes showed gains from joint estimation in ancestry-matched prediction. After combining ancestry-specific scores, joint height ensembles retained improvements in incremental explained variance of 0.0050 in EUR, 0.0159 in AFR, and 0.0123 in AMR. The type 2 diabetes ensemble difference had a paired interval above zero only in EUR. Functional annotations improved height prediction under both independent and joint estimation. Across an additional 19 endpoints, including ten quantitative and nine disease traits, joint ensembles exceeded SBayesRC-multi, the ensemble of independently fitted scores, in 25 of 30 quantitative and six of 27 disease comparisons with nominal 95% paired intervals above zero; none lay below zero. Joint ensemble point estimates also exceeded the available regression combinations from PRS-CSx, JointPRS, the MUSSEL pipeline, and SDPRX in all 30 quantitative comparisons. In within-family analyses, quantitative-trait scores retained predictive information, while cross-method comparisons for height and type 2 diabetes showed mixed rankings. Annotation-informed joint estimation can improve prediction beyond score combination, most clearly in quantitative traits.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genetic and genomic medicine"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发mv-SBayesRC整合功能注释与跨祖先效应共享，在All of Us评估多性状，发现联合估计优于分数合并，尤其数量性状。",
+    "innovation": "将功能注释指导的混合成分与相关祖先特异效应及独立LD似然结合为多变量方法mv-SBayesRC | 系统比较注释知情联合估计与独立拟合分数合并的预测表现 | 在保持亲属同组的数据划分下进行跨祖先及家族内分析",
+    "limitation": "疾病性状改善不一致，2型糖尿病配对区间仅在EUR高于零 | 家族内跨方法比较排名混合",
+    "study_object": "人类参与者（All of Us Research Program，EUR/AFR/AMR祖先）的基因组数据；多基因预测/多变量贝叶斯方法",
+    "disease": "2型糖尿病；其他疾病性状（未具体命名）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.02.26369398",
+    "topic_hits": [
+      "amr\\b"
+    ]
+  }
+]

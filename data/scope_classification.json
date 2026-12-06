@@ -154814,7 +154814,424 @@
       "classified_at": "2026-12-05",
       "prompt_version": "scope-v1",
       "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.05.08.26352648": {
+      "category": "medical",
+      "confidence": 0.97,
+      "reason": "基于大规模患者与对照外显子/全基因组测序研究炎症性肠病易感基因，属人类疾病遗传学临床研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "human",
+          "ibd"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "d53a2b1b196735fa",
+      "classified_at": "2026-12-06",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.03.26369608": {
+      "category": "medical",
+      "confidence": 0.96,
+      "reason": "心脏移植患者移植物转录组与抗体介导排斥反应的临床队列研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "clinical",
+          "clinician",
+          "cohort",
+          "patients"
+        ],
+        "human_title": [
+          "clinical",
+          "patients"
+        ],
+        "method": [
+          "amr\\b",
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "ba145f64fc4bf67a",
+      "classified_at": "2026-12-06",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.02.26369398": {
+      "category": "bioinformatics_method",
+      "confidence": 0.9,
+      "reason": "提出多祖先多变量贝叶斯多基因风险评分方法mv-SBayesRC并做基准评估，属方法学工具。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "diabetes",
+          "participants"
+        ],
+        "human_title": [],
+        "method": [
+          "amr\\b",
+          "annotation",
+          "method",
+          "methods",
+          "pipeline"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "1e9dcb6703c1f018",
+      "classified_at": "2026-12-06",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.02.26369386": {
+      "category": "non_medical",
+      "confidence": 0.72,
+      "reason": "污水宏基因组病毒监测属环境公共卫生监测，未提出新检测方法，按规则归非医学。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "human",
+          "humans",
+          "sars-cov-2"
+        ],
+        "human_title": [
+          "human"
+        ],
+        "method": [
+          "tool"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "wastewater"
+        ],
+        "strong_body": [
+          "ecosystem",
+          "plants",
+          "wastewater"
+        ],
+        "weak_body": [
+          "animals",
+          "ecolog\\w*",
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "8270c4e3c72293f3",
+      "classified_at": "2026-12-06",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1038/s41467-026-79724-x": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "海洋病毒群落生态研究，无人类医学证据，也未提出新工具/算法。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "mags?\\b"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "marine"
+        ],
+        "strong_body": [
+          "biogeochem\\w*",
+          "marine"
+        ],
+        "weak_body": [
+          "ecolog\\w*",
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "2179a4b71e2faf19",
+      "classified_at": "2026-12-06",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1038/s41467-026-79736-7": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "蜱虫微生物组与生态驱动研究，属媒介/兽医生态，未涉及人类临床或新方法。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "human"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "tick"
+        ],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "d084428036a905a0",
+      "classified_at": "2026-12-06",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1186/s40168-026-02594-4": {
+      "category": "medical",
+      "confidence": 0.98,
+      "reason": "动脉粥样硬化患者队列与ApoE小鼠模型，肠道菌代谢物与人类疾病机制研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "gut microb\\w*",
+          "mice",
+          "patients",
+          "plasma",
+          "serum"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "e7fcb7fe50ec6f46",
+      "classified_at": "2026-12-06",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1186/s13059-026-04376-5": {
+      "category": "bioinformatics_method",
+      "confidence": 0.75,
+      "reason": "综述空间微生物组与宿主原位解析技术及计算问题，属方法学综述。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "human",
+          "human tissue"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environment"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "d6f7e1cb71105526",
+      "classified_at": "2026-12-06",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.06.02.729649": {
+      "category": "bioinformatics_method",
+      "confidence": 0.8,
+      "reason": "提出细菌-噬菌体-病原体动力学模型，属可复用建模方法。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "54a5465cf5fa473a",
+      "classified_at": "2026-12-06",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1101/2025.03.21.644136": {
+      "category": "medical",
+      "confidence": 0.98,
+      "reason": "脓毒症患者血液分离的多重耐药大肠杆菌临床基因组与耐药研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "clinical",
+          "patient",
+          "sepsis"
+        ],
+        "human_title": [
+          "blood",
+          "patient",
+          "sepsis"
+        ],
+        "method": [
+          "amr\\b",
+          "annotation",
+          "antimicrobial resistance",
+          "integron",
+          "plasmid"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "633a0467ba7ed278",
+      "classified_at": "2026-12-06",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.04.771429": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "SARS-CoV-2主蛋白酶抗病毒耐药突变研究，属临床病原耐药。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "sars-cov-2"
+        ],
+        "human_title": [
+          "sars-cov-2"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "d41089bfc21b55d3",
+      "classified_at": "2026-12-06",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.01.769435": {
+      "category": "bioinformatics_method",
+      "confidence": 0.85,
+      "reason": "提出PARAFAC多向建模框架分析代谢通量数据，属新分析方法。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "8cc4129da5d27cfd",
+      "classified_at": "2026-12-06",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.03.770054": {
+      "category": "bioinformatics_method",
+      "confidence": 0.7,
+      "reason": "提出简化测序化学新方法，属测序技术/方法学贡献。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "human"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environment"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "398913993eb7fceb",
+      "classified_at": "2026-12-06",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1101/2025.11.04.25339370": {
+      "category": "medical",
+      "confidence": 0.97,
+      "reason": "印度儿童严重急性营养不良病例对照研究，人体肠道菌群与炎症标志物。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "children",
+          "faecal",
+          "gut microb\\w*"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "food"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "7066a0b2525ab916",
+      "classified_at": "2026-12-06",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
     }
   },
-  "updated": "2026-12-05"
+  "updated": "2026-12-06"
 }

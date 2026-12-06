@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "items": {
     "pmid:24926861": {
       "uid": "pmid:24926861",
@@ -17823,6 +17823,48 @@
       "method": "llm",
       "date": "2026-12-05",
       "source": "biorxiv"
+    },
+    "doi:10.1038/s41467-026-79724-x": {
+      "uid": "doi:10.1038/s41467-026-79724-x",
+      "pmid": "",
+      "doi": "10.1038/s41467-026-79724-x",
+      "title": "Diel rhythms shape marine viral community structure and activity across the host domains of life",
+      "journal": "Nature Communications",
+      "pub_date": "2026-12-04",
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "海洋病毒群落生态研究，无人类医学证据，也未提出新工具/算法。",
+      "method": "llm",
+      "date": "2026-12-06",
+      "source": "openalex"
+    },
+    "doi:10.1038/s41467-026-79736-7": {
+      "uid": "doi:10.1038/s41467-026-79736-7",
+      "pmid": "",
+      "doi": "10.1038/s41467-026-79736-7",
+      "title": "Microbiome-based assessment of pathogen diversity and ecological drivers in Asian longhorned ticks",
+      "journal": "Nature Communications",
+      "pub_date": "2026-12-04",
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "蜱虫微生物组与生态驱动研究，属媒介/兽医生态，未涉及人类临床或新方法。",
+      "method": "llm",
+      "date": "2026-12-06",
+      "source": "openalex"
+    },
+    "doi:10.64898/2026.12.02.26369386": {
+      "uid": "doi:10.64898/2026.12.02.26369386",
+      "pmid": "",
+      "doi": "10.64898/2026.12.02.26369386",
+      "title": "Four years of statewide wastewater metagenomics reveals the dynamics of human virome circulation and outbreaks",
+      "journal": "medRxiv",
+      "pub_date": "2026-12-05",
+      "category": "non_medical",
+      "confidence": 0.72,
+      "reason": "污水宏基因组病毒监测属环境公共卫生监测，未提出新检测方法，按规则归非医学。",
+      "method": "llm",
+      "date": "2026-12-06",
+      "source": "medrxiv"
     }
   }
 }
