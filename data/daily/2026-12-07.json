@@ -1,0 +1,364 @@
+[
+  {
+    "uid": "pmid:43142311",
+    "source": "europepmc",
+    "pmid": "43142311",
+    "doi": "10.1080/19490976.2026.2769716",
+    "title": "TLR4 deficiency attenuates hepatocellular carcinoma progression by modulating gut microbiota and tumor-associated immune responses",
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-05",
+    "authors": "Lai CY; Cheng CC; Kao YC; Ku JL; Wang HY et al.",
+    "abstract": "Hepatocellular carcinoma (HCC) is promoted by metabolic dysfunction and gut microbiota (GM) dysbiosis, but how Toll-like receptor 4 (TLR4) integrates microbial signals to regulate the tumor immune microenvironment remains unclear. We investigated the GM-TLR4-myeloid-derived suppressor cell (MDSC) axis by integrating human peripheral blood mononuclear cell transcriptomics with CRISPR/Cas9-engineered murine models. CRISPR/Cas9-generated <i>Tlr4</i> P712H knock-in C3H/HeN mice (CTLR4) were compared with wild-type (WT) C3H/HeN mice and naturally <i>Tlr4</i>-mutant C3H/HeJ mice under high-fat-diet (HFD) feeding and distinct microbial conditions, including specific pathogen-free, germ-free (GF), GF-to-SPF recolonization, cohousing, and antibiotic depletion. Full-length 16S rRNA gene sequencing and immune, gut barrier, and tumor analyses were used to define microbiota-dependent phenotypes. HCC patient transcriptomes displayed a proinflammatory yet immunosuppressive signature resembling that observed in HFD-fed WT mice. These mice exhibited increased tumor growth, gut barrier (GB) disruption, circulating lipopolysaccharide, and expansion of granulocytic MDSCs. GF conditions and antibiotic-mediated microbial depletion markedly reduced tumor burden, improved GB integrity, decreased endotoxemia, and limited immunosuppressive myeloid expansion. Recolonization of GF mice partially restored tumor-promoting phenotypes, supporting a causal contribution of microbial exposure. Compared with WT mice, CTLR4 mice retained partial microbial responsiveness while limiting aberrant TLR4 activation, resulting in reduced tumor growth and improved gut-liver homeostasis. Together, these findings identify the GM-TLR4-MDSC axis as a mechanistic link among HFD feeding, dysbiosis, GB dysfunction, and immune suppression in HCC. TLR4 functions as an immunometabolic rheostat that integrates dietary and microbial cues, suggesting that microbiota modulation or targeted attenuation of TLR4 signaling may provide therapeutic strategies for metabolic HCC.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "Hepatocellular carcinoma",
+      "Toll-like receptor 4",
+      "High-fat diet",
+      "Gut Microbiota",
+      "Myeloid-derived Suppressor Cells",
+      "Gut Barrier Integrity"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "结合人转录组与CRISPR小鼠，研究TLR4-菌群-MDSC轴在HCC中的作用及TLR4缺失的抑瘤效应。",
+    "innovation": "整合人PBMC转录组与CRISPR/Cas9工程化Tlr4 P712H敲入小鼠 | 在无菌、定植、共居和抗生素清除等多菌群条件下解析菌群-TLR4-MDSC轴 | 提出TLR4作为整合饮食与菌群信号的免疫代谢调节器",
+    "limitation": "未描述",
+    "study_object": "HCC患者外周血单个核细胞及高脂饮食小鼠；肠道菌群与肿瘤免疫微环境；转录组、CRISPR/Cas9、全长16S rRNA测序",
+    "disease": "肝细胞癌（HCC）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142311/",
+    "topic_hits": [
+      "16s rrna",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "pmid:43142264",
+    "source": "europepmc",
+    "pmid": "43142264",
+    "doi": "10.1080/19490976.2026.2771102",
+    "title": "The small intestinal microbiota in metabolic dysfunction-associated diseases: metabolic signaling, mechanisms, and therapeutic potential",
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-05",
+    "authors": "Li P; Su L; Zhai Z; Zeng W; Deng S.",
+    "abstract": "The small intestinal microbiota (SIM)-the primary hub for nutrient absorption and endocrine sensing-remains relatively underexplored compared to the colonic microbiota. This review summarizes the distinct ecological features of the SIM and its key metabolites relevant to host metabolic regulation. We examine the relevance of SIM to metabolic dysfunction-associated diseases. Specifically, we explore the mechanistic links between SIM perturbation and metabolic dysfunction, highlighting its roles in energy harvest and postprandial nutrient handling, enteroendocrine modulation, bile acid signaling disruption, and the regulation of barrier function and inflammation. Furthermore, we evaluate therapeutic strategies modulating the SIM, emphasizing how dietary interventions, biotherapeutics, microbiota transplantation, and the pharmacological agent metformin reshape its architecture to restore metabolic homeostasis. Finally, we discuss current methodological challenges and propose that integrating standardized sampling protocols with longitudinal multi-omics and mechanistic validation platforms may help elucidate causal relationships and guide future niche-specific therapeutics.",
+    "pub_types": [
+      "Review",
+      "Journal Article"
+    ],
+    "article_type": "综述",
+    "keywords": [
+      "Mechanisms",
+      "Therapeutic strategies",
+      "Microbial Metabolites",
+      "Small Intestinal Microbiota",
+      "Metabolic Dysfunction-associated Diseases"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "综述总结小肠菌群生态特征与代谢物，阐述其与代谢功能障碍相关疾病的机制及治疗策略，并提出方法学整合方向。",
+    "innovation": "聚焦相对未充分探索的小肠菌群而非结肠菌群 | 系统串联小肠菌群扰动与能量吸收、餐后营养处理、肠内分泌、胆汁酸信号、屏障与炎症等机制 | 提出标准化采样结合纵向多组学与机制验证平台以解析因果关系",
+    "limitation": "当前方法学挑战尚存，标准化采样、纵向多组学与因果验证仍需完善",
+    "study_object": "宿主小肠 + 小肠菌群（SIM） + 综述",
+    "disease": "代谢功能障碍相关疾病",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142264/",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "pmid:43142238",
+    "source": "europepmc",
+    "pmid": "43142238",
+    "doi": "10.1080/19490976.2026.2772268",
+    "title": "Gut metabolic niches and metabolite-to-circuit regulation of virulence in LEE-positive shiga toxin-producing Escherichia coli",
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-05",
+    "authors": "Lee KS; Park JY; Kim CU.",
+    "abstract": "The gut microbiota, together with host and dietary metabolism, creates a chemically structured intestinal environment in which metabolic cues can shape pathogen behavior. Yet the mechanisms by which these gut metabolic niches are translated into virulence-regulatory responses remain incompletely resolved. Here, we focus on intestinal metabolite regulation of locus of enterocyte effacement (LEE)-associated virulence in LEE-positive Shiga toxin-producing <i>Escherichia coli</i> (STEC), particularly enterohemorrhagic <i>E. coli</i> (EHEC) O157:H7, while considering evidence from EHEC-derived laboratory strains and other attaching-and-effacing (A/E) pathogens with explicit model limitations. We compare mechanistic routes with the strength of evidence connecting metabolic exposure to bacterial regulatory components and functional phenotypes. Sensor-system dependence is distinguished from direct ligand recognition, and metabolic or transcriptional effects are distinguished from functional type III secretion system (T3SS) and colonization-associated outcomes. Pathway-level evidence profiles identify demonstrated links, incomplete mechanisms, and limits to cross-strain generalization without combining these domains into a numerical score. Shiga toxin (Stx)- and prophage-associated outcomes are assessed separately when therapeutic interpretations are proposed. This broader STEC safety context does not imply that LEE-centered mechanisms apply to LEE-negative strains. The resulting synthesis identifies what current studies establish and where physiological relevance, model transferability, and intervention safety remain unresolved.",
+    "pub_types": [
+      "Review",
+      "Journal Article"
+    ],
+    "article_type": "综述",
+    "keywords": [
+      "Gut Microbiota",
+      "Locus Of Enterocyte Effacement",
+      "Shiga Toxin-producing Escherichia Coli",
+      "Antivirulence Therapy",
+      "Metabolite-regulated Virulence"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "综述肠道代谢生态位对LEE阳性STEC毒力的调控机制，并按证据强度区分机制与功能结局。",
+    "innovation": "按证据强度比较代谢暴露与细菌调控组件及功能表型之间的机制路径 | 区分传感器系统依赖与直接配体识别，并区分代谢/转录效应与T3SS及定植相关功能结局 | 在治疗解释中单独评估志贺毒素和前噬菌体相关结局，并明确LEE中心机制不适用于LEE阴性菌株",
+    "limitation": "生理相关性、模型可迁移性和干预安全性仍未解决 | 跨菌株外推受限，不能将LEE中心机制推广至LEE阴性菌株",
+    "study_object": "宿主肠道代谢环境；LEE阳性产志贺毒素大肠杆菌（尤其肠出血性大肠杆菌O157:H7）及其他附着-抹平病原体；文献证据综合",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142238/",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "pmid:42173678",
+    "source": "europepmc",
+    "pmid": "42173678",
+    "doi": "10.1136/gutjnl-2026-338195",
+    "title": "PTEN deficiency impairs MHC-I-mediated tumour immunity via NRF2-dependent autophagy in microsatellite stable colorectal cancer",
+    "journal": "Gut",
+    "issn": "0017-5749",
+    "journal_issn": "0017-5749",
+    "pub_date": "2026-12-05",
+    "authors": "Cai R; Zhan W; Lyu X; Yang X; Wu Z et al.",
+    "abstract": "BACKGROUND: Immune checkpoint blockade (ICB) has limited efficacy in microsatellite stable (MSS) colorectal cancer (CRC) due to an immunosuppressive tumour microenvironment. Although loss of phosphatase and tensin homologue (PTEN) occurs in 19-36% of MSS CRC cases, its specific role in driving immune exclusion and ICB resistance remains elusive. OBJECTIVE: To investigate whether PTEN deficiency promotes resistance to ICB in MSS CRC. DESIGN: An integrative analysis of clinical cohort and The Cancer Genome Atlas (TCGA) database was performed to establish the correlation between PTEN expression and therapeutic response. Single-cell RNA sequencing and flow cytometry were used to identify changes in the tumour immune microenvironment. Immunohistochemistry, mass spectrometry, co-immunoprecipitation and confocal microscopy were employed to dissect the non-canonical function of PTEN. RESULTS: PTEN low expression was strongly associated with reduced CD8+ T-cell infiltration and poor survival in patients receiving ICB. Mechanistically, we identified a non-canonical function of PTEN that physically interacts with and stabilises KEAP1 via the C2 domain, shielding KEAP1 from p62-mediated degradation. Consequently, PTEN deficiency promoted KEAP1 degradation and subsequent NRF2 hyperactivation, which transcriptionally upregulated selective-autophagy machinery, thereby driving the selective lysosomal degradation of major histocompatibility complex (MHC)-I. This process abolished CD8+ T-cell recognition and effector functions, resulting in immune evasion. Crucially, pharmacological inhibition of NRF2 with ML385 restored cell surface MHC-I levels and sensitised PTEN-deficient tumours to anti-programmed cell death protein 1 therapy. CONCLUSIONS: PTEN deficiency promotes immune evasion in MSS CRC via an NRF2-dependent axis that triggers autophagy-mediated degradation of MHC-I. Targeting NRF2 represents a promising strategy to enhance the efficacy of immunotherapy in PTEN-deficient MSS CRC.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "Drug resistance",
+      "Immune response",
+      "HLA",
+      "Immunodeficiency",
+      "Colorectal Cancer"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "研究结合队列与单细胞测序，发现PTEN缺失经NRF2依赖自噬降解MHC-I促MSS结直肠癌免疫逃逸，抑制NRF2可增敏ICB",
+    "innovation": "揭示PTEN通过C2结构域稳定KEAP1的非经典功能 | 阐明PTEN缺失经NRF2依赖选择性自噬降解MHC-I导致免疫逃逸 | 提出NRF2抑制剂ML385可恢复MHC-I并增敏抗PD-1治疗",
+    "limitation": "未描述",
+    "study_object": "人类MSS结直肠癌肿瘤组织（临床队列及TCGA数据库）；单细胞RNA测序、流式细胞术、免疫组化、质谱、免疫共沉淀、共聚焦显微镜",
+    "disease": "微卫星稳定结直肠癌（MSS CRC）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42173678/",
+    "topic_hits": [
+      "drug resistance"
+    ]
+  },
+  {
+    "uid": "pmid:41856524",
+    "source": "europepmc",
+    "pmid": "41856524",
+    "doi": "10.1136/gutjnl-2025-336377",
+    "title": "Extrinsic lipids are absorbed and accumulate in colorectal cancer",
+    "journal": "Gut",
+    "issn": "0017-5749",
+    "journal_issn": "0017-5749",
+    "pub_date": "2026-12-05",
+    "authors": "Janssen KP; Basic M; Bolsega S; Metwaly A; Jokisch F et al.",
+    "abstract": "BACKGROUND: Colorectal cancer (CRC) exhibits increased levels of arachidonic acid-derived pro-inflammatory derivatives indicating an uptake of dietary polyunsaturated fatty acids (PUFAs). OBJECTIVE: We aimed to investigate uptake of extrinsic fatty acids (FAs) in tumours and their relevance for CRC lipid metabolism and progression. DESIGN: Total FAs were quantified using gas chromatography-mass spectrometry in non-diseased mucosa and tumour tissue from patients with CRC of a discovery cohort (n=152), validated in an independent cohort (n=28) and associated with clinical, genomic and microbiome data. The genetic mouse tumour model Apc1638N was used to track the flux of stable isotope-labelled FAs in tumours from the intestinal lumen. The relationship between FA uptake and tumour progression was investigated in 2D and 3D cell models. RESULTS: Extrinsic long chain PUFAs, including arachidonic acid, accumulate in CRC, particularly in right-sided tumours, and in tumours of Apc1638N mice. The CRC-specific FA profiles were independent of sex, molecular subtypes, early-disease or late-disease onset. The absorption of FAs from the intestinal lumen in tumours was confirmed in specific pathogen-free Apc1638N mice. In the absence of the microbiome, in germ-free Apc1638N mice, fewer tumours were developed, and survival was increased. Inhibition of FA import or β-oxidation reduces cancer cell proliferation. CONCLUSION: Extrinsic FAs accumulate in CRC, verifying a central role of arachidonic acid-derived inflammatory mediators, but also suggesting a relevance of dietary FAs for cancer cell proliferation. It will be intriguing to explore to what extent targeting this flux pathway together with the interrelated microbiome opens new therapeutic avenues for CRC in humans.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "lipid metabolism",
+      "Colorectal Cancer",
+      "Microbiome",
+      "Lipid Absorption"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "本研究分析结直肠癌患者肿瘤与黏膜脂肪酸，并用小鼠和细胞模型示踪，发现外源性长链多不饱和脂肪酸在肿瘤中蓄积并影响增殖。",
+    "innovation": "发现外源性长链多不饱和脂肪酸在结直肠癌中蓄积，尤其右侧肿瘤 | 用稳定同位素标记在Apc1638N小鼠中证实肿瘤从肠腔吸收脂肪酸 | 无菌小鼠显示微生物组缺失减少肿瘤并提高生存",
+    "limitation": "未描述",
+    "study_object": "结直肠癌患者肿瘤与非病变黏膜组织、Apc1638N小鼠肿瘤及2D/3D细胞模型；GC-MS脂质定量、稳定同位素示踪和微生物组分析",
+    "disease": "结直肠癌",
+    "sample_size": "发现队列n=152，验证队列n=28",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41856524/",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.1101/2025.03.26.645388",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.1101/2025.03.26.645388",
+    "title": "Chimera resolves closely related species in metagenomes as reference genomes accumulate",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-06",
+    "authors": "Tian; Q.; Zhang; P.; Xu; L.; Cheng; Y.; Luo et al.",
+    "abstract": "Closely related microbial species can differ in pathogenicity and disease association. Growing reference collections make more species identifiable, yet newly sequenced relatives share sequences once considered species-specific, eroding resolution among closely related species. Here we present Chimera, a metagenomic classifier and profiler that verifies ambiguous reads and candidate species against whole genomes. Chimera classified reads most accurately on all five benchmarks. On CAMI II Strain Madness long reads, dominated by close relatives, it classified twice as many reads correctly as the runner-up and had 40% lower abundance error than sylph, the next best. In colorectal cancer cohorts, it preserved the cancer association of Fusobacterium animalis, which other read classifiers' false positives diluted by up to two-thirds. It built databases over three times faster than other read classifiers and was the only one to index all of RefSeq (8.4 h). Chimera thus keeps species-level metagenomics accurate as references grow.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发Chimera分类器，用全基因组验证模糊读段与候选物种，提升近缘物种分辨和结直肠癌关联准确性。",
+    "innovation": "用全基因组验证模糊读段和候选物种以区分近缘物种 | 建库速度比其它读段分类器快三倍以上，且唯一在8.4小时内索引全部RefSeq | 在结直肠癌队列中保留Fusobacterium animalis的癌症关联，避免假阳性稀释",
+    "limitation": "未描述",
+    "study_object": "宏基因组（CAMI II长读段、结直肠癌队列） + 全基因组参考序列 + 宏基因组分类与丰度分析",
+    "disease": "结直肠癌",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.1101/2025.03.26.645388",
+    "topic_hits": [
+      "metagenom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.1101/2025.11.13.688364",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.1101/2025.11.13.688364",
+    "title": "Mining antimicrobial peptides across Earth's isolated microbiomes via an integrated computational-experimental framework",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-06",
+    "authors": "Kang; Z.; Zhou; Q.; Zhang; H.; Liu; J.; Liu et al.",
+    "abstract": "Bioprospecting of underexplored natural sources has yielded transformative medicines. Earth's isolated habitat microbiomes hold largely untapped potential for discovering antibiotics to combat antimicrobial resistance. Metagenomes encode an abundance of antimicrobial peptides (AMPs), but sequence diversity and scale challenge current computational experimental methods. Here, we present SPEAR-Grad, an integrated framework that combines ensemble machine learning with microfluidic susceptibility testing for AMP discovery. The computational module, SPEAR, supports potency-informed prioritization of candidate AMPs while retaining specificity at high recall on low-homology sequences. It also achieves a favorable balance between rejecting false positives and recovering false negatives made by established methods. In retrospective active-learning simulations, disagreement-guided sampling enabled SPEAR to achieve predictive performance comparable to the full-data model using 60% of the available training data. The experimental module, MicroGrad, automates peptide dilution and enables visual susceptibility readouts within 4h, providing a route to accelerate experimental feedback for active learning. Of 85 synthesized peptides tested across an eight-strain pathogen panel, 79 exhibited antibacterial activity, including 64 that inhibited antibiotic-resistant strains. Four peptides evaluated in a mouse muscle infection model all significantly reduced bacterial burdens. In conclusion, SPEAR-Grad uncovers antibiotic leads from underexplored microbiomes, with potential for active learning to refine the model and improve subsequent screening efficiency.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发SPEAR-Grad计算-实验框架，从地球孤立生境微生物组挖掘抗菌肽；多数合成肽有抗菌活性，小鼠模型验证减菌。",
+    "innovation": "集成集合机器学习与微流控药敏测试用于抗菌肽发现 | SPEAR支持 potency-informed 候选优先级排序，并在低同源序列上保持高召回率与特异性 | 分歧引导采样使SPEAR用60%训练数据达到接近全数据模型的预测性能；MicroGrad可在4小时内完成自动化肽稀释和可视化药敏读数",
+    "limitation": "未描述",
+    "study_object": "地球孤立生境微生物组宏基因组 + 集成机器学习与微流控药敏测试框架（含小鼠肌肉感染模型）",
+    "disease": "细菌感染；抗生素耐药",
+    "sample_size": "85条合成肽；8株病原菌；4条肽用于小鼠感染模型",
+    "ai_done": true,
+    "url": "https://doi.org/10.1101/2025.11.13.688364",
+    "topic_hits": [
+      "antimicrobial resistance",
+      "metagenom\\w*",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.1101/2025.11.20.689451",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.1101/2025.11.20.689451",
+    "title": "CAcnesDB: A database of Cutibacterium acnes with Integrated Functional Insights derived from Multi-modal Genome Annotation",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-06",
+    "authors": "Pandia; B.; Regati; D.; Rathod; N.; Sankar; S.; Vasudevan et al.",
+    "abstract": "Cutibacterium acnes is a predominant member of the human skin microbiome, generally as a beneficial or a benign inhabitant, which under specific conditions transforms into a pathogen, causing acne and associated inflammatory responses. While there is a wealth of data on the microbiology and genomics of the microbe, there is a lack of comprehensive annotation of the proteins coded by the genome, slowing progress in understanding its unique metabolic versatility and survival in host hypoxic sebaceous niches. We configured an integrated pipeline for functional annotation of the C. acnes genome, combining gene calling, domain and ontology mapping, KEGG pathways assignment, proteome-scale structural modeling, predicting Pockets and associating the small-molecule metabolites based on binding site similarity to facilitate structure-to-function annotation. Structural predictions using ColabFold covered nearly the full proteome, with 67.4% of models showing high confidence. To infer protein function, ligand-binding sites in the C. acnes modeled proteome were predicted using a consensus of three independent algorithms, PocketDepth, SiteHound, and FPocket. The resulting pockets were matched with known small-molecule binding sites in PDB to map potential ligands, resulting in the C. acnes predicted metabolome (CApM) comprising 1,954 ligands across 1,865 proteins. CAcnesDB is a comprehensive up-to-date database of the C. acnes genome, hosting functional annotation from multiple levels of input and analyses, covering 2297 protein-coding genes.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "构建痤疮丙酸杆菌基因组多模态功能注释数据库，整合结构建模与配体结合预测，覆盖2297个蛋白编码基因。",
+    "innovation": "整合基因调用、结构域/本体映射、KEGG通路、蛋白质组尺度结构建模及口袋-配体映射 | 基于三种口袋预测算法共识推断潜在配体并构建CApM",
+    "limitation": "未描述",
+    "study_object": "人类皮肤微生物痤疮丙酸杆菌（C. acnes）基因组；多模态基因组注释与蛋白质结构建模",
+    "disease": "痤疮及相关炎症反应",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.1101/2025.11.20.689451",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.07.06.736880",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.07.06.736880",
+    "title": "Atypical lipopolysaccharide from Akkermansia muciniphila induces host miR-21 to drive Th17 neuroinflammation and blood-brain barrier disruption",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-06",
+    "authors": "Mallahalli; M. S.; Hohjoh; H.; Takewaki; D.; Kimura; K.; Oki et al.",
+    "abstract": "Multiple sclerosis (MS) is a chronic inflammatory disease of the central nervous system (CNS). Emerging evidence links the gut microbiome to disease pathogenesis, but how these microbial signals regulate immune programs remains largely unknown. Using the mouse model experimental autoimmune encephalomyelitis (EAE), we investigated whether the gut microbiota exacerbates disease by modulating host microRNA (miRNA) expression. In the prodromal phase of EAE, we identified that a transient expansion of Akkermansia muciniphila drives systemic inflammation and expands encephalitogenic CD4+ T cell subsets. Metagenomic and expression profiling reveal that this A. muciniphila bloom strongly correlates with elevated systemic and exosomal miR-21 expression, and this elevation is markedly suppressed upon antibiotic-induced microbiota alteration. We show that structurally atypical lipopolysaccharides (LPS) from A. muciniphila trigger intestinal epithelial miR-21 production through coordinated TLR2 and TLR4 co-activation. Once induced, host miR-21 orchestrates a pathogenic cascade: overexpression of miR-21 in gut epithelial cells acts cell-intrinsically on CD4+ T cells to boost interleukin-17 (IL-17) and GM-CSF production, fueling gut resident Th17 neuroinflammatory responses. Increased miR-21 also targets CNS responses directly, activating the ADAM17 interactome in the CNS via Timp3 to drive blood-brain barrier disruption and enhance encephalitogenic T-cell infiltration. Critically, a similar mechanism is indicated in human disease: circulating miR-21 expression positively correlated with serum levels of TLR2/TLR4 agonists in patients with MS. Collectively, our findings uncover a novel A. muciniphila-LPS-miR-21 axis that links gut dysbiosis to central neuroinflammation, establishing host miRNAs as systemic mediators through which specific microbial components orchestrate autoimmune pathology.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "immunology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "利用EAE小鼠发现A. muciniphila非典型LPS经TLR2/4诱导miR-21，驱动Th17神经炎症和血脑屏障破坏。",
+    "innovation": "揭示A. muciniphila非典型LPS通过TLR2/TLR4协同激活诱导肠上皮miR-21 | 阐明miR-21经IL-17/GM-CSF及Timp3-ADAM17轴促进Th17神经炎症和血脑屏障破坏 | 在MS患者中提示循环miR-21与TLR2/TLR4激动剂水平相关",
+    "limitation": "机制主要在EAE小鼠中验证，人体证据仅为相关性分析",
+    "study_object": "小鼠EAE模型与MS患者；肠道/肠上皮、CNS及血清；宏基因组与表达谱分析",
+    "disease": "多发性硬化（MS）；实验性自身免疫性脑脊髓炎（EAE）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.07.06.736880",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.04.26369658",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.04.26369658",
+    "title": "Estimating reproduction number from pathogen detections and wastewater metagenomic sequencing",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-06",
+    "authors": "Dreifuss; D.; Conforti; S.; Jaffe; A. L.; Wolfe; M. K.; Boehm et al.",
+    "abstract": "The reproduction number R describes the expected number of secondary infections caused by a primary infection, and is a central quantity in epidemic surveillance. R is typically estimated from quantitative time series such as case counts, hospitalizations or deaths, and more recently from viral concentrations measured in wastewater by quantitative or droplet digital PCR. However, not all surveillance data are quantitative: some settings provide only detections and non-detections. Others, like metagenomic sequencing, can in addition to detection also yield relative rather than absolute abundances. Here, we develop a Bayesian approach for estimating the time-varying reproduction number, R(t), from time series of pathogen detections and non-detections, that can also incorporate normalized, deduplicated read counts from metagenomic sequencing. Using simulated detections derived from SARS-CoV-2 wastewater measurements in Zurich, Switzerland, we recover temporal patterns consistent with those inferred from quantitative wastewater and clinical surveillance. We then apply our method to metagenomic data from more than 2,400 wastewater samples from 32 locations across 22 US states. We estimate R(t) for six viruses from detections alone and compare these estimates with those incorporating normalized read counts, and with estimates from quantitative droplet digital PCR wastewater measurements and clinical surveillance. Our approach shows how, beyond quantitative loads, detections in wastewater and metagenomic sequencing can be used to track transmission dynamics.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "public and global health"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发贝叶斯方法从病原体检出和污水宏基因组测序估计时变再生数R(t)，并在SARS-CoV-2模拟及美国污水样本中验证。",
+    "innovation": "提出可从仅检出/未检出及宏基因组标准化去重读段估计时变R(t)的贝叶斯框架 | 将方法应用于美国22州32地点的>2400份污水宏基因组样本并估计六种病毒R(t)",
+    "limitation": "未描述",
+    "study_object": "污水环境 + 废水样本 + 宏基因组测序",
+    "disease": "SARS-CoV-2",
+    "sample_size": ">2,400份废水样本（32个地点，22个美国州）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.04.26369658",
+    "topic_hits": [
+      "metagenom\\w*"
+    ]
+  }
+]

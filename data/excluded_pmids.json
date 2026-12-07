@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "items": {
     "pmid:24926861": {
       "uid": "pmid:24926861",
@@ -17865,6 +17865,90 @@
       "method": "llm",
       "date": "2026-12-06",
       "source": "medrxiv"
+    },
+    "doi:10.1038/s41467-026-80284-3": {
+      "uid": "doi:10.1038/s41467-026-80284-3",
+      "pmid": "",
+      "doi": "10.1038/s41467-026-80284-3",
+      "title": "Lineage-specific CYP71D clusters of tandemly duplicated genes drive abietane-type diterpenoid diversification in Salvia",
+      "journal": "Nature Communications",
+      "pub_date": "2026-12-05",
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "植物鼠尾草二萜生物合成与基因组进化研究，与人类医学无关",
+      "method": "llm",
+      "date": "2026-12-07",
+      "source": "openalex"
+    },
+    "doi:10.1186/s40168-026-02595-3": {
+      "uid": "doi:10.1186/s40168-026-02595-3",
+      "pmid": "",
+      "doi": "10.1186/s40168-026-02595-3",
+      "title": "Century-scale redox change reorganizes genome-resolved microbial functional networks in anoxic lake sediments",
+      "journal": "Microbiome",
+      "pub_date": "2026-12-05",
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "高原湖泊沉积物微生物功能网络生态研究，属环境生态，无医学或方法学贡献",
+      "method": "llm",
+      "date": "2026-12-07",
+      "source": "openalex"
+    },
+    "doi:10.64898/2026.08.25.747027": {
+      "uid": "doi:10.64898/2026.08.25.747027",
+      "pmid": "",
+      "doi": "10.64898/2026.08.25.747027",
+      "title": "Isotope Labelling Reveals Complex Microbial Interactions during Agaricus bisporus Compost Colonisation",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-06",
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "研究蘑菇堆肥中微生物互作与碳氮流动，属农业/环境生态研究，无医学或方法学贡献。",
+      "method": "llm",
+      "date": "2026-12-07",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.09.27.754824": {
+      "uid": "doi:10.64898/2026.09.27.754824",
+      "pmid": "",
+      "doi": "10.64898/2026.09.27.754824",
+      "title": "Isolation and Characterization of Novel Honey-Derived Lactic Acid Bacteria with Probiotic Potential",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-06",
+      "category": "non_medical",
+      "confidence": 0.7,
+      "reason": "蜂蜜来源乳酸菌的体外益生特性表征，属食品微生物应用研究，未涉及人体临床或新方法。",
+      "method": "llm",
+      "date": "2026-12-07",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.10.14.759064": {
+      "uid": "doi:10.64898/2026.10.14.759064",
+      "pmid": "",
+      "doi": "10.64898/2026.10.14.759064",
+      "title": "Associated Bacteria, Particularly Mucilaginibacter Species, Inhibit Sheath Formation in Nostoc commune",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-06",
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "研究念珠藻鞘形成与伴生细菌，属环境/生态微生物学，无医学或生物信息学方法贡献。",
+      "method": "llm",
+      "date": "2026-12-07",
+      "source": "biorxiv"
+    },
+    "pmid:43143527": {
+      "uid": "pmid:43143527",
+      "pmid": "43143527",
+      "doi": "10.1038/s41467-026-80070-1",
+      "title": "DNA residence time sets an upper size limit for Wadjet plasmid restriction",
+      "journal": "Nature communications",
+      "pub_date": "2026-12-05",
+      "category": "non_medical",
+      "confidence": 0.75,
+      "reason": "研究细菌质粒防御系统机制，虽提及耐药质粒但非人源临床或人体微生态研究，也无新生物信息学工具",
+      "method": "llm",
+      "date": "2026-12-07",
+      "source": "europepmc"
     }
   }
 }

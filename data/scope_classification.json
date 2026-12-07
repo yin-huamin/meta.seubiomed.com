@@ -155231,7 +155231,465 @@
       "classified_at": "2026-12-06",
       "prompt_version": "scope-v1",
       "model": "deepseek-chat"
+    },
+    "doi:10.1101/2025.11.20.689451": {
+      "category": "bioinformatics_method",
+      "confidence": 0.9,
+      "reason": "构建了C. acnes基因组功能注释数据库与分析流程，属于数据库/工具类贡献。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "human",
+          "skin microb\\w*"
+        ],
+        "human_title": [],
+        "method": [
+          "algorithms",
+          "annotation",
+          "database",
+          "pipeline"
+        ],
+        "method_title": [
+          "database"
+        ],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "c6b35288e569693e",
+      "classified_at": "2026-12-07",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.08.25.747027": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "研究蘑菇堆肥中微生物互作与碳氮流动，属农业/环境生态研究，无医学或方法学贡献。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "framework",
+          "resource"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "compost"
+        ],
+        "strong_body": [
+          "compost"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "4334830fa761459f",
+      "classified_at": "2026-12-07",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.09.27.754824": {
+      "category": "non_medical",
+      "confidence": 0.7,
+      "reason": "蜂蜜来源乳酸菌的体外益生特性表征，属食品微生物应用研究，未涉及人体临床或新方法。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "64d8ef6313b1feac",
+      "classified_at": "2026-12-07",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.10.14.759064": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "研究念珠藻鞘形成与伴生细菌，属环境/生态微生物学，无医学或生物信息学方法贡献。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "agricultur\\w*"
+        ],
+        "weak_body": [
+          "terrestrial"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "d0e7182ac92f2a21",
+      "classified_at": "2026-12-07",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.07.06.736880": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "利用EAE小鼠模型及MS患者样本研究肠道菌-宿主miR-21轴与神经炎症，属人类疾病相关。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "gut microb\\w*",
+          "human",
+          "mouse",
+          "patients",
+          "serum"
+        ],
+        "human_title": [
+          "blood"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "2ad5ef3675d20b7c",
+      "classified_at": "2026-12-07",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.04.26369658": {
+      "category": "bioinformatics_method",
+      "confidence": 0.85,
+      "reason": "提出从病原检测与污水宏基因组测序估计R(t)的贝叶斯方法，属新算法/分析流程贡献。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "sars-cov-2"
+        ],
+        "human_title": [],
+        "method": [
+          "method"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "wastewater"
+        ],
+        "strong_body": [
+          "wastewater"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "b719b9d3e8abcf83",
+      "classified_at": "2026-12-07",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43143527": {
+      "category": "non_medical",
+      "confidence": 0.75,
+      "reason": "研究细菌质粒防御系统机制，虽提及耐药质粒但非人源临床或人体微生态研究，也无新生物信息学工具",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "antimicrobial resistance",
+          "plasmid"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "222877b306b727a9",
+      "classified_at": "2026-12-07",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43142311": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "肝细胞癌小鼠模型与患者转录组，研究肠道菌群-TLR4-免疫轴，属人类疾病动物模型与人体微生态",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "carcinoma",
+          "gut microb\\w*",
+          "human",
+          "mice",
+          "murine",
+          "patient",
+          "tumou?r"
+        ],
+        "human_title": [
+          "carcinoma",
+          "gut microb\\w*",
+          "tumou?r"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "3c893c86a7c197c7",
+      "classified_at": "2026-12-07",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43142264": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "综述小肠菌群与代谢功能障碍相关疾病及治疗，属人体微生态与人类健康",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "b0cdad298bf7a001",
+      "classified_at": "2026-12-07",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43142238": {
+      "category": "medical",
+      "confidence": 0.8,
+      "reason": "研究肠道代谢物调控致病性大肠杆菌毒力，涉及人类肠道病原机制",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environment"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "c7a9b70243a3fc74",
+      "classified_at": "2026-12-07",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42173678": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "结直肠癌临床队列与免疫治疗研究，属人类肿瘤医学",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "clinical",
+          "cohort",
+          "colorectal",
+          "immunotherapy",
+          "patients",
+          "tumou?r"
+        ],
+        "human_title": [
+          "cancer",
+          "colorectal",
+          "tumou?r"
+        ],
+        "method": [
+          "database"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "82340d787a033666",
+      "classified_at": "2026-12-07",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41856524": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "结直肠癌患者组织与小鼠模型研究外源脂肪酸吸收及微生物组，属人类疾病研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "clinical",
+          "cohort",
+          "colorectal",
+          "humans",
+          "mice",
+          "mouse",
+          "patients",
+          "tumou?r"
+        ],
+        "human_title": [
+          "cancer",
+          "colorectal"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "783f73d0978ec2aa",
+      "classified_at": "2026-12-07",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1038/s41467-026-80284-3": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "植物鼠尾草二萜生物合成与基因组进化研究，与人类医学无关",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "genome assembly"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "plants"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "a01e6c76f699d71c",
+      "classified_at": "2026-12-07",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1186/s40168-026-02595-3": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "高原湖泊沉积物微生物功能网络生态研究，属环境生态，无医学或方法学贡献",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "mags?\\b",
+          "metagenome-assembled"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "lake"
+        ],
+        "strong_body": [
+          "lake",
+          "sediment"
+        ],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "789848d38e3a483a",
+      "classified_at": "2026-12-07",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1101/2025.03.26.645388": {
+      "category": "bioinformatics_method",
+      "confidence": 0.95,
+      "reason": "提出宏基因组分类分型新工具Chimera，属生物信息学方法贡献",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "colorectal"
+        ],
+        "human_title": [],
+        "method": [
+          "classifier"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "207b75d3c6a4735e",
+      "classified_at": "2026-12-07",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1101/2025.11.13.688364": {
+      "category": "bioinformatics_method",
+      "confidence": 0.85,
+      "reason": "提出SPEAR-Grad计算-实验框架用于抗菌肽挖掘，主要贡献为新工具与流程",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "mouse"
+        ],
+        "human_title": [],
+        "method": [
+          "antimicrobial resistance",
+          "framework",
+          "machine learning",
+          "methods"
+        ],
+        "method_title": [
+          "framework"
+        ],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "b7deb9f262ba0f85",
+      "classified_at": "2026-12-07",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
     }
   },
-  "updated": "2026-12-06"
+  "updated": "2026-12-07"
 }
