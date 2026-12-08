@@ -1,8 +1,8 @@
 {
-  "total": 4562,
+  "total": 4585,
   "by_type": {
-    "研究论文": 3388,
-    "综述": 616,
+    "研究论文": 3410,
+    "综述": 617,
     "Benchmark": 158,
     "临床试验": 150,
     "其他": 108,
@@ -10,7 +10,7 @@
     "案例报告": 71
   },
   "by_year": {
-    "2026": 1441,
+    "2026": 1464,
     "2025": 623,
     "2024": 528,
     "2023": 444,
@@ -24,19 +24,19 @@
     "2015": 61
   },
   "by_source": {
-    "pubmed": 4197,
-    "biorxiv": 197,
+    "pubmed": 4202,
+    "biorxiv": 210,
     "europepmc": 87,
-    "medrxiv": 45,
+    "medrxiv": 50,
     "openalex": 36
   },
-  "preprint_total": 242,
+  "preprint_total": 260,
   "top_journals": {
     "Gut microbes": 297,
+    "bioRxiv": 210,
     "Nature communications": 207,
-    "bioRxiv": 197,
     "Microbiome": 184,
-    "Nucleic acids research": 126,
+    "Nucleic acids research": 127,
     "Frontiers in immunology": 97,
     "Nature microbiology": 88,
     "NPJ biofilms and microbiomes": 88,
@@ -46,10 +46,10 @@
     "Cell host & microbe": 73,
     "Journal of translational medicine": 65,
     "Gut": 62,
-    "Proceedings of the National Academy of Sciences of the United States of America": 56,
+    "Proceedings of the National Academy of Sciences of the United States of America": 57,
+    "medRxiv": 50,
     "The ISME journal": 50,
     "Gastroenterology": 48,
-    "medRxiv": 45,
     "Communications biology": 43,
     "The Journal of infection": 43
   },
@@ -60,7 +60,7 @@
     "克罗恩病": 36,
     "癌症": 36,
     "COVID-19": 36,
-    "帕金森病": 31,
+    "帕金森病": 32,
     "炎症性肠病": 27,
     "2型糖尿病": 25,
     "脓毒症": 21,

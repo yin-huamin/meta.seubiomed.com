@@ -1,0 +1,818 @@
+[
+  {
+    "uid": "pmid:42678914",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42678914/",
+    "pmid": "42678914",
+    "title": "Infection risk in myelodysplastic syndromes is dynamic and immune driven.",
+    "doi": "10.1182/bloodadvances.2026019689",
+    "journal": "Blood advances",
+    "issn": "2473-9537",
+    "journal_issn": "2473-9537",
+    "pub_date": "2026-12-08",
+    "authors": "Pradhan Alyssa; Chhetri Rakchha; Selby Philip; Sapio Aidan; Maritz Michelle et al.",
+    "abstract": "Infection is a major cause of morbidity and mortality in myelodysplastic syndrome (MDS), yet infection risk remains incompletely defined in the contemporary treatment era. We conducted a retrospective study of 708 patients with MDS to characterize the incidence, microbiology, temporal dynamics, and predictors of infection-related hospitalization over 2 decades. Overall, 558 (78.8%) patients required hospitalization, of whom 69.9% were hospitalized for infection-related complications. Infection-related hospitalization was independently associated with inferior overall survival. In a multivariable Cox proportional hazards model, comorbidity burden, red blood cell transfusion dependence, higher Revised International Prognostic Scoring System risk, exposure to chemotherapy or stem cell transplantation, and severe neutropenia independently predicted infection. Among azacitidine-treated patients, 71.4% experienced infection-related hospitalization, with nearly three-quarters occurring within the first 6 cycles, identifying a critical early vulnerability window. Neutropenia remained the dominant driver of infection risk; however, immune dysfunction independently increased susceptibility. Low monocyte count, cytokine dysregulation, and TP53 mutation identified high-risk patients despite preserved neutrophil count, reflecting impaired myeloid reserve. Consistent with this dynamic vulnerability, recent infection or severe neutropenia (<0.5 × 109/L) increased subsequent infection risk by 2.47-fold. We observed a concerning shift in antimicrobial resistance, with 14% of gram-negative infections producing extended-spectrum β-lactamases, 21% of Pseudomonas aeruginosa isolates being resistant to piperacillin-tazobactam, and the prevalence of vancomycin-resistant enterococci increasing from 14% to 46%. Together, these findings identify infection in MDS as a dynamic, prognostically important complication driven by cytopenia, treatment, and immune dysfunction. This supports time-adapted risk stratification, targeted prevention, and antimicrobial stewardship, particularly during early treatment and the high-risk disease phase.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "mesh_terms": [
+      "Humans",
+      "Myelodysplastic Syndromes",
+      "Female",
+      "Male",
+      "Risk Factors",
+      "Aged",
+      "Retrospective Studies",
+      "Infections",
+      "Middle Aged",
+      "Neutropenia",
+      "Hospitalization"
+    ],
+    "keywords": [],
+    "summary_zh": "回顾708例MDS患者20年感染相关住院，揭示感染风险动态及免疫驱动因素。",
+    "innovation": "在20年708例MDS队列中系统刻画感染相关住院的时间动态与微生物学变迁 | 发现中性粒细胞保留但单核细胞低、细胞因子失调或TP53突变者仍为感染高危 | 明确阿扎胞苷治疗前6周期及近期感染/严重中性粒细胞减少为关键脆弱窗口",
+    "limitation": "回顾性研究设计，可能限制因果推断",
+    "study_object": "宿主（MDS患者） + 临床及微生物学资料 + 回顾性队列分析",
+    "disease": "骨髓增生异常综合征（MDS）",
+    "sample_size": "n=708例MDS患者",
+    "ai_done": true,
+    "fetch_date": "2026-12-08"
+  },
+  {
+    "uid": "pmid:43149923",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43149923/",
+    "pmid": "43149923",
+    "title": "Overcoming cancer immunotherapy resistance: from immune escape mechanisms to resistance-overcoming strategies.",
+    "doi": "10.1186/s43556-026-00702-2",
+    "journal": "Molecular biomedicine",
+    "issn": "2662-8651",
+    "journal_issn": "2662-8651",
+    "pub_date": "2026-12-08",
+    "authors": "Liu Yixin; Zhou Jianfeng; Gong Zhipeng; Li Yanxin; Li Jianmei et al.",
+    "abstract": "Cancer immunotherapy has reshaped the treatment landscape of hematological and solid malignancies, yet a substantial proportion of patients show primary resistance from the outset and many initial responders eventually acquire resistance. Resistance is multifactorial: it emerges from tumor cell-intrinsic rewiring, an immunosuppressive and metabolically hostile tumor microenvironment, and host-level determinants such as the gut microbiome, and it evolves dynamically under therapeutic pressure. A framework that links the classification of resistance, its measurable biomarkers and the rational selection of resistance-overcoming strategies is still lacking. In this review, we first define the hallmarks of primary, adaptive and acquired resistance. We then dissect tumor-intrinsic mechanisms, including defective antigen presentation, impaired interferon-γ (IFN-γ) signaling, activation of oncogenic pathways, upregulation of alternative immune checkpoints and epigenetic silencing of tumor antigens. We also examine TME-mediated mechanisms, including immunosuppressive cellular networks, metabolic checkpoints, hypoxia-driven suppression and microbiome-dependent systemic immunity. We next summarize tissue-, blood- and imaging-based biomarkers and predictive models for anticipating and monitoring resistance. Building on this mechanistic map, we review six families of resistance-overcoming strategies. These comprise intrinsic targeting, TME remodeling, cellular and genetically engineered therapies, vaccines and peptide vaccines with mRNA vaccines as a representative programmable platform, combinatorial strategies and sequencing, and fecal microbiota transplantation and probiotics. By linking resistance mechanisms to actionable biomarkers and therapeutic strategies, this review provides a framework for guiding precision immunotherapy and the design of mechanism-matched clinical trials.",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "article_type": "综述",
+    "mesh_terms": [],
+    "keywords": [
+      "Biomarkers",
+      "Cancer immunotherapy resistance",
+      "Combination therapy",
+      "Immune escape",
+      "MRNA vaccines",
+      "Tumor microenvironment"
+    ],
+    "summary_zh": "综述梳理肿瘤免疫治疗原发、适应性和获得性耐药机制，关联生物标志物，并归纳六类克服耐药策略。",
+    "innovation": "提出连接耐药分类、可测生物标志物与耐药克服策略的框架 | 归纳六类耐药克服策略，包括细胞与基因工程疗法、mRNA疫苗、粪菌移植和益生菌等",
+    "limitation": "未描述",
+    "study_object": "血液系统恶性肿瘤和实体瘤患者 + 组织、血液和影像样本及肠道微生物组 + 综述",
+    "disease": "血液系统恶性肿瘤和实体瘤",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-08"
+  },
+  {
+    "uid": "pmid:43149902",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43149902/",
+    "pmid": "43149902",
+    "title": "Extended Hospitalization After Achieving Clinical Readiness for Discharge in Patients with Complicated Urinary Tract Infections Treated with Intravenous Carbapenems.",
+    "doi": "10.1007/s40121-026-01470-w",
+    "journal": "Infectious diseases and therapy",
+    "issn": "2193-8229",
+    "journal_issn": "2193-8229",
+    "pub_date": "2026-12-08",
+    "authors": "Koenig Serena P; Ellis Jeffrey J; Chang Rose; Boettner Douglas R; Yu Louise et al.",
+    "abstract": "INTRODUCTION: Patients hospitalized with complicated urinary tract infections (cUTIs) who are treated with intravenous (IV) carbapenems may require prolonged admission to complete treatment. There remains a critical need for effective oral cUTI therapies that would allow transition from IV to oral therapy, reduce unnecessary hospitalization days, and alleviate clinical and economic burden, thus aligning clinically ready for discharge (CRFD) with the actual discharge date.\nMETHODS: In this retrospective cohort study, electronic health record data (Mass General Brigham Research Patient Data Registry; January 2019-June 2024) were analyzed to determine the date on which hospitalized patients (≥ 18 years) who received an IV carbapenem for cUTI achieved CRFD status, relative to actual discharge date, using a rule-based definition. Stringent and lenient definitions were used, based on handling of missing data. CRFD was defined as the first date on which all criteria were met.\nRESULTS: Overall, 333 patients were included in the analysis. Median age was 73 (interquartile range: 63, 83) years, and 194 (58.3%) were female. Gram-negative bacteria were identified in 326 patients (97.9%); among those tested, 74.1% (229/309) had pathogens that were presumed or documented to produce extended-spectrum β-lactamases, while 78.4% (196/250) and 54.7% (174/318) had pathogens that were non-susceptible to fluoroquinolones and trimethoprim-sulfamethoxazole, respectively. Under a stringent definition, 35.1% of patients were CRFD before actual discharge, with a mean (median) difference of 2.9 (2.0) days between CRFD and actual discharge. Patients who achieved CRFD before actual discharge had longer hospitalizations and duration of inpatient carbapenem therapy versus those who did not.\nCONCLUSIONS: Over a third of patients hospitalized for cUTI and treated with a carbapenem are admitted longer than clinically necessary, possibly to complete antibiotic therapy. These findings emphasize the unmet need for new oral antibiotics that are effective against non-susceptible pathogens, which could facilitate earlier discharge and avoid prolonged hospitalization.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "mesh_terms": [],
+    "keywords": [
+      "Antimicrobial resistance",
+      "Clinically ready for discharge",
+      "Complicated urinary tract infections",
+      "Intravenous carbapenems",
+      "Multidrug resistance"
+    ],
+    "summary_zh": "回顾性分析333例住院复杂性尿路感染患者，评估静脉碳青霉烯治疗后临床出院准备与实际出院差异，发现超三分之一延迟出院。",
+    "innovation": "采用规则化定义判定临床出院准备状态 | 量化临床出院准备与实际出院日期间隔并分析延迟住院",
+    "limitation": "回顾性队列设计；缺失数据需采用严格和宽松定义处理",
+    "study_object": "住院成人患者 + 电子健康记录 + 回顾性队列研究",
+    "disease": "复杂性尿路感染",
+    "sample_size": "333例患者",
+    "ai_done": true,
+    "fetch_date": "2026-12-08"
+  },
+  {
+    "uid": "pmid:43150864",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43150864/",
+    "pmid": "43150864",
+    "title": "GENCODE 2027: reference gene annotation for human and mouse.",
+    "doi": "10.1093/nar/gkag1200",
+    "journal": "Nucleic acids research",
+    "issn": "1362-4962",
+    "journal_issn": "1362-4962",
+    "pub_date": "2026-12-08",
+    "authors": "Frankish Adam; Carbonell-Sala Sílvia; Diekhans Mark; Martinez Jose Gonzalez; Merritt Ryan et al.",
+    "abstract": "The GENCODE project produces comprehensive, high-quality reference gene annotation for the human and mouse genomes. Here, we describe recent developments that substantially expand transcript annotation while improving its organization, interpretation, and application across genomes. We have systematically integrated long-read transcriptomic data into GENCODE using manually supervised computational workflows that apply stringent filters derived from expert human annotation. This has led to an increase in the number of annotated protein-coding transcripts of approximately three-fold in both human and mouse. To support users in navigating this increased transcript complexity, we continue to develop GENCODE Primary, a functionally derived subset of the comprehensive annotation, together with intragene transcript rankings. We have also developed a Nextflow pipeline, LEAP, to improve transcript termini using long-read data with experimentally supported transcription start and poly(A) sites. Further application of Ribo-seq data and comparative genomics is extending our representation of noncanonical translation and small proteins. GENCODE is increasingly being used as a reference for annotation beyond the primary human genome assembly, including Human Pangenome Reference Consortium haplotypes, and nonhuman primate genomes. These developments maintain GENCODE as a comprehensive reference resource while addressing the increasing biological and genomic complexity revealed by technological and scientific advances. GENCODE resources are freely available at our web portal www.gencodegenes.org, and via the Ensembl and UCSC genome browsers.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "mesh_terms": [],
+    "keywords": [],
+    "summary_zh": "GENCODE整合长读长转录组等数据更新人鼠参考基因注释，蛋白编码转录本约增三倍，并开发LEAP等流程。",
+    "innovation": "系统整合长读长转录组数据，结合人工监督的计算流程和严格筛选，使人和小鼠蛋白编码转录本注释数量约增加三倍 | 开发GENCODE Primary功能子集和基因内转录本排名，并推出基于长读长数据、实验支持TSS和poly(A)位点改进转录本末端的Nextflow流程LEAP | 应用Ribo-seq和比较基因组学扩展非经典翻译和小蛋白表征，并将注释参考扩展到HPRC单倍型和非人灵长类基因组",
+    "limitation": "未描述",
+    "study_object": "人类和小鼠基因组 + 参考基因注释 + 长读长转录组、Ribo-seq和比较基因组学",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-08"
+  },
+  {
+    "uid": "pmid:43112455",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43112455/",
+    "pmid": "43112455",
+    "title": "Hydrogen sulfide dynamically up-regulates copper uptake and localization.",
+    "doi": "10.1073/pnas.2627760123",
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issn": "1091-6490",
+    "journal_issn": "1091-6490",
+    "pub_date": "2026-12-08",
+    "authors": "Diessl Jutta; Roman Joseph; Kumar Roshan; Hanna David A; Sue Aaron et al.",
+    "abstract": "The reactivity of copper, an essential micronutrient that undergoes facile cycling between Cu1+ and Cu2+ redox states, is carefully controlled within the confines of protein binding sites and by sequestration in storage vesicles, or harnessed to kill pathogens by active pumping of Cu1+ into phagosomes. We have found that hydrogen sulfide, a signaling metabolite generated in copious quantities at the host-microbiome interface, up-regulates Cu accumulation in diffusely dispersed puncta across the cell, as visualized by X-ray fluorescence microscopy. The Cu is predominantly in the Cu2+ state with oxygen/nitrogen ligands. Cu import occurs via the noncanonical ZNT1 (SLC30A1) transporter, while export, following sulfide withdrawal, is ATP7A-dependent. Cu accumulates at the apices of colon crypts in a mouse model of elevated sulfide exposure due to SQOR deficiency in the intestinal epithelium, establishing in vivo relevance. Our study reveals that sulfide is a dynamic regulator of the Cu pool, stimulating Cu2+ influx into highly concentrated puncta.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "mesh_terms": [
+      "Copper",
+      "Hydrogen Sulfide",
+      "Animals",
+      "Mice",
+      "Up-Regulation",
+      "Biological Transport",
+      "Cation Transport Proteins",
+      "Humans"
+    ],
+    "keywords": [
+      "X-ray fluorescence microscopy",
+      "copper",
+      "hydrogen sulfide",
+      "metal",
+      "stress"
+    ],
+    "summary_zh": "研究发现硫化氢动态促进ZNT1介导的铜2+内流和胞内聚集，撤除后经ATP7A外排，并在小鼠肠道模型验证。",
+    "innovation": "揭示宿主-微生物界面产生的硫化氢动态调节铜摄取与定位 | 发现铜内流由非经典ZNT1(SLC30A1)介导、撤除硫化氢后外排依赖ATP7A | 在小鼠肠上皮SQOR缺陷模型中验证铜在结肠隐窝顶端聚集",
+    "limitation": "未描述",
+    "study_object": "小鼠肠上皮/结肠隐窝及细胞；X射线荧光显微镜",
+    "disease": "肠上皮SQOR缺陷（高硫化氢暴露小鼠模型）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-08"
+  },
+  {
+    "uid": "doi:10.64898/2026.12.03.771163",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.03.771163",
+    "title": "The minimum inhibitory dose (MID): a dynamic alternative to the minimum inhibitory concentration (MIC) for guiding antibiotic treatment",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-07",
+    "authors": "Childers; L.; Abel; S.; Borud; B.; Abel zur Wiesch; P.; Conway et al.",
+    "abstract": "Rising antimicrobial resistance is a global public health crisis. It is essential to develop antibiotic dosing strategies that maximize efficacy while minimizing unnecessary drug exposure, which can accelerate the emergence of resistance. Antibiotic susceptibility testing primarily relies on minimum inhibitory concentrations (MICs), a single value summarizing susceptibility, measured at static concentrations. However, designing clinical dosing strategies based on MICs poses significant challenges, also because antibiotic concentrations fluctuate with repeated dosing. To address this gap, we introduce the minimum inhibitory dose (MID), a dynamic analog of the MIC, calculated from accessible experimental data, dosing intervals, and antibiotic half-lives. The MID describes a dose threshold above which bacterial populations show net decline from one dose to the next. This single value captures effects that the MIC cannot reflect, including fitness costs of resistance and fluctuating drug concentrations. We calculate the MID using Floquet theory to analyze a mathematical model that couples bacterial growth with antibiotic pharmacokinetics/pharmacodynamics. We show how this MID framework recapitulates recommendations across distinct antibiotic classes for Escherichia coli: minimizing the total daily dose using the MID recovers frequent low dosing for time-dependent antibiotics (e.g., ampicillin) and infrequent high dosing for concentration-dependent antibiotics (e.g., rifampin). Finally, we apply this framework to N. gonorrhoeae treated with ceftriaxone and show that MID trends mirror the historical dose-size adjustments driven by rising resistance.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "pharmacology and toxicology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "提出最小抑制剂量（MID）并基于Floquet理论建模，用于指导抗生素给药，在大肠杆菌和淋病奈瑟菌中重现给药建议。",
+    "innovation": "提出最小抑制剂量（MID）作为MIC的动态替代指标，可整合给药间隔和抗生素半衰期 | 用Floquet理论分析细菌生长与药代/药效耦合模型，捕捉耐药适合度代价和药物浓度波动 | 在大肠杆菌中重现不同抗生素类别的给药建议，并在淋病奈瑟菌中映射头孢曲松历史剂量调整",
+    "limitation": "未描述",
+    "study_object": "细菌（大肠杆菌、淋病奈瑟菌）+ 未描述样本类型 + 数学建模（Floquet理论）",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.03.771163",
+    "topic_hits": [
+      "antimicrobial resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.02.769020",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.02.769020",
+    "title": "Investigation of Distal Lung Tissue Reveals Restricted Microbial Diversity in Advanced Lung Disease",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-07",
+    "authors": "Levan; S. R.; Wolters; P.; Kukreja; J.; Matthay; M. A.; DeRisi et al.",
+    "abstract": "Muco-obstructive diseases are characterized by recurrent cycles of infection and inflammation that lead to progressive tissue damage. These changes are associated with an increased abundance of pathogenic bacteria in the sputum and bronchoalveolar lavage fluid of patients with cystic fibrosis (CF) and chronic obstructive pulmonary disease (COPD)1-5. Given the compositional changes in the airway microbiome and structural damage observed in advanced CF and COPD6, we hypothesized that distal lung tissue from patients with advanced CF and COPD would be dominated by bacterial pathogens. To test this hypothesis, metagenomic RNA sequencing (mNGS) was performed on distal lung tissue from 70 patients with advanced lung disease. Unlike bronchoalveolar lavage fluid and sputum1-4, distal lung tissue from patients with CF and COPD showed limited evidence of microbial colonization.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "为验证晚期CF和COPD患者远端肺组织是否以病原菌为主，对70例组织行mNGS，发现微生物定植证据有限。",
+    "innovation": "采用mNGS分析晚期肺病患者远端肺组织微生物组 | 发现CF和COPD患者远端肺组织微生物定植证据有限，与BALF和痰液不同",
+    "limitation": "未描述",
+    "study_object": "人类晚期肺病患者 + 远端肺组织 + 宏基因组RNA测序（mNGS）",
+    "disease": "晚期肺病、囊性纤维化（CF）、慢性阻塞性肺疾病（COPD）",
+    "sample_size": "70例晚期肺病患者",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.02.769020",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbiom\\w*",
+      "mngs"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.02.27.708567",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.02.27.708567",
+    "title": "Inhibition of multidrug-resistant Staphylococcus aureus by commensal bacterial species from the human nose",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-07",
+    "authors": "Fait; A.; Angst; D. C.; Stylianou; V.; Brülisauer; L.; Pfrunder-Cardozo et al.",
+    "abstract": "Staphylococcus aureus is an important human pathogen. With the growing threat of antimicrobial resistance, exemplified by methicillin-resistant S. aureus (MRSA) infections requiring last-line antibiotics, alternative strategies to combat S. aureus and MRSA colonisation are needed. One promising direction is to harness interactions between S. aureus and commensal bacteria resident in the nasal passage. However, it remains unclear which bacterial species or combinations are most effective at inhibiting S. aureus, and whether this inhibition is affected by resistance to last-line antibiotics. Here, we use a combinatorial in vitro screen to identify single- and multi-species commensal treatments that inhibit MRSA, including strains with reduced susceptibility to key last-resort therapies. We detected widespread inhibition of MRSA by commensal species, with inhibitory strength dependent on species identity and community composition. Commensal staphylococci produced the strongest MRSA inhibition, but similarly strong inhibition was achieved by combining Corynebacterium species with Dolosigranulum pigrum. Importantly, inhibition by commensals remained strong against laboratory-evolved and clinical MRSA isolates with reduced susceptibility to last-line antibiotics. Inhibition was sustained during serial passaging, although MRSA partially adapted to some commensal treatments without fully overcoming inhibition. Adaptation to C. tuberculostearicum involved mutations in stringent stress response genes and was associated with altered susceptibility to antibiotics and free fatty acids. These results show defined communities of nasal commensals can robustly suppress MRSA, even in the context of resistance to last-line antibiotics, advancing our understanding of the ecological interactions that determine susceptibility to pathogens and supporting development of microbiota-based approaches to combat S. aureus colonisation.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "采用体外组合筛选人鼻共生菌，发现特定单菌/多菌群落可稳健抑制MRSA，且对末线抗生素耐药株仍有效。",
+    "innovation": "通过体外组合筛选鉴定可抑制MRSA的单菌及多菌鼻腔共生菌处理 | 发现共生葡萄球菌及棒状杆菌属与Dolosigranulum pigrum组合具强抑制，且对末线抗生素耐药MRSA仍强效 | 揭示MRSA对C. tuberculostearicum的部分适应与 stringent stress response 基因突变相关",
+    "limitation": "体外筛选，尚需体内/临床验证；MRSA可对部分共生菌处理发生部分适应",
+    "study_object": "人类鼻腔 + 鼻腔共生菌与MRSA分离株 + 体外组合筛选",
+    "disease": "MRSA感染/定植",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.02.27.708567",
+    "topic_hits": [
+      "antimicrobial resistance",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.05.20.726564",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.05.20.726564",
+    "title": "ZipStrain Enables Rapid and Precise Strain-Resolved Metagenomics",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-07",
+    "authors": "Ghadermazi; P.; Emerson; J. B.; Olm; M. R.",
+    "abstract": "Strain-resolved metagenomics characterizes microbial communities at nucleotide-level resolution, enabling researchers to differentiate identical organisms from closely related ones and characterize population structure and gene-content variation. Here, we introduce ZipStrain, a program that performs highly accurate strain-resolved metagenomics up to three orders of magnitude faster than available methods while offering superior RAM management. Applied to a dataset of 2,754 samples spanning human populations, ZipStrain identifies a strain-sharing gradient across social relationships, reveals striking variation in clonal structure across bacteria and bacteriophages, and pinpoints genes whose nucleotide identity deviates from genome-wide expectations. ZipStrain is distributed as an open-source Python package and accompanying Nextflow pipeline.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发ZipStrain实现快速精准菌株解析宏基因组，并在2754份人类样本中揭示菌株共享梯度与克隆结构变异。",
+    "innovation": "比现有方法快达三个数量级且内存管理更优 | 实现核苷酸水平的高精度菌株解析 | 揭示社会关系中的菌株共享梯度及细菌与噬菌体克隆结构差异",
+    "limitation": "未描述",
+    "study_object": "人类群体 + 未明确样本类型 + 菌株解析宏基因组技术",
+    "disease": "无",
+    "sample_size": "2,754份样本",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.05.20.726564",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbial communities",
+      "strain-resolved"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.05.771644",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.05.771644",
+    "title": "Gut Microbiota Transmit Intestinal Immune-Related Transcriptional Signatures of Early-Life BDE-99 Exposure",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-07",
+    "authors": "Rong; C.; Ngo; I.; Lim; J.; Cui; J. Y.",
+    "abstract": "Although 2,2',4,4',5-pentabromodiphenyl ether (BDE-99) is a legacy brominated flame retardant, its environmental persistence, bioaccumulation, and continued presence in diet and breast milk raise concerns about the long-term consequences of early-life exposure. We hypothesized that developmental BDE-99 exposure induces persistent intestinal transcriptional alterations partially mediated by the gut microbiota and transferable to unexposed hosts through fecal microbiota transplantation (FMT). Mice were exposed to BDE-99 or vehicle on postnatal days 2-4 and examined at 15 months of age. Large-intestinal microbiota were characterized using shotgun metagenomic sequencing and transplanted into germ-free recipients. Following 30 days of colonization, intestinal transcriptomic profiles of FMT recipients were compared with those of donors. Direct BDE-99 exposure resulted in 557 differentially expressed genes (DEGs; 356 upregulated and 201 downregulated), whereas BDE-99-associated FMT resulted in 142 DEGs (48 upregulated and 94 downregulated). Among 43 shared DEGs, 37 were concordantly regulated, including five upregulated immunoglobulin variable-region genes and 32 downregulated genes enriched in type I interferon signaling and antiviral responses. Direct exposure predominantly increased expression of genes involved in lipid metabolism, biological oxidation, and xenobiotic biotransformation, including phase II conjugation, whereas BDE-99-associated FMT predominantly suppressed genes associated with antimicrobial peptides, mucosal defense, and nutrient-related processes. Microbiome-transcriptome correlation analyses identified bacterial species associated with opposing immunoglobulin- and interferon-related transcriptional signatures. Collectively, these findings demonstrated that early-life BDE-99 exposure induces persistent intestinal metabolic and immune-related transcriptional alterations, a subset of which is reproduced through FMT, supporting a potential microbiota-mediated contribution to long-term intestinal dysregulation following developmental chemical exposure.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "pharmacology and toxicology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究生命早期BDE-99暴露对小鼠肠道转录的长期影响及菌群介导作用，并用粪菌移植验证部分免疫相关改变可传递。",
+    "innovation": "利用粪菌移植将早期BDE-99暴露小鼠的肠道菌群移植给无菌受体，并比较供受体肠道转录组 | 发现供受体共享且一致调控的免疫相关差异基因，涉及免疫球蛋白可变区和I型干扰素/抗病毒反应",
+    "limitation": "仅基于小鼠模型 | 菌群介导作用被描述为潜在贡献",
+    "study_object": "小鼠 + 大肠肠道菌群/粪便 + 鸟枪法宏基因组测序、粪菌移植及肠道转录组分析",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.05.771644",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbiom\\w*",
+      "microbiota",
+      "shotgun metagenomic"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.06.771789",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.06.771789",
+    "title": "A chromosome-scale genome assembly of the blow fly Calliphora nigribarbis and insights into species-specific genome evolution through comparative calliphorid genomics",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-07",
+    "authors": "Fujii; H.; Toga; K.; Bono; H.",
+    "abstract": "The winter-active blow fly Calliphora nigribarbis is forensically and epidemiologically important, yet genomic resources for this species remain limited. Here, we generated a high-quality de novo genome assembly of C. nigribarbis and performed comparative genomic analyses across 11 dipteran species using a unified pipeline. The 852.9 Mb assembly achieved high contiguity and completeness, with a scaffold N50 of 147.7 Mb and a Benchmarking Universal Single-Copy Orthologs (BUSCO) score of 99.5%. Computational Analysis of gene Family Evolution (CAFE5) analysis identified 273 expanded and 300 contracted gene families in C. nigribarbis. The gene families expanded in C. nigribarbis were enriched in innate immune defense, and the gene families involved in lipid metabolism- and transport-related processes were contracted. In contrast, gene families involved in lipid metabolism- and transport-related processes were expanded in the closely related C. vomitoria. Notably, the same lipid metabolic process showed opposite patterns of gene family evolution between the two species. Transcriptomic profiling of these expanded genes further confirmed active antimicrobial defense mechanisms, supported by stage-specific expression patterns and local tandem duplications. These findings provide a robust genomic foundation for C. nigribarbis and reveal contrasting evolutionary trajectories in immune and metabolic networks that may underlie ecological and physiological divergence within Calliphora.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genomics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "组装C. nigribarbis高质量基因组并比较11种双翅目，揭示免疫与脂代谢基因家族演化及物种间相反轨迹。",
+    "innovation": "生成C. nigribarbis高质量de novo基因组（scaffold N50 147.7 Mb，BUSCO 99.5%） | 以统一流程比较11种双翅目物种的基因家族演化 | 发现近缘丽蝇间同一脂代谢过程基因家族呈相反演化，并验证免疫防御相关扩张基因表达",
+    "limitation": "未描述",
+    "study_object": "C. nigribarbis（冬活动丽蝇） + 未描述样本类型 + 基因组de novo组装、比较基因组学、转录组分析",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.06.771789",
+    "topic_hits": [
+      "genome assembly"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.06.771694",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.06.771694",
+    "title": "Mechanistic community modeling reconstructs and predicts drug-microbiome-drug interactions in the human gut",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-07",
+    "authors": "Cumbo; F.; Raubenolt; B.; Joshi; J.; Katzenmeyer; N.; Isayan et al.",
+    "abstract": "The gut microbiome is a hidden pharmacological organ that chemically transforms a vast array of oral medications. Simultaneously, many non-antibiotic drugs exert potent off-target antibacterial effects, fundamentally reshaping the microbial community. The intersection of these two phenomena creates drug-microbiome-drug interactions (DMDIs), wherein one drug alters the microbiome to change the metabolism of a co-prescribed drug. Because these complex interactions evade classical liver-centric drug interaction models, and the combinatorial space of co-prescriptions is prohibitive for purely wet-lab discovery, mechanistic in silico triage is urgently needed. Here, we present a composable, genome-scale dynamic flux balance analysis framework (ODE) that predicts emergent community drug metabolism from existing genomes, measured enzyme kinetics, and drug susceptibility profiles. By introducing a generalized drug-transformation ecology layer that couples Michaelis-Menten kinetics to enzyme-carrying microbial guilds, our framework translates known single-organism parameters into dynamic community fluxes. Across a public benchmark of 1,480 well-characterized interactions, including digoxin inactivation and irinotecan reactivation, the model accurately recovers the direction of gut drug metabolism (AUROC=0.722). We applied this approach to mechanistically reconstruct a clinically critical DMDI: the interaction between the COMT inhibitor tolcapone and levodopa. Our model quantitatively reproduces how tolcapone's off-target iron sequestration starves susceptible commensals, driving the competitive release of the iron-independent Enterococcus faecalis and subsequently increasing emergent microbial levodopa decarboxylation by 1.38-fold (+38%) in silico. Mechanism decomposition confirms that both the iron competition and the shared carrying capacity are necessary to drive this emergent loss. Furthermore, we demonstrate that this framework identifies and quantifies the DMDI-susceptible sub-population directly from pre-treatment gut metagenomes across a 724-subject Parkinson's disease cohort (490 patients and 234 controls), revealing that a standard static gene-abundance marker mis-stratifies patient liability. Finally, we deploy in silico consortium design to nominate an iron-independent commensal keystone capable of suppressing the levodopa-degrading bloom, reducing predicted tolcapone-induced excess drug loss by 45%. By capturing the ecological dynamics of drug-induced competitive release, ODE establishes a predictive triage layer for clinical pharmacomicrobiomics, enabling the rational prioritization of combinatorial interactions and the design of personalized co-prescription strategies. Moving from reconstruction to prospective discovery, we combine experimental ex vivo human fecal community measurements (27- to 29-fold Eggerthella lenta suppression under high-dose entacapone) with a three-guild iron-competition layer to predict an unreported DMDI in which iron-chelating COMT inhibitors reduce [4Fe-4S]-dependent Cgr2 digoxin inactivation and raise digoxin exposure over an analytic transit timescale on the order of a week.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "构建可组合基因组尺度动态通量平衡模型，预测药物-微生物组-药物相互作用，并在帕金森病队列和粪菌实验中应用。",
+    "innovation": "提出可组合的基因组尺度动态通量平衡分析框架，将米氏动力学与载酶微生物功能群耦合以预测群落药物代谢 | 机制重建托卡朋-左旋多巴相互作用，发现铁竞争驱动粪肠球菌竞争释放并使左旋多巴脱羧增加38%，并从治疗前宏基因组识别易感亚群 | 通过计算机模拟菌群设计提名铁非依赖关键菌使托卡朋所致额外药物损失降低45%，并预测恩他卡朋-地高辛未报道相互作用",
+    "limitation": "未描述",
+    "study_object": "人类肠道 + 肠道微生物组/粪便样本 + 基因组尺度动态通量平衡分析与宏基因组测序",
+    "disease": "帕金森病",
+    "sample_size": "n=724（490例帕金森病患者，234例对照）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.06.771694",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbial community",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.08.31.748414",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.08.31.748414",
+    "title": "Sub-unitary constitutional telomere retention across human cancers exposes the tumour - normal ratio fallacy",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-07",
+    "authors": "Dutta; S.",
+    "abstract": "Tumour telomere length is routinely interpreted as an intrinsic somatic property of malignant cells -- or divided by matched-normal telomere length to isolate tumour-specific shortening. Both conventions rest on an untested quantitative premise: how much of a patient's constitutional telomere baseline survives malignant transformation. Across seven non-overlapping cohorts comprising 4,938 patients, tumour telomere length retains a consistent, strictly sub-unitary fraction of constitutional length (hierarchical random-slope REML {beta} = 0.451, I2 = 0.0%, P = 1.1 x 10-38; positive in 41 of 42 cancer types). Overidentified instrumental-variables models ({beta}Age-IV = 0.521, P({beta} < 1) = 2.1 x 10-5; 9/9 specifications passing Hansen's J test), exact tissue-source-site and plate batch controls, three-compartment leukocyte falsification, 653 zero-admixture single-cell whole-genome colonies (age-adjusted partial r = +0.77, P = 0.044; non-malignant clonal haematopoiesis control {beta} = 1.17, P = 0.0011) and 79 multi-region renal tumour sectors (subtype-adjusted spatial ICC = 0.542) demonstrate that this coupling is predominantly cell-intrinsic rather than measurement attenuation or stromal admixture. Across cancer lineages, retention is eroded by proliferative and mitotic-clock history (TERT, MKI67, SBS1), preserved in C3 inflammatory ecosystems and paediatric tumours, synchronised across matched blood and solid-tissue normals, and extinguished upon active telomere maintenance in childhood neuroblastoma. Because {beta} {approx} 0.45 < 1, naive tumour-normal ratios introduce an exact algebraic bias -(1 - {beta}){gamma}nTL and waste 8-14% of effective sample size. This single distortion fabricates an adult age sign flip (96.5% theoretical, 96.9% simulated false-positive rate in TCGA), biases clinical short-telomere cutoffs by age, sex and African genetic ancestry, inflates immuno-oncology discoveries by 84%, and conceals protective host survival effects across prostate cancer and pan-cancer blood-normal cohorts. Replacing ratios with calibrated analysis of covariance -- gated by scale-invariant age-attrition quality control that exposes a 58-fold scale collapse in clinical exomes, depth-tail bias in low-pass sequencing and oral-microbiome corruption in saliva genomes -- unmasks conserved CDKN1A, PML, CHEK2 and CDKN2A (9p21) circuitry and is implemented in the open-source teloancova toolkit.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "cancer biology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "7个队列4938例癌症患者显示肿瘤端粒仅保留约45%体质基线，比值法引入偏倚，提出校准ANCOVA。",
+    "innovation": "发现跨42种癌症肿瘤端粒长度仅保留严格小于1的体质端粒分数（β≈0.45） | 通过IV模型、653个单细胞全基因组集落和79个肾肿瘤多区域样本证明该耦合主要为细胞内在而非测量衰减或基质混合 | 揭示肿瘤-正常比值法的代数偏倚，并提出校准ANCOVA及teloancova工具",
+    "limitation": "未描述",
+    "study_object": "人类癌症患者 + 肿瘤/配正常组织、血液、唾液 + 端粒长度定量、单细胞全基因组、多区域/低深度/外显子测序",
+    "disease": "多种人类癌症（42种癌症类型，包括前列腺癌和儿童神经母细胞瘤）；非恶性克隆性造血对照",
+    "sample_size": "7个非重叠队列共4,938例患者；653个零混合单细胞全基因组集落；79个多区域肾肿瘤扇区",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.08.31.748414",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.10.21.760772",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.10.21.760772",
+    "title": "ARG-PASS 2.0 expands global resistome surveillance to reveal previously unrecognized antibiotic resistance genes reaching the human gut",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-07",
+    "authors": "Bartrop; L.; Grenier; F.; Bielawski; J.; Rodrigue; S.; Haraoui et al.",
+    "abstract": "Antimicrobial resistance draws on a gene pool far larger than the determinants described in clinical isolates, yet how undescribed antibiotic resistance genes (ARGs) reach human microbiomes is largely inferred, because existing methods recover what resembles known enzymes or seldom validate or trace predictions. Here we introduce ARG-PASS 2.0, a structure-based method that identifies ARGs sharing little sequence identity with characterized enzymes, and outperforms six existing tools. Ten of 11 candidates from an Indian lake metagenome were functionally confirmed in Escherichia coli. Applied to MGnify and PLSDB, it identified 917 class B1 metallo-{beta}-lactamases (MBLs), with most divergent from known enzymes yet as widely distributed. After normalisation, engineered environments yielded the most novel diversity. Widespread MBL candidates in human microbiomes lie outside recognizable mobile elements, so their distribution tracks their bacterial hosts. Several of these occur in reported opportunistic pathogens, and could compromise antibiotic treatment. Chromosomally encoded ARGs in Bacillus sonorensis and B. licheniformis occurred in fermented soybean paste and in gut microbiomes of consuming populations. This work found that bacterial host ecology, not gene mobility alone, shapes how novel resistance reaches the human gut.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发基于结构的ARG-PASS 2.0，识别未描述ARG并追踪至人肠道，发现宿主生态而非仅移动性塑造传播。",
+    "innovation": "提出基于结构的ARG-PASS 2.0，可识别与已知酶序列相似度低的ARG，并优于6种现有工具 | 对印度湖水宏基因组11个候选中的10个在大肠杆菌中完成功能验证 | 应用于MGnify和PLSDB识别917个B1金属β-内酰胺酶并追踪其向人类肠道的传播",
+    "limitation": "未描述",
+    "study_object": "环境及人类宿主 + 湖水/发酵豆酱/肠道微生物组 + 基于结构的宏基因组分析",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.10.21.760772",
+    "topic_hits": [
+      "antibiotic resistance",
+      "antibiotic resistance genes?",
+      "antimicrobial resistance",
+      "args?\\b",
+      "metagenom\\w*",
+      "microbiom\\w*",
+      "resistome"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.03.771250",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.03.771250",
+    "title": "A novel chitosan hydrogel as Bacteriophage Carriers: Optimization, Characterization, and Antibiofilm Efficacy",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-07",
+    "authors": "Ahovan; Z. A.; Barry; E.; Psaltis; A. J.; Wormald; P.-J.; Awad et al.",
+    "abstract": "Bacterial biofilms contribute to chronic infections, including infected wounds where high antibiotic tolerance can cause treatment failure, infection relapse, and delayed healing. Bacteriophage therapy offers a promising alternative for biofilm associated infections, especially those involving antimicrobial resistant (AMR) strains. Herein, a chemically crosslinked chitosan-succinate-genipin (CS/GP) hydrogel is evaluated as a localized delivery system for Staphylococcus. aureus phages. Different concentrations of CS and genipin are used to fabricate a hydrogel with high biocompatibility for both phages and host cells. A genipin concentration of 0.03 (w/v %) provides optimal formulation, exhibiting 60 % swelling after 24 h and 90% degradation after 168 h and successfully entrapping phages (2.6 x 10^8 PFU/gram hydrogel) with sustained release over 72 h. Furthermore, human epithelial cells tolerate the hydrogel after 72 h of incubation time with >70% cell viability. The hydrogel loaded with phage cocktail reduces S. aureus biofilm viability by 4-log and biofilm biomass by 70 % (p < 0.0001), showing significant antibiofilm efficiency compared to both unformulated phage and untreated controls (p < 0.0001). These findings highlight that the genipin-CS hydrogel is a promising localised delivery system for phages with enhanced antibiofilm efficacy, emphasising its potential as a wound dressing for infected chronic wounds.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究优化并表征壳聚糖-琥珀酸-京尼平水凝胶作为金黄色葡萄球菌噬菌体局部递送系统，体外显示持续释放并显著降低生物膜活性。",
+    "innovation": "构建化学交联壳聚糖-琥珀酸-京尼平水凝胶用于噬菌体局部递送 | 确定0.03%京尼平为最优配方并实现72小时持续释放 | 载噬菌体水凝胶使金黄色葡萄球菌生物膜活性降低4个数量级、生物量降低70%",
+    "limitation": "研究采用体外生物膜和人上皮细胞评估，未涉及体内伤口感染模型",
+    "study_object": "感染性慢性伤口/金黄色葡萄球菌生物膜 + 人上皮细胞 + 壳聚糖水凝胶噬菌体递送系统（体外）",
+    "disease": "感染性慢性伤口；金黄色葡萄球菌生物膜感染",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.03.771250",
+    "topic_hits": [
+      "amr\\b"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.03.771216",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.03.771216",
+    "title": "Host dependencies for therapeutic Pseudomonas aeruginosa jumbo phages",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-07",
+    "authors": "Musunuri; S.; Yee; W.-X.; Yuping; L.; Choudhry; A.; Banta et al.",
+    "abstract": "Jumbo phages from the phiKZ-like family hold promise for antimicrobials due to their broad host range within P. aeruginosa. This study investigates the surface receptors and resistance evolution for model P. aeruginosa phage phiKZ and a closely related phage OMKO1 (oprM-knock out phage 1). OMKO1 in particular has been clinically prioritized due to its reported dependence on the OprM antibiotic efflux pump. Host genetic screens reveal that genes involved in type IV pilus and flagellar biosynthesis, along with various secondary factors like LPS, are required for phiKZ infection. Contrary to previous literature, drug efflux pump proteins did not emerge from independent genome-wide screens and targeted experiments revealed no dependence on OprM, MexAB, or homologous drug efflux pumps. Therefore OprM is not the primary receptor for OMKO1 or phiKZ. Phage-resistant mutants isolated under selection maintain antibiotic resistance but often lose or reduce twitching and swimming motility, and become resistant to other type IV pilus-specific phages. A type 2 secretion factor, XcpV, is also required for phage infection, likely due to a newly-identified role in flagellar and Type IV pilus function. Beyond cell-surface receptor mutations, a point mutation in protein chaperone GroEL blocks intracellular maturation of the proteinaceous phage nucleus assembled by this phage family. Therefore, OMKO1 resistance emerges readily and impacts the plaquing efficiency of unrelated phages, but does not rely on the OprM drug efflux pump under these conditions. These data highlight the difficulty in identifying truly receptor-orthogonal phages with desired evolutionary trade-offs for therapeutic applications.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究铜绿假单胞菌巨噬菌体phiKZ与OMKO1的宿主依赖和耐药演化，揭示其不依赖OprM且耐药伴随运动性代价。",
+    "innovation": "推翻OMKO1依赖OprM的既有观点，发现OprM、MexAB及同源外排泵均非主要受体 | 通过全基因组筛选和靶向实验揭示IV型菌毛、鞭毛生物合成、LPS及XcpV是phiKZ感染所需宿主因子 | 发现GroEL点突变可阻断该家族噬菌体蛋白性细胞核的胞内成熟",
+    "limitation": "OprM依赖性仅在本研究条件下评估；真正受体正交且具理想进化权衡的治疗性噬菌体难以鉴定",
+    "study_object": "铜绿假单胞菌与噬菌体phiKZ/OMKO1；全基因组遗传筛选和靶向实验",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.03.771216",
+    "topic_hits": [
+      "antibiotic resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.03.771240",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.03.771240",
+    "title": "A telomere-to-telomere genome assembly and agent-curated annotation of allotetraploid Lespedeza davurica illuminate rapid subgenome asymmetry and adaptive genome architecture",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-07",
+    "authors": "Li; Y.; Wang; J.; Zhang; J.; Cai; H.; Li et al.",
+    "abstract": "Young allotetraploid plants illuminate how merged subgenomes diverge, yet high homeolog similarity and retrotransposon bursts confound assembly and annotation. Here we report the first gap-free telomere-to-telomere (T2T) reference genome in Lespedeza with an agent-curated annotation for allotetraploid Lespedeza davurica cv. 'Jinnong No. 1' (2n = 42, AABB), a drought-resilient dryland perennial forage legume. Combining cytogenetics with HiFi, ultra-long nanopore, Illumina, and Hi-C data resolved 21 pseudochromosomes totaling 1,242.84 Mb (scaffold N50 = 62.36 Mb; QV = 50.14; k-mer completeness = 98.85%), Gold-grade subgenome LAI (20.39 and 21.02), and all 42 telomeres. To fix polyploid annotation defects at scale, we developed AnnoLens, a GLM-5.3-flash vision-language agent governed by a deterministic rule engine. Across 20 benchmark loci, AnnoLens outperformed GSAman against an independent reference (mean CDS Jaccard 0.735 vs. 0.641; median 25 s vs. 177 s), refining 67,021 loci to 67,742 primary genes (83,898 transcripts; BUSCO 99.6% embryophyta_odb10, 99.3% fabales_odb12). Despite recent progenitor divergence (~4.5 million years ago [Mya]) and allopolyploidization (4.5-0.7 Mya), subgenomes A (710.26 Mb) and B (532.58 Mb; fused chrB3) evolved <1 Mya LTR bursts, seven-tissue B-subgenome transcriptional dominance, and intra-nuclear centromere bifurcation (11 F1/F3 A cores with a 300-kb chrA4 hypomethylation dip vs. 4 F5 and 6 satellite-depleted Gypsy B cores). Scaffold-controlled comparison with desert L. potaninii (translocations reduced from 206 Mb to 2.7 Mb) isolated ancestral flavonoid expansions, chrB3/chrB5 inversions, NLR turnover, and a chrA6 HSP20 cluster, advancing polyploid biology and dryland forage breeding.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genomics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "本研究构建达乌里胡枝子首个无间隙T2T基因组并开发AnnoLens注释智能体，揭示异源四倍体亚基因组不对称与适应性结构。",
+    "innovation": "首次在胡枝子属构建无间隙T2T参考基因组并完成智能体辅助注释 | 开发AnnoLens视觉语言注释智能体，在基准位点优于GSAman并提升注释质量 | 揭示近期LTR爆发、B亚基因组七组织转录优势及核内着丝粒分叉等亚基因组不对称特征",
+    "limitation": "未描述",
+    "study_object": "干旱韧性的多年生饲用豆科植物达乌里胡枝子（Lespedeza davurica）'Jinnong No.1'；基因组与七组织转录组；细胞遗传学、HiFi、超长纳米孔、Illumina和Hi-C技术",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.03.771240",
+    "topic_hits": [
+      "genome assembly"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.03.770735",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.03.770735",
+    "title": "A non-metabolic role for the glucose transporter GLUT1 in N-Cadherin-dependent adhesion and fate in human radial glia",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-07",
+    "authors": "Al Naama; N.; Yatskar; N.; Wang; C.; Dyevich; C. E.; Fogelman et al.",
+    "abstract": "Glucose transporter 1 (GLUT1) is best known for its role in cellular metabolism, yet whether it contributes to cell-fate decisions through non-metabolic mechanisms is unexamined. We found that GLUT1, a canonical glucose transporter, localizes to adherens junctions in apical radial glia (aRG) in the human fetal cortex and cerebral organoids. GLUT1 co-precipitates with N-Cadherin, stabilizing junctional complexes and restricting premature differentiation. Genetic disruption of GLUT1 reduced apical N-Cadherin levels, impaired junction integrity, altered aRG polarity, and disrupted neurogenesis, effects rescued by restoring N-Cadherin. These defects were equivalent in heterozygous and homozygous organoids, whereas overt metabolic disruption occurred only upon complete loss of GLUT1. A patient variant in the GLUT1 C-terminus disrupted the N-Cadherin interaction, reduced apical N-Cadherin, and randomized aRG division polarity in patient-derived organoids. We reveal a non-canonical role for GLUT1 as a structural regulator of progenitor behavior and suggest that progenitor adhesion contributes early to GLUT1 Deficiency Syndrome.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "developmental biology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究发现GLUT1在人胎脑和类器官中与N-Cadherin互作，维持放射状胶质细胞黏附与极性，抑制过早分化。",
+    "innovation": "揭示GLUT1非代谢的结构性作用：定位黏附连接并稳定N-Cadherin连接复合体 | 发现GLUT1 C端患者变异破坏N-Cadherin互作并改变aRG分裂极性 | 提出祖细胞黏附异常可能早期参与GLUT1缺陷综合征",
+    "limitation": "未描述",
+    "study_object": "人类胎儿皮层和脑类器官（含患者来源类器官）中的放射状胶质细胞；遗传扰动、共沉淀与类器官实验",
+    "disease": "GLUT1缺陷综合征",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.03.770735",
+    "topic_hits": [
+      "args?\\b"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.08.21.26361050",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.08.21.26361050",
+    "title": "Human pangenome structural variation and improved disease association",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-07",
+    "authors": "Lin; J.; Gustafson; J. A.; Wertz; J.; Sui; Y.; Yoo et al.",
+    "abstract": "Long-read sequencing (LRS) and diploid genome assembly have enabled nearly complete structural variant (SV) discovery1,2. Using 293 nearly complete genomes, we characterize the full spectrum of genetic variation and show that while 99% of the variants between any two genomes are single-base-pair substitutions and small indels, 88% of the euchromatic variant base pairs are SVs, including insertions, deletions, duplications, and inversions. We identify 24 gene-rich regions subject to megabase-scale variation, 2,293 potentially unstable tandem repeats, and 890 novel expression quantitative trait loci associated with SVs in humans. Expanding to 1,218 LRS samples from the 1000 Genomes Project and applying a newly developed cross-platform breakpoint evaluation tool, BoostSV, we construct a nonredundant callset comprising 614,522 SVs. First, we demonstrate the utility of this population-level SV reference callset by filtering >99% of the common variation from 44 unsolved LRS probands from the Undiagnosed Diseases Network to discover likely disease-causing SVs. Second, we genotype 1,053 high-impact biallelic SVs from the pangenome callset in 232,090 samples from All of Us and discover 82 SVs with significant associations, including 24% where the SV is the lead variant. This publicly available pangenome SV resource will drive new disease associations and further our understanding of the missing heritability of human genetic disease.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genetic and genomic medicine"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "利用长读长测序和二倍体组装构建人类泛基因组SV图谱，并在未确诊疾病和All of Us队列中验证疾病关联。",
+    "innovation": "开发跨平台断点评估工具BoostSV并构建614,522个SV的非冗余泛基因组参考集 | 鉴定24个兆碱基尺度变异基因富集区、2,293个潜在不稳定串联重复及890个新的SV相关eQTL | 在All of Us中鉴定82个显著关联SV，其中24%的SV为lead variant",
+    "limitation": "未描述",
+    "study_object": "人类全基因组样本 + 长读长测序（LRS）、二倍体基因组组装及BoostSV",
+    "disease": "人类遗传病；未确诊疾病",
+    "sample_size": "293例近乎完整基因组；1,218例LRS样本；44例未确诊疾病先证者；232,090例All of Us样本",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.08.21.26361050",
+    "topic_hits": [
+      "genome assembly"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.05.28.26354339",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.05.28.26354339",
+    "title": "High-dimensional Characterization of Genome-Environment Fitness Landscapes in Klebsiella pneumoniae",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-07",
+    "authors": "Zhou; G.; Williams; G.; Milner; M. T.; Hirayban; R.; Alosaimi et al.",
+    "abstract": "Background Bacterial fitness is shaped by interactions between genomic variation and environmental context, yet the extent to which genome sequence can explain and predict fitness across diverse environments remains unclear. In the clinically important pathogens of Klebsiella pneumoniae, a leading cause of hospital-acquired infections, this question is particularly pressing. Despite extensive genomic characterization, we still lack a systematic understanding of how genome-wide variation translates into fitness across diverse environments in K. pneumoniae. Methods We filled this gap by profiling a systematic collection of 1,462 clinical K. pneumoniae complex isolates across 214 diverse environmental and pharmacological stress conditions using high-throughput chemical genomics. Fitness was quantified from colony growth and integrated with whole-genome sequencing data. Genome-wide association analyses identified genetic determinants of fitness, and machine learning models incorporating genomic features were used to predict fitness. Results Fitness exhibited pronounced environment-dependent variation, with modest but significant concordance between genomic relatedness and phenotypic similarity. Genome wide association analyses identified canonical resistance determinants and mechanistically plausible candidate genes associated with fitness, with stronger association signals under antibiotic and stress-combination conditions than under non-antibiotic stresses. Resistance-associated determinants frequently exhibited positive fitness associations under antibiotic exposure and negative associations under certain non-antibiotic conditions, consistent with potential environment-dependent trade-offs. Virulence-associated fitness patterns were similarly context-dependent, although their sensitivity to population-structure adjustment limited evidence for independent fitness costs. Plasmid replicon carriage was associated with heterogeneous fitness responses across environments and bacterial lineages. Genomic prediction models achieved moderate performance across conditions (mean Spearman rho 961; = 0.26 +- 0.140 SD), with higher predictive accuracy under antibiotic and strong selective pressures. Population structure contributed strongly to prediction, while accessory genes and single-nucleotide polymorphisms (SNPs) provided additional condition-specific predictive information. Conclusion These findings highlight that bacterial fitness is an emergent property of genome environment interactions rather than a fixed attribute of genotype. This work establishes a unified high-dimensional genotype phenotype framework linking genomic variation to fitness across diverse conditions in a major pathogen, with broader implications for other pathogenic bacterial species.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genetic and genomic medicine"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "对1462株临床肺炎克雷伯菌在214种环境与药物胁迫下高通量测定适应度，结合全基因组关联与机器学习预测基因型-环境适应度景观。",
+    "innovation": "以1462株临床分离株×214种胁迫条件构建高维基因型-表型适应度图谱 | 整合化学基因组学、全基因组关联分析与机器学习实现跨环境适应度预测 | 揭示耐药与毒力决定簇的适应度效应呈环境依赖的权衡关系",
+    "limitation": "毒力相关适应度信号对群体结构校正敏感，难以确证其独立的适应度代价 | 基因组预测模型跨条件表现仅为中等（平均Spearman rho约0.26）",
+    "study_object": "临床宿主来源的肺炎克雷伯菌复合群临床分离株；高通量化学基因组学与全基因组测序",
+    "disease": "医院获得性感染",
+    "sample_size": "1,462株临床分离株，214种环境与药物胁迫条件",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.05.28.26354339",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.10.11.26364704",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.10.11.26364704",
+    "title": "Enhancing molecular and genomic approaches for Bordetella pertussis investigation and public health surveillance in Victoria, Australia",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-07",
+    "authors": "Sadeesh Kumar; L.; Sait; M.; Fachrul; M.; Judd; L. M.; Lacey et al.",
+    "abstract": "Bordetella pertussis is the main aetiological agent of pertussis (whooping cough), with a global resurgence in 2024. As pertussis diagnostics are predominantly based on molecular methods, cultured isolates are increasingly scarce, limiting culture-based surveillance. To address these challenges, this study evaluated culture-independent approaches for B. pertussis surveillance and their potential implementation in public health laboratory settings in Victoria, Australia. The Microbiological Diagnostic Unit Public Health Laboratory received 356 respiratory specimens that were PCR-positive for Bordetella spp. from diagnostic laboratories for characterisation during the 2024-2025 epidemic period. Culture-based approaches yielded only five B. pertussis isolates. Four culture-independent approaches were evaluated for B. pertussis characterisation: a real-time PCR assay for high-resolution Bordetella spp. differentiation (n=356), a multiplex PCR amplicon sequencing assay for lineage typing (n=38), a laboratory developed test on Panther Fusion System for detecting a macrolide resistance-associated mutation (n=92) and shotgun metagenomic sequencing (n=5). B. pertussis was detected in 330/356 specimens (92.7%; 95% CI: 89.5-95.0%), with the ptxP3 allele predominant among specimens subjected to lineage typing (35/38; 92.1%; 95% CI: 79.2-97.3%). The macrolide resistance-associated A2037G mutation in 23S rRNA gene was detected in 4/92 specimens (4.3%; 95% CI: 1.7-10.7%). Shotgun metagenomics detected B. pertussis in all five specimens that yielded isolates by culture, although genomic recovery was limited. Operational assessment and workflow integration highlighted method-specific strengths and limitations, informing potential implementation in public health laboratories. This study highlights the potential of integrated culture-independent approaches to strengthen B. pertussis surveillance and inform future workflow design amid limited culture availability.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "infectious diseases"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "评估培养非依赖方法用于百日咳鲍特菌监测，整合PCR、测序和宏基因组，支持公共卫生实验室应用。",
+    "innovation": "在2024-2025疫情期评估四种培养非依赖方法用于百日咳鲍特菌特征分析 | 在同一疫情期间比较培养与培养非依赖方法的监测表现 | 开展工作流整合与操作性评估以支持公共卫生实验室实施",
+    "limitation": "培养阳性菌株仅5株，鸟枪法宏基因组测序样本量仅5例且基因组回收有限",
+    "study_object": "人类/临床 + 呼吸道标本 + 实时PCR、多重PCR扩增子测序、Panther Fusion实验室自建检测和鸟枪法宏基因组测序",
+    "disease": "百日咳",
+    "sample_size": "n=356（呼吸道标本；子分析 n=38、n=92、n=5）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.10.11.26364704",
+    "topic_hits": [
+      "amplicon sequencing",
+      "metagenom\\w*",
+      "shotgun metagenomic"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.09.04.26362177",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.09.04.26362177",
+    "title": "Posttraumatic Stress Disorder Epigenome-Wide Association Studies in the Million Veteran Program",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-07",
+    "authors": "Beck; S. E.; Levey; D. F.; Galimberti; M.; Overstreet; C.; Chen et al.",
+    "abstract": "Genomic studies have improved our understanding of posttraumatic stress disorder (PTSD) biology. Epigenetic differences in DNA methylation can reflect environmental influences, which are critical in PTSD etiology, and may additionally differentiate between PTSD cases and controls or distinguish severity of PTSD symptoms. We conducted epigenome-wide association studies (EWAS) of PTSD in 22,141 subjects from the United States V.A. Million Veteran Program (MVP), using the PTSD Checklist (PCL-C), including 17,674 European ancestry (EUR), 3,430 African ancestry (AFR), and 1,037 admixed American descent (AMR) individuals. We evaluated the 17-item PCL-C and its symptom subdomains (re-experiencing, avoidance, and hyperarousal) and used our previously-reported algorithmically-defined PTSD diagnoses validated against clinical records. There were 9,413 total cases of Lifetime PTSD and 27,257 controls, with 5,184 cases and 19,382 controls in EUR, 3,095 cases and 6,240 controls in AFR, and 1,134 cases and 1,635 controls in AMR. We identified a total of 272 epigenome-wide-significant associated CpG sites across all PTSD traits, or 28 after adjusting for smoking status. We replicated 5 out of 11 CpG sites reported in a prior (Psychiatric Genomics Consortium) PTSD EWAS. There was significant enrichment of genes downregulated in somatostatin interneurons and of genes expressed in GABAergic interneurons. Regression analyses showed that PTSD case status was significantly correlated with accelerated DNA methylation aging. Contrary to previous PTSD EWAS findings, smoking status stratification suggested that the association between PTSD and methylation of the AHRR gene may be confounded by smoking status. This is the largest-scale PTSD EWAS in multiple ancestries and the first large PTSD EWAS on symptom severity. We replicate findings from previous EWAS and greatly extend knowledge of the epigenetics of PTSD.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genetic and genomic medicine"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "在百万退伍军人计划中开展多祖源PTSD表观基因组关联研究，发现多个甲基化位点及与甲基化衰老加速相关。",
+    "innovation": "迄今最大规模的多祖源PTSD EWAS | 首个针对PTSD症状严重程度的大规模PTSD EWAS",
+    "limitation": "未描述",
+    "study_object": "人类退伍军人 | 未描述样本类型 | DNA甲基化全表观基因组关联研究（EWAS）",
+    "disease": "创伤后应激障碍（PTSD）",
+    "sample_size": "n=22,141（EUR 17,674、AFR 3,430、AMR 1,037）；Lifetime PTSD 9,413例、对照27,257例",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.09.04.26362177",
+    "topic_hits": [
+      "amr\\b"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.06.05.26354997",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.06.05.26354997",
+    "title": "Multi-ancestry genome-wide association study and meta-analysis of stimulant use disorder reveals biology and relationships to other psychiatric disorders",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-07",
+    "authors": "Beck; S. E.; Deak; J. D.; Levey; D. F.; Ge; T.; Jeffries et al.",
+    "abstract": "Stimulant use disorder (StimUD) is a significant public health problem, but genetic studies have been limited by small sample sizes. We conducted genome-wide association studies (GWAS) of StimUD in the Million Veteran Program (MVP) and All of Us (AOU), followed by meta-analysis with FinnGen and 10 additional datasets, for a total of 709,369 individuals (Ncases=33,977, Ncontrols=675,392) in four broad ancestry groups: European (EUR) (Ncases=22,564, Ncontrols=624,672), African (AFR) (Ncases=7,574, Ncontrols=34,189), Admixed American (AMR) (Ncases=3,657, Ncontrols=15,698), and East Asian (EAS) (Ncases=182, Ncontrols=833). Population-specific SNP heritability was 6.1% in EUR and 2.4% in AFR. We discovered a total of 19 genome-wide-significant loci, six in EUR, including DRD2*rs5794864, P=7.32E-10, one in AFR, five in a multi-ancestry meta-analysis, including CHRNA5*rs55781567, P=3.27E-9, two in a male-only meta-analysis, including FTO*rs8057044, P=9.50E10-9, and five in a meta-analysis of sex-stratified results. In a hold-out AOU subsample (NEUR=18,841, NAFR=12,263, NAMR=9,739), ancestry-specific polygenic risk scores were significantly associated with StimUD in EUR (OR=3.28, 95% confidence interval (CI)=2.89-3.71) and AMR (OR=2.01, 95% CI=1.71-2.37). Transcriptome-wide association studies, fine-mapping, and colocalization analyses prioritized additional genes (e.g., GPX1, BSN). Genetic correlation, Mendelian randomization, and causal mixture analyses revealed relationships with other substance use and use disorder phenotypes, including cannabis use disorder (rg=0.94, P=5.43E-237) and opioid use disorder (rg=1.01, P=4.40E-107), and other psychiatric traits, including anxiety, depression, neuroticism, and attention-deficit/hyperactivity disorder. This is the first well-powered GWAS of StimUD, and it offers significant insights into disease biology.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genetic and genomic medicine"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "对兴奋剂使用障碍开展多祖先全基因组关联研究与荟萃分析，发现19个显著位点并揭示其与其他精神疾病的关系。",
+    "innovation": "首个样本量充足的兴奋剂使用障碍全基因组关联研究 | 纳入四个祖先群体开展多祖先GWAS与荟萃分析 | 结合TWAS、精细定位和共定位分析优先识别候选基因",
+    "limitation": "未描述",
+    "study_object": "人类多祖先人群 + 兴奋剂使用障碍病例与对照 + 全基因组关联研究与荟萃分析",
+    "disease": "兴奋剂使用障碍（并涉及大麻使用障碍、阿片使用障碍、焦虑、抑郁、神经质、注意缺陷多动障碍等相关表型）",
+    "sample_size": "总样本709,369例（病例33,977例，对照675,392例）；验证子样本NEUR=18,841、NAFR=12,263、NAMR=9,739",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.06.05.26354997",
+    "topic_hits": [
+      "amr\\b"
+    ]
+  }
+]
