@@ -1,0 +1,808 @@
+[
+  {
+    "uid": "pmid:43155057",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43155057/",
+    "pmid": "43155057",
+    "title": "Signaling pathways and therapeutic advances in obesity and metabolic syndrome.",
+    "doi": "10.1038/s41392-026-03114-4",
+    "journal": "Signal transduction and targeted therapy",
+    "issn": "2059-3635",
+    "journal_issn": "2059-3635",
+    "pub_date": "2026-12-09",
+    "authors": "Xu Yujie; Li Ruirui; Wang Xiaoyu; Chen Mengxue; Xiong Jingyuan et al.",
+    "abstract": "Metabolic syndrome (MetS), characterized by the cooccurrence of obesity, hyperlipidemia, hyperglycemia, and hypertension, represents a major public health burden with multifactorial etiologies and interconnected pathomechanisms. We advocate conceptualizing MetS as a unified clinical entity, enabling prevention and treatment strategies based on core mechanisms rather than individual components. This review systematically examines pathophysiological interplay in MetS, diagnostic criteria, and the molecular mechanisms of the disease, including insulin signaling, adipokine regulation, inflammatory pathways, AMP-activated protein kinase activation, gut-brain axis communication, and epigenetic modifications. We further discuss integrated clinical management, combining nutritional and lifestyle interventions, pharmacotherapy, and metabolic surgery, paying attention to special populations across age groups and metabolic phenotypes. Recent therapeutic advances (glucagon-like peptide-1 receptor agonists, multi-incretin agonists, sodium-glucose cotransporter-2 inhibitors, etc.) have demonstrated substantial efficacy in reducing weight and improving metabolic function and are complemented by emerging gut microbiome-targeted, RNA-based, and gene-editing therapies. Integrating precision nutrition with these therapies, along with multiomics platforms encompassing genomics, proteomics, metabolomics and microbiomics, reflects a broader paradigm shift toward precision medicine and is expected to enhance patient stratification and therapeutic personalization. In the future, the use of multidimensional biomarkers and rational combinatorial strategies and safe clinical translation of mechanistic insights should be prioritized to improve the effective individualized management of obesity and MetS and help alleviate the escalating global burden they pose.",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "article_type": "综述",
+    "mesh_terms": [
+      "Humans",
+      "Metabolic Syndrome",
+      "Obesity",
+      "Signal Transduction",
+      "Gastrointestinal Microbiome"
+    ],
+    "keywords": [],
+    "summary_zh": "本文综述代谢综合征作为统一临床实体的病理机制、诊疗进展及精准医学整合策略。",
+    "innovation": "提出将代谢综合征视为统一临床实体，基于核心机制而非单一组分制定防治策略 | 整合精准营养与基因组学、蛋白质组学、代谢组学、微生物组学等多组学平台以推动精准医学和个体化治疗 | 讨论肠道微生物靶向、RNA疗法和基因编辑等新兴治疗方向",
+    "limitation": "未描述",
+    "study_object": "人类 + 样本类型未描述 + 综述（整合多组学平台）",
+    "disease": "肥胖、代谢综合征、高脂血症、高血糖、高血压",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-09"
+  },
+  {
+    "uid": "pmid:43152848",
+    "source": "europepmc",
+    "pmid": "43152848",
+    "doi": "10.1080/19490976.2026.2773819",
+    "title": "Gut microbiota, IgA and amino acid metabolism in host health",
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-08",
+    "authors": "Li K; Wu J; Zhao W; Wang C; Jin S et al.",
+    "abstract": "IgA-coated bacteria are increasingly recognized as contributors to intestinal immune and metabolic homeostasis. Advances in understanding IgA-microbe-host interactions have deepened our knowledge of their roles in intestinal health. Crucially, IgA-mediated ecological selection may enrich microbial communities with distinct functional traits, including amino acid metabolic potential. Host amino acid metabolism regulates the diversity and function of the microbiota as well as mucosal and systemic immunity. Existing research suggests potential connections among intestinal IgA, microbial amino acid metabolism, and gut homeostasis. Integrating the molecular mechanisms and evolutionary adaptations of host-microbe interactions, we propose an ecological framework linking IgA-mediated microbial selection, amino acid metabolism, and host immunity. This framework may provide new perspectives for targeted interventions in inflammatory diseases and cancer.",
+    "pub_types": [
+      "Review",
+      "Journal Article"
+    ],
+    "article_type": "综述",
+    "keywords": [
+      "Amino acids",
+      "Microbial ecology",
+      "Host Immunity",
+      "Immunoglobulin A (Iga)",
+      "Iga-coated Bacteria"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "综述提出连接IgA介导微生物选择、氨基酸代谢与宿主免疫的生态框架，并展望炎症性疾病和癌症干预。",
+    "innovation": "提出连接IgA介导的微生物选择、氨基酸代谢与宿主免疫的生态框架 | 整合宿主-微生物相互作用的分子机制与进化适应 | 为炎症性疾病和癌症的靶向干预提供新视角",
+    "limitation": "未描述",
+    "study_object": "宿主肠道 + 微生物群/IgA包被细菌 + 未描述技术类型",
+    "disease": "炎症性疾病和癌症",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152848/",
+    "topic_hits": [
+      "microbial communities",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "pmid:43152607",
+    "source": "europepmc",
+    "pmid": "43152607",
+    "doi": "10.1080/19490976.2026.2773899",
+    "title": "Akkermansia muciniphila modulates age-associated T-cell homeostasis through taurine-associated metabolic and trafficking pathways",
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-08",
+    "authors": "Zhang Y; Xia T; Chen G; Chang M; Lu Z et al.",
+    "abstract": "Age-associated immune remodeling involves progressive disruption of T-cell homeostasis, yet the role of <i>Akkermansia muciniphila</i> (<i>A. muciniphila</i>) in this process remains unclear. Here, we investigated its potential contribution by integrating 16 Asian human metagenomic cohorts (2,230 individuals), lifespan-scale quantitative metagenomics in mice, microbial interventions, single-cell RNA sequencing, multi-omics analyzes, hepatic organoids, and functional experiments. Cross-species analyzes revealed age-associated patterns of <i>A. muciniphila</i> abundance, with relatively higher levels in selected older populations. Exploratory single-cell analysis of pooled samples suggested alterations in naïve CD4⁺ T cells and KLF2-S1PR1-associated transcriptional programs. Independent flow cytometry further demonstrated higher circulating naïve CD4⁺ T-cell proportions following <i>A. muciniphila</i> administration in aging mice. Metabolomic analyzes identified increased circulating taurine following <i>A. muciniphila</i> administration. Its extracellular vesicles (EVs) were associated with <i>N</i>-acetylcysteine (NAC), while NAC treatment increased CDO1 protein abundance and intracellular taurine levels in hepatic organoids, suggesting a potential link between EV-associated metabolites and host taurine regulation. In Jurkat cells, taurine reduced FOXO1 acetylation, promoted nuclear FOXO1 accumulation, and enhanced KLF2-S1PR1-associated signaling. Taurine also enhanced S1P-directed migration, which was attenuated by KLF2 knockdown or SIRT1/FOXO1 inhibition. Primary naïve CD4⁺ T cells from aged mice further supported taurine-associated changes in FOXO1 nuclear localization and KLF2-S1PR1 signaling. Importantly, <i>β</i>-alanine treatment in aged mice reduced circulating taurine and attenuated the increases in naïve CD4⁺ T-cell proportions associated with <i>A. muciniphila</i> and EV administration. Together, these findings support a potential microbiota-metabolite-immune regulatory relationship linking <i>A. muciniphila</i>-associated taurine remodeling to FOXO1-KLF2-S1PR1-associated signaling and circulating naïve CD4⁺ T-cell homeostasis during aging.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "Taurine",
+      "Immunosenescence",
+      "Extracellular Vesicles",
+      "Akkermansia Muciniphila",
+      "T-cell Trafficking",
+      "T-cell Homeostasis"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "研究整合人群与小鼠多组学及功能实验，发现阿克曼菌经牛磺酸相关代谢和迁移通路影响衰老T细胞稳态。",
+    "innovation": "整合16个亚洲人群宏基因组队列与小鼠全生命周期定量宏基因组、单细胞RNA测序、多组学、肝类器官及功能实验 | 支持阿克曼菌相关牛磺酸重塑与FOXO1-KLF2-S1PR1信号及衰老初始CD4⁺ T细胞稳态的潜在联系 | 通过β-丙氨酸干预验证牛磺酸在阿克曼菌/胞外囊泡效应中的作用",
+    "limitation": "单细胞分析为探索性且基于混合样本",
+    "study_object": "亚洲人群宏基因组队列、衰老小鼠、循环初始CD4⁺ T细胞、肝类器官及Jurkat细胞；宏基因组、单细胞RNA测序、多组学与功能实验",
+    "disease": "衰老相关T细胞稳态改变",
+    "sample_size": "16个亚洲人群宏基因组队列，共2,230人",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152607/",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "pmid:43147705",
+    "source": "europepmc",
+    "pmid": "43147705",
+    "doi": "10.1080/19490976.2026.2773940",
+    "title": "Enterotoxigenic Bacteroides fragilis exacerbates alcoholic liver disease progression through kynurenine‑mediated AMPK signaling inhibition and retinoic acid depletion",
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-07",
+    "authors": "Zhang DY; Chen R; Du Y; Chen C; Huang Y et al.",
+    "abstract": "Alcoholic liver disease (ALD) pathogenesis involves gut microbiota dysbiosis, but specific pathobionts and mechanisms remain understood. This study investigated the role of <i>enterotoxigenic Bacteroides fragilis (ETBF)</i> in ALD progression. We recruited 25 healthy controls and 50 ALD patients (28 with alcoholic fatty liver, 22 with alcoholic cirrhosis) for metagenomic and metabolomic analyses. Mechanistic validation employed fecal microbiota transplantation (FMT), <i>ETBF</i> monocolonization, and metabolite interventions in ethanol-fed mice, complemented by <i>in vitro</i> studies including siRNA-mediated knockdown. ALD patients exhibited marked ETBF enrichment and depletion of SCFA-producing bacteria. Fecal SCFAs were decreased and inversely correlated with liver injury markers. Serum metabolomics identified 128 dysregulated metabolites, including 9,10-DHOME and lysophosphatidylcholines. Multi‑omics integration pointed to the tryptophan-kynurenine-retinoids pathway. FMT from ALC patients or <i>ETBF</i> monocolonization exacerbated alcohol-induced liver injury, steatosis, inflammation, and fibrosis in mice. Mechanistically, <i>ETBF</i> upregulated hepatic and colon IDO1 via TNF-α, increasing kynurenine production. Kynurenine exerted dual hepatotoxic effects: inhibiting AMPK phosphorylation to promote lipid accumulation, and inducing CYP26A1 to accelerate retinoic acid (RA) catabolism. RA deficiency derepressed PPARγ transcription, activating hepatic stellate cells and driving fibrogenesis. siRNA‑mediated knockdown of IDO1 attenuated ETBF‑induced kynurenine production, while CYP26A1 knockdown reduced lipid accumulation. Exogenous kynurenine recapitulated these effects, while RA supplementation attenuated steatosis and fibrogenesis. Anti-TNF-α or Talarozole alleviates <i>ETBF</i>-induced pathology. Targeted serum metabolomics revealed retinol depletion in ALD patients, correlating negatively with ETBF abundance and liver injury markers. <i>ETBF</i> is associated with ALD progression through IDO1/kynurenine/CYP26A1/RA/PPARγ cascade, suggesting a potentially novel mechanism and offering multiple candidate therapeutic targets.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "Retinoic acid",
+      "Kynurenine",
+      "Alcoholic Liver Disease",
+      "Gut Microbiota",
+      "Enterotoxigenic Bacteroides Fragilis"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "结合患者多组学与小鼠实验，发现ETBF经犬尿氨酸抑制AMPK并耗竭视黄酸促进酒精性肝病。",
+    "innovation": "明确ETBF在ALD患者中富集，并通过FMT和单菌定植证实其加重酒精性肝损伤 | 揭示IDO1/犬尿氨酸/CYP26A1/视黄酸/PPARγ级联介导ETBF促ALD的新机制 | 提出抗TNF-α或Talarozole等候选治疗靶点",
+    "limitation": "未描述",
+    "study_object": "人类ALD患者与健康对照的粪便和血清 + 宏基因组/代谢组；乙醇喂养小鼠 + 粪菌移植/ETBF单菌定植/代谢物干预",
+    "disease": "酒精性肝病（酒精性脂肪肝、酒精性肝硬化）",
+    "sample_size": "25例健康对照和50例ALD患者（28例酒精性脂肪肝、22例酒精性肝硬化）",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147705/",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "pmid:43147643",
+    "source": "europepmc",
+    "pmid": "43147643",
+    "doi": "10.1080/19490976.2026.2772261",
+    "title": "Sustained prebiotic exposure from young adulthood into middle-age shapes microbial metabolism and microglial redox state to maintain social reward-related behavior during aging",
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-07",
+    "authors": "Daliri EB; Vijaya AK; Mingaila J; Kunevičius A; Burokas A.",
+    "abstract": "Aging is associated with increased risk of affective disorders such as social anhedonia, which are linked to neuroinflammation, oxidative stress in microglia, and gut microbiota dysbiosis. Meanwhile, the mechanistic links between age-related changes in gut microbial function and mood-related behaviors remain poorly understood. Moreover, effective strategies to prevent these age-associated neurobehavioral impairments are lacking. In this study, we demonstrated that feeding mice with prebiotics at young adulthood suppresses loss of reward-related behavior in mid-life. Continuous prebiotic consumption from two months of age significantly prevented depletion of <i>Lachnospiraceae</i> and <i>Muribaculaceae</i> while promoting the levels of <i>Bifidobacterium</i> species. This gut microbiota modulation reduced oxidative stress in mice gut and brain relative to control mice. Prebiotic consumption modulated microbial genes involved in peptide, amino acid, carbohydrate, lipid, and secondary bile acid metabolism and their metabolites in the cecum. In the brain, prebiotic consumption enhanced expression of bile acid receptors TGR5 and FXR in the cortical region. Both unclassified <i>Muribaculaceae</i> and <i>Lachnospiraceae_bacterium</i> were negatively associated with microglia ROS, p-cresol sulfate, neurotoxic 1-deoxysphinganine and anhedonia-like symptoms. Taken together, our findings provide a comprehensive view of how prebiotic supplementation influences gut microbial structure and function to maintain social reward-related behavior.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "Aging",
+      "Oxidative stress",
+      "Dysbiosis",
+      "Gut Microbiota–brain Axis",
+      "Gut Bacteria Metabolism"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "研究对小鼠从年轻成年持续补充益生元至中年，发现其调节肠道菌群与代谢、降低氧化应激并维持社会奖赏相关行为。",
+    "innovation": "从2月龄起持续补充益生元至中年的小鼠干预设计 | 将肠道菌群/微生物代谢、脑胆汁酸受体与微胶质氧化状态及社会奖赏行为联系起来",
+    "limitation": "仅基于小鼠模型，摘要未描述人类或临床验证",
+    "study_object": "小鼠 + 肠道和脑组织/盲肠内容物 + 益生元干预及微生物组与代谢物分析",
+    "disease": "社会性快感缺失（social anhedonia）及快感缺失样症状",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147643/",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "pmid:41415462",
+    "source": "openalex",
+    "pmid": "41415462",
+    "doi": "10.1038/s41588-026-02869-4",
+    "title": "Plasma cell identity escape is associated with resistance to anti-BCMA T cell-redirecting therapy in multiple myeloma",
+    "journal": "Nature Genetics",
+    "issn": "1061-4036",
+    "journal_issn": "1061-4036",
+    "pub_date": "2026-12-08",
+    "authors": "Francesco Maura; Ciara Louise L. Freeman; Kylee H. Maclachlan; Marta Larráyoz; Marta Chesi et al.",
+    "abstract": "Chimeric antigen receptor T cell (CAR-T) and T cell engager (TCE) therapies targeting B cell maturation antigen (BCMA) are transforming treatment of multiple myeloma (MM), yet most patients eventually relapse despite strong initial responses. To address this unmet need, we performed whole-genome sequencing on MM cells from 102 patients treated with anti-BCMA CAR-T or TCE therapy. Suboptimal response was associated with high genomic complexity (for example, TP53 alterations) and mutations in genes regulating plasma cell identity. Single-cell RNA sequencing from 16 patients showed that MM cells from CAR-T nonresponders had high proliferation signatures, reduced BCMA ( TNFRSF17 ) expression and depleted plasma cell-associated transcriptional programs—a phenomenon we term ‘plasma cell identity escape.’ This profile correlated with CD8 T cell dysregulation, including increased activation and exhaustion. Preclinical MM mouse models functionally validated this evolution toward a more proliferative, lineage-divergent, therapy-resistant state. Together, these results comprehensively define the cellular and molecular mechanisms underlying primary resistance to anti-BCMA T cell redirecting therapies.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "通过102例全基因组测序、16例单细胞测序及小鼠模型，揭示浆细胞身份逃逸与抗BCMA治疗原发耐药相关。",
+    "innovation": "提出并命名“浆细胞身份逃逸”现象 | 整合全基因组测序、单细胞RNA测序与临床前小鼠模型验证耐药状态",
+    "limitation": "未描述",
+    "study_object": "多发性骨髓瘤患者及临床前小鼠模型 + MM细胞 + 全基因组测序/单细胞RNA测序",
+    "disease": "多发性骨髓瘤",
+    "sample_size": "102例患者（全基因组测序）；16例患者（单细胞RNA测序）",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41415462/",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.1038/s41467-026-80071-0",
+    "source": "openalex",
+    "pmid": "",
+    "doi": "10.1038/s41467-026-80071-0",
+    "title": "Genome-scale CRISPRi profiling reveals metabolic vulnerabilities of uropathogenic Escherichia coli in human urine",
+    "journal": "Nature Communications",
+    "issn": "2041-1723",
+    "journal_issn": "2041-1723",
+    "pub_date": "2026-12-08",
+    "authors": "Monica Ortelli; Rūta Prakapaitė; Antonia Müller; Solange Miele; Cinzia Fino et al.",
+    "abstract": "Urinary tract infections (UTIs) are among the most common infectious diseases, causing over 400 million cases and 260,000 deaths annually. Women are disproportionately affected, with ~50% experiencing at least one UTI and 20–30% suffering from recurrent infections. Uropathogenic Escherichia coli (UPEC), which accounts for ~75% of cases, employs diverse virulence factors to persist and evade host immunity. Rising antibiotic resistance is eroding treatment efficacy and highlights the urgent need for alternative therapeutic strategies. To uncover novel vulnerabilities under physiologically relevant conditions, we constructed a genome-wide CRISPR interference (CRISPRi) library in the UPEC reference strain E. coli CFT073 and systematically profiled gene fitness in rich media versus human urine. The screen revealed multiple pathways that are conditionally essential for UPEC growth in urine, including iron uptake, envelope maintenance, and the biosynthesis of arginine, methionine, and branched-chain amino acids. Notably, we identified acetolactate synthase (ALS) II as the dominant isoform supporting branched-chain amino acid synthesis in urine. Functional validation further demonstrated its druggability: introducing a specific point mutation overcame the protein’s intrinsic resistance to the ALS-targeting herbicide sulfometuron methyl, restoring sensitivity. These findings establish ALS II as a context-dependent metabolic vulnerability and indicate its potential as therapeutic target against UPEC.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "构建UPEC全基因组CRISPRi文库，比较人尿与富培养基中基因适应性，揭示尿中代谢脆弱点及ALS II靶点潜力。",
+    "innovation": "构建UPEC参考菌株CFT073全基因组CRISPRi文库并在人尿与富培养基中系统比较基因适应性 | 发现尿中条件必需的通路及ALS II主导支链氨基酸合成 | 通过点突变恢复ALS II对除草剂sulfometuron methyl敏感性，展示其可成药性",
+    "limitation": "仅在UPEC参考菌株CFT073及体外人类尿液中筛选，未涉及体内感染模型或临床菌株验证",
+    "study_object": "人类尿液 + UPEC参考菌株CFT073 + 全基因组CRISPRi Fitness筛选",
+    "disease": "尿路感染（UTIs），包括复发感染",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.1038/s41467-026-80071-0",
+    "topic_hits": [
+      "antibiotic resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.1038/s41467-026-80190-8",
+    "source": "openalex",
+    "pmid": "",
+    "doi": "10.1038/s41467-026-80190-8",
+    "title": "Molecular basis of enfumafungin inhibition and resistance in Candida glabrata β−1,3-Glucan synthase FKS1",
+    "journal": "Nature Communications",
+    "issn": "2041-1723",
+    "journal_issn": "2041-1723",
+    "pub_date": "2026-12-08",
+    "authors": "Ping Yang; Chu Qi; Shuchang Du; Xinlin Hu; Zhengkang Hua et al.",
+    "abstract": "β−1,3-Glucan synthase FKS1 is essential for fungal cell wall biogenesis and serves as a validated target of widely prescribed antifungal drugs. However, the molecular mechanism of pathogenic FKS1, its modes of inhibition, and the associated resistance mechanisms remain elusive, hindering the antifungal development. Here, we focus on Candida glabrata FKS1, a clinically relevant target frequently linked to antifungal resistance. We present cryo-EM structures of C. glabrata FKS1 in multiple detergent environments and in complex with the triterpenoid antifungal enfumafungin. Integrated functional studies reveal a key catalytic residue within the conserved ED motif and uncover structural adaptations to different membrane-mimetic environments, rationalizing FKS1’s sensitivity to its surrounding membrane context. Enfumafungin binds at the extracellular membrane leaflet of cgFKS1 transmembrane domain, engaging a convex surface separated from the cytosolic active site, consistent with its role as a non-competitive inhibitor. Further analyses identify key enfumafungin-binding residues from TM5-TM6 and elucidate the molecular basis of drug resistance in C. glabrata . Collectively, these findings offer mechanistic insights into pathogenic FKS1 function and inhibition, providing a molecular basis for the rational design of next-generation antifungal therapeutics.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "本研究通过冷冻电镜解析光滑念珠菌FKS1及其与enfumafungin复合物结构，结合功能实验揭示抑制与耐药机制。",
+    "innovation": "解析光滑念珠菌FKS1在多种去垢剂环境及与enfumafungin复合物中的冷冻电镜结构 | 发现ED基序关键催化残基并揭示FKS1对膜环境的结构适应 | 阐明enfumafungin在胞外膜小叶的非竞争性结合模式及TM5-TM6耐药相关结合残基",
+    "limitation": "未描述",
+    "study_object": "病原真菌光滑念珠菌 + FKS1蛋白 + 冷冻电镜结构解析及功能研究",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.1038/s41467-026-80190-8",
+    "topic_hits": [
+      "drug resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.04.771437",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.04.771437",
+    "title": "SARGENT: ARG-based modeling of complex traits across populations and through evolutionary time",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-08",
+    "authors": "Kuru; N.; Khalid; S.; Siepel; A.",
+    "abstract": "With recent advances in the reconstruction of ancestral recombination graphs (ARGs) for large human cohorts, new methods are emerging to leverage ARGs in the analysis of complex traits. It has been shown that ARGs can be naturally accommodated within the traditional framework of linear mixed models, but so far the role of the ARG has been limited to defining an improved genetic relatedness matrix. Here, we develop an ARG-based model for complex traits that unifies linear mixed models with Bayesian sparse regression. Our model, called SARGENT (Sparse ARG-based ENcoding of Traits), explicitly integrates observed genotypes and reconstructed local genealogies, allowing for both known and \"missing\" sources of heritability. We show by simulation that, given sufficiently accurate ARGs, SARGENT can offer improvements over state-of-the-art methods for genomic prediction from individual-level data when at least some causal variants are absent from the genotype matrix. ARG-based modeling additionally reveals that portability of trait prediction across ancestry groups is driven by older alleles, and that the \"allele age spectrum\" (AAS) of a trait predicts its portability. An analysis of several traits from All of Us shows that a summary-statistic extension of SARGENT offers competitive performance in biobank-scale trait prediction, and that the AAS differs substantially across traits. Altogether, these results show that joint modeling of SNPs and ARGs has the potential to improve genomic prediction and offer new insights into the evolutionary history of complex traits.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genetics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "提出联合SNP与ARG的复杂性状模型SARGENT，模拟和All of Us分析显示可改进基因组预测并揭示等位基因年龄谱。",
+    "innovation": "将线性混合模型与贝叶斯稀疏回归统一为基于ARG的复杂性状模型 | 显式整合观测基因型与重建的局部谱系，纳入已知和“缺失”的遗传力来源 | 提出等位基因年龄谱（AAS）并用于预测性状跨祖先群体的可移植性",
+    "limitation": "模拟中需足够准确的ARG才能体现优势 | 预测改进主要见于部分因果变异未包含在基因型矩阵时",
+    "study_object": "人类 + 个体水平基因型与重建局部谱系 + ARG统计遗传建模（线性混合模型+贝叶斯稀疏回归）",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.04.771437",
+    "topic_hits": [
+      "args?\\b"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.04.771238",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.04.771238",
+    "title": "GBS Typing Pipeline: Scalable, Portable Genomic Analysis for Streptococcus agalactiae Surveillance",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-08",
+    "authors": "Tsang; L. K. L.; Hung; H. C. H.; Javaid; N.; Choong; Z.; Khan et al.",
+    "abstract": "Abstract Background Streptococcus agalactiae (Group B Streptococcus, GBS) is one of the leading causes of neonatal sepsis and meningitis worldwide and is increasingly recognised as an important pathogen in adults, underscoring the need for global genomic surveillance. The imminent introduction of a vaccine marks a critical turning point in disease prevention. Whole-genome sequencing (WGS) has already proven to be a powerful tool for pathogen surveillance offering high-resolution insights into transmission, evolution, and response to clinical interventions. With vaccines on the horizon, genomic surveillance of GBS remains limited by the lack of standardised, scalable pipelines that integrate quality control, species validation, and typing analyses. The GBS Typing Pipeline addresses this gap by enabling reproducible, large-scale analysis of GBS genomic data. Its portability and user-friendly design facilitate adoption in public health and clinical laboratories, strengthening global capacity to monitor GBS epidemiology before and after vaccine introduction. We present a portable and scalable GBS Typing Pipeline for genome data analysis. The pipeline integrates modular quality control with species-specific typing modules for in silico serotyping, virulence markers including protein vaccine antigens detection, multilocus sequence typing, and inferred antimicrobial resistance for six antibiotics based on the presence or absence of known resistance determinants, including profiling of the penicillin-binding proteins, using Nextflow version 25.10.4. Methods We evaluated the pipeline using 24,784 GBS genomes from the Juno study, comparing its outputs with available phenotypic serotyping and antimicrobial susceptibility data. Runtime was assessed using a randomly selected subset of 500 genomes across three computational platforms. Results Phenotypic serotype data were available for 2,139 isolates, of which 2,030 were eligible for comparison after QC filtering and exclusion of non-comparable results. Serotype concordance was 92.3% (n = 1,873/2,030). Concordance between genotypic resistance predictions and phenotypic susceptibility results ranged from 89.4% to 99.1% across six antibiotics among 914 isolates. Processing 500 genomes required 1 h 56 min on a high-performance computing cluster, 15 h on an Apple M1 macOS platform and 21 h 32 min on a 16-core OpenStack instance. Conclusion The GBS Typing Pipeline provides a portable, scalable and containerised framework for genomic surveillance, that is well suited to large-scale datasets and serves as a model for adapting modular workflows to other bacterial pathogens.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发可移植、可扩展的GBS分型流水线，基于24,784株基因组验证分型与耐药预测一致性并评估运行效率。",
+    "innovation": "整合质控、物种验证与多种分型模块的可移植Nextflow流水线 | 支持大规模GBS基因组分析并评估跨平台运行效率",
+    "limitation": "表型验证仅覆盖部分分离株（血清型2,139株、耐药914株），未覆盖全部24,784株基因组",
+    "study_object": "宿主/环境未描述；无乳链球菌（GBS）基因组；全基因组测序数据；Nextflow分型流水线分析",
+    "disease": "新生儿败血症、脑膜炎",
+    "sample_size": "24,784株GBS基因组；血清型表型验证2,139株（可比2,030株）；耐药表型验证914株；运行时间评估500株",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.04.771238",
+    "topic_hits": [
+      "antimicrobial resistance",
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.04.771461",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.04.771461",
+    "title": "UniCon-IGS: A Reproducible Snakemake Workflow for Universal (3-domain) Amplicon Analysis with Internal Genomic Standards",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-08",
+    "authors": "Williams; N. L.; Bei; Q.; Jones-Kellett; A. E.; Raut; Y.; Fuhrman et al.",
+    "abstract": "Obtaining quantitative measurements of microscopic plankton in marine systems is critical for understanding how they impact global biogeochemical cycles. PCR amplicon sequencing is commonly used to quantify marine biodiversity, but methodological choices (PCR primers and size fractionation) often result in the separate quantification of Eukaryotes and Prokaryotes, despite being part of one interacting ecosystem. This separate quantification distorts our perspective of natural ecosystems, resulting in datasets that are not intercomparable. In addition, amplicon sequencing is often analysed only as relative abundances which are difficult to convert to absolute quantities. Recently, methods have been developed for 3-domain universal primers (515F-Y/926R) that simultaneously quantify Prokaryotes and Eukaryotes in one PCR assay. To improve access to bioinformatic methods for such datasets, we present UniCon-IGS - a fully reproducible snakemake implementation of a previously published bash workflow. To obtain a holistic ecosystem census, our pipeline corrects and merges 16S and 18S data into a 3-domain table and optionally applies internal genomic standard corrections to obtain absolute gene copies per unit sample. UniCon-IGS retains >70% of 18S sequences (compared to negligible recovery by standard pipelines), recovers mock communities as expected, and produces absolute abundances that agree with flow cytometry measurements. In addition, a newly devised web-interface simplifies configuration and database preparation, with presets enabling direct intercomparison with the Global rRNA Universal Metabarcoding of Plankton (GRUMP) database. In addition, we have designed UniCon-IGS to be easily modifiable (e.g. for different primers or internal standards), making it a tool of broad utility for scientists conducting metabarcoding assays.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发UniCon-IGS可重复Snakemake流程，整合16S/18S三域扩增子并以内标校正实现绝对定量。",
+    "innovation": "将已发表bash流程重构为完全可重复的Snakemake流程 | 整合16S/18S为三域表并可选内标校正获得绝对基因拷贝数 | 提供网页界面和GRUMP预设以简化配置并支持直接比较",
+    "limitation": "未描述",
+    "study_object": "海洋环境 + 浮游生物样本（含mock群落） + 三域扩增子测序与内标定量",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.04.771461",
+    "topic_hits": [
+      "amplicon sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.04.771530",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.04.771530",
+    "title": "MetaAlign: A multimodal foundation model for microbiome representation learning and host phenotype prediction",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-08",
+    "authors": "Zhang; F.; Zhao; Z.; Hu; K.; He; Y.; Sun et al.",
+    "abstract": "The gut microbiome is associated with host health and disease pathogenesis, providing a valuable basis for microbiome-based disease diagnosis and treatment response prediction. However, existing microbiome representation learning approaches have yet to fully exploit the complementary information encoded in taxonomic composition and functional pathways, limiting the joint characterization of microbial community structure and functional potential. Here, we present MetaAlign, a multimodal microbiome foundation model pretrained on 21,024 human gut metagenomic samples. MetaAlign employs a dual-branch transformer-based architecture to jointly encode taxonomic composition and functional pathway profiles through modality-specific masked pretraining and a unidirectional-guided cross-modal alignment strategy. Benchmark evaluations demonstrate that MetaAlign outperforms the single-modality foundation models MGM across six binary classification tasks, achieving an AUROC of 0.9521 for discriminating inflammatory bowel disease from other diseases. Specifically, MetaAlign identified microbiome features associated with immune checkpoint inhibitor treatment response, including Lactococcus, Lachnoclostridium, Hungatella, and Veillonella, as well as age-associated features such as Faecalibacterium and Akkermansia, consistent with previously reported microbiome signatures. By integrating self-supervised multimodal pretraining with downstream task-specific fine-tuning, MetaAlign establishes a foundation for applying microbiome foundation models to precision disease diagnosis, treatment response prediction, and host phenotype assessment.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "构建多模态基础模型MetaAlign，联合编码肠道菌群分类与功能通路，提升疾病诊断与表型预测。",
+    "innovation": "双分支Transformer架构联合编码分类组成与功能通路谱 | 模态特异性掩码预训练与单向引导跨模态对齐策略 | 基于21,024例人类肠道宏基因组样本预训练的多模态微生物组基础模型",
+    "limitation": "未描述",
+    "study_object": "人类宿主 + 肠道宏基因组样本 + 多模态基础模型（Transformer）",
+    "disease": "炎症性肠病；免疫检查点抑制剂治疗应答；年龄相关表型",
+    "sample_size": "n=21,024",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.04.771530",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbial community",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.02.769323",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.02.769323",
+    "title": "A calibrated Mash-distance window for prokaryotic genus delimitation across all type material",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-08",
+    "authors": "Estrada; K.; Sanchez-Reyes; A.",
+    "abstract": "Prokaryotic genome-based taxonomy has a well-defined operational species boundary, 95 % average nucleotide identity (ANI) (the so-called gold standard), but no equivalent for the genus in the alignmentfree distances used to screen large genome collections. Here, we calibrated a genus window in Mash distance across the entire prokaryotic type material, 30,209 genomes and 4.56 x 108 pairs, using a nearestneighbor approach. The precision of genus calls forms a plateau of [~]96% under the NCBI labels and [~]99.6% under the GTDB labels between distances of 0.07 and 0.13. Beyond this, each additional genus call costs an order of magnitude more precision. We therefore propose a genus window of 0.043 [&le;] d [&le;] 0.13. This window remains unchanged when sketch size are multiplied by a factor of 100. When Mash is replaced with an alignment-based ANI or protein sketch, the result lies well within the formal genus criteria (65% AAI and 50% POCP), which are only crossed at d {approx} 0.24-0.33. Relabelling with the GTDB removes 92 % of the residual genus errors, and every error below d = 0.05 is a nomenclatural conflict rather than a failure with metric. Therefore, cross-referencing with the List of Prokaryotic Names with Standing in Nomenclature is always recommended for challenging cases. The same data also serve as validation, placing the 95% ANI species standard at d = 0.043 rather than the established value of 0.05. They also correct the conversion to ANI = 1 - 1.12d. When applied unchanged to an independent revision of the Fusobacterium species, the cutoffs reproduce 176 of the 177 corrected species calls. For metagenome bins, the genus window survives to 3.4 % completeness whereas the species cutoff fails at 25 %. The result is stated as a decision rule with an explicit grey zone for arbitration by ANI, AAI or phylogenomics.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "校准原核生物属级Mash距离窗口，基于30,209个基因组，提出0.043≤d≤0.13并验证。",
+    "innovation": "基于全部原核模式材料校准Mash距离属级窗口 | 提出0.043≤d≤0.13属级判定窗及灰色区决策规则 | 校正95% ANI对应d=0.043和ANI=1-1.12d换算",
+    "limitation": "低于d=0.05的残余错误为命名冲突，需LPSN交叉核对；灰色区需ANI/AAI/系统发育组学仲裁",
+    "study_object": "原核模式材料基因组、Fusobacterium物种修订和宏基因组bin；Mash距离/ANI/蛋白sketch",
+    "disease": "无",
+    "sample_size": "n=30,209个基因组（4.56×10^8对）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.02.769323",
+    "topic_hits": [
+      "metagenom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.04.771407",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.04.771407",
+    "title": "Modeling ecological dynamics via multi-agent systems of microbial metabolism",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-08",
+    "authors": "Keen; Y.; Abid; A.; Noronha; A.; Ben Guebila; M.",
+    "abstract": "Metabolic interactions govern the assembly and dynamics of microbial communities. These interactions are studied computationally through genome-scale metabolic reconstructions which assemble an organism's biochemical reaction network from annotated genomes and curated databases. The capabilities of each organism are then predicted by optimizing flux through the resulting metabolic network using flux balance analysis (FBA) over a particular phenotype (growth, for example). In this work, we evaluated the capabilities of language models to replicate predictions of a genome-scale metabolic model, with each organism acting as an agent that chooses its exchange with its environment, which is represented by the model context. We first show that prompted single microbial agents were able to recover key metabolic capabilities quantitatively, albeit at a lesser precision than dynamic flux balance analysis (dFBA), over multiple query rounds. Subsequently, by fine-tuning an open-source model on flux envelopes drawn from 897 reconstructions, microbial agents outperformed metabolic models in predicting metabolite concentrations. Our analysis showed that fine-tuning produced flux distributions that are highly consistent with the constraints of the metabolic network at the level of individual reactions. Then, by scaling to bacterial communities, multi-agent systems correctly captured competition as the main driver of interactions in communities, and correctly modeled smooth network dynamics that transition through building, converging, and stabilizing of the community structure over time, which DyMMM (Dynamic Multispecies Metabolic Modeling), a framework based on dFBA, failed to capture. To do so, we built an observability and evaluation system that was derived from ecological theory and adapted to the multi-agent model setting. Taken together, we present a new framework for modeling microbial communities relevant to bioengineering and biomedicine by using multi-agent large language model systems constructed with domain-specific harnesses. We also propose fine-tuning on metabolic knowledgebases as a strategy to build accurate modeling tools for the prediction of intervention effects in microbial communities and for the design of synthetic communities.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "systems biology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究评估语言模型多智能体系统模拟微生物代谢与群落生态动态的能力，发现微调后优于代谢模型并能捕捉竞争与群落结构动态。",
+    "innovation": "将每个微生物视为选择环境交换的智能体，用语言模型复现基因组尺度代谢模型预测 | 基于897个代谢重建的通量包络微调开源模型，使其在代谢物浓度预测上优于代谢模型 | 构建多智能体系统并引入生态学理论衍生的可观测性与评估体系，捕捉DyMMM未能建模的群落竞争与平滑网络动态",
+    "limitation": "提示的单智能体在多轮查询中恢复关键代谢能力的精度低于动态通量平衡分析（dFBA）",
+    "study_object": "微生物群落（细菌群落） + 未描述样本类型 + 多智能体大语言模型与基因组尺度代谢重建",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.04.771407",
+    "topic_hits": [
+      "microbial communities"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.04.771359",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.04.771359",
+    "title": "Not Just Passengers: Shotgun Metagenomics Indicates Structured Tumour-Associated Microbiome in Non-Small Cell Lung Carcinoma",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-08",
+    "authors": "Devgan; S.; Chakraborty; T.; Yadav; K.; Sharma; H. P.; Lalwani et al.",
+    "abstract": "Non-small cell lung carcinoma (NSCLC) is the leading cause of cancer-related deaths worldwide. Although the lung microbiome has been linked to NSCLC biology, it remains unclear whether reported microbial signals are truly tumour-associated or reflect background airway microbiota. To address this, we performed shotgun metagenomic sequencing of microbial DNA extracted from resected tumour and matched normal-adjacent lung tissue from NSCLC patients recruited at a tertiary healthcare centre in New Delhi, India, along with healthy-donor lung controls. Taxonomic and functional profiles were generated using Woltka and HUMAnN3, followed by a three-step taxonomic filtering strategy to remove healthy control-enriched taxa and shared disease-associated background signals before paired differential abundance, compositional, phylogenetic, network, and pathway analyses. The filtered paired analysis identified a small but reproducible set of tumour-enriched microbial taxa that distinguished tumour tissue from matched normal-adjacent tissue. These taxa were not randomly distributed across the microbial phylogeny, but grouped into coordinated tumour-associated clades that were elevated across most patient pairs. Tumour tissue also showed a denser co-occurrence network, with tumour-associated taxa occupying more central positions, and these clades were linked to functional programmes distinct from those associated with normal tissue. Together, these findings suggest that the NSCLC tumour microenvironment supports a structured and functionally coherent microbial community rather than a passive collection of colonising microbes. This study also highlights the value of paired resection-based sampling for identifying tumour-associated microbial signals in low-biomass lung tissue. Keywords: NSCLC, Lung Microbiome, Metagenomics, Intratumoural Microbiota, Genomics",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "cancer biology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "对非小细胞肺癌肿瘤、配对癌旁及健康肺对照行鸟枪宏基因组测序，过滤背景信号后发现结构化肿瘤相关微生物类群。",
+    "innovation": "采用切除肿瘤与配对癌旁正常组织及健康供体肺对照的配对采样设计 | 使用三步分类学过滤策略去除健康对照富集菌群和共享疾病背景信号 | 发现肿瘤相关微生物呈系统发育聚集的协调分支，并具有更密集共现网络和独特功能程序",
+    "limitation": "未描述",
+    "study_object": "非小细胞肺癌患者及健康供体肺组织（肿瘤、配对癌旁正常及健康对照） + 鸟枪法宏基因组测序",
+    "disease": "非小细胞肺癌",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.04.771359",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbial community",
+      "microbiom\\w*",
+      "microbiota",
+      "shotgun metagenomic"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.07.772071",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.07.772071",
+    "title": "A hexose phosphate utilization cluster enables targeted enrichment of Phocaeicola vulgatus in gut microbial communities",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-08",
+    "authors": "Tripathi; S.; Weinberg; B. L.; Trotter; V. V.; Price; M. N.; Carlson et al.",
+    "abstract": "Identifying metabolic capabilities that distinguish gut bacterial species could enable targeted manipulation of microbiome composition. Here, we used randomly barcoded transposon sequencing (RB-TnSeq) to profile gene fitness in Phocaeicola vulgatus across 38 carbon substrates, including simple sugars, human milk oligosaccharides, and sugar phosphates, and in mice fed two different diets. These experiments revealed diet-dependent differences in the importance of sialic acid and N-acetyl-D-galactosamine metabolism for P. vulgatus fitness in vivo. The in vitro screen also identified a previously uncharacterized three-gene hexose-phosphate (HXP) utilization cluster encoding a porin, phosphatase, and putative regulatory protein. Expression of two HXP genes was induced by glucose-6-phosphate, and deletion of the cluster abolished growth on this substrate. Moreover, transferring the cluster to Bacteroides thetaiotaomicron, which cannot natively utilize hexose phosphates, conferred the ability to grow on multiple hexose phosphates. Comparative genomics revealed that the HXP cluster is rare among gut Bacteroidota and largely restricted to P. vulgatus and Phocaeicola dorei. Supplementation with hexose phosphates selectively enriched P. vulgatus in a complex synthetic gut community in vitro, with the HXP cluster providing a competitive advantage under these conditions. Together, these findings demonstrate how species-restricted metabolic capabilities can be leveraged to selectively enrich target members of gut communities.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "利用RB-TnSeq筛选普通拟杆菌碳源适应基因，发现HXP簇并证明其可选择性富集该菌。",
+    "innovation": "鉴定出此前未表征的三基因己糖磷酸利用簇 | 将该簇转移至多形拟杆菌可赋予其利用己糖磷酸的生长能力 | 证明己糖磷酸补充可在体外合成肠道菌群中选择性富集普通拟杆菌",
+    "limitation": "选择性富集实验仅在体外合成肠道菌群中验证",
+    "study_object": "小鼠肠道/体外合成肠道菌群 + 普通拟杆菌及多形拟杆菌 + RB-TnSeq",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.07.772071",
+    "topic_hits": [
+      "microbial communities",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.03.771105",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.03.771105",
+    "title": "Microbiome-Metabolome Interactions in Gastric Cancer Progression: Insights from Multi-Omics Analysis",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-08",
+    "authors": "Gong; J.; Wang; Q.; Wang; Z.; Shi; Y.; Ren et al.",
+    "abstract": "The host microbiota is closely associated with the development and progression of various solid tumors, including gastric cancer. This study aimed to investigate whether the gastric microbiota is altered in patients with gastric cancer and whether these alterations are potentially associated with immune dysregulation. We analyzed the microbiota of 33 gastric cancer tissues with lymphovascular invasion and 32 gastric mucosal tissues without lymphovascular invasion using 16S rRNA gene sequencing. We investigated the intratumoral microbiota and metabolic characteristics using 16S rRNA gene sequencing, bioinformatics tools, and untargeted metabolomics. Correlation analysis was used to identify interactions between key microbial taxa and metabolites.\n\nAmong 65 paired gastric cancer tissue samples analyzed (33 cases in the lymphovascular invasion-positive V1 group and 32 in the negative V0 group), the first two PCoA axes explained 18.88% and 14.83% of the variation, respectively. LEfSe analysis (LDA score >2) showed different candidate enriched taxa between the groups; taxa on the V1 side included Enterobacteriaceae, Enterobacter, and annotations related to Enterobacter species. In the targeted metabolomics analysis, 3-hydroxybutyrate (3-HB) was higher in V1 than in V0. In exploratory correlation analyses combining the two groups, GHCA was positively correlated with an Enterobacterales taxonomic record (Spearman {rho}=0.261, P=0.035, FDR=0.177). In the prognostic analyses, stratification by LVI, pT, and positive lymph node burden was associated with recurrence/progression outcomes. Subsequent network pharmacology and molecular dynamics screening identified the drug molecules OXCT1-D574-0246 and OXCT1-Pimozide.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "用16S与代谢组分析65例胃癌组织，发现LVI阳性组肠杆菌富集、3-HB升高，提示微生物-代谢互作与进展相关。",
+    "innovation": "整合16S rRNA测序与非靶向代谢组分析胃癌组织微生物-代谢互作 | 按淋巴血管侵犯分层比较胃癌组织微生物与代谢特征 | 结合网络药理学与分子动力学筛选OXCT1相关候选药物",
+    "limitation": "相关性分析为探索性，GHCA与Enterobacterales相关性经FDR校正后未显著（FDR=0.177）",
+    "study_object": "人类胃癌患者胃组织 + 胃癌组织/胃黏膜组织 + 16S rRNA基因测序与非靶向代谢组学",
+    "disease": "胃癌（伴/不伴淋巴血管侵犯）",
+    "sample_size": "65例（LVI阳性33例，LVI阴性32例）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.03.771105",
+    "topic_hits": [
+      "16s rrna",
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.03.771196",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.03.771196",
+    "title": "Slimy different: mucin-type O-glycosylation mapping in TLR5-impaired mice and pigs - fresh perspectives on intestinal homeostasis",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-08",
+    "authors": "Ghazisaeedi; F.; Bechtella; L.; Martinez-Medina; J. N.; Lesker; T. R.; Grzeskowiak et al.",
+    "abstract": "At host-microbiota interface, TLR5-mediated flagellin sensing contributes to intestinal immune responses, microbial organization, and mucosal homeostasis. However, impaired TLR5-signaling does not necessarily result in overt inflammation, or pronounced microbiota alterations under physiological conditions, suggesting subtle mucosal adaptations may contribute to long-term alterations in host-microbe homeostasis. We characterized the region-specific intestinal mucus O-glycans in inbred TLR5-deficient mice and outbred pigs carrying a function-impairing TLR5 variant. In mice, TLR5-deficiency was associated with reduced ileal sialylation. In pigs, FUT2 secretor status emerged as the major determinant of glycan diversity, while TLR5 impairment was associated with distinct, partly opposing changes in the O-glycome between secretor and non-secretor animals. Integrative multi-omics analysis in pigs identified intestinal region-dependent associations among TLR5 functionality, FUT2 secretor status, mucosal glycosylation, host gene expression, and microbial community composition. Whereas FUT2 secretor status strongly influenced the glycome, TLR5 impairment was associated with more subtle, secretor-dependent changes in glycan structures. Together, our findings identify intestinal mucus O-glycosylation as a mucosal feature associated with impaired TLR5 sensing and highlight the importance of host genetic context in shaping these responses. Such glycosylation alterations may represent early mucosal signatures of disturbed host-microbiota homeostasis, with potential implications for long-term health and susceptibility to gastrointestinal disorders.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "molecular biology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "为探究TLR5受损对肠道黏液O-糖基化的影响，分析小鼠和猪样本，发现其与黏膜糖基化及宿主遗传背景相关。",
+    "innovation": "在TLR5缺陷小鼠和携带功能受损TLR5变异的猪中表征区域特异性肠道黏液O-聚糖 | 在猪中结合多组学揭示TLR5功能、FUT2分泌者状态、糖基化、宿主基因表达与微生物组成的区域依赖关联 | 发现TLR5损伤相关的O-糖基化变化在FUT2分泌者与非分泌者猪中呈部分相反模式",
+    "limitation": "未描述",
+    "study_object": "小鼠和猪肠道黏液；O-聚糖图谱与多组学分析",
+    "disease": "TLR5信号受损（宿主表型）；FUT2分泌者状态（宿主表型）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.03.771196",
+    "topic_hits": [
+      "microbial community",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.11.13.766611",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.11.13.766611",
+    "title": "O-antigen promotes age-dependent pathogen competition with the gut microbiota and complement evasion during natural systemic dissemination",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-08",
+    "authors": "Schmidt; A.; Nilsen; E. D.; Heredia; M. Y.; Zalutskiy; V. G.; Mejia et al.",
+    "abstract": "Bacterial pathogens employ multiple virulence factors to outcompete the gut microbiota and immune system during host colonization. Among these, O-antigen (O-ag) is a common cell-surface virulence factor in gram-negative bacteria extensively studied in vitro and in models of systemic infection. Yet, its role during bacterial enteric infection is less understood. Particularly, O-ag contributions to pathogen competition with the gut microbiota and natural establishment of diarrhea-associated bacteremia remain unclear. Here, we investigate the role of O-ag in pathogenesis of Citrobacter rodentium, a murine enteric pathogen widely used as a surrogate model of the human-restricted pathogen Enteropathogenic Escherichia coli (EPEC). Using conventional mice of different ages and gnotobiotic mice harboring age-distinct murine microbiotas infected with WT or O-ag-deficient C. rodentium, we demonstrate that O-ag is required for pathogen competition with the adult (but not juvenile) microbiota. This age- and microbiota-dependent restriction of the O-ag mutant in vivo is, at least in part, metabolite-dependent because cell-free cecal extracts from adults, but not juveniles, inhibit mutant growth, whereas neither extract affects WT growth. Despite effective gut colonization, the O-ag mutant does not elicit significant intestinal inflammation, systemic dissemination, or lethality in immunocompetent juvenile mice. In complement-deficient juveniles, however, the mutant exhibits systemic dissemination comparable to the WT, resulting in substantial mortality. Accordingly, the O-ag mutant displays increased complement deposition in the systemic environment than the WT. Our results support a model in which O-ag is dispensable for pathogen competition with the infant microbiota but essential for complement resistance during subsequent establishment of diarrhea-associated bacteremia.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "用不同年龄小鼠研究O抗原在鼠柠檬酸杆菌感染中的作用，发现其促进与成年菌群竞争并抵抗补体以助全身播散。",
+    "innovation": "揭示O抗原在肠道感染中与年龄相关菌群竞争及补体逃逸的双重作用 | 发现成年而非幼年盲肠代谢物可抑制O抗原缺陷株生长 | 证明O抗原缺失在补体缺陷幼鼠中导致全身播散和死亡",
+    "limitation": "未描述",
+    "study_object": "小鼠 + 肠道/盲肠内容物 + 鼠柠檬酸杆菌感染实验（常规与无菌小鼠）",
+    "disease": "腹泻相关菌血症；肠道炎症",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.11.13.766611",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.02.06.26345722",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.02.06.26345722",
+    "title": "A U.S. blood donor radar to detect emerging viral threats with metagenomic sequencing",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-08",
+    "authors": "Justen; L. J.; Bhasin; H.; Whittaker; C.; Cunningham-Bryant; D.; Lanteri et al.",
+    "abstract": "Emerging infectious diseases often circulate undetected until they cause clinical illness, leaving surveillance systems reactive rather than anticipatory. The U.S. blood supply, with millions of whole-blood and plasma donations collected annually, offers an underutilized national resource for proactive pathogen-agnostic health surveillance. We propose integrating metagenomic sequencing (MGS) into existing blood collection and testing workflows to detect known and novel viruses in residual samples within days of collection. Unlike current blood screening, which targets a limited set of relevant transfusion-transmitted pathogens, MGS captures a broad range of viral threats, including blood- and vector-borne agents that produce asymptomatic viremia and may be missed by syndromic surveillance. Modeling suggests that an annual investment of $5.2 million could detect a novel HIV-like pathogen before it infects 0.01% of the U.S. population, although annual investment in the tens of millions may be needed to achieve comparable early detection across a broader range of viremic threats. Building on established donor monitoring, testing, and privacy infrastructure, blood supply sequencing represents a practical near-term opportunity to strengthen national and global biosecurity.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "public and global health"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "提出将宏基因组测序整合至美国献血流程，利用残余血样前瞻监测病毒，并建模评估早期预警成本。",
+    "innovation": "将宏基因组测序整合进现有献血采集与检测流程，利用残余样本在采集后数天内检测已知和新型病毒 | 提出基于美国血液供应的病原体无关前瞻性监测，覆盖可引起无症状病毒血症的血液和媒介传播病毒 | 建模评估年投入520万美元可在HIV样新病原感染0.01%美国人群前检出",
+    "limitation": "对更广泛病毒血症威胁实现同等早期检测可能需要数千万美元年度投入",
+    "study_object": "美国献血者血液供应 + 全血/血浆残余样本 + 宏基因组测序",
+    "disease": "新兴病毒性传染病；无症状病毒血症",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.02.06.26345722",
+    "topic_hits": [
+      "metagenom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.11.10.26367577",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.11.10.26367577",
+    "title": "The LAMp-LC Study: Unveiling the lung microbiome in Australians with early- and late-stage lung cancer using shotgun metagenomics",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-08",
+    "authors": "Baird; T.; Davey; T. R.; Chan; B. A.; Pattison; A.; Olagoke et al.",
+    "abstract": "Lung cancer remains the leading cause of cancer-related mortality, yet the role of lower airway microbiota in disease development and progression is incompletely defined. Here, we characterised the lung microbiome in an Australian cohort (lung cancer n=106, healthy n=10) using shotgun metagenomics and semi-quantitative culture to evaluate site-specific microbial ecology across the tumour microenvironment (TME), contralateral airways, and oral cavity, to evaluate microbiome differences across early- and late-stage disease, and to quantify clinical covariate impacts on airway microbiota. Diversity analyses, multivariable linear modelling, and culture-based comparisons were performed, with adjustment for smoking pack-years, sex, and tumour characteristics. Cumulative smoking exposure caused significant, progressive core commensal depletion (Neisseria subflava, Gemella sanguinis, Rothia mucilaginosa), alongside Streptococcus mitis enrichment, with Mogibacterium diversum uniquely depleted within the TME of smokers. {beta} diversity in both early- and late-stage bronchial washes (BWs) significantly diverged from healthy controls, whilst Shannon diversity ( diversity) was significantly reduced in early-stage compared with late-stage BWs. The early-stage TME also demonstrated significantly reduced microbial cultivability compared with healthy and other lung cancer BWs. A small number of taxa were uniquely enriched (Sporothrix and Pseudomonas species) or depleted (Streptococcus parasanguinis, Streptococcus cristatus, R. mucilaginosa) within the TME, and 13 taxa were significantly enriched or depleted in both TME and contralateral airways compared with healthy airways. Only lung adenocarcinoma showed distinct oral {beta}-diversity restructuring. Taken together, our findings demonstrate that the lung cancer microbiome is characterised by early and progressive lower airway dysbiosis that is strongly shaped by tumour presence. Our findings point to potential new avenues for microbiome-based diagnostic and therapeutic strategies.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "oncology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "采用宏基因组和培养分析澳大利亚肺癌（n=106）与健康（n=10）肺部微生物组，发现肿瘤相关早期进行性下气道菌群失调。",
+    "innovation": "在澳大利亚肺癌队列中结合鸟枪法宏基因组与半定量培养，跨肿瘤微环境、对侧气道和口腔进行位点特异性微生物生态分析 | 比较早期与晚期肺癌气道微生物组，并校正吸烟包年、性别和肿瘤特征等临床协变量影响",
+    "limitation": "健康对照组样本量较小（n=10）",
+    "study_object": "澳大利亚肺癌患者与健康人的支气管洗液、肿瘤微环境、对侧气道及口腔样本；鸟枪法宏基因组和半定量培养",
+    "disease": "肺癌（早期和晚期）；健康对照",
+    "sample_size": "肺癌 n=106，健康 n=10",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.11.10.26367577",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.08.26369663",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.08.26369663",
+    "title": "Klebsiella as a sentinel of emerging antimicrobial resistance in eastern Democratic Republic of the Congo: multidrug-resistant and carbapenem-resistant isolates at the Bukavu referral hospital, 2024",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-08",
+    "authors": "Kabagale Ansima; C.; Alanga Murhabazi; S.; Zigashane Kawala; L.; Iragi Mulume; G.; Kalume Kamwanga et al.",
+    "abstract": "Background: Klebsiella pneumoniae is a priority sentinel pathogen for antimicrobial resistance (AMR), but species-level phenotypic data from the Democratic Republic of the Congo (DRC) are scarce. Objective: To describe the species distribution, resistance profiles and resistance phenotypes of Klebsiella spp. at the Hopital Provincial General de Reference de Bukavu (HPGRB) in 2024 and compare them with Escherichia coli. This is a species-focused secondary analysis of the 1,801 isolate laboratory database reported in the parent article (1). Methods: Retrospective analysis of the 1,801 unique isolates of 2024. All Klebsiella records were harmonised; no additional de-duplication was applied, in line with the parent study. Results were used as categorised by the laboratory (S/I/R; I not counted as resistant, but as non-susceptible for MDR). MDR and XDR-compatible phenotypes followed Magiorakos et al. applied to six available antimicrobial categories. Wilson and Newcombe 95% confidence intervals, Fisher/chi-square tests, clustering, PCA and logistic regression were used. Results: Klebsiella accounted for 306/1,801 isolates (17.0%; 95% CI 15.3 to 18.8): K. pneumoniae 245 (80.1%), K. aerogenes 36 (11.8%), K. ozaenae 16 (5.2%), K. oxytoca 7 (2.3%) and Klebsiella sp. 2 (0.7%). Paediatrics contributed 40.5% and urine 53.6% of isolates. In K. pneumoniae, resistance was 88.7% for ceftazidime, 84.0% for ceftriaxone, 71.8% for gentamicin, 69.9% for ciprofloxacin, 38.2% for amikacin, 59.2% for piperacillin-tazobactam and 17.3% for meropenem. Across Klebsiella spp., third-generation cephalosporin resistance (ESBL-compatible) was 87.5% (239/273; 95% CI 83.1 to 90.9), MDR 85.4% (240/281; 80.8 to 89.1) and carbapenem resistance 17.4% (45/259; 13.2 to 22.5), versus 4.5% in E. coli (3.9-fold; p<0.001). Carbapenem resistance was 24.1% in paediatrics and 36.1% in blood isolates, and 41/43 carbapenem-resistant isolates tested were also resistant to fluoroquinolones. Male sex was associated with MDR (adjusted OR 3.69; 95% CI 1.75 to 7.77). No temporal trend was observed. Results were unchanged in a sensitivity analysis restricted to the first isolate per ID, month and specimen (n=287). Conclusions: Phenotypes compatible with ESBL production, multidrug resistance and carbapenem resistance are common among Klebsiella at HPGRB, with carbapenem resistance clearly higher than in E. coli and then in the hospital as a whole. Carbapenemase confirmation, extended testing (colistin, Fosfomycin, ceftazidime-avibactam), clinical data and integration into GLASS are urgently needed. Keywords: antimicrobial resistance; Klebsiella pneumoniae; ESBL; carbapenem resistance; MDR; Democratic Republic of the Congo; Bukavu",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "infectious diseases"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "回顾2024年Bukavu医院1,801株分离株，分析克雷伯菌属耐药表型并与大肠埃希菌比较，发现多重耐药和碳青霉烯耐药常见。",
+    "innovation": "补充刚果（金）东部稀缺的克雷伯菌属种水平耐药表型数据 | 比较克雷伯菌属与大肠埃希菌的碳青霉烯耐药差异",
+    "limitation": "未进行碳青霉烯酶确认及扩展药敏试验（黏菌素、磷霉素、头孢他啶-阿维巴坦） | 缺乏临床数据且未纳入GLASS",
+    "study_object": "Bukavu转诊医院患者 + 临床标本（尿液、血液等） + 回顾性实验室药敏表型分析",
+    "disease": "无",
+    "sample_size": "n=1,801株分离株（克雷伯菌属306株；敏感性分析n=287）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.08.26369663",
+    "topic_hits": [
+      "amr\\b",
+      "antimicrobial resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.01.26369372",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.01.26369372",
+    "title": "Observed-count-dependent cutoffs in PS4-LRCalc can misassign ACMG/AMP PS4 evidence strength",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-08",
+    "authors": "Loveday; C.",
+    "abstract": "Background ACMG/AMP criterion PS4 assigns evidence from variant frequencies in affected and unaffected individuals. PS4-LRCalc extends PS4 by converting case/control carrier counts into continuous likelihood-ratio evidence weights. This interpretation requires the pathogenic-enrichment and lower-OR comparator regions to be defined before the observed carrier allocation is scored. Methods We compared the Rowlands et al. (2024) observed-noncarrier endpoint formulation with a fixed-cutoff formulation under the same carrier-conditional binomial likelihood. Conditional on fixed study margins, total carrier count, and a prespecified target odds ratio, the fixed formulation defines both integration cutoffs without the observed case-carrier allocation. We evaluated the consequence with a 2,100-cell exact finite-sum atlas and with variant-level and class-burden rows from a frozen UK Biobank whole-genome sequencing PheWAS source. Results Both implemented cutoffs depend on the observed case-carrier count. For the lower-OR comparator, the displacement from its fixed value is exactly the negative centred carrier count divided by the non-carrier total. The fixed target cutoff is the unique probability root of the expected-table odds-ratio equation; any distinct second root exceeds one. In the exact signed-tier atlas, 820 of 2,100 cells had nonzero probability of a Tavtigian tier change, with a maximum of 0.2553. Empirical tier changes depended on the target-OR selection rule, analysis level, and eligible denominator. Native-rule counts ranged from 4/598 to 127/745 at variant level and from 6/1,463 to 217/1,969 at class-burden level; paired common-support results did not preserve a single ordering across rules. Conclusion The Rowlands et al. (2024) observed-noncarrier formulation can change assigned PS4 evidence strength because the observed allocation helps define the models used to score it. The fixed-cutoff formulation preserves the likelihood and evidence scale while keeping the scored allocation out of the cutoff definitions, conditional on a prespecified target odds ratio. These are PS4 evidence-assignment events; final ACMG/AMP classification requires all evidence criteria and clinical context.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genetic and genomic medicine"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "比较PS4-LRCalc两种阈值公式，结合精确图谱与UK Biobank数据，发现观察计数依赖阈值会改变PS4证据强度，固定阈值可避免。",
+    "innovation": "系统比较Rowlands观察非携带者端点公式与固定阈值公式，并证明已实现阈值依赖观察病例携带者计数 | 构建2,100格精确有限和图谱量化PS4等级改变概率 | 固定阈值公式在预设目标OR下保持似然与证据尺度，且不将评分分配纳入阈值定义",
+    "limitation": "仅评估PS4证据赋值事件，不能替代最终ACMG/AMP分类；经验性等级改变依赖目标OR选择规则、分析水平和合格分母",
+    "study_object": "人类遗传变异数据（UK Biobank全基因组测序PheWAS；变异水平与类负担）+ 计算模拟与精确有限和图谱",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.01.26369372",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  }
+]

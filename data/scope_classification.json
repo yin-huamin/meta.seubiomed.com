@@ -156765,7 +156765,1112 @@
       "classified_at": "2026-12-08",
       "prompt_version": "scope-v1",
       "model": "rule"
+    },
+    "pmid:43155057": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "综述肥胖与代谢综合征的病理机制、诊断与治疗，属人类临床医学。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "gut microb\\w*",
+          "obesity",
+          "patient"
+        ],
+        "human_title": [
+          "obesity"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "9d9b9346dc12e2e0",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43152848": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "讨论肠道IgA、菌群与宿主免疫代谢及炎症疾病、癌症，属人体微生态与疾病。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "gut microb\\w*"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "3ebaafc088bd9a98",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43152607": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "结合人类队列与小鼠模型研究A. muciniphila与衰老T细胞免疫，属人体微生态与疾病模型。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "human",
+          "mice"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "d60d197d5a06a52e",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43147705": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "纳入ALD患者队列并用小鼠模型验证ETBF致病机制，属人类疾病研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cirrhosis",
+          "fecal",
+          "fmt",
+          "gut microb\\w*",
+          "mice",
+          "patients",
+          "serum"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "50521e511792c9d6",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43147643": {
+      "category": "medical",
+      "confidence": 0.8,
+      "reason": "小鼠模型研究益生元对衰老相关神经行为与微生态的影响，属疾病动物模型。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*",
+          "mice"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "6369b385fb7d832c",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41415462": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "多发性骨髓瘤患者基因组与单细胞研究及小鼠模型，属人类临床肿瘤研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "mouse",
+          "patients",
+          "plasma"
+        ],
+        "human_title": [
+          "plasma"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "426a89b7043d3d41",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1038/s41467-026-80071-0": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "研究人尿液环境中尿路致病性大肠杆菌的代谢脆弱性，属临床病原研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "human",
+          "urinary tract",
+          "urine"
+        ],
+        "human_title": [
+          "human",
+          "urine"
+        ],
+        "method": [
+          "antibiotic resistance"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "ff8864bdc013e9c5",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1038/s41467-026-80190-8": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "研究临床相关病原光滑念珠菌FKS1结构与耐药机制，属临床病原与耐药。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "a062aae3b738f9b2",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1038/s41467-026-79454-0": {
+      "category": "non_medical",
+      "confidence": 0.75,
+      "reason": "质粒接合与等位基因分离的基础微生物进化研究，无人类医学或工具贡献。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "antibiotic resistance",
+          "plasmid"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "0e85c22c27080a3c",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1038/s41467-026-79804-y": {
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "石笋古微生物DNA衰变与地质年代学研究，属环境/古生态，非医学。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "tool"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environment"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "474d4a33e3dd3fff",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1038/s41467-026-80290-5": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "污水处理厂活性污泥真核生物多样性与生物地理学研究，属环境生态，无人类医学证据或新方法贡献。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "human"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "activated sludge",
+          "plants",
+          "sludge",
+          "wastewater"
+        ],
+        "strong_body": [
+          "activated sludge",
+          "plants",
+          "sludge",
+          "tree",
+          "wastewater"
+        ],
+        "weak_body": [
+          "ecolog\\w*",
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "8f3518501b49b756",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1038/s41467-026-80456-1": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "柑橘果皮内生菌与香气代谢研究，属植物/农业微生物，非人类医学。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "participants"
+        ],
+        "human_title": [],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "0e2ed4e2caf252d3",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1038/s41467-026-79856-0": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "冰川到河流梯度微生物-噬菌体协同进化研究，属环境生态，虽构建防御基因目录但非通用工具/数据库方法学贡献。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "resource"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "glacier",
+          "river"
+        ],
+        "strong_body": [
+          "glacier",
+          "river"
+        ],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "7875206110cc8f83",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.04.771437": {
+      "category": "bioinformatics_method",
+      "confidence": 0.9,
+      "reason": "提出基于ARG的复杂性状建模新方法SARGENT，属生物信息学方法工具。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "human"
+        ],
+        "human_title": [],
+        "method": [
+          "framework",
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "5ef68e6cf2a57ee5",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2025.12.26.696569": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "豆螟蛾染色体水平基因组组装，属昆虫/农业基因组资源，非人类医学。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "genome assembly",
+          "resource"
+        ],
+        "method_title": [
+          "genome assembly"
+        ],
+        "strong_title": [],
+        "strong_body": [
+          "corn",
+          "maize",
+          "plant",
+          "plants"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "7c83393c0e138141",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.04.771226": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "剪接因子相分离机制研究，属基础分子生物学，非宏基因组/微生物组或人类医学范围。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "984f1b27b3389eb5",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.04.771238": {
+      "category": "bioinformatics_method",
+      "confidence": 0.85,
+      "reason": "提出GBS分型分析流程，属病原基因组分析工具/流程，虽针对临床病原但主要贡献为可复用流程。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adults",
+          "clinical",
+          "neonat\\w*",
+          "sepsis"
+        ],
+        "human_title": [],
+        "method": [
+          "antimicrobial resistance",
+          "framework",
+          "methods",
+          "pipeline",
+          "platform",
+          "tool"
+        ],
+        "method_title": [
+          "pipeline"
+        ],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "1fd3c64f7da302ae",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.04.771461": {
+      "category": "bioinformatics_method",
+      "confidence": 0.9,
+      "reason": "提出可复现的Snakemake三域扩增子分析流程UniCon-IGS，属生物信息学工具。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "database",
+          "methods",
+          "pipeline",
+          "tool",
+          "workflow"
+        ],
+        "method_title": [
+          "workflow"
+        ],
+        "strong_title": [],
+        "strong_body": [
+          "biodiversity",
+          "biogeochem\\w*",
+          "ecosystem",
+          "marine"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "43f3d46c613c4b44",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.04.771530": {
+      "category": "bioinformatics_method",
+      "confidence": 0.85,
+      "reason": "提出多模态微生物组基础模型MetaAlign，属生物信息学方法工具，虽用于疾病预测但核心为方法贡献。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*",
+          "human"
+        ],
+        "human_title": [],
+        "method": [
+          "benchmark"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "dfe48221bd10d1b2",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.02.769323": {
+      "category": "bioinformatics_method",
+      "confidence": 0.9,
+      "reason": "校准Mash距离用于原核属界定，属基因组分类学方法/基准贡献。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "90c0a09096653a3d",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.07.771774": {
+      "category": "non_medical",
+      "confidence": 0.75,
+      "reason": "恒化器模型研究β-内酰胺酶产菌的协作耐药生态动力学，非临床或人源样本，属基础生态模型研究。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "resource"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "ba84fd86830d2098",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.03.771091": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "豆科植物根瘤菌共生转录组与基因组组装研究，属植物-微生物共生，无人类医学或通用方法贡献。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "genome assembly"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "8d255e8b6e9dd70b",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.04.771407": {
+      "category": "bioinformatics_method",
+      "confidence": 0.9,
+      "reason": "提出基于大语言模型的多智能体框架模拟微生物群落代谢动力学，属新计算工具/方法。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*",
+          "environment"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "d1778ce37662293e",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.04.771359": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "非小细胞肺癌患者肿瘤与癌旁组织宏基因组研究，属人体肿瘤微生态临床研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "carcinoma",
+          "lung microb\\w*",
+          "patient",
+          "patients",
+          "tumou?r"
+        ],
+        "human_title": [
+          "carcinoma",
+          "tumou?r"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "aadf66c5769b8d41",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.08.772209": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "瑞士高山湖泊浮游细菌群落生物地理学研究，属环境生态研究。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "fecal"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "ecosystem",
+          "lake",
+          "leaves"
+        ],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "23f325f8e4684fff",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.07.772071": {
+      "category": "medical",
+      "confidence": 0.8,
+      "reason": "研究肠道菌Phocaeicola vulgatus代谢簇及小鼠体内适应性，属人体肠道微生态与动物模型研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*",
+          "human",
+          "human milk",
+          "mice"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "4daaf4786ed40bdd",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.08.771856": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "南极海胆肠道食物颗粒微生物群落研究，属海洋野生生物生态研究。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "gut microb\\w*"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "environmental microb\\w*",
+          "marine",
+          "sediment"
+        ],
+        "weak_body": [
+          "environment",
+          "environmental",
+          "food"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "16186d0a08d86b10",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.03.771105": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "胃癌患者组织微生物组与代谢组多组学分析，属人类肿瘤临床研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "patients"
+        ],
+        "human_title": [
+          "cancer"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "f431e45979db6c73",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.04.771490": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "嗜热古菌病毒-卫星系统相互作用研究，属基础微生物/病毒生态，无医学或方法贡献。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "mobilome"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "076041cc6a297515",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.04.771441": {
+      "category": "non_medical",
+      "confidence": 0.8,
+      "reason": "温泉蓝细菌新种鉴定及抗氧化特性研究，虽在人角质细胞做生物相容性测试，但主体为环境微生物资源开发，非医学研究。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "human"
+        ],
+        "human_title": [],
+        "method": [
+          "resource"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "97a68d2817b056d7",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.03.771196": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "研究TLR5缺陷小鼠和猪的肠道黏液糖基化与宿主-微生物稳态，属人类疾病动物模型/人体微生态相关。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "mice"
+        ],
+        "human_title": [
+          "mice"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "pigs"
+        ],
+        "strong_body": [
+          "pigs"
+        ],
+        "weak_body": [
+          "animals"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "6bfdf5d71bc0f2bf",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.13.766611": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "以鼠类肠道病原体模拟人类EPEC感染，研究宿主-微生物互作与菌血症，属人类疾病动物模型。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adult",
+          "adults",
+          "bacteremia",
+          "gnotobiotic",
+          "gut microb\\w*",
+          "human",
+          "infant",
+          "mice",
+          "murine"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environment"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "c369413a7c6bd676",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.07.771835": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "研究蜱虫内共生菌与血液消化，属媒介昆虫/兽医方向，无人类医学或生信方法贡献。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "blood"
+        ],
+        "human_title": [
+          "blood"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "tick"
+        ],
+        "strong_body": [
+          "tick"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "db483c57b1c67670",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.06.771717": {
+      "category": "non_medical",
+      "confidence": 0.97,
+      "reason": "珊瑚热与缺氧胁迫的生态研究，属海洋生态，无人类医学或工具方法贡献。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "adult",
+          "adults"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "coral"
+        ],
+        "strong_body": [
+          "coral",
+          "marine",
+          "ocean"
+        ],
+        "weak_body": [
+          "animals",
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "d86f9dd1b328e7e2",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.02.06.26345722": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "利用献血者样本宏基因组测序进行病原监测，属人类公共卫生/临床监测应用。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "clinical",
+          "hiv",
+          "plasma"
+        ],
+        "human_title": [
+          "blood"
+        ],
+        "method": [
+          "resource"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "a584e40f25eb1cee",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.10.26367577": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "研究肺癌患者肺部微生物组，属人体微生态与人类疾病队列研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "clinical",
+          "cohort",
+          "lung microb\\w*",
+          "tumou?r"
+        ],
+        "human_title": [
+          "cancer",
+          "lung microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "c52d0d10fb38e1ca",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.08.26369663": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "医院临床分离菌的耐药表型分析，属临床耐药研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "clinical",
+          "hospital",
+          "urine"
+        ],
+        "human_title": [
+          "hospital"
+        ],
+        "method": [
+          "amr\\b",
+          "antimicrobial resistance",
+          "database",
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "e114bb801442d283",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.01.26369372": {
+      "category": "bioinformatics_method",
+      "confidence": 0.85,
+      "reason": "针对PS4-LRCalc证据赋值方法的算法/统计方法改进与基准评估，属生信方法学贡献。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical"
+        ],
+        "human_title": [],
+        "method": [
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "1aa92b26fb9faa4a",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1186/s40168-026-02600-9": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: rhizosphere, wheat",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "rhizosphere",
+          "wheat"
+        ],
+        "strong_body": [
+          "agricultur\\w*",
+          "greenhouse",
+          "plant",
+          "rhizosphere",
+          "soil",
+          "wheat"
+        ],
+        "weak_body": []
+      },
+      "title_hash": "90d4f15bab4241c4",
+      "classified_at": "2026-12-09",
+      "prompt_version": "scope-v1",
+      "model": "rule"
     }
   },
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }
