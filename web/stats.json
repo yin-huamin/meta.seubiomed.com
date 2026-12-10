@@ -1,8 +1,8 @@
 {
-  "total": 4608,
+  "total": 4632,
   "by_type": {
-    "研究论文": 3431,
-    "综述": 619,
+    "研究论文": 3454,
+    "综述": 620,
     "Benchmark": 158,
     "临床试验": 150,
     "其他": 108,
@@ -10,7 +10,7 @@
     "案例报告": 71
   },
   "by_year": {
-    "2026": 1487,
+    "2026": 1511,
     "2025": 623,
     "2024": 528,
     "2023": 444,
@@ -24,18 +24,18 @@
     "2015": 61
   },
   "by_source": {
-    "pubmed": 4203,
-    "biorxiv": 221,
-    "europepmc": 91,
-    "medrxiv": 54,
-    "openalex": 39
+    "pubmed": 4205,
+    "biorxiv": 237,
+    "europepmc": 92,
+    "medrxiv": 57,
+    "openalex": 41
   },
-  "preprint_total": 275,
+  "preprint_total": 294,
   "top_journals": {
-    "Gut microbes": 301,
-    "bioRxiv": 221,
+    "Gut microbes": 302,
+    "bioRxiv": 237,
     "Nature communications": 207,
-    "Microbiome": 184,
+    "Microbiome": 186,
     "Nucleic acids research": 127,
     "Frontiers in immunology": 97,
     "Nature microbiology": 88,
@@ -46,8 +46,8 @@
     "Cell host & microbe": 73,
     "Journal of translational medicine": 65,
     "Gut": 62,
+    "medRxiv": 57,
     "Proceedings of the National Academy of Sciences of the United States of America": 57,
-    "medRxiv": 54,
     "The ISME journal": 50,
     "Gastroenterology": 48,
     "Communications biology": 43,
@@ -57,7 +57,7 @@
     "结直肠癌": 97,
     "肥胖": 49,
     "溃疡性结肠炎": 40,
-    "克罗恩病": 36,
+    "克罗恩病": 37,
     "癌症": 36,
     "COVID-19": 36,
     "帕金森病": 32,

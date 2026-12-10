@@ -1,0 +1,860 @@
+[
+  {
+    "uid": "pmid:43025506",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43025506/",
+    "pmid": "43025506",
+    "title": "An oral delivery platform for protein drugs: PDA/PEGylated engineered probiotics responsively release TLR5 agonists to prevent radiation enteritis.",
+    "doi": "10.1016/j.jconrel.2026.115546",
+    "journal": "Journal of controlled release : official journal of the Controlled Release Society",
+    "issn": "1873-4995",
+    "journal_issn": "1873-4995",
+    "pub_date": "2026-12-10",
+    "authors": "Song Yuanyuan; Li Zhangyu; Wang Minting; Hong Jinyun; Zhang Yaqian et al.",
+    "abstract": "Oral protein delivery is hindered by gastrointestinal degradation and poor mucosal bioavailability. Engineered probiotics offer a promising strategy for oral protein delivery, but their therapeutic efficacy is often limited by insufficient payload expression and low secretion efficiency. Here, we present a living oral platform that integrates high-yield protein biosynthesis with on-demand intestinal release. By gene manipulation and FLAG tagging, we dramatically upregulate constitutive expression of GP532 in probiotic Escherichia coli Nissle 1917 (EcN), while installing an arabinose-inducible autolytic switch for efficient intracellular payload release. A dual-layer coating of polydopamine (PDA) and polyethylene glycol (PEG) confers acid resistance and mucus penetration, while allowing arabinose to permeate and blocking digestive enzymes. Upon single oral gavage in a murine model of radiation enteritis, our formulation achieves therapeutic efficacy fully equivalent to systemic injection of GP532 in mitigating intestinal injury. Critically, unlike injectable biologics, this living platform promotes the restoration of gut microbial community structure and beneficial taxa, a unique benefit unattainable by parenteral administration, while the engineered strain is completely cleared within 24 h. By synergizing genetic circuit engineering, surface chemical modification, and in situ luminal release, this work establishes a single-dose, orally effective alternative to injectable protein therapy, offering a transformative strategy for the prevention of radiation enteritis with the added benefit of microbiome maintenance.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "mesh_terms": [
+      "Animals",
+      "Polyethylene Glycols",
+      "Administration, Oral",
+      "Enteritis",
+      "Probiotics",
+      "Toll-Like Receptor 5",
+      "Escherichia coli",
+      "Mice",
+      "Indoles",
+      "Female",
+      "Polymers",
+      "Mice, Inbred C57BL"
+    ],
+    "keywords": [
+      "Bacterial coating",
+      "Genetic engineering",
+      "Live probiotics therapy",
+      "Oral delivery of protein",
+      "Radiation enteritis",
+      "TLR5 agonist"
+    ],
+    "summary_zh": "针对口服蛋白递送难题，构建PDA/PEG包覆工程益生菌递送GP532，小鼠辐射性肠炎单次灌胃达注射等效防护并维护菌群。",
+    "innovation": "基因改造联合FLAG标签实现GP532高产，并构建阿拉伯糖诱导自溶开关实现胞内载荷释放 | PDA/PEG双层包覆赋予耐酸和黏液穿透，允许阿拉伯糖渗透并阻隔消化酶 | 单次口服即可达到与全身注射GP532等效的肠损伤防护，并促进肠道菌群恢复且工程菌24 h内清除",
+    "limitation": "仅在小鼠辐射性肠炎模型中验证",
+    "study_object": "小鼠 + 辐射性肠炎模型 + 工程益生菌EcN口服递送平台",
+    "disease": "辐射性肠炎",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-10"
+  },
+  {
+    "uid": "pmid:42977226",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42977226/",
+    "pmid": "42977226",
+    "title": "Translational resilience in intravaginal HIV prevention and multipurpose prevention technologies: formulation, exposure, and implementation barriers.",
+    "doi": "10.1016/j.jconrel.2026.115524",
+    "journal": "Journal of controlled release : official journal of the Controlled Release Society",
+    "issn": "1873-4995",
+    "journal_issn": "1873-4995",
+    "pub_date": "2026-12-10",
+    "authors": "Kommineni Nagavendra; Sainaga Jyothi Vaskuri G S; Katta Chanti; Mahumane Gillian D; Ilomuanya Margaret O et al.",
+    "abstract": "Intravaginal HIV prevention has progressed from early nonspecific microbicides to antiretroviral gels, films, inserts, and intravaginal rings, alongside emerging biologic agents and multipurpose prevention technologies (MPTs). Despite substantial advances in antiviral potency and formulation technology, translation from pharmaceutical development to consistent clinical protection has remained uneven, indicating that API activity or dosage-form performance alone is insufficient to explain clinical outcomes. This review critically examines the development of intravaginal HIV prevention and MPT products through a mechanistic pharmaceutical perspective, focusing on the relationships between controllable product attributes, drug release and transport, the cervicovaginal environment, compartment-specific pharmacokinetics/pharmacodynamics (PK/PD), and product use. Historical microbicide and antiretroviral programs are examined as translational case studies to identify how mucosal safety, local exposure and use-dependent drug delivery contributed to divergent clinical outcomes. The review further evaluates how cervicovaginal fluid, semen, mucus, epithelial barriers, hormonal state, microbiome composition, and inflammation can modify formulation behavior and drug transport; how API physicochemistry, solid state, drug loading, drug-polymer partitioning, and diffusivity constrain formulation architecture and release; and how these relationships differ among gels, films, inserts, sustained-release devices, MPTs, and biologic delivery systems. Particular attention is given to the distinction between drug incorporation, release, tissue transport, and pharmacologically relevant exposure, and to the additional challenges created when multiple APIs require different release rates, biological compartments, or durations of action. Platform characteristics are further considered in relation to the exposure patterns and product-use conditions they are intended to support. By integrating formulation science with cervicovaginal physiology, PK/PD, and clinical experience, this review provides a mechanistic basis for identifying where intravaginal prevention systems lose translational performance and which formulation-transport-exposure relationships require stronger evidence to support more reproducible clinical protection.",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "article_type": "综述",
+    "mesh_terms": [
+      "Humans",
+      "Female",
+      "Administration, Intravaginal",
+      "HIV Infections",
+      "Anti-HIV Agents",
+      "Animals",
+      "Vagina",
+      "Drug Delivery Systems",
+      "Translational Research, Biomedical"
+    ],
+    "keywords": [
+      "Drug transport",
+      "Intravaginal HIV prevention",
+      "Intravaginal drug delivery",
+      "Mucosal drug delivery",
+      "Multipurpose prevention technologies",
+      "Pharmacokinetics",
+      "Translational resilience"
+    ],
+    "summary_zh": "综述从制剂学机制分析阴道内HIV预防与MPT产品，关联释放、转运、局部暴露和使用，解释临床保护差异。",
+    "innovation": "以机制制剂学视角整合制剂属性、宫颈阴道生理、PK/PD与产品使用 | 区分药物掺入、释放、组织转运与药理相关暴露 | 聚焦多API多用途预防技术在不同释放速率、生物隔室和作用时长上的挑战",
+    "limitation": "部分制剂-转运-暴露关系仍需更强证据；作为综述未提供原始数据",
+    "study_object": "人类女性宫颈阴道环境 + 阴道凝胶/薄膜/插入剂/阴道环等制剂 + 制剂学与PK/PD机制综述",
+    "disease": "HIV感染（阴道内预防）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-10"
+  },
+  {
+    "uid": "pmid:43158598",
+    "source": "europepmc",
+    "pmid": "43158598",
+    "doi": "10.1080/19490976.2026.2773830",
+    "title": "Ultra-processed food intake, Crohn's disease risk, and associated multi-omic profiles in first-degree relatives",
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-09",
+    "authors": "McShane C; Vagianos K; Xue M; Kim J; Neustaeter A et al.",
+    "abstract": "Ultra-processed food (UPF) consumption has been associated with adverse health outcomes, including Crohn's disease (CD). We aimed to investigate whether habitual UPF consumption associates with CD risk and pre-clinical biomarkers in a prospective cohort of first-degree relatives (FDRs) of CD patients. Participants were enrolled in the Genetic, Environmental, Microbial (GEM) Project. UPF intake was quantified using the NOVA classification system applied to baseline food-frequency questionnaires. Intestinal permeability (lactulose-to-mannitol ratio, LMR), subclinical intestinal inflammation (fecal calprotectin, FCP), gut microbiome, serum proteomics and metabolomics were profiled. Cox models assessed UPF intake and CD risk, and generalized estimating equations assessed biomarker associations. Among 2,336 FDRs (53% female; median age, 18 years), UPF intake was not associated with CD development. UPF intake was associated with lower microbial diversity, higher <i>Ruminococcus torques</i> abundance (q = 0.005), proteomic signatures of immune activation, tissue-remodeling pathways and lower circulating antioxidant metabolites but not with altered LMR or FCP. Exploratory analyzes suggested microbiome-dependent effect modification: among individuals harboring <i>Marvinbryantia</i> in their intestinal ecosystem, higher UPF intake was associated with increased CD risk (interaction HR = 2.47; 95% CI 1.49-4.09; <i>q</i> = 0.0497). These findings suggest that UPF-associated CD risk may depend on the microbial landscape and is accompanied by multi-omic alterations before diagnosis.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "Diet",
+      "Proteomics",
+      "Metabolomics",
+      "Crohn’s Disease",
+      "Ultra-processed Foodsgut Microbiome"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "在2336名克罗恩病一级亲属中，超加工食品摄入总体与克罗恩病风险无关，但伴随微生物、蛋白和代谢多组学改变，且风险可能依赖肠道菌群。",
+    "innovation": "在克罗恩病一级亲属前瞻性队列中结合NOVA膳食分类与肠道菌群、血清蛋白质组和代谢组多组学分析 | 发现超加工食品摄入与克罗恩病风险的关系可能受肠道微生物景观影响（Marvinbryantia定植者风险升高）",
+    "limitation": "微生物依赖的风险改变来自探索性分析，仍需进一步验证 | 未描述",
+    "study_object": "克罗恩病患者一级亲属；粪便、血清及食物频率问卷；肠道菌群测序、血清蛋白质组学和代谢组学",
+    "disease": "克罗恩病",
+    "sample_size": "2,336名一级亲属（n=2,336）",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158598/",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.1186/s40168-026-02584-6",
+    "source": "openalex",
+    "pmid": "",
+    "doi": "10.1186/s40168-026-02584-6",
+    "title": "Integrated microbiome-metabolome profiling reveals conserved skin microbiome assembly rules and synergistic regulation for lipid homeostasis by C. acnes and M. restricta",
+    "journal": "Microbiome",
+    "issn": "2049-2618",
+    "journal_issn": "2049-2618",
+    "pub_date": "2026-12-10",
+    "authors": "Huizhen Chen; Wei Luo; Zhiming Guo; Zhiming Li; Jianju Feng et al.",
+    "abstract": "Background Developing a general framework to understand host–microbe interactions requires deep insights into the ecological principles governing community assembly, which remain poorly defined in the skin. We therefore applied the framework of classical, macro-scale ecology, in which a community is studied together with the abiotic environment that filters it, to the skin surface at fine resolution: in 170 healthy women from a remote, non-industrialized rural area of Yunnan, China, we profiled the biotic component (the cheek microbiome) by shotgun metagenomic sequencing, and the abiotic component (the chemical microenvironment it inhabits) by absolute quantitative lipidomics and water-soluble metabolomics. Results Sloan neutral modelling of these metagenomes fitted poorly (R 2 = 0.21), with core taxa deviating from neutral expectation, indicating that niche-based selection rather than stochastic colonization assembles the community. Surface lipids, not hydrophilics, primarily filter these core species and thereby govern community diversity: the water-soluble metabolome was nearly invariant across individuals, whereas 340 of 693 lipid molecules were associated with Shannon diversity, most of them negatively. A high-resolution microbe–metabolite association analysis resolved two opposing modules, one lipophilic and one oligotrophic, which, augmented with genomic and functional enzymatic evidence, reveal core taxa’s ecological adaptation mechanisms. Critically, C. acnes and M. restricta emerge as candidate ecosystem engineers on skin: expressing diverse lipases capable of hydrolyzing triglycerides into FFAs, they synergistically govern the TG–FFA balance that constitutes ~ 85% of skin surface lipids and thereby maintain lipid homeostasis. While functioning as “public goods” to support auxotrophic members, FFAs accompany reduced overall biodiversity. A cross-feeding interaction predicted by these analyses was tested directly in vitro: C. acnes facilitated M. restricta growth under lipid-limited conditions, with quantitative lipidomics of cell-free supernatant showing that C. acnes release the corresponding TG-derived FFAs on which this auxotroph depends. Conclusions This work outlines an ecological framework for skin microbial assembly in which surface lipids constitute a measurable niche dimension: the lipid environment selects the resident community, and the community remodels that environment in turn. Skin lipids therefore emerge as candidate targets for microbiome-directed intervention.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "整合170名健康女性面颊宏基因组与脂质/水溶性代谢组，揭示脂质选择菌群及两种核心菌协同维持皮肤脂质稳态。",
+    "innovation": "将宏观生态学框架应用于皮肤表面精细解析，结合宏基因组、绝对定量脂质组和水溶性代谢组 | 发现表面脂质而非亲水代谢物是核心菌群的主要过滤维度，并识别两个相反模块 | 提出并体外验证C. acnes与M. restricta通过TG-FFA交叉喂养协同维持脂质稳态",
+    "limitation": "未描述",
+    "study_object": "人类（健康女性）面颊皮肤 + 皮肤微生物组/脂质及水溶性代谢物 + 鸟枪法宏基因组测序、绝对定量脂质组学、水溶性代谢组学",
+    "disease": "健康",
+    "sample_size": "170名健康女性",
+    "ai_done": true,
+    "url": "https://doi.org/10.1186/s40168-026-02584-6",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbiom\\w*",
+      "shotgun metagenomic"
+    ]
+  },
+  {
+    "uid": "doi:10.1186/s40168-026-02605-4",
+    "source": "openalex",
+    "pmid": "",
+    "doi": "10.1186/s40168-026-02605-4",
+    "title": "Hypoxia-associated gut microbiota contributes to cognitive impairment through imidazole propionate–I1R signaling",
+    "journal": "Microbiome",
+    "issn": "2049-2618",
+    "journal_issn": "2049-2618",
+    "pub_date": "2026-12-09",
+    "authors": "Zhen Li; Jie Gao; Weiyuan Chen; Jun Fu; Xi Zhang et al.",
+    "abstract": "Background Although hypoxia (HYP) is a major contributor to cognitive impairment (CI), current prevention and intervention strategies still focus predominantly on classical neurological risk factors, leaving this pathogenic mechanism insufficiently understood and poorly targeted. While the gut microbiome has emerged as a potential mediator of systemic dysfunction, the specific microbial functions and metabolites that mechanistically link HYP-associated dysbiosis to CI remain unclear. Here, we assessed how the HYP-associated gut microbiome contributes to cognitive decline. Results We identified a HYP-remodeled gut microbial community characterized by increased abundance of Muribaculum intestinale and elevated levels of imidazole propionate (ImP), a microbial metabolite generated from urocanate by urocanate reductase (UrdA). Administration of live M. intestinale or Escherichia coli heterologously expressing UrdA increased systemic and hippocampal tissue ImP levels and induced cognitive deficits accompanied by hippocampal neuronal injury. Complementary UrdA loss-of-function experiments in the heterologous E. coli system further supported a functional contribution of UrdA-associated ImP production to these phenotypes. We further found that neuronal I1R/NISCH signaling contributes to the cognitive and neuronal effects of ImP, as pharmacological I1R blockade and neuron-targeted Nisch knockdown attenuated ImP-associated CI. Mechanistically, ImP was associated with PLA2G10 upregulation, altered phospholipid profiles, lipid peroxidation, and ferroptotic neuronal injury. Conclusions Overall, our findings support an association between the functional output of a HYP-associated gut microbial community and neuronal injury, highlight a potential contribution of M. intestinale -associated ImP production and I1R signaling to HYP-associated cognitive decline, and provide a framework for further investigation of microbiome- and metabolite-based biomarkers and therapeutic strategies for CI.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "研究缺氧相关肠道菌群如何经ImP-I1R信号导致认知障碍，通过活菌/代谢物干预和信号阻断实验，发现M. intestinale产ImP经I1R/NISCH促神经元铁死亡。",
+    "innovation": "发现缺氧重塑菌群中Muribaculum intestinale和ImP升高，并明确UrdA介导ImP生成 | 用活菌定植、异源表达及UrdA功能缺失实验将菌群代谢物ImP与认知缺陷和海马神经元损伤关联 | 揭示ImP经神经元I1R/NISCH信号及PLA2G10/脂质过氧化/铁死亡通路发挥作用",
+    "limitation": "未描述",
+    "study_object": "缺氧相关肠道菌群、ImP代谢物及海马神经元；采用活菌给药、异源表达/功能缺失、信号阻断和神经元敲低实验",
+    "disease": "认知障碍；海马神经元损伤",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.1186/s40168-026-02605-4",
+    "topic_hits": [
+      "microbial community",
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.07.772057",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.07.772057",
+    "title": "Local and systemic immune responses following challenge with human vaginal bacteria in gnotobiotic and germ-free mice",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-09",
+    "authors": "Mejia; M. E.; Ogilvie; L.; Branthoover; H.; Nascimento; C.; Zulk et al.",
+    "abstract": "In the absence of health-associated Lactobacillus, the human vaginal microbiota may comprise diverse communities, often accompanied by pathobiont colonization and symptoms. Yet, how endogenous vaginal microbes shape mucosal immunity at baseline and following pathobiont exposure remains poorly understood. To investigate this, we generated humanized vaginal microbiota mice by colonizing germ-free (GF) mice with pooled human vaginal communities (HVM) or primarily human vaginal Lactobacillus isolates (HVML). Neither model established persistent communities resembling the human vaginal microbiota. We therefore examined how transient microbial exposure influences mucosal and systemic immunity by administering health-associated L. crispatus or the pathobionts group B Streptococcus (GBS) or Prevotella bivia to GF mice or an established humanized microbiota (HMb) mouse line. Bacterial burdens and immune cell populations in vaginal, uterine, and splenic tissues were assessed over time. Following microbial challenge, GF mice exhibited altered vaginal neutrophil dynamics and reduced uterine Siglec-F+ myeloid frequencies compared with HMb mice. Despite transient colonization, vaginal microbial exposure resolved differences in splenic B cell subsets between GF and HMb mice, supporting that mucosal microbial interactions can influence systemic immunity. These findings highlight the limitations of murine models in recapitulating the human vaginal microbiota while also demonstrating their utility for investigating microbiota-driven immune responses.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "immunology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究用无菌与人源化阴道菌群小鼠挑战人阴道细菌，发现短暂定植可调节局部和全身免疫，并揭示模型局限。",
+    "innovation": "构建HVM/HVML人源化阴道菌群小鼠并比较GF与HMb对阴道细菌挑战的局部和全身免疫反应 | 发现短暂阴道微生物暴露可消除GF与HMb小鼠脾B细胞亚群差异",
+    "limitation": "人源化模型未能建立类似人阴道菌群的持续定植 | 小鼠模型难以再现人阴道微生物群",
+    "study_object": "小鼠 + 阴道、子宫和脾组织 + 无菌/人源化菌群定植模型及免疫细胞分析",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.07.772057",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.07.772140",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.07.772140",
+    "title": "SubARTIC: a novel amplicon-based method to distinguish HCMV strains and distributions",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-09",
+    "authors": "Chen; J.-W.; Zhou; D.; Britt; W. J.; Marquez-Lago; T. T.",
+    "abstract": "Human cytomegalovirus (HCMV) is the most common viral congenital infection and a major cause of disease in immunocompromised patients. In these groups, individuals frequently carry more than one genetically distinct HCMV strain, and strain composition can shift over time. Routine qPCR quantifies viral load but provides no information on strain composition, whereas whole-genome and target-enrichment sequencing generally require viral loads greater than those present in routine diagnostic specimens. We developed SubARTIC, a multi-locus amplicon sequencing assay that profiles HCMV populations at five hypervariable loci (RL5A, RL6, UL11, UL73 and UL120), selected from 11 candidate loci listed in 333 publicly available HCMV genomes. Amplicons were sequenced on an Illumina MiSeq and analyzed with a containerized Nextflow/QIIME 2 workflow and a custom multi-strain reference database. Performance was evaluated using defined mixtures of four laboratory strains, mixtures of three clinical isolates, serially passaged mixtures, and longitudinal breast milk and infant urine samples from three mother-infant dyads. SubARTIC recovered laboratory-strain mixtures from as little as 50 genome copies of input template per reaction. Quantitative accuracy was strongly locus dependent but combining loci reduced variability between estimates and increased detected strain richness. In serially passaged and dyad samples, SubARTIC tracked temporal shifts in dominant and minor strains. Overall, SubARTIC provides a reproducible framework for longitudinal HCMV strain profiling.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发SubARTIC多位点扩增子测序法，可在低病毒载量下区分并纵向追踪HCMV毒株组成。",
+    "innovation": "基于5个高变位点的多重扩增子测序，可从低至每反应50个基因组拷贝的模板中恢复实验室毒株混合物 | 结合容器化Nextflow/QIIME 2流程和定制多毒株参考数据库 | 在纵向母乳和婴儿尿液样本中追踪优势及次要毒株的时间变化",
+    "limitation": "定量准确性高度依赖位点（摘要明确提及），需结合多个位点降低估计变异",
+    "study_object": "人（母婴配对）母乳与婴儿尿液样本 + 多重扩增子测序（Illumina MiSeq）",
+    "disease": "人巨细胞病毒（HCMV）感染（先天性感染及免疫抑制患者疾病）",
+    "sample_size": "3对母婴（纵向母乳与婴儿尿液样本）；另用4株实验室毒株和3株临床分离株混合物评估",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.07.772140",
+    "topic_hits": [
+      "amplicon sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.06.771718",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.06.771718",
+    "title": "Benchmark Shortcuts, Literature Bias, and Clinical Confounding in Virtual-Cell Foundation Models",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-09",
+    "authors": "Rocha-Gomes; J.",
+    "abstract": "Large-scale \"virtual cell\" foundation models seek to forecast how human cells alter gene expression in response to drugs, genetic perturbations, and immune signals, offering a potential route to prioritize candidates before costly wet-lab screening. CellGemma (google/cellgemma-e4b; 8.45B total / 4.5B active parameters) exemplifies this approach, reporting substantial gains over statistical and graph baselines across 32 perturbation benchmarks (Normalized Recovery 0.489 versus 0.327 for Mean Shift) and nominating small molecules to sensitize thyroid cancer cells to chimeric antigen receptor (CAR) T-cell therapy. Here we present an integrated four-pillar forensic audit spanning CellGemma's published tables, 13 official expression-decoder checkpoints, 293,630 knowledge-graph (KG) interactions, 61-195 training cell lines, all 20 TISCH2 oncology cohorts, 2.84 million experimental differential expression tests, over 1,250 live 4-bit GPU evaluations, and primary human datasets (GSE162632, GSE96583, GSE346114, and Human Protein Atlas v24). First, across the 30-setting intersection of published ablations, non-architectural formulation asymmetry (providing split-specific average response priors plus 50:1 asymmetric overprediction shrinkage (alpha = 50) withheld from baselines) accounts for 79.39% (70.9% prior plus 8.5% shrinkage) of CellGemma's gain over direct multilayers, leaving 20.61% to the 4.5B backbone and KG text. Across 416 factorial models on 13 control-disjoint splits, residual conditioning explains 35.42% of within-split variance (p = 2.00e-49) versus 6.45% for architecture, while pre-filtering weak perturbations (W >= 3.0-4.2) inflates false-positive differentially expressed genes (FP-DEGs) 12.4x-52.66x on 1,151 truly inert perturbations (50.74 vs. 0.96 on a closed-form bilinear baseline, Rhaister+; live 4-bit CellGemma calls 50.38 vs. 30.62 inert FP-DEGs on K562 knockdowns and trails its own zero-LLM official prior at 0.3868 vs. 0.4021 Normalized Recovery). Second, 93.39% of prompt KG edges rely on PubMed text mining (49.0% have zero physical protein-interaction evidence, 54.63% clear cutoff only via text mining, and 11.08% use text mining alone), creating a 2.57-fold generalization cliff between well-studied hubs (r = 0.457) and understudied \"dark genome\" genes (r = 0.178). Reconstructing human single-protein ChEMBL v37 binding resolves CellGemma's drug-repurposing hits through dose-escalating promiscuity (9.58 targets at 0.05 uM to 55.67 at 10 uM), agonist-vs.-knockdown sign inversions, and sheddase stabilization, while ENCODE SCREEN v4 and AlphaGenome 1-Mb models (ROC-AUC = 0.8992) reveal a 6.99-fold nuclear chromatin barrier (cutting closed-locus false positives by 88.48%). Third, training exposure is 81.97%-86.12% European-ancestry cancer lines (0% AMR/SAS), 74.8% of clinical TISCH2 training cells pair tumors against adjacent lung or ex vivo infusion bags rather than longitudinal biopsies, and cross-split patient leakage affects 40.3% of held-out squamous-cell carcinoma cells, causing the shipped clinical prior to perform worse than assuming zero cellular change (W1 = 17.226 vs. 16.941); donor-baseline calibration (EquiCalib) restores clinical parity and lowers primary African-ancestry viral RMSE to 0.3423. Fourth, GPNMB-resistant TPC-1 cells highly co-express checkpoint and anti-apoptotic escape axes (PVR 116.8, BCL2L1 95.3, ADAM10 75.4, TIMP3 0.0 TPM), while healthy barrier myeloid cells and cardiomyocytes express substantial basal GPNMB (vital-organ hazard 2.072). These findings show why lightweight biological and statistical verification gates are essential before virtual-cell predictions guide laboratory or clinical decisions.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "对CellGemma开展四支柱审计，揭示基准捷径、文献偏倚与临床混杂，强调虚拟细胞预测需验证门控。",
+    "innovation": "整合四支柱取证审计 | 量化非架构性配方不对称对性能增益的贡献（79.39%） | 揭示知识图谱文献偏倚与临床患者泄漏等混杂",
+    "limitation": "未描述",
+    "study_object": "人类细胞系、原代人类样本与TISCH2肿瘤队列；虚拟细胞基础模型（CellGemma）审计",
+    "disease": "甲状腺癌；鳞状细胞癌；健康屏障髓系细胞与心肌细胞状态",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.06.771718",
+    "topic_hits": [
+      "amr\\b"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.02.04.703716",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.02.04.703716",
+    "title": "Effects of sequencing coverage and microbial community richness on antimicrobial resistance gene detection in simulated metagenomic datasets",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-09",
+    "authors": "Tiwari; S. K.; Ponsero; A. J.; Talas; J.; Grimes; K. P.; Haynes et al.",
+    "abstract": "Accurate detection of antimicrobial resistance genes (ARGs) from metagenomic data is essential for understanding resistance dissemination within microbial communities, yet tool performance remains influenced by sequencing coverage, community composition, and dataset variability. In this study, we systematically benchmarked five widely used read-based ARG detection tools (ARGprofiler, KARGA, ARIBA, GROOT, and SRST2) on simulated metagenomes in which per-genome sequencing coverage and community richness were varied independently, on a single ARG spiked into an ARG-free background, and on communities with uneven per-genome coverage, comprising mock communities with coverage drawn from lognormal distribution coverage and communities modelled using species abundance from healthy human gut metagenomes. Sequencing coverage strongly affected detection, but in a tool-specific way: ARGprofiler's F1 score plateaued at approximately 10x coverage (mean F1 0.891 >=10x), ARIBA stabilised at about 20x, KARGA detected ARGs at the lowest coverages but its precision declined as coverage increased, and SRST2 had not reached its maximum recall at 100x. Increasing community richness at constant coverage had little effect on ARGprofiler, reduced ARIBA's recall and increased the recall of KARGA, SRST2 and GROOT. In the spike-in experiment, GROOT also reported related alleles of the spiked gene, whereas KARGA and SRST2 did not detect it at any coverage. In both sets of uneven communities, all tools detected only a small fraction of reference ARGs (median recall <=0.07), and the tools differed mainly in precision, which was highest for ARGprofiler (median 0.97 in mock communities). ARGprofiler, SRST2 and GROOT were the most computationally efficient, whereas KARGA required the most resources. These results show that sensitivity is strongly coverage dependent, whereas precision varies substantially among tools. Standardised benchmarking datasets reflecting real metagenomic complexity are needed for robust and comparable ARG surveillance.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "系统评估测序覆盖度和群落丰富度对五种ARG检测工具的影响，发现覆盖度强影响敏感性、精确率工具间差异大。",
+    "innovation": "独立变化测序覆盖度与群落丰富度系统基准五种ARG检测工具 | 设置单ARG掺入及不均衡覆盖度模拟群落 | 同时评估检测性能与计算资源消耗",
+    "limitation": "基于模拟宏基因组数据，仍需反映真实宏基因组复杂度的标准化基准数据集",
+    "study_object": "模拟宏基因组（含健康人肠道物种丰度建模群落）+ read-based ARG检测工具",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.02.04.703716",
+    "topic_hits": [
+      "antimicrobial resistance",
+      "args?\\b",
+      "metagenom\\w*",
+      "microbial communities",
+      "microbial community"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.07.771989",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.07.771989",
+    "title": "PixiGEMs -- From metagenomic reads to genome scale metabolic models",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-09",
+    "authors": "Arizmendi Cardenas; Y. O.; Theriault; R. L.; Fry; D.; Utkina; I.; Law et al.",
+    "abstract": "We present PixiGEMs (https://github.com/ParkinsonLab/PixiGEMs), a pipeline for the generation of genome scale metabolic models from metagenomic sequence data for use in constraints-based modelling. Starting with raw sequence data, PixiGEMs automates quality and host filtering, contig assembly, binning, taxonomic and functional annotation, enzyme prediction and generation of simulation-ready models. Through the adoption of the pixi package management tool, PixiGEMs offers seamless, cross-platform compatibility. By re-analysing publicly available metagenomic samples, we demonstrate PixiGEMs fast running times and its ability to generate genome-scale metabolic models (GEMs), even from uncommon bacterial species in western populations. PixiGEMs metabolic models have an increased number of enzymes compared to models from previous pipelines. Moreover, this enzyme content resembles the one found in manually curated models.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "PixiGEMs可从宏基因组数据自动化构建代谢模型，跨平台、快速且酶内容接近人工模型。",
+    "innovation": "采用pixi包管理工具实现无缝跨平台兼容 | 可从宏基因组原始数据自动化生成模拟就绪的基因组尺度代谢模型，甚至覆盖西方人群中不常见细菌 | 所生成模型酶数量较既往流程增加，且酶内容接近人工 curated 模型",
+    "limitation": "未描述",
+    "study_object": "宿主/环境未描述；公共宏基因组样本；宏基因组测序数据与约束基建模/基因组尺度代谢模型构建",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.07.771989",
+    "topic_hits": [
+      "binning",
+      "metagenom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.07.771955",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.07.771955",
+    "title": "Genome-based prioritization of probiotic candidates with L2b-Probiotics",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-09",
+    "authors": "SUN; C.; Hou; S.; Huang; P.; Zhang; J.; Zhai et al.",
+    "abstract": "Identifying candidate probiotic strains from microbial genomes remains challenging: existing computational tools typically model genome sequences without learning which genes drive probiotic function, and their accuracy degrades on the fragmented, incomplete assemblies that are typical of metagenomic data. Here we present L2b-Probiotics (Language-2bRAD-M), a dual-branch deep-learning framework for probiotic genome identification that fuses a pretrained genomic language model with a complementary, interpretable gene-level branch. Genomes are first reduced with 2bRAD-M sketching to a compact, biologically informative representation, encoded by a four-block one-dimensional convolutional neural network, and combined with a Prokka-based log-odds-ratio gene-level branch that captures functional signals. On the iProbiotics benchmark, L2b-Probiotics attains 98.46% accuracy, compared with the existing tools iProbiotics (91.98%) and metaProbiotics (95.38%), and it remains accurate on substantially incomplete genomes. Applied at scale, the model screens 5,785 gut microbial genomes in approximately ten minutes, and in a pilot cohort of 40 gut metagenome-assembled genomes it classifies a higher proportion of genomes from healthy individuals than from coronary artery disease patients as probiotic candidates, an exploratory observation whose direction is concordant with reported depletion of probiotic taxa in disease. Together, these results indicate that integrating genomic language-model representations with gene-level functional evidence provides an accurate and scalable route to large-scale probiotic discovery.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发双分支深度学习框架L2b-Probiotics，融合基因组语言模型与基因功能证据，实现益生菌候选的高精度可扩展筛选。",
+    "innovation": "双分支框架融合预训练基因组语言模型与可解释基因级功能分支 | 采用2bRAD-M草图降维和四块一维CNN编码基因组 | 在iProbiotics基准达98.46%准确率，并在显著不完整基因组上保持准确",
+    "limitation": "初步队列结果仅为探索性观察，需进一步验证",
+    "study_object": "人体肠道 + 微生物基因组及宏基因组组装基因组（MAG） + 双分支深度学习（2bRAD-M草图与基因组语言模型）",
+    "disease": "冠状动脉疾病",
+    "sample_size": "5,785个肠道微生物基因组；初步队列40例肠道MAG",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.07.771955",
+    "topic_hits": [
+      "metagenom\\w*",
+      "metagenome-assembled"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.09.770726",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.09.770726",
+    "title": "Retron-mediated reversal of mcr-1 restores colistin susceptibility in Escherichia coli",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-09",
+    "authors": "Kaur; D.; MacLean; C.",
+    "abstract": "Antimicrobial resistance (AMR) is a growing threat to global health, creating an urgent need for approaches that can directly reverse bacterial resistance. Here, we demonstrate that retron-mediated recombineering can directly rewrite resistance determinants within bacterial populations, providing an alternative to strategies that rely on the elimination of resistant bacteria. Unlike bactericidal genome-editing approaches, retron-mediated editing enables the progressive conversion of resistant populations through targeted genetic modification. Using the mobile colistin resistance gene (mcr-1) as a model target, we engineered a retron-based editing system capable of introducing targeted mutations into both chromosomal and plasmid-encoded copies of mcr-1 in Escherichia coli. Retron-mediated editing rapidly reduced the frequency of colistin- resistant cells in populations carrying mcr-1, with editing efficiencies approaching 99% within 24 hours. We further demonstrate the horizontal transfer of an mcr-1-targeting retron editing system using a mobilizable plasmid, providing proof-of-principle for the dissemination of resistance-targeting editing machinery between bacterial populations. Collectively, these findings establish retron-mediated recombineering as a programmable approach for rewriting antimicrobial resistance determinants.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "利用retron重组工程改写大肠杆菌mcr-1，24小时编辑效率近99%，降低黏菌素耐药并实现编辑系统横向转移。",
+    "innovation": "以retron介导重组工程直接改写耐药决定因子而非清除耐药菌 | 同时靶向染色体和质粒编码的mcr-1，24小时内编辑效率近99% | 通过可移动质粒实现靶向mcr-1编辑系统的横向转移",
+    "limitation": "仅在Escherichia coli和mcr-1模型中验证；编辑系统横向传播仅为原理验证",
+    "study_object": "大肠杆菌（Escherichia coli）群体 + 染色体/质粒mcr-1 + retron介导重组工程",
+    "disease": "黏菌素耐药",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.09.770726",
+    "topic_hits": [
+      "amr\\b",
+      "antimicrobial resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.09.772553",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.09.772553",
+    "title": "ALON: Abundance-based latitudinal distribution assignment, applied to global ocean metagenomes",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-09",
+    "authors": "Calayag; A. M.; Wietz; M.; Needham; D.",
+    "abstract": "Understanding the biogeography of marine taxa is key to resolving the drivers of diversity and ecosystem function, and provides a baseline to predict microbial responses to climate change. However, for planktonic microbes, defining biogeographic patterns is challenging because of dispersal, water mass mixing, and sparsity of data. Molecular datasets are growing, but currently there is no robust, systematic approach to delineate the latitudinal ranges of microbial taxa. Here, we developed ALON (Abundance-based Latitudinal distributiON), an R-based workflow based on empirical per-latitude abundances. ALON uses generalized additive models (GAMs) to partition the distribution of taxa into latitudinal bins through abundance-based peak detection, identifying exclusive or preferential ranges, and accounting for factors such as filter size-fraction, bi-hemispherical distributions, and low or sporadic observations outside peak areas. Applying ALON to relative abundances of prokaryotes and eukaryotes from 4,791 metagenomic global ocean epipelagic samples assigned latitudinal bins to 36.6% (n=24,089) and 1.5% (n=70) of OTUs, respectively. ALON captured the well-known high-latitude prevalence of Micromonas and the tropical predominance of Prochlorococcus, and identified novel patterns such as bi-hemispherical high-latitude distributions of SAR92 (HTCC2207) and chlorophyte Chloropicon mariensis predominance in the tropics. ALON also highlighted high degrees of variation within taxa, for example Pelagibacter. Overall, of 673 prokaryotic OTUs with peaks in both polar zones ([&ge;]60 {degrees} N/S), only 42 were detected there exclusively, whereas 473 of 1,480 OTUs were exclusive to high latitudes ([&ge;]45 {degrees} N/S), showing that estimates of bipolarity depend strongly on how it is defined. ALON provides a systematic framework that can support, e.g., comparative studies of tropical vs polar taxa regarding genetic diversity and adaptations, as well as for trait- and species-area calculations.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发基于丰度的纬度分布划分工具ALON，用GAM分析4791份全球海洋宏基因组样本，揭示微生物纬度分布模式。",
+    "innovation": "开发基于经验纬度丰度的R工作流ALON | 应用GAM与峰值检测识别专属或偏好纬度范围，并校正粒径、双半球及稀疏观测 | 在全球海洋宏基因组中揭示原核和真核OTU纬度分布及双极性格局定义依赖性",
+    "limitation": "海洋微生物扩散、水团混合与数据稀疏使纬度范围界定具挑战；仅36.6%原核OTU和1.5%真核OTU被分配纬度区间",
+    "study_object": "海洋环境 + 全球海洋表层（epipelagic）宏基因组样本 + 原核和真核微生物OTU相对丰度",
+    "disease": "无",
+    "sample_size": "n=4,791份全球海洋表层宏基因组样本",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.09.772553",
+    "topic_hits": [
+      "metagenom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.08.771052",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.08.771052",
+    "title": "Spatiotemporal characterization of the faecal virome in wild rodents from the United Kingdom",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-09",
+    "authors": "Paez-Triana; L.; Mather; E.; Ringwaldt; E.; Raulo; A.; Mair et al.",
+    "abstract": "Wild rodents harbour diverse and dynamic viral communities, which include viruses relevant to human and animal health. Understanding the factors shaping their viromes is therefore an important step in disentangling virus and transmission ecology in wildlife populations. The composition of wild rodent viromes is influenced by several factors, including location, host community structure, and seasonality. However, most studies have focused on single host species, sites, or limited sampling periods, restricting our understanding of how these factors interact to shape wildlife viromes. To address these gaps, we investigated: (1) how viral diversity, abundance, and sharing are influenced by host species and geographic location; (2) the temporal structure of viral community composition; and (3) what the evolutionary relationships of the most abundant viruses suggest about patterns of viral spread and persistence. We collected faecal samples from 79 wild rodents (Apodemus sylvaticus and Mus musculus) across four UK locations, with longitudinal sampling at two sites to capture temporal and seasonal variation. Using a metagenomic and vOTU-based approach, we characterised vertebrate-associated viral communities across pooled samples. We identified 15 vertebrate-associated viral families, dominated by Astroviridae, Coronaviridae, and Picornaviridae, with the latter accounting for more than 90% of viral abundance in our dataset. Viral diversity and abundance varied markedly among sites, host species, and sampling timepoints. We detected seasonal clustering in virome composition, with marked turnover during the autumn-winter transition and notable gains and losses of viral taxa. These findings indicate that host species, geographic location, and season each contribute to structuring rodent virome composition, underscoring the value of multi-site, longitudinal sampling designs for capturing viral community dynamics in wildlife.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "为解析野生啮齿动物粪便病毒组时空动态，对英国4地79只动物纵向采样并宏基因组分析，发现宿主、地点与季节共同塑造病毒组。",
+    "innovation": "整合四地点与两地点纵向采样解析野生啮齿动物病毒组时空动态 | 采用宏基因组和vOTU方法表征脊椎动物相关病毒群落 | 发现秋冬季转换期病毒组季节性聚集及类群获得/丢失",
+    "limitation": "采用混合样本分析，限制个体水平病毒组解析",
+    "study_object": "英国野生啮齿动物（Apodemus sylvaticus、Mus musculus）粪便样本；宏基因组与vOTU分析",
+    "disease": "无",
+    "sample_size": "79只野生啮齿动物",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.08.771052",
+    "topic_hits": [
+      "metagenom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.09.772476",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.09.772476",
+    "title": "16S rRNA gene sequencing for high-resolution and broad-coverage profiling of prokaryotic diversity",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-09",
+    "authors": "Hayashi; I.; Fujita; H.; Akimoto; H.; Wu; C.; Fujino et al.",
+    "abstract": "Background DNA metabarcoding (amplicon sequencing) of the 16S rRNA gene has been widely used as a standard tool in microbiome research. However, commonly used PCR primer pairs vary in their coverage of poorly characterized microbial-dark-matter taxa. Moreover, the information obtainable from 16S rRNA gene sequencing has been constrained by the amplicon lengths compatible with short-read sequencing platforms. Results By integrating 16S rRNA gene sequence information from the SILVA database, we redesigned metabarcoding PCR primers to improve taxonomic coverage of poorly characterized microbial taxa, including the bacterial phylum Minisyncoccota and archaeal lineages within Nanobdellati. We then systematically evaluated previously published and newly designed primers through an in silico analysis of 365,137 eligible SILVA sequences. We further conducted amplicon sequencing experiments comparing approaches targeting the V4-V5 region (ca. 400 bp) with those targeting the V4-V8 region (ca. 900 bp) using the Illumina MiSeq i100 platform. This experimental evaluation, based on mock communities and samples representing animal-associated, plant-associated, terrestrial, and aquatic microbiomes, revealed trade-offs associated with primer selection and amplicon length. Whereas V4-V5 sequencing generally yielded higher taxonomic richness, V4-V8 sequencing improved genus-level taxonomic assignment and phylogenetic resolution. Conclusions This study provides a systematic evaluation of 16S rRNA amplicon sequencing approaches, highlighting the benefits and limitations of improved primer coverage and extended amplicon lengths for profiling prokaryotic diversity. The methodological insights provide a basis for selecting appropriate primers and target regions to investigate microbiome diversity and ecological dynamics across medical, agricultural, environmental, and industrial systems.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "为提升原核多样性覆盖度与分辨率，重设16S rRNA引物并比较V4-V5与V4-V8扩增子测序，揭示引物和长度权衡。",
+    "innovation": "整合SILVA数据库信息重新设计16S rRNA metabarcoding PCR引物，提高对Minisyncoccota及Nanobdellati等暗物质类群的分类覆盖 | 系统比较V4-V5（约400 bp）与V4-V8（约900 bp）扩增子测序，并在Illumina MiSeq i100上评估引物和扩增子长度的权衡",
+    "limitation": "V4-V5与V4-V8存在权衡：V4-V5分类丰富度较高但属级分类和系统发育分辨率较低，V4-V8则相反",
+    "study_object": "动物、植物、陆生及水生环境 + 微生物组样本（含模拟群落） + 16S rRNA基因扩增子测序",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.09.772476",
+    "topic_hits": [
+      "16s rrna",
+      "amplicon sequencing",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.07.771855",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.07.771855",
+    "title": "A high-quality genome resource from the KASPAH Klebsiella pneumoniae species complex collection",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-09",
+    "authors": "Ciuchcinski; K.; Klajmon; A.; Otwinowska; A.; Malerczyk; J.; Leconte et al.",
+    "abstract": "The Klebsiella pneumoniae species complex (KpSC) is a leading cause of multidrug-resistant clinical infections, driven largely by mobile genetic elements that are difficult to resolve using short-read sequencing alone. Here we present a highly contiguous genome resource of 296 KpSC isolates (clinical and carriage) from Melbourne, Australia, sequenced with paired Oxford Nanopore Technologies (ONT) and Illumina reads. Each isolate was processed through a uniform pipeline to produce a Nanopore-only, an Illumina-only and a polished hybrid assembly. We systematically checked agreement between the two platforms and screened for contamination, resequencing 21 isolates and remediating nine flagged libraries; two isolates that could not be verified were excluded. All 296 hybrid assemblies resolved to a single chromosomal contig, 93.6% of them closed, and the collection spans 212 sequence types and 96 capsule loci across three species (four taxa) of the complex. By providing ONT reads, parallel assemblies and per-isolate metadata for a well-characterised clinical collection, this resource supports high-resolution studies of KpSC diversity, including its mobile genetic elements.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "发布296株肺炎克雷伯菌复合群临床与携带分离株的ONT/Illumina成对测序及混合组装基因组资源，支撑其多样性研究。",
+    "innovation": "提供ONT与Illumina成对读长、三种平行组装及逐株元数据的高质量KpSC基因组资源 | 296株混合组装均解析为单一染色体contig，93.6%完成闭环 | 覆盖212个序列型和96个荚膜位点，跨3个种（4个分类群）",
+    "limitation": "未描述",
+    "study_object": "肺炎克雷伯菌复合群临床与携带分离株；澳大利亚墨尔本；ONT/Illumina成对测序与混合组装",
+    "disease": "多药耐药临床感染（含携带状态）",
+    "sample_size": "296株（n=296）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.07.771855",
+    "topic_hits": [
+      "hybrid assembly"
+    ]
+  },
+  {
+    "uid": "doi:10.1101/2024.10.03.616566",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.1101/2024.10.03.616566",
+    "title": "The BIRC6-UBR4 axis defines a mammalian N-degron pathway",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-09",
+    "authors": "Morrison; E. J.; Shvartz; D.; Horton; E.; Bekturova; A.; Koren et al.",
+    "abstract": "N-degrons are N-terminal sequence elements that target proteins for turnover by specific E3 ligases. Although several mammalian N-degron pathways have been characterized, additional classes remain to be identified. Here, we uncover a previously uncharacterized, MetAP-dependent N-degron pathway defined by a small residue at position 2 and a positively charged residue (Arg or Lys) at position 3. We found that degron recognition depends on N-terminal methionine removal by methionine aminopeptidases (MetAPs), which exposes the small residue and positively charged residue at newly-created positions 1 and 2, respectively. Using reporter assays and saturation mutagenesis, we mapped the sequence requirements for this N-degron class and identified endogenous N-termini sufficient to drive turnover. Mechanistically, CRISPR screens revealed that this pathway requires the SIFI components UBR4 and KCMF1, as well as BIRC6 and its cognate E1 UBA6. These factors function in the same pathway, which also regulates the turnover of full-length proteins, including RPL29 and RPL37A. Together, our findings expand the functional repertoire of both the SIFI complex and the UBA6-BIRC6 complex.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "molecular biology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "通过报告基因、饱和突变和CRISPR筛选，鉴定依赖MetAP的哺乳动物N-degron通路及BIRC6-UBR4轴。",
+    "innovation": "发现一种此前未描述的MetAP依赖性N-degron通路，由第2位小残基和第3位正电荷残基定义 | 通过CRISPR筛选揭示该通路需要SIFI组分UBR4/KCMF1及BIRC6/UBA6 | 扩展了SIFI复合物和UBA6-BIRC6复合物的功能范围",
+    "limitation": "未描述",
+    "study_object": "哺乳动物蛋白质N端降解子；报告基因检测、饱和突变和CRISPR筛选",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.1101/2024.10.03.616566",
+    "topic_hits": [
+      "args?\\b"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.10.23.761411",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.10.23.761411",
+    "title": "Collapsed Site Coalescent Facilitates Detection of Adaptive Divergences Between Segmental Duplicates",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-09",
+    "authors": "LeMay; S. W.; Harpak; A.",
+    "abstract": "Making up a substantial fraction of many genomes, segmental duplicates are a recurrent source of evolutionary innovation, yet have remained largely inaccessible to population genetic inference. One reason is that, until recently, high sequence identity precluded reliable mapping. The recent advent of long-read sequencing allows variants to be assigned to specific duplicates, finally providing the necessary data for reliably studying duplicate evolution. Nevertheless, we still lack population genetic methods that can exploit these data. In particular, interlocus gene conversion (IGC), the copying of sequence from one duplicate into another, complicates inference. Such events correspond to coalescence of lineages across distinct sites, violating a core assumption of standard coalescent theory and the ancestral recombination graph (ARG) model. Here, we propose an approach that can facilitate ARG inference for segmental duplicates: the Collapsed Site Coalescent (CSC). The CSC treats each pair of paralogous sites as a single collapsed pseudo-site, so that along the collapsed locus, each genealogy is self-contained. Based on the CSC, we develop a haplotype-copying inference method estimating IGC parameters from population samples. In simulations, estimated parameters largely track true IGC rates. We investigate the case where selection for an adaptive difference between duplicates shelters a region from purging by IGC, leaving a signature we call a Haven of Divergence (HoD). When both IGC and selection are strong, our approach allows for detection of HoDs. This approach brings duplicated sequences within reach of population genetics inference, opening the way for tackling longstanding questions about the evolution of gene duplicates.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genomics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "提出CSC模型与单倍型拷贝法，估计片段重复间基因转换参数并检测适应性分化。",
+    "innovation": "提出折叠位点溯祖模型（CSC），将每对旁系同源位点视为单一折叠伪位点，使溯祖谱系自包含以支持ARG推断 | 开发基于CSC的单倍型拷贝推断方法，从群体样本估计基因转换（IGC）参数 | 提出Haven of Divergence（HoD）信号，在IGC与选择均较强时可检测片段重复间的适应性差异",
+    "limitation": "检测HoD需IGC与选择均较强；参数估计主要在模拟中验证",
+    "study_object": "基因组片段重复序列（群体样本），长读长测序与群体遗传学溯祖推断",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.10.23.761411",
+    "topic_hits": [
+      "args?\\b"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.09.09.750358",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.09.09.750358",
+    "title": "What SHAP Site Attribution Tells About Multisite Microbiome Data: Reliance Versus Complementarity",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-09",
+    "authors": "Ruthbah; C. A.; Sadi; T. H.; Jahan; N. E. S.; Adib; A. N. M. T.",
+    "abstract": "The mouth and the gut are connected but ecologically distinct habitats, and paired samples from the same people let us ask whether their communities carry the same or different information about the host. A common approach trains a model on both sites and uses SHAP (SHapley Additive exPlanations) to measure how much each site contributes. We asked what such attributions reveal about biology, using paired stool and oral metagenomes from mothers and newborns (Ferretti et al., 2018; n = 44), Fijian islanders (Brito et al., 2016; n = 140) and United States adults (HMP_2012; n = 87). With preprocessing and explanation computed on held out subjects, either site alone almost perfectly separated adults from newborns (AUC 0.998 for stool, 0.973 for oral). The combined model drew 57.3% of its importance from oral taxa, against 37.6% expected under shuffled labels (p = 0.005), yet adding oral data gave no significant gain in prediction (log loss, p = 0.65). The newborn signal was spread across sparse taxa: early colonizers such as Staphylococcus epidermidis and Malassezia restricta and taxa common in adult mouths such as Neisseria flavescens in newborn stool, and sporadic oral taxa in newborns, two from genera reported as reagent contaminants. Sex was weakly predicted and did not transfer between adult cohorts. In simulation, a second site that adds new signal and one that only repeats the first received the same share of importance. A large attribution share shows that a body site is used, not that it carries complementary biology. We provide a workflow and tool that report site attributions against a matched null and test added information directly.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "利用三个配对口腔-粪便宏基因组队列，评估SHAP位点归因能否反映互补信息，发现高归因份额不等于预测增益。",
+    "innovation": "提出针对匹配零分布的位点归因报告流程与工具 | 通过模拟表明归因份额无法区分互补信号与重复信号 | 直接检验增加某部位数据是否提升预测",
+    "limitation": "未描述",
+    "study_object": "人类宿主；粪便与口腔样本；配对宏基因组；SHAP机器学习解释",
+    "disease": "成人/新生儿（宿主表型）；性别",
+    "sample_size": "3个队列：n=44、n=140、n=87",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.09.09.750358",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.07.23.740359",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.07.23.740359",
+    "title": "FARM: Forecasting Antibiotic Resistance in Mycobacterium tuberculosis using biophysics and machine learning",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-09",
+    "authors": "Tasmin; M.; Barethiya; S.; Wang; Y.; Kang; L.; Chen et al.",
+    "abstract": "Antibiotic-resistant tuberculosis remains a major public health challenge, and rapid diagnosis of resistant infections based on genomic markers holds promise for improving time to effective treatment. However, the vast majority of clinically observed variants in resistance-associated genes remain of uncertain significance, limiting the utility of predictors. Here we develop a multimodal forecasting framework, FARM (Forecasting Antibiotic Resistance in Mycobacterium tuberculosis) to determine whether a newly observed mutation in a resistance gene may indeed cause resistance. Our framework combines structural context, biophysical energy features, protein language model features, and mutational AAIndex physicochemical descriptors. Using 345 labeled mutations curated by the World Health Organization in 2021, we train interpretable models that distinguish resistance-associated from non-resistance-associated variants with holdout AUCs of 0.840-0.943. In a novel temporal evaluation of 62 mutations reclassified after the training data were released, our selected model achieved 80.7% recall of resistance reclassifications (resistant-class F1=86.8%; AUC=0.735). Applied to 4,525 current uncertain-significance mutations, the framework prioritizes 747 candidate resistance mutations, including genes associated with the new antibiotics bedaquiline, delamanid, and pretomanid. These forecasts are intended to support future catalogue updates and experimental follow-up.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发FARM多模态框架，整合结构、生物物理、蛋白语言模型及AAIndex特征，预测结核分枝杆菌耐药突变并优先排序意义不明突变。",
+    "innovation": "结合结构背景、生物物理能量特征、蛋白语言模型特征和突变AAIndex理化描述符 | 对训练数据发布后重新分类的62个突变进行时间验证 | 将框架应用于4,525个意义不明突变并优先排序747个候选耐药突变",
+    "limitation": "未描述",
+    "study_object": "结核分枝杆菌（Mycobacterium tuberculosis）耐药相关基因突变；结构、生物物理、蛋白语言模型与机器学习",
+    "disease": "抗生素耐药结核病",
+    "sample_size": "345个标注突变；62个重新分类突变；4,525个意义不明突变",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.07.23.740359",
+    "topic_hits": [
+      "antibiotic resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.10.06.757027",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.10.06.757027",
+    "title": "BoNTax: A Galaxy Workflow for Genome-Based Taxonomic Assignment and bont Gene Profiling of Clostridium botulinum Group I and Clostridium sporogenes",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-09",
+    "authors": "Gangiredla; J.; Sharma; S.; Gonzalez-Escalona; N.",
+    "abstract": "Clostridium botulinum Group I and Clostridium sporogenes are closely related genomic lineages for which historical toxin-based nomenclature can obscure species-level relationships. Therefore, BoNTax was developed, a curated taxonomy-first framework that separates average nucleotide identity (ANI)-based species assignment from botulinum neurotoxin gene (bont) profiling. Implemented in GalaxyTrakr for laboratories without dedicated bioinformatics staff, its complementary FASTQ- and FASTA-input workflows integrate assembly-size assessment, multilocus sequence typing (MLST), and AMRFinderPlus-based detection of bont genes, other virulence-associated genes, and antimicrobial resistance genes into standardized outputs. Analysis of 950 genome records informed genome-size criteria and selection of 43 curated references: 22 C. botulinum Group I and 21 C. sporogenes. This panel retained separation between the two groups under the adopted [&ge;]95% ANI assignment criterion. BoNTax completed analysis of all 42 additional evaluation genome dataset inputs. Among 32 inputs with reported taxonomic identities, 26 matched the reported target group, three known non-target isolates remained unassigned, and three prompted taxonomic re-evaluation. BT-22100019 was assigned to C. sporogenes rather than C. botulinum Group I; R1125/03 and R1135/03 showed 99.96% ANI to C. caseinilyticum DSM 46279. BoNTax also provided ANI-based assignments for all ten taxonomically unknown inputs, and all eight reference controls received expected assignments. MLST matched 26 of 27 reported numeric sequence types; ST183 was not assigned to PNUSAB000061 by the database version used. bont gene type and subtype detection agreed with all 26 reported positive profiles, including genomes carrying two distinct bont genes. The assembly-size screen flagged 11 inputs, including all eight assemblies from four known mixed cultures. In the 950-genome collection, 18 of 25 C. sporogenes records carried a bont gene. BoNTax standardizes species assignment and toxin-gene characterization, identifies taxonomic labels requiring re-evaluation, makes these results easier to interpret and supports comparison across laboratories.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genomics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发BoNTax Galaxy流程，分离ANI物种鉴定与bont分析，并验证其标准化分类和毒素基因检测。",
+    "innovation": "构建以分类学为先的Galaxy工作流，将ANI物种归属与bont基因谱分析分离 | 面向无专用生信人员的GalaxyTrakr实现，整合FASTQ/FASTA输入、组装大小评估、MLST及AMRFinderPlus检测 | 基于950份基因组记录筛选43个参考基因组并采用≥95% ANI判定标准",
+    "limitation": "MLST分析受所用数据库版本限制，ST183未能分配给PNUSAB000061",
+    "study_object": "肉毒梭菌I组（C. botulinum Group I）与生孢梭菌（C. sporogenes）基因组 + 基因组记录/评估输入 + Galaxy工作流（ANI、MLST、AMRFinderPlus）",
+    "disease": "无",
+    "sample_size": "950份基因组记录（含25条C. sporogenes记录）；42个额外评估基因组输入（32个有报告分类身份、10个分类未知）；8个参考对照；27个报告ST；26个报告阳性bont谱",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.10.06.757027",
+    "topic_hits": [
+      "antimicrobial resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.10.23.26366297",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.10.23.26366297",
+    "title": "Epidemiology and Antimicrobial Resistance of Klebsiella pneumoniae at a Tertiary Oncology Centre in Astana, Kazakhstan: Retrospective Descriptive Surveillance, October 2022-March 2026",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-09",
+    "authors": "Yessenbayeva; G. A.; Mukatova; I. Y.; Zholdybayeva; Y. V.; Merenkov; Y. A.; Avakyan et al.",
+    "abstract": "Background: Carbapenem-resistant Klebsiella pneumoniae (CRKP) is a major healthcare-associated pathogen and is included among the World Health Organization's critical-priority bacterial threats. Published antimicrobial-resistance (AMR) surveillance data from Central Asia remain limited. This study describes the distribution of K. pneumoniae resistance phenotypes and available antimicrobial susceptibility patterns at a tertiary oncology centre in Astana, Kazakhstan, using routinely collected institutional data from October 2022 to March 2026. Methods: We conducted a retrospective descriptive surveillance study at the National Research Oncology Centre (NROC). Data were assembled from monthly microbial-landscape reports, a 2025 clinical microbiology register, institutional antibiograms, and an annual AMR monitoring report. The available landscape periods were Q4 2022, January-August 2023, January-September 2024, and Q1 2026; the 2025 source was a clinical register restricted to clinically significant isolates. Resistance phenotypes were extracted according to the institution's 4MRGN, 3MRGN, and ESBL+categories. Antibiogram resistance proportions were calculated as R/(R+S). Because source populations, time coverage, and denominators differed, temporal comparisons are descriptive and are not interpreted as population-level trends. Results: Across the available landscape/register periods, 4MRGN accounted for 58.2-76.4% of recorded K. pneumoniae entries. The locally defined aggregate of 4MRGN, 3MRGN, and ESBL+ranged from 76.0% to 86.8%; however, the 2025 clinical-register denominator was not directly comparable with the landscape-report denominators. In available amikacin susceptibility records, resistance was 8.5% (12/141) in the 2022 dataset, 13.8% (38/276) in January-September 2024, and 38.1% (16/42) in Q1 2026. The January-April 2023 primary reports yielded 1/136 resistant results (0.7%), which conflicts with the 91% susceptibility reported for calendar year 2023 in the institutional annual monitoring presentation and therefore was not combined into a single annual trend. In Q1 2026, amikacin resistance was 65.2% (15/23) among 4MRGN-labelled susceptibility records. Carbapenem resistance remained high in Q1 2026: meropenem 64.0%, imipenem 62.0%, and ertapenem 56.1%. Conclusions: The available institutional records indicate a substantial burden of resistant K. pneumoniae phenotypes at this tertiary oncology centre. The high proportion of 4MRGN and the observed amikacin-resistance proportions, particularly among 4MRGN-abelled records in Q1 2026, support continued standardised surveillance and antimicrobial-stewardship review. Heterogeneous data sources, incomplete calendar coverage, and the absence of patient-level deduplication and molecular characterisation limit direct temporal and causal interpretation. Keywords: Klebsiella pneumoniae; carbapenem resistance; 4MRGN; ESBL; amikacin; antimicrobial resistance; oncology; Kazakhstan; surveillance.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "epidemiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "回顾性描述哈萨克斯坦某三级肿瘤中心肺炎克雷伯菌耐药表型与药敏，发现耐药负担高，但数据异质限制趋势解释。",
+    "innovation": "补充中亚地区有限的肺炎克雷伯菌AMR监测数据 | 在哈萨克斯坦三级肿瘤中心描述4MRGN、3MRGN、ESBL+及阿米卡星耐药分布",
+    "limitation": "数据来源异质、日历覆盖不完整 | 缺乏患者层面去重和分子特征分析，限制时间与因果解释",
+    "study_object": "肿瘤中心患者/医疗机构 + 肺炎克雷伯菌临床分离株 + 回顾性描述性监测及药敏记录分析",
+    "disease": "肿瘤",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.10.23.26366297",
+    "topic_hits": [
+      "amr\\b",
+      "antimicrobial resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.07.26369896",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.07.26369896",
+    "title": "Gut microbiota diversity and community structure associated with intestinal parasitic infections in school-age children in the Ahanta West municipality, Ghana",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-09",
+    "authors": "Boakye Agyemang; E.; Etsey; M.; Wiafe; E.; Yeboah; S. M. A.; Ofori Amanfo et al.",
+    "abstract": "Intestinal parasites and the gut microbiota coexist within the gastrointestinal tract and may interact through host immune responses, nutrient availability, mucosal function and microbial metabolism. This study examined how gut microbial diversity and community structure is associated to intestinal parasitic infection status and intensity. Stool samples were examined using the wet mount technique. Then, 16S rRNA gene sequencing was performed on 43 parasite-positive and 33 parasite-negative samples. Six additional parasite-negative children recruited outside of the study population were included as an exploratory healthy-control group. The V4 region of the bacterial 16S rRNA gene was sequenced and processed. Alpha-diversity and beta-diversity were assessed using various metrics, combined with principal coordinates analysis, and differential-abundance testing with false-discovery-rate correction. The predominant intestinal parasite was Ascaris spp., and the gut microbiota was dominated by the phyla Bacteroidota and Bacillota, with Segatella as the most abundant genus. Parasite-positive participants had a higher descriptive median richness than parasite-negative participants (353 versus 309 observed ASVs), but this difference was not statistically significant (Mann-Whitney p = 0.2922). No phylum or genus was significantly differentially abundant between parasite-positive and parasite-negative participants after FDR correction. PERMANOVA detected no overall community-composition difference between parasite-positive and parasite-negative participants; however, PERMDISP indicated differences in dispersion for Bray-Curtis (FDR q = 0.039) and weighted UniFrac (q = 0.0327). Alpha diversity and PERMANOVA did not differ significantly across infection-intensity groups, although unweighted UniFrac PERMDISP indicated unequal dispersion (BH-adjusted q = 0.0474). PERMANOVA comparisons found differences between the external controls and both study groups (adjusted q [&le;] 0.0006), but these differences cannot be attributed specifically to infection because the controls were recruited outside the study population. These findings indicate that intestinal parasitism was not associated with a detectable whole-community shift in this population, while emphasizing the importance of using an appropriately matched internal control.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "infectious diseases"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "分析加纳学龄儿童肠道寄生虫感染与肠道菌群多样性及群落结构的关系，16S测序未发现整体群落显著差异。",
+    "innovation": "未描述",
+    "limitation": "外部探索性健康对照来自研究人群之外，相关差异不能特异地归因于寄生虫感染。",
+    "study_object": "加纳Ahanta West市学龄儿童粪便样本；16S rRNA基因V4区测序",
+    "disease": "肠道寄生虫感染",
+    "sample_size": "寄生虫阳性43例、阴性33例，另加外部对照6例（共82例）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.07.26369896",
+    "topic_hits": [
+      "16s rrna",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.08.26369971",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.08.26369971",
+    "title": "Whole-genome sequencing in a diverse US cohort expands the genetic architecture of alcohol use disorder",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-09",
+    "authors": "Edizadeh; M.; Farajzadeh Valilou; S.; Singh; M.; Peterson; R. E.; Webb et al.",
+    "abstract": "Alcohol use disorder (AUD) is a phenotype largely driven by behaviour: persistent, uncontrolled drinking despite harm. We analysed whole-genome sequence and electronic health record (EHR) data from 452,304 All of Us (AoU) participants and meta-analysed them with the results of the largest published genome-wide association study (GWAS) of AUD and problematic alcohol use (PAU). EHR-derived AUD in AoU was genetically almost identical to this AUD in that study (rg = 0.93), with the same effect direction at 77 of 81 reported lead variants. AUD in AoU correlated more strongly with lower cognitive performance, lower educational attainment and ADHD, and less strongly with alcohol consumption. Within AoU, we identified two associations confined to non-European-like ancestry groups: FNBP1 in African-like ancestry, and IFIH1/GCA in admixed American-like ancestry. The meta-analysis identified 87 loci in European-like ancestry (N = 1,028,161) and 103 cross-ancestry loci (N = 1,337,442; 23% non-European-like ancestry), including 36 loci not previously reported in that study: 29 of these are entirely new for AUD, of which 17 share a signal with alcohol consumption or other substance use traits. Heritability was enriched in neuronal genes and postsynaptic gene sets. Ancestry-specific fine-mapping resolved 15 signals to single variants. We prioritised genes for 78 of 93 credible sets in European-like ancestry, including high-confidence genes at five new loci: ACTN2, MARCHF1, NRP1, NRXN3 and SPATS2L.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genetic and genomic medicine"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "分析All of Us队列45万余人的全基因组与电子病历数据并荟萃分析，扩展酒精使用障碍遗传结构并发现新位点。",
+    "innovation": "利用All of Us多样队列的全基因组测序与电子病历数据研究AUD遗传结构 | 发现仅见于非欧洲样祖源的FNBP1和IFIH1/GCA关联 | 荟萃分析识别36个既往未报道位点，其中29个为AUD全新位点",
+    "limitation": "未描述",
+    "study_object": "人类参与者（All of Us队列） + 全基因组测序样本（具体样本类型未描述） + 全基因组测序及GWAS荟萃分析",
+    "disease": "酒精使用障碍（AUD）；问题性饮酒（PAU）",
+    "sample_size": "All of Us队列 n=452,304；荟萃分析欧洲样祖源 N=1,028,161、跨祖源 N=1,337,442",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.08.26369971",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  }
+]
