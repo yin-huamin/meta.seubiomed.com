@@ -158849,7 +158849,625 @@
       "classified_at": "2026-12-10",
       "prompt_version": "scope-v1",
       "model": "rule"
+    },
+    "doi:10.64898/2026.12.09.772591": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "研究医院苍蝇携带的噬菌体，靶向临床重要耐药病原体，与人类医学和临床耐药相关。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "hospital"
+        ],
+        "human_title": [],
+        "method": [
+          "antimicrobial resistance"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "insect"
+        ],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "591d8e5f00b4c086",
+      "classified_at": "2026-12-11",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.05.08.723850": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "涉及造血干细胞移植患者及小鼠模型，研究抗生素扰动肠道菌群与宿主代谢，属人体微生态与疾病模型。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "fecal",
+          "mice",
+          "patients",
+          "plasma",
+          "stool"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "animals"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "7e3f7c7dc67eefb1",
+      "classified_at": "2026-12-11",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.08.771882": {
+      "category": "bioinformatics_method",
+      "confidence": 0.95,
+      "reason": "研究褐藻相关细菌的MAG及多糖降解，属海洋生态研究，无人类医学或新生物信息学工具贡献。 | rule: method title anchor",
+      "flags": [
+        "method_anchor_override"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "mags?\\b",
+          "metagenome-assembled",
+          "pipeline"
+        ],
+        "method_title": [
+          "metagenome-assembled"
+        ],
+        "strong_title": [],
+        "strong_body": [
+          "algae"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "fd2a9e82fe0d6f93",
+      "classified_at": "2026-12-11",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.07.08.737341": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "使用小鼠霍乱模型研究母源乳酸杆菌传递与疾病保护，属人类疾病动物模型。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adult",
+          "children",
+          "maternal",
+          "mice",
+          "mother",
+          "neonat\\w*"
+        ],
+        "human_title": [
+          "mother"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "3ebb4440e4fa6344",
+      "classified_at": "2026-12-11",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.07.09.736762": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "研究麻雀肠道菌群与消化发育，属鸟类/非医学动物研究，无人类医学证据。 | rule: human title anchor",
+      "flags": [
+        "human_anchor_override"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adult",
+          "blood",
+          "gut microb\\w*"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [
+          "methods",
+          "platform"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*",
+          "terrestrial"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "076e1243ea054910",
+      "classified_at": "2026-12-11",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.10.773003": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "研究帕金森病相关GBA1变异与遗传修饰，属人类疾病遗传学研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "parkinson"
+        ],
+        "human_title": [
+          "parkinson"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "723c8dc96f26f246",
+      "classified_at": "2026-12-11",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.08.26369980": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "回顾性分析CAR-T治疗患者抗生素暴露与临床结局，属临床患者队列研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adults",
+          "patient",
+          "patients"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "fe6782563018a064",
+      "classified_at": "2026-12-11",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.09.26370087": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "多中心前瞻性评估临床标本中非结核分枝杆菌检测，属临床诊断研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical"
+        ],
+        "human_title": [],
+        "method": [
+          "platform"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "3aa798d188ef2eab",
+      "classified_at": "2026-12-11",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.09.26370027": {
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "全国污水宏基因组耐药监测，属环境耐药监测，未提出新检测方法。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "clinical"
+        ],
+        "human_title": [],
+        "method": [
+          "amr\\b",
+          "antimicrobial resistance",
+          "resistome"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "wastewater"
+        ],
+        "strong_body": [
+          "plants",
+          "wastewater"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "6187d9b0b5228002",
+      "classified_at": "2026-12-11",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1186/s13059-026-04382-7": {
+      "category": "bioinformatics_method",
+      "confidence": 0.97,
+      "reason": "提出新的无参宏基因组测序质控工具Skiver，属于工具/算法贡献。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "tool"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "f70b3dc147e08cf6",
+      "classified_at": "2026-12-11",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.08.772276": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "研究人类肠道类器官中Candida定植与感染，涉及人体微生态和临床病原。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "hospital",
+          "human",
+          "humans",
+          "organoid",
+          "patients"
+        ],
+        "human_title": [
+          "human"
+        ],
+        "method": [
+          "workflow"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "f985c67d31bcb6b1",
+      "classified_at": "2026-12-11",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.07.771833": {
+      "category": "bioinformatics_method",
+      "confidence": 0.85,
+      "reason": "提出深度学习模型预测合成微生物群落组成与功能，属可复用计算方法。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "deep learning"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "agricultur\\w*"
+        ],
+        "weak_body": [
+          "environment",
+          "food"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "2fa6e74761b3b3f1",
+      "classified_at": "2026-12-11",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.08.772175": {
+      "category": "bioinformatics_method",
+      "confidence": 0.97,
+      "reason": "提出SATIVA-epang工具及MislabelBench基准，属生物信息学方法。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "annotation",
+          "benchmark",
+          "tool",
+          "workflow"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "ac993ba65df01ac3",
+      "classified_at": "2026-12-11",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.10.27.762144": {
+      "category": "medical",
+      "confidence": 0.8,
+      "reason": "研究肠道菌群相关代谢物在宿主多器官分布，涉及人体微生态-宿主互作（小鼠模型）。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adult",
+          "gut microb\\w*",
+          "mice",
+          "mouse",
+          "serum"
+        ],
+        "human_title": [
+          "gut microb\\w*",
+          "mouse"
+        ],
+        "method": [
+          "platform"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "5bad1f357b3f2260",
+      "classified_at": "2026-12-11",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.09.772722": {
+      "category": "bioinformatics_method",
+      "confidence": 0.97,
+      "reason": "提出QuickClade跨域contig分类工具，属生物信息学方法。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "binning",
+          "classifier",
+          "mags?\\b",
+          "metagenome-assembled"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "leaves"
+        ],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "4c3d21f2b9c48e0e",
+      "classified_at": "2026-12-11",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.08.771479": {
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "纯实验室微生物生态学研究细菌死亡期种间寄生，无人类医学或工具贡献。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*",
+          "environment"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "c2aa873c97baa2de",
+      "classified_at": "2026-12-11",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.08.770922": {
+      "category": "bioinformatics_method",
+      "confidence": 0.9,
+      "reason": "提出Kascade病毒参考数据库自动策展框架，属数据库/流程工具贡献。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "patients"
+        ],
+        "human_title": [
+          "clinical"
+        ],
+        "method": [
+          "algorithm",
+          "database",
+          "framework",
+          "k-mer",
+          "software"
+        ],
+        "method_title": [
+          "k-mer"
+        ],
+        "strong_title": [],
+        "strong_body": [
+          "tree"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "e4dddf2485954c5a",
+      "classified_at": "2026-12-11",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.09.772505": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "消费者-资源模型研究资源脉冲对微生物群落的影响，属纯生态理论模拟。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "resource"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "b2f9701ed68177af",
+      "classified_at": "2026-12-11",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.08.772330": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "研究酸面团发酵食品微生物生态，属食品发酵研究，无医学或工具贡献。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "human"
+        ],
+        "human_title": [],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "sourdough"
+        ],
+        "strong_body": [
+          "food fermentation",
+          "sourdough"
+        ],
+        "weak_body": [
+          "ecolog\\w*",
+          "environment",
+          "environmental",
+          "ferment\\w*",
+          "food"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "e45b0f0179b7f52a",
+      "classified_at": "2026-12-11",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.09.771918": {
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "多个非医学主题信号: bioremediation, ecolog\\w*, food, ocean",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "bioremediation",
+          "ocean",
+          "phytoplankton"
+        ],
+        "weak_body": [
+          "ecolog\\w*",
+          "food"
+        ]
+      },
+      "title_hash": "a1212de75b089513",
+      "classified_at": "2026-12-11",
+      "prompt_version": "scope-v1",
+      "model": "rule"
+    },
+    "doi:10.64898/2026.07.28.739216": {
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "多个非医学主题信号: aquatic, biogeochem\\w*, bioreactor, marine",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "biogeochem\\w*",
+          "bioreactor",
+          "marine",
+          "soils"
+        ],
+        "weak_body": [
+          "aquatic"
+        ]
+      },
+      "title_hash": "2cbac7f4d714966d",
+      "classified_at": "2026-12-11",
+      "prompt_version": "scope-v1",
+      "model": "rule"
     }
   },
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
 }

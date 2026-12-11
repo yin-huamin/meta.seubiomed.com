@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": {
     "pmid:24926861": {
       "uid": "pmid:24926861",
@@ -18466,6 +18466,90 @@
       "reason": "标题命中非医学主题: plant, soil, soil microb\\w*",
       "method": "rule",
       "date": "2026-12-10",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.07.28.739216": {
+      "uid": "doi:10.64898/2026.07.28.739216",
+      "pmid": "",
+      "doi": "10.64898/2026.07.28.739216",
+      "title": "Experimental design impacts metabolic activity detected by RNA qSIP",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-10",
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "多个非医学主题信号: aquatic, biogeochem\\w*, bioreactor, marine",
+      "method": "rule",
+      "date": "2026-12-11",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.08.771479": {
+      "uid": "doi:10.64898/2026.12.08.771479",
+      "pmid": "",
+      "doi": "10.64898/2026.12.08.771479",
+      "title": "Widespread interspecies parasitism during bacterial death and long-term stationary phase",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-10",
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "纯实验室微生物生态学研究细菌死亡期种间寄生，无人类医学或工具贡献。",
+      "method": "llm",
+      "date": "2026-12-11",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.08.772330": {
+      "uid": "doi:10.64898/2026.12.08.772330",
+      "pmid": "",
+      "doi": "10.64898/2026.12.08.772330",
+      "title": "Environment and anthropogenic selection jointly predict microbiome organization in sourdough",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-10",
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "研究酸面团发酵食品微生物生态，属食品发酵研究，无医学或工具贡献。",
+      "method": "llm",
+      "date": "2026-12-11",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.09.26370027": {
+      "uid": "doi:10.64898/2026.12.09.26370027",
+      "pmid": "",
+      "doi": "10.64898/2026.12.09.26370027",
+      "title": "Nationwide metagenomic characterization of shared and catchment-specific wastewater resistomes in Sweden",
+      "journal": "medRxiv",
+      "pub_date": "2026-12-10",
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "全国污水宏基因组耐药监测，属环境耐药监测，未提出新检测方法。",
+      "method": "llm",
+      "date": "2026-12-11",
+      "source": "medrxiv"
+    },
+    "doi:10.64898/2026.12.09.771918": {
+      "uid": "doi:10.64898/2026.12.09.771918",
+      "pmid": "",
+      "doi": "10.64898/2026.12.09.771918",
+      "title": "Host-associated bacteria modulate microalgal resilience across the pollutant chemical space",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-10",
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "多个非医学主题信号: bioremediation, ecolog\\w*, food, ocean",
+      "method": "rule",
+      "date": "2026-12-11",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.09.772505": {
+      "uid": "doi:10.64898/2026.12.09.772505",
+      "pmid": "",
+      "doi": "10.64898/2026.12.09.772505",
+      "title": "Metabolic network structure shapes microbial responses to pulsed resources",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-10",
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "消费者-资源模型研究资源脉冲对微生物群落的影响，属纯生态理论模拟。",
+      "method": "llm",
+      "date": "2026-12-11",
       "source": "biorxiv"
     }
   }

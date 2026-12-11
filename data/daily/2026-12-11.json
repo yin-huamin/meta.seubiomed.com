@@ -1,0 +1,517 @@
+[
+  {
+    "uid": "doi:10.1186/s13059-026-04382-7",
+    "source": "openalex",
+    "pmid": "",
+    "doi": "10.1186/s13059-026-04382-7",
+    "title": "Skiver: reference-free quality control of metagenomic sequencing datasets using (k, v)-mer sketches",
+    "journal": "Genome biology",
+    "issn": "1465-6906",
+    "journal_issn": "1465-6906",
+    "pub_date": "2026-12-10",
+    "authors": "Zhenhao Gu; Puru Sharma; Limsoon Wong; Niranjan Nagarajan",
+    "abstract": "Quality control is essential in numerous Bioinformatics pipelines, yet existing approaches often depend on inefficient mapping to reference genomes or potentially uncalibrated quality scores. We present skiver, a reference-free, alignment-free quality control tool that uses (k, v) -mer sketches. By deriving consensus from sketched (k, v) -mers, skiver estimates survival and hazard rates that capture the positional distribution of errors. Across simulated and real datasets from multiple sequencing platforms, skiver accurately estimates over-all error rates, error-type proportions, and quality-score calibration. An iterative outlier-filtering strategy enables robust performance on complex datasets with multiple strains, alleles, and repetitive regions.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "提出无参考免比对质控工具Skiver，用(k,v)-mer草图估计错误率并校准质量分数，多平台数据验证准确。",
+    "innovation": "无需参考基因组和序列比对，基于(k,v)-mer草图进行质控 | 通过草图共识估计生存率与风险率以刻画错误位置分布 | 迭代离群过滤提升多菌株、等位基因和重复区域复杂数据的稳健性",
+    "limitation": "未描述",
+    "study_object": "宏基因组测序数据 + 多测序平台模拟与真实数据集 + (k,v)-mer草图质控技术",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.1186/s13059-026-04382-7",
+    "topic_hits": [
+      "metagenom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.08.772276",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.08.772276",
+    "title": "Insights into Colonization Dynamics of Human Gut with C. auris and C. albicans",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-10",
+    "authors": "Löwe; A.; Reusch; S.; Schwister; C. I.; Klotz; C.; Jahn et al.",
+    "abstract": "Fungal infections caused by Candida are a global health concern.Invasive systemic infections, referred to as candidiasis, are endogenous infections predominantly caused by Candida albicans (C. albicans), a well-characterized opportunistic pathogen and member of the human microbiota at several body sites, including the gastrointestinal (GI) tract. Increasingly, infections caused by Candida auris (C. auris, also known as Candidozyma auris), an environmental opportunistic fungal pathogen, are being reported in patients at risk of candidiasis. This fungus has gained attention due to its rapid global spread, hospital out-breaks, and potential for multidrug resistance. Skin colonization with C. auris is well described in hospitalized humans, whereas additional niches within the host are less well understood. The GI tract represents a possible niche that may serve as a reservoir for skin colonization and endogenous infections, potentially complicating eradication efforts. We present an experimental workflow based on human intestinal organoid-derived monolayer (ODM) cultures to study mono- and co-colonization with C. albicans and C. auris. The duodenum-derived intestinal epithelial monolayers enable real-time observation of colonization dynamics. Additionally, we designed a species-specific fluorescence in situ hybridization (FISH) probe for C. auris. In combination with a previously published C. albicans-specific probe, this enables species-resolved visualization within mixed fungal communities. We observed proliferation of both Candida species and the development of virulence-associated morphological transitions together with maintenance of ODM barrier function.Crucially, both fungal species were observed to co-aggregate, highlighting a potential synergistic interaction between them.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "用人十二指肠类器官单层研究白念珠菌与耳念珠菌单/共定植，结合种特异性FISH观察动态，发现二者共聚集并维持屏障。",
+    "innovation": "建立人肠道类器官单层单/共定植实时观察流程 | 设计耳念珠菌种特异性FISH探针，实现混合真菌群落种水平可视化 | 观察到两种念珠菌共聚集，提示潜在协同互作",
+    "limitation": "体外类器官单层模型，不能完全模拟体内复杂宿主环境",
+    "study_object": "人十二指肠来源肠道类器官单层培养物 + 白念珠菌/耳念珠菌 + FISH/实时观察",
+    "disease": "念珠菌病",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.08.772276",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.07.771833",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.07.771833",
+    "title": "Predicting the function of synthetic microbial communities from their initial strain combination with limited screening",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-10",
+    "authors": "Dupre; C.; Yen; T.-H.; Vanden-Eijnden; E.; Baudry; J.",
+    "abstract": "Microbial communities perform key functions in agriculture, health, and food science. A common way to study them, the bottom-up approach, consists of combining a defined set of strains in a given environment to obtain communities with desired properties. However, predicting the final properties of a community from its initial strain combination remains difficult. Here, we developed a simple deep learning model, a multilayer perceptron, that predicts the final composition and functions of a community from its initial strain combination only. The model performed well across datasets from the literature, with systems of 6 to 25 strains and a variety of measured functions. Despite the common belief that deep learning models need large amounts of data, we show that the number of experimental points required for reliable predictions is small, ranging from a dozen to a hundred. This suggests that the properties of microbial communities are governed by a small number of interactions between strains, despite the very large number of possible interactions. Using Shapley additive explanations analysis, we identified the key strains for each function, recovering known metabolic pathways and revealing combination-specific effects. Finally, we used the model to propose strain combinations that optimize a given function, which can now be tested experimentally.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "ecology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发多层感知机仅凭初始菌株组合预测合成微生物群落组成与功能，文献数据验证少量实验点即可可靠预测。",
+    "innovation": "仅凭初始菌株组合即可预测群落最终组成与功能 | 证明可靠预测所需实验点较少（十几到上百个） | 用Shapley分析识别关键菌株并提出优化组合",
+    "limitation": "提出的优化菌株组合尚待实验验证",
+    "study_object": "合成微生物群落 + 初始菌株组合/文献数据集 + 多层感知机深度学习模型",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.07.771833",
+    "topic_hits": [
+      "microbial communities"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.08.772175",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.08.772175",
+    "title": "SATIVA-epang: Rapid & Accurate Phylogeny-aware Taxonomic Annotation of Molecular Sequences via EPA-ng",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-10",
+    "authors": "Gardette; A.; Lundin; D.; Zucker; J.-D.; Stamatakis; A.; Belda et al.",
+    "abstract": "Motivation: Sequences in reference databases are typically labelled by their authors, yet some of these labels are incorrect. Detecting such mislabels requires comparing each sequence with the phylogeny of the remaining sequences. The original SATIVA tool implements this by building a phylogeny of all sequences once, then removing one sequence at a time from it and placing it back via RAxML-EPA to compare its placement with its label. As each of the n sequences is placed onto the 2n-5 branches of the pruned phylogeny comprising the n-1 remaining sequences, the cost is quadratic in n, making large databases expensive to analyse. Results: To alleviate this, we introduce SATIVA-epang, which replaces RAxML-EPA with EPA-ng, places the sequences back in subsets with one EPA-ng call per subset, and can distribute independent groups of subsets over several machines. Regarding time-to-completion, SATIVA-epang is 11 times faster on 7,051 archaeal 16S rRNA sequences from GTDB, and uses 16 times less accumulated CPU time. We also introduce MislabelBench, a mislabelled sequence identification benchmark comprising 180 datasets built from 2,023 archaeal sequences of GTDB with known artificial mislabels. SATIVA-epang detects 28% more of these mislabels than SATIVA (47 against 37 per dataset at 5%). Availability and implementation: SATIVA-epang is available on bioconda (sativa-epang) and at https://github.com/Aaramis/sativa-epang. The benchmark (data, containers, Nextflow workflow) is available at https://github.com/Aaramis/MislabelBench and archived at https://doi.org/10.5281/zenodo.23378298.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发SATIVA-epang，用EPA-ng与子集并行加速系统发育感知的序列分类注释，在古菌16S数据上更快且检出更多错误标签。",
+    "innovation": "用EPA-ng替代RAxML-EPA并将序列按子集批量放回，每个子集一次EPA-ng调用 | 支持将独立子集组分布到多台机器 | 提出MislabelBench错误标签识别基准",
+    "limitation": "未描述",
+    "study_object": "古菌16S rRNA序列（GTDB参考数据库）+ 系统发育放置（EPA-ng）",
+    "disease": "无",
+    "sample_size": "7,051条古菌16S rRNA序列；基准含180个数据集（基于2,023条古菌序列）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.08.772175",
+    "topic_hits": [
+      "16s rrna"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.10.27.762144",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.10.27.762144",
+    "title": "Sensitive untargeted metabolomics via 3-nitrophenylhydrazine derivatization maps gut microbiota-related metabolites across multiple mouse biological compartments",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-10",
+    "authors": "Wu; Q.; Zhu; L.; Chi; Y.; Hu; J.; Dai et al.",
+    "abstract": "The gut microbiome communicates with distal organs via small molecules, yet systematic tracking of gut microbiota-related metabolites across host compartments remains limited. Although 3-nitrophenylhydrazine (3-NPH) derivatization improves sensitivity for carboxyl-, carbonyl- and phosphate-containing metabolites, the resulting derivatives cannot be identified against conventional spectral libraries. Here, we developed a 3-NPH derivatization-based untargeted metabolomics approach coupled with a purpose-built theoretical spectral library and identified 301 gut microbiota-related metabolites across five compartments of young and adult mice of both sexes. Cross-compartment comparisons revealed compartment-specific compositions and fewer sex-associated differences in serum, liver and brain than in the gut. Spearman correlation analysis along the gut-brain and gut-liver axes identified coordinated metabolite pairs, including glycolysis intermediates and stereochemically diverse fatty-acid derivatives, supporting transmission of gut microbiota-related metabolites to circulation and distal organs. Our approach overcomes the long-standing identification bottleneck of derivatization-based untargeted metabolomics, providing a transferable platform for compartment-resolved mapping of gut microbiota-related metabolites and highlighting the gut-brain and gut-liver axes as routes for microbiota-host metabolite exchange.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "systems biology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发3-NPH衍生化非靶向代谢组学及理论光谱库，在小鼠五分区鉴定301种菌群相关代谢物并揭示肠-脑/肠-肝轴传递。",
+    "innovation": "建立3-NPH衍生化非靶向代谢组学并配套自建理论光谱库 | 实现小鼠五个生物分区中301种肠道菌群相关代谢物的鉴定 | 跨分区分析揭示肠-脑和肠-肝轴上的协调代谢物对",
+    "limitation": "3-NPH衍生物无法用传统光谱库鉴定，需依赖自建理论光谱库",
+    "study_object": "小鼠 + 肠道/血清/肝脏/脑等多生物分区样本 + 3-NPH衍生化非靶向代谢组学",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.10.27.762144",
+    "topic_hits": [
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.09.772722",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.09.772722",
+    "title": "QuickClade for rapid cross-domain taxonomic classification of contigs and genome assemblies",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-10",
+    "authors": "Bushnell; B.; Schulz; F.; Villada; J. C.",
+    "abstract": "Metagenome-assembled genomes (MAGs) group contigs into microbial population genomes, yet binning leaves many assembled contigs outside MAG catalogs. We present QuickClade, a cross-domain taxonomic classifier for individual contigs, genome bins and assemblies that combines oligonucleotide composition, 25-mer sketches and small-subunit rRNA genes while reporting calibrated confidence at each rank. On 390,000 fragments from cellular genomes, viruses, organelles and plasmids, QuickClade reached ~98% mean genus accuracy on bacterial and archaeal fragments [&ge;]100 kb and retained ~81% after excluding matching reference taxids to simulate novel genomes, compared with ~97% and ~50% for BLAST-based BlobTools2. QuickClade classified 1,000 bacterial assemblies in ~1.7 min versus ~43 min for GTDB-Tk, and its fast mode ran within 8 GiB of memory. Across 296 environmental metagenomes, QuickClade detected 39 fungal and algal families, 36 only on contigs outside MAG catalogs, with protein alignments and an independent Suillus cothurnatus genome supporting unbinned calls. In 202 metagenomes, QuickClade also assigned taxonomy to unbinned methane-oxidation marker contigs and linked four candidate methanobactin loci to Beijerinckiaceae or Methylocystaceae. Classifying individual contigs extends taxonomic recovery beyond MAG catalogs and links genes on unbinned contigs to candidate host lineages.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发QuickClade跨域分类contig和组装，整合序列组成、25-mer与rRNA基因，快速检出MAG目录外片段并给出置信度。",
+    "innovation": "整合寡核苷酸组成、25-mer sketches和SSU rRNA基因，并在各分类层级报告校准置信度 | 可跨域分类单个contig、genome bin和assembly，将分类恢复扩展至MAG目录外contig | 分类1,000个细菌组装约1.7分钟，快速模式内存低于8 GiB",
+    "limitation": "未描述",
+    "study_object": "环境宏基因组与基因组组装 + contigs/MAGs/assemblies + 寡核苷酸组成、25-mer sketches和SSU rRNA基因分类",
+    "disease": "无",
+    "sample_size": "390,000个基因组片段；1,000个细菌组装；296个环境宏基因组；202个宏基因组",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.09.772722",
+    "topic_hits": [
+      "binning",
+      "mags?\\b",
+      "metagenom\\w*",
+      "metagenome-assembled"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.08.770922",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.08.770922",
+    "title": "Automated k-mer-Based Curation and Expansion of Viral Reference Databases for Clinical Metagenomic Classification",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-10",
+    "authors": "Lee; S.; O'Brien; W.; Agarwal; V.; Qiu; J. J.; Abhyankar et al.",
+    "abstract": "Clinical metagenomic sequencing can detect viral pathogens without a target-specific assay, but the k-mer classifiers that make it practical at scale rely on reference databases to match reads against. Diagnostic sensitivity therefore depends on how well that database represents the strains circulating in patients. Expanding the reference with large public archives, such as the NCBI Viral NT dataset, improves sensitivity, but it also introduces contaminated and misannotated sequences whose shared k-mers raise false-positive classifications and push reads up the taxonomic tree. We present Kascade, an automated framework for k-mer-based curation and expansion of viral reference databases. Kascade evaluates each candidate sequence against a curated baseline index and passes it through a cascade of filters and k-mer masks that preserve specificity on target pathogens and remove identifiable sources of contamination. On contrived and clinical respiratory samples, the Kascade database substantially increases sensitivity for viruses poorly represented in RefSeq, maintains resolution on well-represented targeted specimens, and keeps false positives in the same low range as alignment-based clinical pipelines. Because curation happens once at database construction, these gains require no change to the classification algorithm and no alignment at runtime. Following continuous integration practice in software engineering, every new version of the database is created without manual curation and must pass regression validation and release testing on read sets of known pathogen status before it is released. Kascade can be rerun routinely as new genomes are deposited, allowing the database to keep pace with circulating strains while preserving classification specificity.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发Kascade自动化框架清理并扩展病毒参考数据库，在模拟和临床呼吸道样本中提升敏感性且保持低假阳性。",
+    "innovation": "自动化k-mer参考数据库清理与扩展框架 | 级联过滤和k-mer掩码在扩展数据库时保留特异性并去除污染 | 按持续集成流程自动构建新版本并进行回归验证和发布测试",
+    "limitation": "摘要仅显示在模拟和临床呼吸道样本中的验证，未描述其他样本类型或临床场景",
+    "study_object": "病毒 + 模拟及临床呼吸道样本 + k-mer分类/临床宏基因组测序",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.08.770922",
+    "topic_hits": [
+      "metagenom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.09.772591",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.09.772591",
+    "title": "Synanthropic Flies as an Underexplored Reservoir of Lytic Bacteriophages Targeting Antibiotic-Resistant Bacteria",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-10",
+    "authors": "Martins; W. M. B. S.; Rubio; C. O.; Lankapalli; A. K.; Cook; K.; Iannetelli et al.",
+    "abstract": "Hospital-associated flies are recognised carriers of antimicrobial-resistant bacteria, but their associated bacteriophages remain largely unexplored. Here, we reveal extensive bacteriophage diversity associated with 1,819 flies collected in Nigerian hospitals. We recovered 144 phages targeting Gram-negative pathogens, with 138 distinct genomes spanning 13 families, 34 genera and more than 100 putative novel species. Comparative genomics revealed substantial genetic diversity within established viral lineages, while genomic evidence supported a predominantly virulent lifestyle. Phage infectivity was largely structured by bacterial species, yet extended across genetically distinct multidrug-resistant lineages, including internationally disseminated high-risk clones of Escherichia coli, Enterobacter spp., Klebsiella pneumoniae and Pseudomonas aeruginosa. Productive infection was confirmed in 80.7% of phage-host combinations selected for quantitative infectivity assessment. Our findings identify hospital-associated flies as an overlooked reservoir of viable and functionally diverse bacteriophages, linking insect-associated viral ecology with the discovery of antibacterial agents targeting clinically important pathogens and expanding opportunities for addressing antimicrobial resistance.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "分析尼日利亚医院1,819只苍蝇的噬菌体，回收144株靶向耐药革兰阴性菌的裂性噬菌体，揭示其多样性与感染潜力。",
+    "innovation": "揭示医院相关苍蝇是此前未充分探索的裂性噬菌体储库 | 获得138个不同基因组，覆盖13科34属及100余个推定新种 | 证实噬菌体可感染包括国际传播高风险克隆在内的多重耐药菌",
+    "limitation": "未描述",
+    "study_object": "医院环境中的苍蝇 + 苍蝇样本 + 噬菌体分离、比较基因组学与感染性实验",
+    "disease": "无",
+    "sample_size": "n=1,819只苍蝇",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.09.772591",
+    "topic_hits": [
+      "antimicrobial resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.05.08.723850",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.05.08.723850",
+    "title": "Antibiotic Perturbation of the Microbiota Reduces Colonic Ido1 and Reveals Incomplete Recovery During Microbiota Restoration",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-10",
+    "authors": "Djukovic; A.; Liao; C.; Bimbo-Szuhai; A.; Lindberg; C.; Liu et al.",
+    "abstract": "The kynurenine pathway links tryptophan metabolism to immune regulation, but its response to microbiota perturbation remains unclear. In patients undergoing allogeneic hematopoietic cell transplantation, plasma kynurenine-to-tryptophan ratios track neopterin, whereas stool ratios track microbial diversity and composition instead. In mice, antibiotics reduce colonic Ido1 expression, with no detectable reduction in germ-free animals. Fecal microbiota transfer and spontaneous recovery incompletely restore expression. Bacterial load explains approximately half of Ido1 variation; composition retains an independent association, with Lachnospiraceae and Oscillospiraceae as the leading correlates. Enrichment of these families after defined-strain gavage does not uniformly restore Ido1. Untargeted metabolomics identifies a broad chemical state associated with Ido1, including putative {gamma}-tocotrienol among the leading correlates. These findings indicate that microbiota restoration may not ensure recovery of colonic Ido1 expression.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究微生物群扰动对结肠Ido1的影响，结合移植患者与小鼠模型，发现抗生素降低Ido1且恢复不完全。",
+    "innovation": "发现抗生素降低结肠Ido1而无菌小鼠无此变化 | 粪菌移植和自发恢复不能完全恢复Ido1表达 | 非靶向代谢组学识别与Ido1相关的化学状态，包括γ-生育三烯酚",
+    "limitation": "未描述",
+    "study_object": "异基因造血细胞移植患者与小鼠；血浆、粪便、结肠；微生物群分析、粪菌移植、菌株灌胃及非靶向代谢组学",
+    "disease": "异基因造血细胞移植",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.05.08.723850",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.08.771882",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.08.771882",
+    "title": "Metagenome-assembled genomes of brown-alga-associated bacteria reveal high potential for polysaccharide degradation and indications of host-specificity in metabolic complementarities",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-10",
+    "authors": "STAM; M.; Got; J.; Hamon-Giraud; P.; Lucas; C.; Blanquart et al.",
+    "abstract": "Background: Brown algae host taxonomically diverse, yet functionally conserved, bacterial communities. Metabolic complementarity between the algal and bacterial genome-scale metabolic networks has been proposed as a potential underlying mechanism of such associations. However, testing this idea on a large scale has been limited by the availability of paired host and symbiont genomic data. Results: We assembled 1,085 metagenome-assembled genomes (MAGs) from 68 algal samples spanning 44 Phaeophyceae species and four related taxa using bacterial reads recovered as a by-product of the Phaeoexplorer sequencing project. The dataset was dominated by the phyla Pseudomonadota (60.4%, primarily Alphaproteobacteria), Bacteroidota (18.3%) and Planctomycetota (11.5%). Functional profiling revealed that Bacteroidota were enriched in ulvan-degrading families; Planctomycetota and Verrucomicrobiota were enriched in sulfatases acting on carrageenan- and FCSP-like polysaccharides; vitamin B12 biosynthetic capacity was mostly found in Alphaproteobacteria, particularly in the orders Rhizobiales and Rhodobacterales; and dehalogenase genes were enriched in Pseudomonadota and Actinomycetota, but near-ubiquitous across the dataset, consistent with adaptation to the algae's halogenated metabolome. A large-scale complementarity screening exercise involving the pairing of metabolic networks constructed from the MAGs and 39 algal metabolic networks identified recurrent classes involved in the complementarity, such as carotenoids and to a certain extent acyl carrier proteins. Testing for host-specific complementarity, i.e. bacteria for which complementarity with their native hosts exceeded that with more distant algal relatives, yielded one statistically significant case after correction for multiple testing. With a relaxed threshold, the true rate was estimated to be around 4% among the tested bacteria. Despite showing the highest overall complementarity scores, Bacteroidia were significantly underrepresented among bacteria showing host-specific complementarity. Conclusions: Predicted metabolic complementarity between brown algae and their associated bacteria is shaped primarily by the bacterium's broader taxonomic group and general algal traits, rather than by host-specific complementarities. Nevertheless, genuine host-specific metabolic complementarity signals were detected thanks to the scale of the dataset examined. They provide a proof of concept for the role of complementarity in the assembly of algal microbiota. The MAG collection and the accompanying HoloInteract pipeline have been made publicly available to support future comparative and experimental work on alga-microbiota complementarity.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "systems biology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究组装褐藻相关细菌MAG并筛查其与藻类代谢互补性，发现互补性主要受细菌类群和藻类共性影响，宿主特异性信号有限。",
+    "innovation": "从Phaeoexplorer测序副产物中组装1,085个褐藻相关细菌MAG | 大规模配对MAG与39个藻类代谢网络筛查代谢互补性 | 检测到宿主特异性代谢互补信号并提供概念验证",
+    "limitation": "宿主特异性互补性仅1例通过多重检验校正，放松阈值下估计约4% | 结果为代谢网络预测，实验验证有待未来工作",
+    "study_object": "褐藻宿主/相关环境 + 藻类样本 + 宏基因组组装（MAG）与代谢网络互补性分析",
+    "disease": "无",
+    "sample_size": "68份藻类样本（涵盖44个褐藻物种和4个相关类群；组装1,085个MAG；配对39个藻类代谢网络）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.08.771882",
+    "topic_hits": [
+      "mags?\\b",
+      "metagenom\\w*",
+      "metagenome-assembled",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.07.08.737341",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.07.08.737341",
+    "title": "Mother-to-offspring transmission of Lactobacillaceae during early life protects against experimental cholera",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-10",
+    "authors": "Chapman; C. M. L.; Di Stefano; S.; Kapinos Silva; A.; Rivera-Chavez; F.",
+    "abstract": "Cholera causes severe diarrheal illness in young children, yet mechanisms underlying age-dependent susceptibility remain poorly understood. Mice recapitulate this age-dependent susceptibility in that suckling mice are highly susceptible to Vibrio cholerae colonization and cholera toxin (CT)-dependent disease, whereas conventionally reared adult mice are resistant. Here, we define the early postnatal window in which resistance emerges and identify maternal microbiota acquisition as a functional contributor. Maternal antibiotic exposure disrupted neonatal distal small intestinal microbiota assembly, reducing relative Lactobacillaceae abundance and increasing that of Enterobacteriaceae, and prolonged susceptibility to colonization and CT-dependent disease. Maternal penicillin treatment also prolonged intestinal responsiveness to purified CT and restored the CT-dependent growth advantage of V. cholerae normally lost during postnatal development. Reconstitution of antibiotic-treated breeding pairs with an endogenous Lactobacillus isolate restored recoverable lactobacilli in offspring and reestablished resistance at two weeks of age despite continued antibiotic exposure. Acute elevation of lactobacilli reduced susceptibility in otherwise susceptible suckling mice. Growth of the endogenous isolate acidified the culture medium, and both intact cultures and cell-free spent medium rapidly eliminated recoverable V. cholerae. Together, these findings identify vertical transmission of lactobacilli as a determinant of developmental resistance to experimental cholera and establish direct antagonism as a potential protective mechanism.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "本研究在小鼠模型中探究母源乳杆菌科垂直传递对实验性霍乱易感性的影响，发现其可恢复幼鼠抗定植与抗毒素疾病能力。",
+    "innovation": "明确母源乳杆菌科垂直传递是实验性霍乱发育性抵抗的决定因素 | 发现内源性乳杆菌定植可在持续抗生素暴露下恢复幼鼠抗性 | 揭示乳杆菌培养物及无细胞上清可快速清除霍乱弧菌的直接拮抗机制",
+    "limitation": "仅基于小鼠实验性霍乱模型，结论向人类外推需谨慎",
+    "study_object": "小鼠 + 新生儿远端小肠肠道菌群 + 微生物组分析与细菌培养/定植实验",
+    "disease": "霍乱（实验性霍乱）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.07.08.737341",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.07.09.736762",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.07.09.736762",
+    "title": "Gut microbiota promote early-life digestive function in songbirds",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-10",
+    "authors": "Trevelline; B. K.; Houtz; J. L.; Andreadis; C. R.; Sanders; J. G.; Collins et al.",
+    "abstract": "The vertebrate digestive tract harbors complex microbial communities that can influence host phenotypes, but the phenotypic effects of gut microbiota in non-model vertebrates remain poorly understood. For example, in songbirds - the most ecologically successful and diverse lineage of terrestrial vertebrates - understanding functional impacts of microbiota on hosts has been limited by the lack of axenic experimental approaches amenable to non-model oviparous vertebrates. Here, we show that colonization with gut microbiota is critical for digestive development and function in a non-model songbird, the House sparrow (Passer domesticus). We developed an open-source axenic platform for non-model oviparous vertebrates, and used it to compare nestlings raised under sterile (axenic) conditions with nestlings reconstituted (conventionalized) with microbiota from adult sparrows. Microbiota drove significant increases in villus length, crypt depth, goblet cell density, and mucosal thickness in the small intestine, as well as increased growth of several digestive organs. Analyses of blood metabolomes further revealed that microbiota increased circulating bile acid levels, including bacterial metabolites that contribute to host growth and lipid metabolism. These results reveal functions of songbird microbiota and establish axenic methods for non-model oviparous vertebrates.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "本研究建立非模式卵生脊椎动物无菌平台，比较无菌与成年鸟源菌群定植的麻雀雏鸟，发现肠道菌群促进消化发育和功能。",
+    "innovation": "开发适用于非模式卵生脊椎动物的开源无菌平台 | 通过无菌与菌群重构雏鸟比较揭示肠道菌群对消化发育和功能的因果作用 | 结合血液代谢组发现菌群增加循环胆汁酸及细菌代谢物",
+    "limitation": "未描述",
+    "study_object": "非模式鸣禽家麻雀雏鸟 + 小肠组织与血液 + 开源无菌平台及血液代谢组学",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.07.09.736762",
+    "topic_hits": [
+      "microbial communities",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.10.773003",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.10.773003",
+    "title": "Genome-wide CRISPR Screens Link β-glucocerebrosidase Regulators to the Genetic Architecture of Parkinson's Disease",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-10",
+    "authors": "Roberts; M. A.; Andrews; S.; Puri; N. M.; Ha; C.; Lau et al.",
+    "abstract": "Heterozygous GBA1 variants are the most common genetic risk factor for Parkinson's disease (PD), yet only a minority of GBA1 variant carriers develop disease. This incomplete penetrance suggests that additional factors, including genetic modifiers, ultimately determine individual disease risk. One contributing factor may be endolysosomal GCase activity itself, whose regulation remains poorly understood. To identify positive and negative regulators of GCase activity, we performed parallel genome-wide CRISPR knockout screens in wild type cells and cells expressing a PD-linked GBA1 variant (E326K) that has reduced GCase activity, revealing shared and divergent genetic modifiers, including some that rescue variant activity. Screen hits define regions enriched for PD GWAS heritability and nominate potential causal genes at PD loci. Across several whole-genome sequencing cohorts, PD cases exhibit evidence of increased burden of rare, damaging variants in GCase enhancer genes and decreased burden of these variants in E326K-specific suppressor genes. Taken together, our results implicate GCase activity in PD through both common and rare genetic drivers, providing the first evidence that genetic variation boosting GCase activity is protective against PD.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genomics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "用野生型和E326K细胞CRISPR筛选GCase调控因子，结合PD队列遗传分析，发现增强GCase活性可保护帕金森病。",
+    "innovation": "首次提供增强GCase活性的遗传变异对帕金森病具保护作用的证据 | 并行全基因组CRISPR筛选鉴定GCase共享及差异调控因子，并发现可挽救E326K活性的修饰因子 | 筛选命中定位于帕金森病GWAS遗传力富集区域并提名候选因果基因",
+    "limitation": "未描述",
+    "study_object": "人细胞系（野生型及GBA1 E326K变异型）与帕金森病全基因组测序队列；全基因组CRISPR敲除筛选及WGS",
+    "disease": "帕金森病",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.10.773003",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.08.26369980",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.08.26369980",
+    "title": "Cumulative antibiotic burden before CAR T-cell therapy is associated with inferior outcomes and immune toxicity",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-10",
+    "authors": "Flaherty; P.; Peracchi; F.; Gao; F.; Munoz; J.; Briggs et al.",
+    "abstract": "Pre-infusion antibiotic exposure has been associated with adverse outcomes after CAR T-cell therapy (CAR-T), potentially because disruption of the intestinal microbiome alters immune signaling by microbial metabolites and antigens. We retrospectively analyzed adults receiving CAR-T for acute lymphoblastic leukemia, non-Hodgkin lymphoma, chronic lymphocytic leukemia, and multiple myeloma between July 2013 and December 2024. We classified intravenous vancomycin, third/fourth-generation cephalosporins, piperacillin-tazobactam, and carbapenems as broad-spectrum antibiotics and incorporated into analyses as a binary variable or a novel application of a composite metric combining antibiotic spectrum and duration (days of antibiotic spectrum coverage [DASC]) for the 28 days before or 14 days after infusion. We evaluated associations with overall survival, progression, cytokine release syndrome (CRS), immune effector cell-associated neurotoxicity syndrome (ICANS), and CAR-T expansion and persistence. Among 440 patients, 23% received selected broad-spectrum antibiotics pre-CAR-T. Exposure before CAR-T was associated with increased hazard of death (adjusted hazard ratio [aHR], 1.94; 95% CI, 1.33-2.83; p<0.001) and progression (aHR, 1.48; 95% CI, 1.07-2.03; p=0.017), and increased odds of CRS (adjusted odds ratio [aOR], 3.05; 95% CI, 1.59-6.29; p=0.001) and ICANS (aOR, 1.89; 95% CI, 1.14-3.12; p=0.013). Intermediate and/or high pre-CAR-T DASC groups showed similar associations, except for ICANS. No clear associations with CAR-T expansion or persistence were observed. This study builds on prior evidence by incorporating a broader patient population, unique assessment of cumulative antibiotic exposure, and evaluation of antibiotic exposure on CAR-T cell kinetics. These data reinforce the rationale for antimicrobial stewardship when clinically appropriate and for evaluation of microbiome-directed interventions.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "infectious diseases"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "评估CAR-T前广谱抗生素累积暴露与结局的关系，回顾性分析440例患者，发现暴露与较差生存、进展及CRS/ICANS风险升高相关。",
+    "innovation": "纳入更广泛患者人群 | 采用结合抗菌谱和疗程的累积抗生素暴露复合指标DASC | 评估抗生素暴露对CAR-T细胞扩增和持久性的影响",
+    "limitation": "回顾性研究设计",
+    "study_object": "成人血液肿瘤患者 + 临床抗生素暴露与CAR-T结局数据 + 回顾性队列分析",
+    "disease": "急性淋巴细胞白血病、非霍奇金淋巴瘤、慢性淋巴细胞白血病、多发性骨髓瘤",
+    "sample_size": "440例患者",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.08.26369980",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.09.26370087",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.09.26370087",
+    "title": "Evaluation of Automated Nucleic Acid Amplification Assays for Direct Detection of Mycobacterium abscessus and Mycobacterium kansasii: A Prospective Multicenter Study",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-10",
+    "authors": "Uwamino; Y.; Kawanishi; R.; Sasaki; Y.; Takeda; K.; Kinjo et al.",
+    "abstract": "Rapid identification of Mycobacterium abscessus and Mycobacterium kansasii may facilitate the clinical management of nontuberculous mycobacterial disease. We prospectively evaluated two newly developed transcription reverse-transcription concerted reaction (TRC) assays for direct detection of M. abscessus and M. kansasii using the automated TRCReady-80 platform. A total of 122 clinical specimens were collected from 12 hospitals across Japan. Assay results were compared with culture-based reference identification, including whole-genome sequencing for M. abscessus subspecies identification. M. abscessus was recovered from 36 specimens (19 M. abscessus subsp. abscessus and 17 M. abscessus subsp. massiliense), and M. kansasii was recovered from 10 specimens. For direct testing, positive percent agreement was 88.9% for M. abscessus detection, 100% for M. abscessus subsp. massiliense identification, and 100% for M. kansasii detection, with corresponding negative percent agreements of 95.3%, 96.2%, and 99.1%, respectively. Overall agreement was 93.4%, 96.7%, and 99.2%, respectively. Testing of culture broths yielded overall agreement of 100%, 100%, and 98.3%, respectively. Among 30 unique M. abscessus isolates, macrolide susceptibility inferred solely from TRC-based subspecies identification agreed with phenotypic clarithromycin susceptibility in 26 (86.7%). Although subspecies identification alone cannot replace macrolide susceptibility testing, these findings demonstrate that the automated TRC assays provide rapid identification of clinically important nontuberculous mycobacteria directly from clinical specimens.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "infectious diseases"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "前瞻性多中心评估自动化TRC检测直接检出临床标本中脓肿分枝杆菌和堪萨斯分枝杆菌，与培养/测序比较显示一致性较高。",
+    "innovation": "评估新开发的自动化TRCReady-80平台TRC检测用于临床标本直接检测脓肿分枝杆菌和堪萨斯分枝杆菌 | 前瞻性多中心设计（日本12家医院）",
+    "limitation": "亚种鉴定不能替代大环内酯类药敏试验",
+    "study_object": "临床环境 + 临床标本 + 自动化TRC核酸扩增检测（TRCReady-80）",
+    "disease": "非结核分枝杆菌病",
+    "sample_size": "122份临床标本（来自12家医院）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.09.26370087",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  }
+]
