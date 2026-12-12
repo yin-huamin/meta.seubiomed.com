@@ -1,0 +1,891 @@
+[
+  {
+    "uid": "pmid:43167581",
+    "source": "europepmc",
+    "pmid": "43167581",
+    "doi": "10.1080/19490976.2026.2773930",
+    "title": "Akkermansia muciniphila-associated 3-indoleacetic acid is implicated in fucoxanthin-mediated modulation of the gut-spinal neuroimmune axis and alleviation of inflammatory pain",
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-10",
+    "authors": "Fu J; Liu X; Liu D; Shen K; Chen W et al.",
+    "abstract": "Microbiota-associated metabolites influence central neuroimmune responses, but how orally administered bioactive compounds engage gut microbial signals to alleviate inflammatory pain remains unclear. We show that fucoxanthin (Fx), a marine carotenoid, attenuates complete Freund's adjuvant (CFA)-induced nociceptive hypersensitivity and pain-associated anxiety-like behaviors in male and female mice, accompanied by improved intestinal barrier integrity and reduced spinal neuroinflammation. Transfer of fecal material from Fx-treated donors partially reproduced these benefits, whereas broad-spectrum antibiotic pretreatment attenuated Fx-associated antinociception. Fx enriched <i>Akkermansia muciniphila</i> (<i>A. muciniphila</i>) in vivo and promoted growth in vitro; supplementation improved nociceptive outcomes in antibiotic-pretreated mice receiving Fx. Metabolomic analyzes implicated tryptophan metabolism and identified 3-indoleacetic acid (IAA) as an <i>A. muciniphila</i>-associated metabolite. <i>A. muciniphila</i> produced IAA in culture; supplementation in CFA-treated mice coincided with higher fecal, serum, and spinal cord IAA concentrations. Dietary tryptophan restriction weakened the protective effects of <i>A. muciniphila</i>, whereas exogenous IAA alleviated nociceptive hypersensitivity, pain-associated anxiety-like behaviors, and spinal neuroinflammation. Exploratory single-cell RNA sequencing suggested a lower proportion of an inflammation-associated, Ptpro-enriched microglial population following IAA treatment. Microglia-targeted Ptpro knockdown alleviated pain, whereas PTPRO overexpression attenuated IAA-associated protection in vivo. In primary spinal microglia, PTPRO overexpression weakened IAA-associated changes in c-Src/IκBα/NF-κB and STAT6 signaling under LPS and IL-4 stimulation, respectively. Cellular thermal shift and competitive pull-down assays supported a potential IAA-PTPRO interaction. These findings support a functional link between gut microbiota-associated metabolic changes and spinal neuroimmune regulation, providing experimental support for a proposed gut-spinal neuroimmune model of Fx-associated antinociception.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "Microglia",
+      "Fucoxanthin",
+      "Inflammatory Pain",
+      "Akkermansia Muciniphila",
+      "3-Indoleacetic Acid"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "本研究探讨岩藻黄素经肠道菌群-IAA调控肠-脊髓神经免疫轴缓解炎性疼痛，并用小鼠、代谢组和单细胞测序验证。",
+    "innovation": "揭示岩藻黄素经A. muciniphila相关IAA调节肠-脊髓神经免疫轴缓解炎性疼痛 | 发现IAA与PTPRO的潜在相互作用及Ptpro富集小胶质细胞亚群 | 结合粪菌移植、抗生素清除、代谢组学和单细胞RNA测序进行机制验证",
+    "limitation": "单细胞RNA测序为探索性分析；IAA-PTPRO相互作用仅为潜在结合，需进一步验证",
+    "study_object": "雄性和雌性小鼠 + 粪便、血清、脊髓及原代脊髓小胶质细胞 + 动物实验、代谢组学、单细胞RNA测序",
+    "disease": "炎性疼痛（CFA诱导的痛觉过敏及疼痛相关焦虑样行为）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167581/",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "pmid:43167557",
+    "source": "europepmc",
+    "pmid": "43167557",
+    "doi": "10.1080/19490976.2026.2773908",
+    "title": "Enterochromaffin cells as candidate mediators of the top-down gut-brain axis: a proposed framework for how central stress signals may reshape the gut microbiome",
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-10",
+    "authors": "Song C; Chen Y; Wang Y; Meng X; Zheng W.",
+    "abstract": "This review proposes a top-down gut-brain axis framework in which enterochromaffin cells are considered candidate integrative nodes linking central stress signals to gut microbiota remodeling. Central stress may act on the intestinal wall through the autonomic nervous system, the HPA axis, and enteric glial cell-related pathways, thereby regulating serotonin synthesis, release dynamics, and local signaling distribution in enterochromaffin cells. Enterochromaffin cell-derived serotonin further modulates the mucus barrier, tight junctions, mucosal immunity, epithelial secretion, and gut motility, collectively reshaping the mucosal niche that supports microbial colonization and ecological competition. These host-mediated changes may drive alterations in gut microbiota composition and metabolic function under acute or chronic stress conditions. Meanwhile, microbiota-derived short-chain fatty acids, secondary bile acids, and tryptophan metabolites may feed back to regulate enterochromaffin cell function, forming a proposed stress-enterochromaffin cell-microbiota feedback framework. This framework provides a mechanistic basis for organizing current evidence on stress-related gastrointestinal dysfunction and microbial dysbiosis, highlights unresolved causal links requiring experimental validation, and identifies candidate intervention points for future mechanistic and translational investigation across central stress regulation, mucosal niche restoration, enterochromaffin cell modulation, and microbiota-directed approaches.",
+    "pub_types": [
+      "Review",
+      "Journal Article"
+    ],
+    "article_type": "综述",
+    "keywords": [
+      "Serotonin",
+      "Autonomic nervous system",
+      "Psychological stress",
+      "Gut Microbiota",
+      "Hpa Axis",
+      "Enterochromaffin Cells",
+      "Gut-brain Axis",
+      "Mucosal Niche"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "本综述提出以肠嗜铬细胞为候选整合节点的自上而下肠-脑轴框架，阐释中枢应激信号重塑肠道菌群的可能机制。",
+    "innovation": "提出以肠嗜铬细胞为候选整合节点的自上而下肠-脑轴框架 | 提出应激-肠嗜铬细胞-肠道菌群反馈框架 | 识别中枢应激调控、黏膜生态位修复、肠嗜铬细胞调节及菌群靶向等候选干预点",
+    "limitation": "摘要指出因果联系尚未解决，需实验验证；为提出的框架而非实证研究",
+    "study_object": "宿主肠道与中枢应激信号-肠嗜铬细胞-肠道菌群；综述性机制框架；样本类型与技术类型未描述",
+    "disease": "应激相关胃肠功能障碍、微生物失调",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167557/",
+    "topic_hits": [
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "pmid:43167551",
+    "source": "europepmc",
+    "pmid": "43167551",
+    "doi": "10.1080/19490976.2026.2763871",
+    "title": "Biotics and artificial intelligence: from discovery to translation",
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-10",
+    "authors": "Hourigan D; Murray E; Sanz Morales P; Ahannach S; Chourasia R et al.",
+    "abstract": "Biotics, including probiotics, prebiotics, synbiotics, and postbiotics, are increasingly positioned as microbiome-based tools for improving health across human, animal, and environmental systems. Despite growing evidence for their health benefits, progress in translating biotics into precise, reliable, and scalable interventions remains limited by incomplete mechanistic understanding, heterogenous strains, variable host responses, and major gaps in metadata standardization. In parallel, artificial intelligence (AI) is rapidly transforming biology and medicine through advances in machine learning, large language models, and sequence-based foundation models. In this narrative review, we examine how AI can support the discovery, development, and implementation of biotics across a One Health framework spanning human, animal, food, and environmental systems. We highlight the latest advances in the ability of AI to integrate heterogeneous datasets, prioritize candidate strains and functions, improve culturomics and annotation, model microbiome-biotic interactions, optimize fermentation and consortia design, and explore support for clinical decision-making. Importantly, premature adoption risks embedding the limitations and biases of incomplete datasets, narrowing discovery and overfitting AI applications to currently characterized taxa, functions and use cases. However, this emphasizes the immediate need for transparent governance, rigorous validation, and close integration with biological experimentation, robust clinical trials and human clinical expertise to ensure equitable and effective global deployment. Rather than serving as an autonomous engine of discovery, we argue that AI is likely to have its greatest impact by integrating fragmented microbiome science and guiding biotics towards a more predictive, mechanistically grounded, and globally translatable future.",
+    "pub_types": [
+      "Review",
+      "Journal Article"
+    ],
+    "article_type": "综述",
+    "keywords": [
+      "Artificial intelligence",
+      "Probiotics",
+      "Prebiotics",
+      "Machine Learning",
+      "Microbiome",
+      "Precision Medicine",
+      "Synthetic Community",
+      "Large Language Models"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "综述探讨人工智能在统一健康框架下支持生物制剂发现、开发与应用，强调需透明治理、严格验证并与实验和临床试验结合。",
+    "innovation": "提出在One Health框架下整合人工智能与生物制剂发现、开发和实施 | 强调人工智能可整合异质数据、优先候选菌株与功能、改进培养组学与注释、建模微生物组-生物制剂互作并优化发酵与菌群设计 | 主张人工智能应作为整合碎片化微生物组科学并导向可预测、机制化、全球可转化未来的工具，而非自主发现引擎",
+    "limitation": "机制理解不完整、菌株异质、宿主反应差异及元数据标准化缺口限制生物制剂转化 | 过早采用人工智能可能固化不完整数据集的局限和偏倚，使发现范围变窄并对已表征类群、功能和使用场景过拟合",
+    "study_object": "人类/动物/食品/环境系统；样本类型未描述；人工智能（机器学习、大语言模型、序列基础模型）",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167551/",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "pmid:43166478",
+    "source": "europepmc",
+    "pmid": "43166478",
+    "doi": "10.1016/j.chom.2026.11.011",
+    "title": "Systemic IgG directs neutrophil pruning of beneficial gut bacteria in inflammatory bowel disease",
+    "journal": "Cell host & microbe",
+    "issn": "1931-3128",
+    "journal_issn": "1931-3128",
+    "pub_date": "2026-12-10",
+    "authors": "Lo A; Gifford J; Ivleva E; Gooder N; Shiramizu D et al.",
+    "abstract": "Inflammatory bowel disease (IBD) is characterized by a loss of health-associated gut bacteria, but the mechanisms driving this depletion remain unclear. We find that taxa depleted in IBD, including butyrate-producing bacteria associated with reduced inflammation, are targets of elevated systemic immunoglobulin G (IgG). This altered IgG reactivity is detectable before Crohn's disease diagnosis and associated with subsequent complications. Human stool analyses identified increased IgG coating of bacteria and neutrophil-associated RNA as well as protein signatures that coincide with reduced abundance of specific taxa. In murine models of colitis, neutrophils mediated depletion of IgG-targeted commensals via Fcγ receptors. Additionally, systemic IgG targeting of butyrate-producing gut bacteria resulted in reduced gut butyrate levels and greater intestinal inflammation. Together, these data identify antibody-guided neutrophil pruning as a mechanism that reshapes gut microbiota composition during barrier disruption, with implications for the loss of butyrate-producing taxa in IBD.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "Butyrate",
+      "IgG",
+      "Microbiota",
+      "Ulcerative colitis",
+      "neutrophil",
+      "Inflammatory Bowel Disease",
+      "Ibd",
+      "Crohn’s Disease",
+      "Microbiome",
+      "Surromap"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "研究发现IBD中全身IgG靶向被耗竭的产丁酸菌，抗体引导中性粒细胞经Fcγ受体清除共生菌，降低丁酸并加重炎症。",
+    "innovation": "发现IBD中被耗竭的菌群（含产丁酸菌）是升高全身IgG的靶标，且该IgG反应性改变在克罗恩病诊断前即可检出并与后续并发症相关 | 提出抗体引导的中性粒细胞“修剪”（经Fcγ受体介导）作为屏障破坏时重塑肠道菌群组成的新机制 | 将IgG靶向产丁酸菌与肠道丁酸水平下降及肠道炎症加重直接联系",
+    "limitation": "机制验证主要在鼠类结肠炎模型中完成，人体证据以粪便IgG包被、RNA与蛋白特征的关联分析为主",
+    "study_object": "人类IBD患者与小鼠结肠炎模型 + 粪便及肠道菌群样本 + 系统IgG反应性、微生物组与免疫细胞分析",
+    "disease": "炎症性肠病（IBD），包括克罗恩病",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166478/",
+    "topic_hits": [
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.1038/s41467-026-80092-9",
+    "source": "openalex",
+    "pmid": "",
+    "doi": "10.1038/s41467-026-80092-9",
+    "title": "Effects of iron combined with prebiotics or lactoferrin on anaemia and the gut microbiome in Kenyan infants: a randomized controlled trial",
+    "journal": "Nature Communications",
+    "issn": "2041-1723",
+    "journal_issn": "2041-1723",
+    "pub_date": "2026-12-11",
+    "authors": "S. Nyilima; Ambra Giorgetti; A. Geirnaert; E. Mwasi; Florentin Constancias et al.",
+    "abstract": "Iron-deficiency anaemia remains a major global health problem in early childhood. Iron-containing micronutrient powders (MNPs) given to infants to control anaemia can disrupt the infant gut microbiome and cause gut inflammation. We conducted a randomized, double-blind, 2 ×2 factorial trial in 288 Kenyan infants to test whether adding galacto-oligosaccharides (GOS), bovine lactoferrin (Lf), or both to MNPs containing 5 mg iron (Fe) could reduce anaemia and mitigate adverse gut effects. Infants received daily MNPs for six months followed by 3 months of observation; 264 completed the intervention. The primary outcome was the ratio of selected potentially beneficial to pathogenic bacterial groups at 1 month quantified by qPCR, defined as: BH-Ratio = Bifidobacterium spp.+ Lactobacillus/Pediococcus/Leuconostoc spp. divided by Campylobacter spp.+ Salmonella spp.+ Clostridium difficile + Clostridium perfringens +enteropathogenic E. coli +enterotoxigenic E. coli. Secondary outcomes were haemoglobin, anaemia and iron-deficiency anaemia (IDA). Compared with iron alone, the BH-Ratio was higher with Fe+GOS (P = 0.005) and Fe+GOSLf (P = 0.014), but not Fe+Lf. At 6 months, haemoglobin increased by 8.5 g/L with Fe+GOSLf compared with 4.8 g/L with iron alone (P = 0.0061). The Fe+GOSLf formulation also produced greater reductions in anaemia (P = 0.046) and IDA (P = 0.028). Adding GOS and Lf to low-dose iron MNPs may be a safe and effective iron fortification strategy in African infants. Trial registration: ClinicalTrials.gov NCT03866837.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "288名肯尼亚婴儿随机双盲2×2析因试验显示，低剂量铁粉添加低聚半乳糖和乳铁蛋白可改善肠道菌群并减少贫血。",
+    "innovation": "在低剂量铁微量营养素粉中联合添加低聚半乳糖和/或牛乳铁蛋白，并用2×2析因设计评估 | 以定量PCR检测的有益/致病菌群比值作为1个月主要结局 | 发现铁+低聚半乳糖+乳铁蛋白较单用铁更有效提高血红蛋白并减少贫血和缺铁性贫血",
+    "limitation": "未描述",
+    "study_object": "肯尼亚婴儿；肠道菌群（样本类型未描述）；定量PCR及随机双盲2×2析因试验",
+    "disease": "贫血；缺铁性贫血；肠道炎症",
+    "sample_size": "n=288（264例完成干预）",
+    "ai_done": true,
+    "url": "https://doi.org/10.1038/s41467-026-80092-9",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.09.772388",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.09.772388",
+    "title": "Microbiota disruption unleashes inflammatory immunity to dietary antigens through impaired short-chain fatty acid-GPCR signaling",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-11",
+    "authors": "Usher; N.; Fiske; K.; Kouame; E.; DuRie; E.; Chen et al.",
+    "abstract": "Background & Aims: Celiac disease (CeD) is characterized by inflammatory TH1 responses to dietary gluten, but the environmental factors that trigger loss of immune tolerance remain poorly understood. Certain enteric viruses can promote TH1 immunity to dietary antigens, whereas others do not. We investigated whether disruption of the intestinal microbiota, a consequence of antibiotic exposure, can enable an otherwise weakly inflammatory reovirus to trigger TH1 responses to dietary antigens and identified the microbial signals that restrain this response. Methods: OVA-reactive OT-II CD4+ T cells were transferred into antibiotic-treated or germ-free mice before reovirus infection and dietary antigen exposure. The roles of microbiota-derived short-chain fatty acids (SCFAs) and their G protein-coupled receptors (GPCRs) were investigated using metabolite supplementation, pharmacologic agonists, and receptor-deficient mice. HLA-DQ2-restricted gliadin-reactive CD4+ T cells were used to assess the relevance of these findings to gluten-specific immunity. Results: Antibiotic treatment or germ-free conditions markedly enhanced reovirus-induced TH1 differentiation of dietary antigen-specific CD4+ T cells without consistently increasing early viral RNA levels. Antibiotic treatment reduced intestinal SCFA levels, and SCFA supplementation suppressed virus-induced TH1 differentiation. Pharmacologic activation of GPR41, GPR43, or GPR109A similarly restrained TH1 responses, whereas combined receptor deficiency enhanced them. Importantly, microbiota depletion also unleashed TH1 differentiation of HLA-DQ2-restricted gliadin-reactive CD4+ T cells, an effect attenuated by SCFA supplementation. Conclusions: Impaired SCFA-GPCR signaling from microbiota disruption unleashes the inflammatory potential of an otherwise harmless enteric virus, promoting TH1 immunity to dietary antigens. These findings highlight the need to consider environmental exposures, such as antibiotic use, when investigating microbial triggers of immune-mediated diseases.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "immunology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "抗生素或无菌破坏菌群，经SCFA-GPCR信号缺失使弱炎性呼肠孤病毒触发膳食抗原TH1免疫。",
+    "innovation": "发现菌群破坏可使弱炎性呼肠孤病毒触发膳食抗原特异性TH1反应 | 鉴定SCFA-GPCR（GPR41/GPR43/GPR109A）信号是限制该TH1反应的关键微生物信号 | 在HLA-DQ2限制性麦胶蛋白反应性CD4+ T细胞中验证菌群耗竭可增强TH1分化",
+    "limitation": "未描述",
+    "study_object": "小鼠肠道 + 膳食抗原特异性CD4+ T细胞/麦胶蛋白反应性T细胞 + 抗生素/无菌小鼠及SCFA-GPCR干预",
+    "disease": "乳糜泻",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.09.772388",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.09.771959",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.09.771959",
+    "title": "Insights into the glycobiology of Flavonifractor plautii PCM 3108 clinical isolate: from morphology to characterization of a rare rhamnofuranose-containing cell-associated polysaccharide",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-11",
+    "authors": "Artyszuk; D.; Pyclik; M.; Migdal; P.; Goszczynski; T.; Gorska et al.",
+    "abstract": "Flavonifractor plautii is a member of the human gut microbiota that has recently been associated with inflammatory bowel disease (IBD), yet little is known about the surface glycans that may mediate its interactions with the host. We report here the first comprehensive studies on poorly characterised F. plautii species, with emphasize on glycobiology. The F. plautii PCM 3108 strain isolated from a patient with ulcerative colitis was investigated in this regard. Conditions for the anaerobic cultivation in liquid medium at a 4 L preparative-scale working volume were optimised for the first time. Gram-staining revealed differences between phase of intensive growth and stationary phase. TEM and SEM images indicated the presence of numerous cells surrounded by a thin electron-lucent layer of variable thickness closely associated with the cell envelope. For the first time, unique cell-associated polysaccharide (PS) was isolated and analyzed using a combination of chromatographic, spectrometric, and nuclear magnetic resonance (NMR) and MALDI-TOF mass spectrometry. Analyses identified a rhamnose-rich linear polymer containing rare rhamnofuranose residues: [[-&gt;]2)-{beta}-L-Rhaf-(1[-&gt;]3)-{beta}-L-Rhaf-(1[-&gt;]]n with in vitro proinflammatory and immunomodulatory activities in murine model. The PS activates human TLR2 and TLR4 reporter cell lines. The identification of a structurally distinct rhamnose-rich PS in F. plautii expands current knowledge of the glycobiology of this species and highlights a previously unexplored component of its cell surface. Given the reported association of F. plautii with IBD, these findings provide a foundation for future studies investigating the role of bacterial surface PSs in host-microbe interactions and disease-associated alterations of the gut microbiota.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "优化厌氧培养并从溃疡性结肠炎患者分离的F. plautii中鉴定出含稀有鼠李呋喃糖的细胞相关多糖，具免疫活性。",
+    "innovation": "首次对该菌开展系统的糖生物学研究，并首次优化4 L制备级厌氧液体培养条件 | 首次从F. plautii中分离并解析出一种含稀有鼠李呋喃糖残基的细胞相关线性鼠李聚糖结构 | 首次揭示该多糖具体外促炎与免疫调节活性，并可激活人TLR2与TLR4报告细胞系",
+    "limitation": "仅分析单一临床分离株PCM 3108，结果代表性有限 | 免疫功能仅在体外细胞系与小鼠模型中验证，其在IBD宿主-微生物互作中的实际作用尚未阐明",
+    "study_object": "人类肠道细菌（溃疡性结肠炎患者分离的Flavonifractor plautii临床分离株）+ 细胞相关表面多糖 + 厌氧培养、电镜、色谱/质谱/NMR结构分析及体外免疫活性检测",
+    "disease": "溃疡性结肠炎（炎症性肠病，IBD）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.09.771959",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.08.772163",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.08.772163",
+    "title": "Metagenome-assembled genomes reveal taxonomic turnover and functional stability in the Ascophyllum nodosum microbiome",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-11",
+    "authors": "Rousseau; C.; Corre; E.; Hamon-Giraud; P.; Markov; G. V.; Got et al.",
+    "abstract": "The brown alga Ascophyllum nodosum and its microbiota together form a dynamic functional entity named holobiont. Microbial partners are thought to influence host morphology and development, and to actively support host health through bioactive compounds, yet their functional potential remains poorly understood. Using deep sequencing of 16 seasonal metagenomic samples, we reconstructed 242 metagenome-assembled genomes (MAGs), including 240 bacterial genomes and two fungal genomes, as well as 55 viral sequences. The dominance of bacterial MAGs likely reflects both an ecological reality and methodological limitations in recovering low-abundance eukaryotic genomes. Despite taxonomic shifts, metabolic functions encoded by the microbial partners remained stable across seasons, suggesting holobiont stability relies on functional redundancy rather than taxonomic persistence. This is illustrated by several key metabolic traits. Several bacterial members are capable of cobalamin biosynthesis, probably a key function for the host. Furthermore, the degradation of complex algal polysaccharides appears to be shared by several Bacteroidota, Planctomycetota, and Verrucomicrobiota, which have an enriched repertoire of carbohydrate-active enzymes. Together, these findings identify three key partners for future experimental investigations and strongly support the hypothesis that the algal holobiont likely maintains microbial functions rather than microbial species, extending the concept of microbial gardening towards a functional perspective.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "通过16个季节性宏基因组样本重建242个MAG，发现褐藻微生物组分类随季节更替但代谢功能稳定。",
+    "innovation": "从季节性宏基因组中重建242个MAG及55个病毒序列，揭示褐藻微生物组分类更替与功能稳定的关系 | 提出宿主微生物组维持的是微生物功能而非物种，将微生物园艺概念拓展至功能视角",
+    "limitation": "细菌MAG占绝对优势可能既反映生态现实，也受低丰度真核基因组恢复方法限制",
+    "study_object": "褐藻Ascophyllum nodosum（泡叶藻）/海洋环境 + 季节性微生物组样本 + 宏基因组测序与MAG重建",
+    "disease": "无",
+    "sample_size": "16个季节性宏基因组样本",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.08.772163",
+    "topic_hits": [
+      "mags?\\b",
+      "metagenom\\w*",
+      "metagenome-assembled",
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.09.772542",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.09.772542",
+    "title": "Ligation of Wall Teichoic Acids into the Staphylococcus aureus cell envelope, and the role of TcaA",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-11",
+    "authors": "Fenn; S.; Palk; N.; Massey; R. C.",
+    "abstract": "Staphylococcus aureus relies on a complex cell envelope containing peptidoglycan (PG) and wall teichoic acids (WTA) that are essential for structural integrity, antimicrobial resistance, and virulence. While WTA ligation to PG is traditionally attributed to the LytR-CpsA-Psr (LCP) enzyme family, loss of the TcaA protein also reduces WTA incorporation through an unknown mechanism, impairing pathogenicity. Here, we show that TcaA promotes WTA ligation independently of LCP enzymes. Protein interaction and binding assays demonstrate that TcaA binds both PG and WTA and associates with late-stage WTA/PG biosynthetic machinery, including Tar enzymes, LCPs, and penicillin-binding proteins. Structural modelling and mutagenesis identified a magnesium-binding pocket (Asn104, Asp107, Glu110, Phe216) required for function. Recombinant TcaA displays magnesium-dependent pyrophosphatase activity that is markedly reduced by mutations in this pocket. Importantly, although an lcpABC triple mutant retains residual envelope WTA, deletion of tcaA in an LCP-null background completely abolishes WTA ligation and intensifies cell-wall stress responses. These findings identify TcaA as an LCP-independent pyrophosphatase required for WTA ligation and a potential narrow-spectrum antimicrobial target.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究发现TcaA独立于LCP促进金黄色葡萄球菌WTA连接，具镁依赖焦磷酸酶活性，是关键抗菌靶点。",
+    "innovation": "发现TcaA不依赖LCP促进WTA连接 | 鉴定TcaA的镁结合口袋及镁依赖焦磷酸酶活性 | 在LCP缺失背景下证实TcaA对WTA连接不可或缺",
+    "limitation": "未描述",
+    "study_object": "金黄色葡萄球菌细胞包膜（WTA/PG）；蛋白互作与结合实验、结构建模与突变、重组酶活性分析",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.09.772542",
+    "topic_hits": [
+      "antimicrobial resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.09.772222",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.09.772222",
+    "title": "Salivary Bacterial Signatures of Central Obesity in Adolescents",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-11",
+    "authors": "Marzouq; R.; Alotaibi; A. B.; Alkhabbaz; Z. B.; Almanea; F.; Alsabee et al.",
+    "abstract": "Background/Objectives: The relationship between the gut microbiome and obesity is well established, with the microbiome influencing both metabolism and inflammation. The oral cavity harbors the second most diverse microbial community in the body and is an accessible, convenient sample; however, the relationship between the oral microbiome and obesity remains understudied, particularly in adolescents. This study aimed to identify salivary microbial taxa associated with central obesity. Methods: Salivary microbial composition was profiled by 16S rRNA sequencing in 141 adolescents and young adults aged 10-21 years in Kuwait. Central obesity was defined by waist circumference (80 cm or more in females, 90 cm or more in males). After a 10% prevalence filter, 214 species-level taxa were modelled by Firth bias-reduced logistic regression adjusted for eleven demographic, clinical, dental and dietary covariates, and each association was decomposed into detection prevalence and abundance among carriers. Results: Sixty-four participants (45.4%) met criteria for central obesity. Six of the 214 taxa were carried forward as associated with central obesity, led by Prevotella oralis (OR 1.77, 95% CI 1.17-2.65), Streptococcus peroris (OR 1.58, 95% CI 1.07-2.32) and Anaeroglobus geminatus (OR 1.55, 95% CI 1.05-2.28). All six were enriched in subjects with obesity; the three leading taxa held under every covariate specification and under an alternative waist threshold, and P. oralis held additionally under compositional normalization. Decomposition localized the difference to detection rather than abundance: four taxa were detected roughly twice as often in participants with central obesity (Fisher p = 0.007-0.030), whereas abundance among carriers did not differ. Community-level diversity did not differ, indicating a signal carried by specific organisms rather than a whole-community shift. Conclusions: This study identified six salivary taxa, led by Prevotella oralis, Streptococcus peroris and Anaeroglobus geminatus, that are associated with central obesity in adolescents and young adults. Because saliva is simple, noninvasive and cost effective to collect, these taxa are candidates for future longitudinal and interventional studies.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究对141名青少年唾液行16S rRNA测序，发现6个唾液菌种与中心性肥胖相关，以Prevotella oralis等为首。",
+    "innovation": "聚焦青少年唾液微生物组与中心性肥胖这一研究不足领域 | 将菌群关联分解为检出率与携带者丰度两个成分 | 在11项协变量调整及不同腰围阈值下验证关联稳健性",
+    "limitation": "关联设计，尚需未来纵向和干预研究验证",
+    "study_object": "青少年和年轻成人（10–21岁）唾液样本 + 16S rRNA测序",
+    "disease": "中心性肥胖",
+    "sample_size": "n=141；中心性肥胖64例",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.09.772222",
+    "topic_hits": [
+      "16s rrna",
+      "microbial community",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.08.772437",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.08.772437",
+    "title": "Teicoplanin demonstrates comparable acute efficacy to vancomycin while better preserving gut microbiota in a murine model of Clostridioides difficile infection",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-11",
+    "authors": "Li; M.-J.; Tsai; C.-S.; Lai; Y.-H.; Wang; Y.-C.; Lee et al.",
+    "abstract": "Effective treatment of Clostridioides difficile infection (CDI) requires suppression of the pathogen while preserving the gut microbiota that mediates colonization resistance. We compared teicoplanin (TEI) and vancomycin (VAN) in a murine CDI model and in an ex vivo colonization resistance model. Mice received TEI (40 mg/kg) or VAN (50 mg/kg) once daily for three days; disease severity was assessed by clinical outcomes, histopathology, serum amyloid A (SAA), and C. difficile burden, and gut microbiota by full-length 16S rRNA gene sequencing with PICRUSt2 functional prediction. TEI achieved efficacy comparable to VAN, with similar improvements in intestinal inflammation, systemic inflammation (SAA: TEI ~500 vs untreated CDI ~2,000 g/mL, P < 0.05), histopathological damage (pathology score 5.2 vs 8.2, P < 0.05), and C. difficile suppression. Despite comparable clinical efficacy, TEI-treated mice retained significantly greater microbial richness than VAN-treated mice in both models (observed ASVs ~45 vs ~18 in the ex vivo model, P < 0.001; ~29 vs ~19 during active infection, P < 0.05), and greater phylogenetic diversity in the ex vivo model (Faith's PD ~3.4 vs ~0.7, P < 0.01), whereas evenness-based indices did not favour TEI; Pielou evenness was in fact higher after VAN. Community structure in TEI-treated mice remained closer to that of uninfected controls. In ex vivo assays, cecal contents from TEI-treated mice supported markedly less C. difficile expansion than VAN-treated contents (P < 0.01). Functional prediction suggested better preservation of bile acid and short-chain fatty acid pathways with TEI. These exploratory findings warrant validation in recurrence models.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "在鼠CDI模型及离体定植抵抗模型中比较替考拉宁与万古霉素，发现两者急性疗效相当，但替考拉宁更好保留菌群。",
+    "innovation": "在鼠CDI模型及离体定植抵抗模型中头对头比较替考拉宁与万古霉素，并结合全长16S rRNA基因测序与PICRUSt2功能预测 | 发现替考拉宁在急性疗效相当的同时更好保留微生物丰富度和系统发育多样性，且离体盲肠内容物更抑制艰难梭菌扩增",
+    "limitation": "探索性发现，需在复发模型中验证",
+    "study_object": "小鼠CDI模型与离体定植抵抗模型；盲肠内容物；全长16S rRNA基因测序及PICRUSt2功能预测",
+    "disease": "艰难梭菌感染（CDI）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.08.772437",
+    "topic_hits": [
+      "16s rrna",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.08.772156",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.08.772156",
+    "title": "Genetic Ancestry Annotation of Single Cell Atlases Identifies Underrepresented Populations",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-11",
+    "authors": "Neavin; D. R.; Chou; E.; Huang; H. L.; O'Reilly; G.; Bowen et al.",
+    "abstract": "Single-cell atlas initiatives have established reference maps of cellular diversity across the human body, yet the donor diversity underpinning these resources has never been systematically evaluated. Genetic ancestry is a fundamental determinant of variation in gene expression but remains largely uncharacterised in single-cell atlases. To address this, we developed scAncestry, which infers genetic ancestry and admixture directly from single-cell sequencing data, recovers 18-fold more high-confidence variants than existing approaches, and achieves genotype accuracy of 98.7% (R2=0.99 concordance with whole-genome sequencing). Applying scAncestry across more than 57 million cells from 15,185 samples spanning the Human Cell Atlas, CZ CELLxGENE, the Human Tissue Atlas Network, and HuBMAP, we find that 77% of donors are of European-like genetic ancestries, a bias that is consistent across all four repositories and that has increased over time despite rapid growth in sample numbers. Ancestral diversity is further unevenly distributed across tissues. While blood supports meaningful cross-population comparisons, organs such as eye, kidney, and pancreas remain nearly exclusively of European-like ancestry. Focusing on peripheral blood mononuclear cells, we demonstrate that genetic ancestry influences the expression of 8,263 genes, more than either age (3,178 genes) or sex (1,864 genes). These effects are highly cell-type-specific, with 77% of ancestry-associated genes detectable in only a single cell type, compared to 52% associated with disease, and 34% with donor identity. This specificity means that ancestry effects are systematically missed when cells are analysed at coarse resolution. Finally, we show that state-of-the-art single-cell foundation models, including scGPT and scVI, fail to recover genetic ancestry from transcriptomic data. All approaches perform no better than chance for admixed individuals with majority ancestry percentages below 65, and systematically misclassify African-like and Indigenous American-like donors as European-like, directly reflecting the ancestral imbalance in their training corpora. Collectively, these findings establish the first atlas-scale map of genetic ancestral diversity in single-cell resources, quantify the biological consequences of underrepresentation, and provide both a framework and a baseline for building more equitable human cell atlases.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genetics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发scAncestry从单细胞测序推断遗传祖先，分析超5700万细胞，揭示欧洲样祖先偏倚及表达影响。",
+    "innovation": "开发scAncestry，可直接从单细胞测序数据推断遗传祖先与混合比例，并显著提高变异回收和基因型准确性 | 首次在四个单细胞图谱资源中绘制图谱尺度遗传祖先多样性地图 | 揭示祖先相关基因表达效应高度细胞类型特异，且现有单细胞基础模型无法恢复遗传祖先",
+    "limitation": "未描述",
+    "study_object": "人类 + 多组织单细胞图谱样本（含PBMC） + 单细胞测序",
+    "disease": "无",
+    "sample_size": "15,185份样本（>5700万个细胞）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.08.772156",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.09.772588",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.09.772588",
+    "title": "A Fetal kidney reference separates tumor-specific from maturation-related expression and copy-number signals in favorable-histology Wilms tumor",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-11",
+    "authors": "Karakach; T. K.; Barra; J.; Forbrigger; Z.; Shah; S.; Brzezinski et al.",
+    "abstract": "Wilms tumor (WT) is the most common childhood cancer of the kidney and arises from disrupted kidney development in utero. Its transcriptome is typically compared to that of a mature kidney, a practice that can make normal differences in maturation appear tumor specific. Whether a fetal kidney (FK) reference can better distinguish developmental signals from clinically relevant tumor alterations is yet to be comprehensively demonstrated. Here we show that using FK as the reference separates normal maturation from tumor-associated expression changes and improves inference of chromosomal alterations from tumor RNA. Across 153 favorable-histology WT samples, approximately 2,000 genes that a mature kidney comparison would attribute to tumor biology instead reflected normal maturation. Tumors retained proliferative and nephron progenitor programs but showed reduced expression of genes involved in stromal, vascular, and epithelial maturation. We developed a computational method, Genome Crawler, which allowed us to infer chromosome 1q gain from tumor RNA in approximately 40% of primary tumors and 94% of metastatic tumors. RNA-derived 1q scores closely tracked DNA copy number measured by whole-genome sequencing (Spearman {rho} = 0.90) and were associated with relapse after adjustment for stage in 271 independent cases. Expression of MDM4 and MCL1 increased with 1q copy number, nominating both as candidate therapeutic targets for functional testing. These findings support developmental referencing as a framework for interpreting tumor transcriptomes and justify prospective evaluation of RNA-derived 1q scores for relapse risk assessment. More generally, the developmental referencing framework paves the way for investigating molecular changes in other childhood disorders of the kidney that reactivate developmental programs such as congenital anomalies of the kidney and urinary tract.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genomics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "用胎儿肾脏参考区分Wilms瘤成熟与肿瘤信号，分析153例并开发Genome Crawler推断1q增益。",
+    "innovation": "以胎儿肾脏为参考可区分正常成熟与肿瘤相关表达改变 | 开发Genome Crawler从肿瘤RNA推断染色体1q增益 | 提出发育参考框架用于解读肿瘤转录组",
+    "limitation": "RNA衍生1q评分用于复发风险评估尚需前瞻性验证 | MDM4和MCL1作为候选治疗靶点仍需功能验证",
+    "study_object": "儿童Wilms瘤患者 + 肿瘤RNA/DNA样本 + 转录组分析与全基因组测序",
+    "disease": "Wilms瘤（favorable-histology型）",
+    "sample_size": "153例有利组织学Wilms瘤样本；271例独立病例",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.09.772588",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.09.772496",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.09.772496",
+    "title": "Long-read sequencing reveals recurrent and tissue-specific somatic variants in adult mouse tissues",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-11",
+    "authors": "Ansaloni; F.; Simi; A.; Antinucci; M.; Henzen; E.; Castillo et al.",
+    "abstract": "Somatic mosaicism in non-tumor cells has been suggested to play a major role in driving cellular diversity. Yet, most studies have focused on single-nucleotide variants and have relied on short-read sequencing technologies. As such, the landscape of somatic variation across tissues and individuals remains poorly characterized. Here, by using long-read whole-genome sequencing, we investigated somatic variants across neural (cortex and hippocampus) and non-neural (kidney) tissues from adult C57BL/6N mice. We identified a total of 124,049 candidate somatic variant loci across our cohort of five mice and found that these segregate into two major classes. The first class consisted of 82,641 tissue-specific variants that were largely private to individual animals and predominantly represented by break-end rearrangements. The second class consisted of 33,637 variants shared across all the analyzed tissues and mostly composed of 20-30 bp nano-deletions. Notably, 8,164 of these common somatic variants were detected recurrently in all mice and were enriched in simple repeat sequences, supporting the existence of genomic regions that are particularly prone to somatic variation. Genes associated with both tissue-specific and recurrent variants were enriched for neuronal gene ontology terms, irrespective of the tissue in which the variants were detected. These results reveal distinct patterns of somatic variation in adult mouse tissues and identify simple repeats as candidate hotspots of recurrent somatic variability.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genomics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "长读长全基因组测序分析成年小鼠脑和肾组织体细胞变异，揭示组织特异与复发变异模式，简单重复序列为复发热点。",
+    "innovation": "采用长读长全基因组测序系统刻画成年小鼠多组织体细胞变异图谱 | 识别组织特异与跨组织共享两类体细胞变异模式 | 发现简单重复序列为复发体细胞变异候选热点",
+    "limitation": "仅分析5只小鼠的皮层、海马和肾脏组织，样本量和组织覆盖有限",
+    "study_object": "成年C57BL/6N小鼠的脑皮层、海马和肾脏组织；长读长全基因组测序",
+    "disease": "无",
+    "sample_size": "5只小鼠",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.09.772496",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.10.772787",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.10.772787",
+    "title": "The Road to Chronicity: Systematic Optimization of a Murine Chronic Pseudomonas aeruginosa Lung Infection Model Using Clinically Adapted Cystic Fibrosis Isolates",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-11",
+    "authors": "Franklin; T. B.; Gray; T.; Meinig; S. L.; Zeller; M. J.; Huges et al.",
+    "abstract": "Chronic lung infection with Pseudomonas aeruginosa (Pa) is a major cause of morbidity in cystic fibrosis (CF) and other muco-obstructive airway diseases. Murine models of chronic Pa infection based on polymeric matrices-embedded bacteria (beads) vary considerably in bacterial persistence and the associated host response, but the contributions of bacterial strain, embedding matrix, and host genetic background/phenotype have not been systematically compared. We characterized a panel of clinical CF isolates by phenotypic profiling and whole-genome sequencing and used latent class analysis to identify three groups differing in their degree of adaptation to chronic lung infection. Following initial 7-day infection studies to screen for complete clearance or lethality, selected isolates were evaluated in 28-day studies using wild-type C57BL/6J, gut-corrected F508del CF, and {beta}ENaC-transgenic ({beta}ENaC-Tg) mice using two embedding matrices (agar and alginate). We compared 16 model combinations across 25 outcome measures, assessing the duration and severity of disease, the similarity of airway inflammatory profiles to those in human CF, and the separation of infection-associated responses from those of sterile-bead controls. {beta}ENaC-Tg mice infected with the clinically adapted isolate Paer14 in agar beads were the only group in which all mice retained detectable lung bacteria at day 28. Wild-type mice infected with Paer14 in agar beads provided a less expensive alternative. Agar beads generally favored bacterial persistence, whereas bacterial burden was more closely associated with inflammation and lung pathology in alginate-based models. We identify a reduced set of informative experimental endpoints, provide sample-size/statistical power estimates, and discuss practical considerations to guide experimental design. These findings allow unbiased selection across multiple models of chronic Pa infection according to the biological question and intended therapeutic modeling application.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "系统比较菌株、包埋基质和宿主背景，优化小鼠慢性铜绿假单胞菌肺部感染模型，发现βENaC-Tg/Paer14/琼脂珠持续最佳。",
+    "innovation": "系统比较16种由菌株、包埋基质和宿主遗传背景组合的模型及25项结局 | 用潜在类别分析按慢性感染适应程度将临床CF分离株分为3组 | 识别βENaC-Tg小鼠/Paer14/琼脂珠为唯一28天全部小鼠仍检出肺部细菌的模型，并提供样本量与统计功效估计",
+    "limitation": "未描述",
+    "study_object": "小鼠肺部感染模型（C57BL/6J、F508del CF、βENaC-Tg）；临床囊性纤维化分离株；琼脂/海藻酸盐珠包埋、表型分析、全基因组测序和潜在类别分析",
+    "disease": "囊性纤维化；慢性铜绿假单胞菌肺部感染；黏液阻塞性气道疾病；F508del CF与βENaC-Tg小鼠表型",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.10.772787",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.11.773167",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.11.773167",
+    "title": "A telomere-to-telomere genome of the African Trypanosome provides insight into the small chromosomes critical for antigenic variation",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-11",
+    "authors": "Smith; J. E.; Mugnier; M. R.; Serre; D.",
+    "abstract": "Pathogen immune evasion is critical to parasite survival. Many pathogens, particularly those which specialize in antigenic variation, dedicate a large portion of their genome to antigen-encoding genes. The parasite, Trypanosoma brucei, has an extensive repertoire of antigens and numerous antigen expression sites, but these have never been fully characterized in a single parasite strain due to their proximity to extensive genomic repeats. Here, we present a complete, telomere-to-telomere genome assembly of the African Trypanosome. We define the 22 megabase chromosomes, 9 intermediate chromosomes, and 60 minichromosomes, revealing the contents of these small chromosomes dedicated to immune evasion. Further, we show that the retroposon ingi, a LINE-like element, is structurally associated with the small chromosomes which contain antigen expression sites. Overall, these results define, for the first time, the full spectrum of antigen genes encoded by a single T. brucei parasite and provide a crucial foundational resource for future studies of antigen evolution.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究完成布氏锥虫端粒到端粒基因组组装，解析小染色体及抗原基因，并发现ingi逆转座子与抗原表达位点小染色体结构相关。",
+    "innovation": "首次对单一布氏锥虫虫株完成端粒到端粒基因组组装并完整刻画抗原基因谱 | 揭示小染色体内容及ingi逆转座子与含抗原表达位点小染色体的结构关联",
+    "limitation": "未描述",
+    "study_object": "布氏锥虫（Trypanosoma brucei）单一虫株 + 基因组 + 端粒到端粒（T2T）基因组组装",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.11.773167",
+    "topic_hits": [
+      "genome assembly"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.10.772943",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.10.772943",
+    "title": "Host-specific variation in the faecal culturome and microbiome of healthy cats and dogs",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-11",
+    "authors": "Chatterley; L.; Lonsdale; Z.; Croft; J.; Carvel-Miller; L.; Orsini et al.",
+    "abstract": "The gut microbiome plays a critical role in host health, digestion and immunity amongst other things. Currently, cats and dogs are widely assumed to have similar gut microbiome compositions and therefore often receive similar veterinary care. This study, therefore, aimed at characterising the healthy canine and feline gut microbiome. This was achieved by implementing a combined approach of culturomics and microbiome analysis. Significant host-specific differences in the gut microbiome were found using both approaches. Notably, there was no overlap between the gut microbiome composition of either host species when assessing beta diversity measures. Feline faecal samples showed greater variation within alpha diversity measures, than canine faecal samples. This study also uncovered the influence of 16S rRNA hypervariable region selection for microbiome analysis of canine and feline faeces. Comparing hypervariable regions V4 and V1-V2 resulted in considerable differences in the number of genus-level assignments made and alpha diversity measures, with the V1-V2 reads identifying more taxa and elucidating more variation in diversity estimates. This study revealed substantial host-specific differences in the canine and feline gut microbiome. Through the amalgamation of findings resulting from culturomics and microbiome analysis, this study provides a comprehensive insight into the complexity of the companion animal gut microbiome and provides a better understanding of the requirements for host-specific veterinary care.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "本研究结合培养组学与微生物组分析比较健康猫犬肠道菌群，发现明显宿主特异性差异，并揭示16S高变区选择影响结果。",
+    "innovation": "结合培养组学与微生物组分析比较健康猫犬粪便菌群 | 发现猫犬肠道微生物组在β多样性上无重叠 | 揭示16S rRNA高变区V4与V1-V2选择对犬猫粪便微生物分析结果的影响",
+    "limitation": "未描述",
+    "study_object": "健康猫和犬 + 粪便样本 + 培养组学与16S rRNA微生物组分析",
+    "disease": "健康状态（健康猫和犬）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.10.772943",
+    "topic_hits": [
+      "16s rrna",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.09.11.750934",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.09.11.750934",
+    "title": "Ancestree: unified likelihood inference of ancestral alleles under supplied or inferred genealogies",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-11",
+    "authors": "Sendrowski; J.; Bataillon; T.",
+    "abstract": "Inferring ancestral states--determining, at each polymorphic site, which allele is ancestral and which derived--underpins many population-genetic analyses, from selection scans to demographic inference. However, no existing tool uniformly supports the full range of relevant inputs: plain variant data or ancestral recombination graphs (ARGs), with or without outgroups, while accommodating poly-allelic and recurrently-mutated sites. We present Ancestree, a likelihood-based method that unifies these inputs within a single framework and returns posteriors over the four nucleotides at every site. It runs in three modes: a fixed-tree mode that assumes a single topology across sites and co-infers the per-branch substitution rates by maximum likelihood; an ARG mode that reads a different local tree at each site directly from a supplied ARG; and a local-tree mode that samples those local trees from the genotype data via a pairwise-coalescent HMM. On simulated data, the genealogy-based modes (ARG and local-tree) are more accurate, scale better with the number of outgroups, and remain robust under outgroup configurations that violate the fixed-tree assumption, with local-tree mode approaching the accuracy ceiling set by the true ARG. Outgroups remain difficult to replace: per-site accuracy on ingroup-polymorphic sites is markedly limited without them, and improves substantially with a single outgroup. On human data, we show that the Ensembl ancestral alleles inflate the highest derived-allele class of the unfolded site-frequency spectrum by 7% outside and 41% within the CpG context. We also provide ancestral alleles for the whole human genome, inferred from 20 haplotypes and six telomere-to-telomere ape genomes.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "evolutionary biology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "提出Ancestree似然法统一推断祖先等位基因，支持固定树、ARG和局部树模式，模拟和人类数据验证其准确性。",
+    "innovation": "统一支持变异数据与ARG、含或不含外群及多等位和反复突变位点的似然框架 | 提供固定树、ARG和基于成对溯祖HMM采样局部树三种模式 | 推断全人类基因组祖先等位基因，使用20个单倍型和6个端粒到端粒猿基因组",
+    "limitation": "固定树模式假设单一拓扑，在外群配置违反该假设时稳健性不足；无外群时内群多态位点的逐位点准确性明显受限，外群仍难以替代。",
+    "study_object": "人类与猿类基因组变异数据；固定树、ARG和局部树似然推断",
+    "disease": "无",
+    "sample_size": "20个单倍型；6个端粒到端粒猿基因组",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.09.11.750934",
+    "topic_hits": [
+      "args?\\b"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.09.772586",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.09.772586",
+    "title": "Diabetes disrupts colonization resistance to Klebsiella pneumoniae, which is reversed by GLP-1 receptor agonism",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-11",
+    "authors": "Anderson; N. L.; Todd; K.; Velazquez-Colon; V.; Sandusky; L.; Vornhagen et al.",
+    "abstract": "Diabetes mellitus increases susceptibility to bacterial infection, but the mechanisms connecting metabolic disease to opportunistic pathogen colonization and subsequent invasive disease remain poorly understood. Because intestinal colonization frequently precedes Klebsiella pneumoniae (Kp) infection, we tested whether obesity-associated diabetes disrupts microbiota-mediated colonization resistance. Following oral inoculation, db/db mice exhibited increased intestinal Kp abundance compared with non-diabetic controls, and antibiotic-mediated disruption of the gut microbiota abolished this genotype-associated difference. Although pre-colonization microbial communities differed between diabetic and control mice, these differences did not yield a reproducible taxonomic signature associated with Kp abundance. Kp populations progressively expanded by approximately four orders of magnitude in db/db mice while remaining comparatively stable in controls. Expansion was accompanied by dissemination to peripheral organs and increased mortality. Measurements of short-chain fatty acids, pH, baseline intestinal inflammation, functional Kp metabolic requirements, and growth in intestinal contents likewise failed to identify a constitutively permissive luminal environment sufficient to explain susceptibility. Moreover, streptozotocin-induced hyperglycemia and short-term diet-induced weight gain were insufficient to reproduce the db/db phenotype. Strikingly, treatment with semaglutide, a glucagon-like peptide-1 receptor (GLP-1) agonist, reversed progressive Kp expansion and improved survival despite persistent hyperglycemia, minimal effects on weight gain, and no direct inhibition of Kp growth. Increases in gut inflammation emerged after colonization in db/db mice and tracked with increasing Kp density. Together, these findings demonstrate that obesity-associated diabetes destabilizes microbiota-mediated control of intestinal Kp through a dynamic process that is not explained by a single baseline taxonomic or metabolic feature. Pharmacologic restoration by GLP-1 receptor agonism identifies colonization resistance as a therapeutically malleable barrier linking metabolic disease to opportunistic infection.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究糖尿病是否破坏肠道对肺炎克雷伯菌定植抵抗；db/db小鼠接种后细菌扩增扩散，GLP-1激动剂逆转并改善生存。",
+    "innovation": "揭示肥胖相关糖尿病破坏肠道对肺炎克雷伯菌的定植抵抗，且不能由单一基线菌群分类或代谢特征解释 | 发现GLP-1受体激动剂semaglutide可逆转肺炎克雷伯菌扩增并改善生存，且不直接抑制细菌生长 | 定植后肠道炎症随肺炎克雷伯菌密度升高",
+    "limitation": "机制尚未完全阐明，单一基线菌群分类或代谢指标不足以解释易感性 | 研究基于小鼠模型，人体适用性未验证",
+    "study_object": "db/db糖尿病小鼠及非糖尿病对照小鼠的肠道内容物与外周器官；小鼠口服接种模型",
+    "disease": "糖尿病（肥胖相关糖尿病）；高血糖；肺炎克雷伯菌感染",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.09.772586",
+    "topic_hits": [
+      "microbial communities",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.10.772750",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.10.772750",
+    "title": "Akkermansia genomic phase variation shapes context-dependent host interactions",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-11",
+    "authors": "Ksiezarek; M.; Ni; M.; Fan; Y.; Portillo; J. A.; Qiao et al.",
+    "abstract": "Akkermansia muciniphila (Amuc) is a prominent human gut commensal associated with several diseases and treatment responses, and a candidate next-generation probiotic for metabolic and immunological health. Yet, its biological effects vary across hosts and are not fully explained by bacterial abundance or strain identity. Here, we broadly charted a landscape of genomic phase variation (gPV) in Amuc and show that gPVs generate extensive reversible heterogeneity within Amuc populations. We identified 43 gPV loci affecting 94 genes, with enrichment in bacterial surface-associated functions, especially proteins with a signature PEP-CTERM sorting motif. Analysis of ~3,000 Amuc-positive human gut metagenomes revealed gPV shaped by both host (e.g. age) and microbial factors (gut microbiome composition, Akkermansia strain). When comparisons were restricted to the same bacterial strain, gPV configurations were more similar within individuals over time than between individuals, while greater fluctuations were observed during early life. Experimental colonization of mice reproducibly selected specific gPV orientations, and human gPV configurations were frequently lost during cultivation, together suggesting that individual gPV loci are subject to distinct selective pressures during host colonization. Finally, we showed that selected phase-variable PEP-CTERM proteins altered the physiology of human intestinal epithelial cells, suggesting roles in modulating host cellular responses. Together, our findings establish gPV as a source of functional heterogeneity beyond strain identity, providing a mechanism through which the same Amuc strains may interact differently within and across hosts. Accounting for this within-strain plasticity may improve the efficacy of Akkermansia-based interventions.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究绘制Akkermansia基因组相位变异图谱，发现其影响表面功能并由宿主和微生物因素塑造，可调节宿主细胞反应。",
+    "innovation": "系统绘制Akkermansia基因组相位变异图谱，鉴定43个gPV位点影响94个基因 | 揭示gPV是独立于菌株身份的功能异质性来源，并受宿主年龄、微生物组和菌株影响 | 发现相位可变PEP-CTERM蛋白可改变人肠上皮细胞生理",
+    "limitation": "未描述",
+    "study_object": "Akkermansia muciniphila；人类肠道宏基因组、小鼠定植模型及人肠上皮细胞；基因组相位变异分析",
+    "disease": "无",
+    "sample_size": "约3,000份Akkermansia阳性人类肠道宏基因组",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.10.772750",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.09.23.26363603",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.09.23.26363603",
+    "title": "Mind the Gaps: A physical basis for species validation in clinical metagenomics",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-11",
+    "authors": "Behruznia; M.; Silva-Toro; F.; Marquez; D. A.",
+    "abstract": "Background Clinical metagenomic sequencing can identify pathogens directly from patient samples, yet sparse genome recovery makes organism assignments difficult to validate. Reads derived from conserved genomic regions may appear to support species that were never present in the sample, while genuinely present organisms may yield only fragments. Current validation relies heavily on heuristic thresholds and expert review, prolonging the interpretation of sequencing results while leaving substantial uncertainty. We sought a principled and computationally efficient approach to organism and community validation. Methods We developed the Metagenomic Alignment Validation Index (MAVI), a biophysically grounded, error-controlled framework that derives genomic support bounds from the principles of stochastic DNA fragmentation. We analysed 987 long-read samples, including 624 clinical specimens across seven cohorts: three respiratory cohorts (including an RNA-virus cohort), urine, stool, ocular surface and plasma cell-free DNA. Results MAVI validated organism identities supported by culture, molecular assays and expert assessment, resolving ambiguous cases and examining taxa beyond predefined confirmation panels. Importantly, MAVI avoided turning ambiguous sequence matches into unsupported organism identifications regardless of read count or genomic breadth. Across five predominantly bacterial clinical cohorts, reporting-level communities were established in 81.0% of samples, collectively accounting for 68-94% of aligned genomic evidence on average. In the separately optimised RNA-virus cohort, 97.5% of MAVI-reported taxa corresponded to known spike-ins or PCR-panel-confirmed pathogens, while the remaining 2.5% fell outside the confirmatory panels, providing additional information about the recovered microbial community. We demonstrated that heuristic validation can admit physically incompatible assignments despite evidence far exceeding commonly used thresholds: 58.7% of candidates with [&ge;]100 mapped reads and 25.1% with [&ge;]25% recovered genomic breadth failed a permissive physical-compatibility test. Independent simulations demonstrated 99.6% classification accuracy in distinguishing genus-level from higher-resolution support, with no false promotions. MAVI's biophysical modelling made this level of genomic validation computationally practical, with complete raw FASTQ-to-report processing requiring a median of just 3.3 minutes per sample. Conclusions MAVI enables rapid, untargeted validation of microbial communities from clinical samples. It establishes three clinically relevant properties: how much genomic evidence is explained, how many candidate organisms are required to explain it, and how specifically their identities are supported.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "infectious diseases"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发MAVI框架，基于DNA随机断裂原理验证临床宏基因组物种，分析987份长读长样本，实现快速错误受控的群落验证。",
+    "innovation": "基于随机DNA断裂原理构建生物物理、错误受控的MAVI验证框架 | 可避免将模糊序列匹配误判为不支持物种，不受读数或基因组广度影响 | 实现快速无靶向验证，原始FASTQ到报告处理中位耗时3.3分钟",
+    "limitation": "未描述",
+    "study_object": "人类临床样本（呼吸道、尿液、粪便、眼表、血浆cfDNA）+ 长读长宏基因组测序",
+    "disease": "无",
+    "sample_size": "987份长读长样本（含624份临床标本，7个队列）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.09.23.26363603",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbial communities",
+      "microbial community"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.10.26370143",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.10.26370143",
+    "title": "Gut profiles of asymptomatic Salmonella carriers suggest that microbiota composition may prevent disease",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-11",
+    "authors": "Chen; C.; Herzog; M.; Nguyen; B.; Biggel; M.; Teo et al.",
+    "abstract": "Background: While most persons exposed to Salmonella develop gastroenteritis, less than 1% of the general population is asymptomatically colonized. To identify mechanisms protecting against symptomatic infection, we characterized the gut microbiota of asymptomatic Salmonella carriers, symptomatic patients and healthy controls. Methods: Fecal samples were collected from 9 symptomatic Salmonella patients, 23 asymptomatic carriers, 11 fecal microbiota transplant donors and 9 healthy individuals. Isolate virulence was assessed by genome analysis and mouse infection, and the microbiota was profiled by 16S rRNA amplicon sequencing with inferred functions. Results: No genomic feature of Salmonella isolates was associated with symptomatic infection. Mice infected with S. Typhimurium or Enteritidis strains from symptomatic and asymptomatic individuals showed comparable colonization and pathology. Symptomatic and asymptomatic carriers showed similar but markedly reduced alpha diversity compared to donors and healthy individuals. Multivariate analysis distinguished all groups except donors from healthy individuals, although significantly heterogeneous group dispersions may contribute to these differences. Symptomatic profiles showed reduced prevalence of Lachnospiraceae and Ruminococcaceae, and of predicted degradation and biosynthesis functions. Community profiling identified three enterotypes resembling eubiotic-like, dysbiotic-like and intermediary profiles, with the dysbiotic profile similarly depleted in these families. Discussion: The comparable virulence of symptomatic and asymptomatic isolates suggests that strain virulence does not determine whether the host develops disease. Symptomatic patients instead lacked Lachnospiraceae and Ruminococcaceae, families reported to be positively associated with gut health, while several beneficial species were enriched in non-symptomatic profiles. Future studies should investigate the protective potential of these taxa.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "infectious diseases"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "通过16S测序比较有症状、无症状沙门氏菌感染者及健康人粪便菌群，发现菌株毒力不决定发病，菌群组成可能防病。",
+    "innovation": "比较无症状携带者、有症状患者与健康对照的粪便菌群以探索防病机制 | 结合分离株基因组分析和小鼠感染实验评估沙门氏菌毒力 | 识别出真生态样、失调样和中间型三种肠型",
+    "limitation": "组间离散度存在显著异质性，可能影响多变量分析结果 | 保护性类群的作用需未来研究验证",
+    "study_object": "人 + 粪便样本 + 16S rRNA扩增子测序（并结合分离株基因组分析和小鼠感染实验）",
+    "disease": "沙门氏菌感染（有症状胃肠炎、无症状携带）",
+    "sample_size": "有症状沙门氏菌患者9例、无症状携带者23例、粪便菌群移植供者11例、健康人9例",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.10.26370143",
+    "topic_hits": [
+      "16s rrna",
+      "amplicon sequencing",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.09.26370107",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.09.26370107",
+    "title": "Provider costs of BPaL/L for Drug-resistant tuberculosis in South Africa: estimates for primary health care versus hospital-based care",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-11",
+    "authors": "Modiba; K.; Hirasen; K.; Howell; P.; Ntloko; L.; Meyer-Rath et al.",
+    "abstract": "In 2023, South Africa implemented the Rifampicin-resistant Tuberculosis (RR-TB) clinical guidelines for the treatment of RR, multi-drug resistance (MDR), and pre-extensive drug resistance Tuberculosis (XDR-TB) replacing longer regimens with a 6-month BPaL/L regimen (bedaquiline, pretomanid, linezolid, and levofloxacin). To better inform budgeting and resource allocation for drug-resistant TB (DR-TB) under the new clinical guidelines, we set out to estimate the average provider cost per client completing BPaL/L under two care pathways: 1) as an outpatient at a primary healthcare (PHC) facility or a hospital's TB focal point; and 2) inpatient initiation at a hospital followed by outpatient treatment continuation at PHC or at a TB focal point. Costs were estimated from a public-provider perspective using a normative (i.e. guideline-based) and, where feasible, a positive (i.e. observed routine-practice) costing approach. Resource use data were collected from the RR-TB clinical guidelines, the national electronic DR-TB register (EDRWeb), and stakeholder interviews, while cost data was collected from public sector salaries and health product price lists. Average cost per treatment pathway was disaggregated according to TB treatment service delivery components (staff, drugs, TB diagnostic tests, other laboratory tests, radiology, electrocardiogram test, overheads, and equipment) and expressed in USD currency. Using the normative approach, the average treatment cost per PHC outpatient was estimated at $1,801, compared to $1,543 under the positive approach. Drugs and staff were key cost drivers, contributing 36% and 34%, respectively, under the normative approach, and 43% and 39% under the positive approach. For outpatients receiving treatment at TB focal points, average cost per client was estimated at $2,074 normatively. Treatment cost per hospitalised patient transferred to a TB focal point to continue treatment as outpatient was $4,361 normatively and $4,112 for PHC transfer. Our analysis consistently indicates lower provider-cost estimates for PHC-based outpatient care compared to outpatient care at the TB focal point and inpatient-to-outpatient treatment continuation at PHC. Differences between guideline-based and implementation-based costing highlighted gaps in routine care data.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "health economics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究估算南非耐药结核BPaL/L方案在初级保健门诊与医院启动转门诊路径的提供方成本，发现初级保健门诊成本更低。",
+    "innovation": "估算了南非BPaL/L方案在初级保健门诊与医院启动后转门诊两种治疗路径下的提供方成本 | 同时采用指南规范法和常规实践观察法进行成本核算",
+    "limitation": "常规照护数据存在缺口，指南成本与实际实施成本存在差异",
+    "study_object": "南非公共医疗机构 + 耐药结核患者治疗路径 + 基于指南和常规实践的成本核算",
+    "disease": "耐药结核（RR-TB、MDR-TB、pre-XDR-TB/XDR-TB）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.09.26370107",
+    "topic_hits": [
+      "drug resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.09.26370082",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.09.26370082",
+    "title": "Rapid and Minimally Instrumented Enzymatic Assay for Measuring Cumulative and Recent HIV Drug Exposure",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-11",
+    "authors": "Lin; C. H.; Chernoske; W. A.; Chang; M. M.; Singh; M. A.; Rodgers et al.",
+    "abstract": "Despite the efficacy of antiretroviral medications used in human immunodeficiency virus (HIV) prevention and treatment, subtherapeutic drug concentrations that arise due to behavioral and biological factors lead to HIV acquisition, virologic breakthrough, and drug resistance. Drug concentration monitoring is routinely used in clinical trials to investigate treatment failure and can improve HIV care outcomes. Liquid chromatography tandem mass spectrometry (LC-MS/MS) is the gold standard for measuring antiretroviral drugs but is slow, expensive, and centralized. Here we validate the REverse transcriptase ACTivity with CRISPR (REACTR) enzymatic assay for rapid and inexpensive measurement of cumulative and recent HIV drug exposure. We optimized REACTR to measure clinically relevant concentrations of tenofovir diphosphate (TFV-DP) and emtricitabine triphosphate (FTC-TP) in dried blood spots, which indicate cumulative and recent antiretroviral exposure, respectively. Using a streamlined sample preparation process, DNA templates that account for the chemical structure of the drug of interest, and CRISPR reporter complexes, REACTR selectively measured TFV-DP and FTC-TP spiked in blood. REACTR lateral flow assay (LFA) measured TFV-DP and FTC-TP in clinical samples in < 2 hours and correlated with LC-MS/MS with Spearman's {rho} = 0.925 and 0.900, respectively (p < 0.0001, N = 30). REACTR-LFA with leave-on-out cross validation correctly classified clinical samples above the threshold for adequate cumulative exposure (700 fmol/punch TFV-DP) with 93.3% sensitivity and 93.3% specificity and detectable recent exposure (100 fmol/punch FTC-TP) 94.4% sensitivity and 91.7% specificity. REACTR's accuracy, low cost, and speed highlight its potential to enable HIV drug concentration monitoring at the point of need.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "hiv aids"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "验证REACTR酶法检测干血斑中TFV-DP与FTC-TP，可在2小时内完成并与LC-MS/MS高度相关，用于HIV药物暴露监测。",
+    "innovation": "开发REACTR CRISPR酶法，快速低成本检测干血斑中TFV-DP和FTC-TP | 结合侧流层析在<2小时内完成检测 | 可同时评估累积和近期HIV药物暴露",
+    "limitation": "临床验证样本量较小（N=30）",
+    "study_object": "接受HIV预防或治疗人群 + 干血斑 + CRISPR酶法/侧流层析检测",
+    "disease": "HIV感染",
+    "sample_size": "N=30（临床样本）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.09.26370082",
+    "topic_hits": [
+      "drug resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.10.26368145",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.10.26368145",
+    "title": "Longitudinal sinonasal microbiome profiling for identification of bacterial acute exacerbations of chronic rhinosinusitis",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-11",
+    "authors": "Szaleniec; J.; Bozek; S.; Olechowska-Jarzab; A.; Forys; M.; Biel et al.",
+    "abstract": "Background Acute exacerbations of chronic rhinosinusitis (AECRS) are frequently treated with antibiotics despite uncertain and potentially heterogeneous etiology. We investigated whether longitudinal microbiome profiling could distinguish episodes with evidence of bacterial involvement. Methods In this prospective longitudinal study, middle meatus swabs were collected from patients with chronic rhinosinusitis and healthy controls at baseline, during acute episodes, and after treatment. Samples underwent third-generation, full-length 16S rRNA gene sequencing, enabling species-level bacterial identification, and conventional culture. Findings We analysed 259 samples from 48 participants. In healthy controls, clinically diagnosed acute bacterial rhinosinusitis was associated with blooms of bacterial pathogens, whereas microbiome changes during acute viral rhinosinusitis resembled baseline fluctuations. Using an automated bloom detection method, we identified bacterial blooms in only 26% of AECRS episodes. These blooms predominantly involved species associated with acute bacterial rhinosinusitis. Conventional cultures sometimes missed blooming species while recovering persistent colonisers, particularly Staphylococcus aureus. In AECRS episodes without detectable blooms, cultures frequently yielded organisms already present at baseline, suggesting that their isolation was not necessarily linked to the acute episode. Interpretation AECRS episodes exhibit distinct microbiological patterns, and positive cultures alone may not establish bacterial causation. Longitudinal detection of bacterial blooms could help identify episodes associated with bacterial involvement, potentially improving antibiotic stewardship. Larger studies and clinical trials are needed to establish its clinical utility. Funding National Science Centre, Poland (NCN) Keywords (4-6): exacerbation; CRS; rhinosinusitis; infections; FL16S ONT; microbiome",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "otolaryngology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "通过纵向鼻窦微生物组测序发现，仅26%的慢性鼻窦炎急性加重存在细菌暴发，单靠培养阳性不足以判定细菌病因。",
+    "innovation": "采用纵向全长16S rRNA基因测序实现种水平细菌鉴定，并结合自动化细菌暴发检测识别AECRS细菌相关发作 | 同步比较培养与测序结果，发现培养可漏检暴发菌种并回收持续定植菌",
+    "limitation": "样本量较小（48名参与者、259份样本） | 需更大规模研究和临床试验验证临床效用",
+    "study_object": "慢性鼻窦炎患者及健康对照的中鼻道拭子，采用第三代全长16S rRNA基因测序和常规培养",
+    "disease": "慢性鼻窦炎及其急性加重、急性细菌性鼻窦炎、急性病毒性鼻窦炎",
+    "sample_size": "48名参与者（259份样本）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.10.26368145",
+    "topic_hits": [
+      "16s rrna",
+      "microbiom\\w*"
+    ]
+  }
+]

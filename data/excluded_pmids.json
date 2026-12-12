@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": {
     "pmid:24926861": {
       "uid": "pmid:24926861",
@@ -18550,6 +18550,104 @@
       "reason": "消费者-资源模型研究资源脉冲对微生物群落的影响，属纯生态理论模拟。",
       "method": "llm",
       "date": "2026-12-11",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.08.772208": {
+      "uid": "doi:10.64898/2026.12.08.772208",
+      "pmid": "",
+      "doi": "10.64898/2026.12.08.772208",
+      "title": "A chromosome-level genome assembly and annotation of the swan mussel Anodonta cygnea (Bivalvia: Unionidae)",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-11",
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "淡水贻贝基因组组装与保护遗传学，非人类医学且非宏基因组工具",
+      "method": "llm",
+      "date": "2026-12-12",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.09.771998": {
+      "uid": "doi:10.64898/2026.12.09.771998",
+      "pmid": "",
+      "doi": "10.64898/2026.12.09.771998",
+      "title": "Symbiosis shaped the genome and transcriptome of a highly ant associated Australian lycaenid, Jalmenus evagoras",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-11",
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "蝴蝶与蚂蚁共生基因组研究，属昆虫生态与进化",
+      "method": "llm",
+      "date": "2026-12-12",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.09.772250": {
+      "uid": "doi:10.64898/2026.12.09.772250",
+      "pmid": "",
+      "doi": "10.64898/2026.12.09.772250",
+      "title": "Tree species and tissue-specific variation in methane dynamics and methane-cycling genetic potential across European forest trees",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-11",
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: forest, tree, trees",
+      "method": "rule",
+      "date": "2026-12-12",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.09.772486": {
+      "uid": "doi:10.64898/2026.12.09.772486",
+      "pmid": "",
+      "doi": "10.64898/2026.12.09.772486",
+      "title": "A Clostripain-Like Transpeptidase Enables Lasso Peptide Diversification and Peptide Macrocyclization",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-11",
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "细菌RiPP生物合成酶与肽工程化，属生物催化，非医学或宏基因组工具",
+      "method": "llm",
+      "date": "2026-12-12",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.09.772589": {
+      "uid": "doi:10.64898/2026.12.09.772589",
+      "pmid": "",
+      "doi": "10.64898/2026.12.09.772589",
+      "title": "Emergent plant-microbiome interactions impact plant health at elevated temperature",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-11",
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: plant",
+      "method": "rule",
+      "date": "2026-12-12",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.09.772651": {
+      "uid": "doi:10.64898/2026.12.09.772651",
+      "pmid": "",
+      "doi": "10.64898/2026.12.09.772651",
+      "title": "Gene transfer agent production is a conserved feature across the Caulobacterales",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-11",
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "细菌基因转移因子的生态与进化研究，无人类医学或工具贡献",
+      "method": "llm",
+      "date": "2026-12-12",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.10.772865": {
+      "uid": "doi:10.64898/2026.12.10.772865",
+      "pmid": "",
+      "doi": "10.64898/2026.12.10.772865",
+      "title": "Sulfur oxidation and incomplete denitrification in the genus Stappia: insights from cultivation, comparative genomics, and environmental metagenomics",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-11",
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "多个非医学主题信号: activated sludge, biogeochem\\w*, environmental, sediment",
+      "method": "rule",
+      "date": "2026-12-12",
       "source": "biorxiv"
     }
   }
