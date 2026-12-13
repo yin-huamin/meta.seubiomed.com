@@ -160406,7 +160406,268 @@
       "classified_at": "2026-12-12",
       "prompt_version": "scope-v1",
       "model": "rule"
+    },
+    "pmid:43177767": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "Williams综合征小鼠疾病模型，研究肠道菌群-脑轴与神经行为，属人类疾病动物模型。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "fecal",
+          "gut microb\\w*",
+          "mice"
+        ],
+        "human_title": [
+          "mice"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "f0e3c985e824af6d",
+      "classified_at": "2026-12-13",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43177761": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "小鼠模型研究早期PAH暴露对宿主-微生物组及代谢健康的长期影响，属人类健康相关动物模型。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adult",
+          "gut microb\\w*",
+          "mice",
+          "mouse"
+        ],
+        "human_title": [
+          "adult",
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "leaves"
+        ],
+        "strong_body": [
+          "leaves"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "c26bf17bf6d13335",
+      "classified_at": "2026-12-13",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1080/19490976.2026.2776983": {
+      "category": "medical",
+      "confidence": 0.97,
+      "reason": "子痫前期孕妇队列多部位微生物组与产后血压关联，直接涉及人类临床。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "clinical",
+          "cohort",
+          "gut microb\\w*",
+          "infant",
+          "infants",
+          "maternal",
+          "pregnan\\w*",
+          "stool"
+        ],
+        "human_title": [
+          "blood",
+          "infant",
+          "maternal"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "019b7fd6e7e34d07",
+      "classified_at": "2026-12-13",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1038/s41467-026-80319-9": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "小鼠肠道感染模型，评估益生菌囊泡对沙门菌感染的防护，属人类疾病动物模型。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "mice"
+        ],
+        "human_title": [
+          "mice"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "7385c59f0a00c020",
+      "classified_at": "2026-12-13",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.07.771923": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "植物（卡痛树）基因组与生物碱生物合成研究，无人类医学或通用生信工具贡献。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "clinical"
+        ],
+        "human_title": [],
+        "method": [
+          "framework",
+          "genome assembly",
+          "resource"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "leaves",
+          "tree"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "503523f43247f28b",
+      "classified_at": "2026-12-13",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.10.772960": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "森林次生演替土壤微生物群落与碳循环生态研究，纯生态。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "resource"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "forest"
+        ],
+        "strong_body": [
+          "forest",
+          "plant",
+          "soil",
+          "soil microb\\w*"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "baae207f494f88c1",
+      "classified_at": "2026-12-13",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.10.772955": {
+      "category": "non_medical",
+      "confidence": 0.7,
+      "reason": "耐药演化与监测策略的建模研究，非特定人类临床或组学工具，偏理论生态/流行病学模型。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "antimicrobial resistance",
+          "resource"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "1b08aabaec0fed52",
+      "classified_at": "2026-12-13",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.09.771494": {
+      "category": "bioinformatics_method",
+      "confidence": 0.97,
+      "reason": "提出古宏基因组分类新流程TackleBox: Fillet及基准评估，属生信工具方法。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "k-mer",
+          "pipeline",
+          "workflow"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*",
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "7efbfc745bad874e",
+      "classified_at": "2026-12-13",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.10.772976": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: wetland",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "wetland"
+        ],
+        "strong_body": [
+          "wetland"
+        ],
+        "weak_body": [
+          "aquatic"
+        ]
+      },
+      "title_hash": "cfc023ad5c0c90b6",
+      "classified_at": "2026-12-13",
+      "prompt_version": "scope-v1",
+      "model": "rule"
     }
   },
-  "updated": "2026-12-12"
+  "updated": "2026-12-13"
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "items": {
     "pmid:24926861": {
       "uid": "pmid:24926861",
@@ -18648,6 +18648,62 @@
       "reason": "多个非医学主题信号: activated sludge, biogeochem\\w*, environmental, sediment",
       "method": "rule",
       "date": "2026-12-12",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.07.771923": {
+      "uid": "doi:10.64898/2026.12.07.771923",
+      "pmid": "",
+      "doi": "10.64898/2026.12.07.771923",
+      "title": "Single-Cell and Multi-Omics Analyses Reveals Cellular Basis of Monoterpene Indole Alkaloid Accumulation in Mitragyna speciosa",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-12",
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "植物（卡痛树）基因组与生物碱生物合成研究，无人类医学或通用生信工具贡献。",
+      "method": "llm",
+      "date": "2026-12-13",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.10.772955": {
+      "uid": "doi:10.64898/2026.12.10.772955",
+      "pmid": "",
+      "doi": "10.64898/2026.12.10.772955",
+      "title": "When does surveillance pay off for managing the spread of antimicrobial resistance?",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-12",
+      "category": "non_medical",
+      "confidence": 0.7,
+      "reason": "耐药演化与监测策略的建模研究，非特定人类临床或组学工具，偏理论生态/流行病学模型。",
+      "method": "llm",
+      "date": "2026-12-13",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.10.772960": {
+      "uid": "doi:10.64898/2026.12.10.772960",
+      "pmid": "",
+      "doi": "10.64898/2026.12.10.772960",
+      "title": "Disentangling the relationship between microbial taxonomic and functional succession in an 87-year post-fire forest chronosequence",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-12",
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "森林次生演替土壤微生物群落与碳循环生态研究，纯生态。",
+      "method": "llm",
+      "date": "2026-12-13",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.10.772976": {
+      "uid": "doi:10.64898/2026.12.10.772976",
+      "pmid": "",
+      "doi": "10.64898/2026.12.10.772976",
+      "title": "Signatures of genomic diversity loss and inbreeding in a migratory wetland specialist bird following anthropogenic habitat loss",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-12",
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: wetland",
+      "method": "rule",
+      "date": "2026-12-13",
       "source": "biorxiv"
     }
   }
