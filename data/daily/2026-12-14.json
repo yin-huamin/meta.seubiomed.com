@@ -1,0 +1,234 @@
+[
+  {
+    "uid": "pmid:43181480",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43181480/",
+    "pmid": "43181480",
+    "title": "Single-platform nanopore sequencing enables diploid telomere-to-telomere genome assembly and haplotype-resolved 3D chromatin maps.",
+    "doi": "10.1038/s41467-026-80297-y",
+    "journal": "Nature communications",
+    "issn": "2041-1723",
+    "journal_issn": "2041-1723",
+    "pub_date": "2026-12-14",
+    "authors": "Gross Caspar; Potabattula Ramya; Cheng Fubo; Leuchtenberg Sarah; Hartung Hanna Sophie et al.",
+    "abstract": "Telomere-to-telomere genome assembly has advanced human genomics by resolving previously inaccessible regions. However, most diploid assemblies rely on multiple sequencing technologies, limiting scalability and accessibility. Here, we present a streamlined Nanopore-only workflow, combining ultra-long reads and chromatin contact data. Across 23 genetically diverse individuals, we generate 360 gapless chromosomes and 446 near-complete genome scaffolds. An additional assembly of HG002 achieves high consensus accuracy in non-repetitive sequence and genome-wide, including satellite arrays, without using Duplex sequencing or hybrid polishing. Assembly continuity, gene completeness, and structural variant detection are comparable to established multi-platform reference assemblies. Chromatin contact data enable chromosome-scale haplotype phasing without parental information, while methylation patterns identify parental origin. Integrated methylation and three-dimensional genome analyses reveal allele-specific chromatin organization and clear signatures of X-chromosome inactivation. Our openly accessible dataset enables scalable generation of high-quality diploid genome assemblies, phased methylomes, and three-dimensional genome maps using a single sequencing platform.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "mesh_terms": [],
+    "keywords": [],
+    "summary_zh": "提出仅用纳米孔测序的流程，结合超长读段与染色质接触数据，对23个个体的二倍体基因组完成无缺口组装与单倍型解析三维基因组图谱。",
+    "innovation": "仅用单一纳米孔平台（超长读段+染色质接触数据）即可完成二倍体端粒到端粒组装，无需多平台或Duplex/混合校正 | 无需亲本信息即可实现染色体水平单倍型定相，并利用甲基化模式判定亲本来源 | 整合甲基化与三维基因组分析揭示等位基因特异性染色质组织和X染色体失活特征",
+    "limitation": "未描述",
+    "study_object": "人类 + 基因组样本（23个遗传多样性个体及HG002） + 纳米孔测序（超长读段与染色质接触数据）",
+    "disease": "无",
+    "sample_size": "23个遗传多样性个体（另含HG002组装）",
+    "ai_done": true,
+    "fetch_date": "2026-12-14"
+  },
+  {
+    "uid": "doi:10.1038/s41467-026-79926-3",
+    "source": "openalex",
+    "pmid": "",
+    "doi": "10.1038/s41467-026-79926-3",
+    "title": "The elimination of multidrug-resistant Plasmodium falciparum in Cambodia",
+    "journal": "Nature Communications",
+    "issn": "2041-1723",
+    "journal_issn": "2041-1723",
+    "pub_date": "2026-12-13",
+    "authors": "Mélissa Mairet-Khedim; Anna Cosson; Nimol Khim; Lionel Brice Feufack-Donfack; Camille Roesch et al.",
+    "abstract": "Widespread failure of dihydroartemisinin–piperaquine in Cambodia, driven by multidrug-resistant Plasmodium falciparum KEL1/PLA1, prompts a nationwide switch to artesunate–mefloquine (ASMQ) plus a single low-dose of primaquine (SLDPQ). Here, we evaluate the impact of this policy using therapeutic efficacy studies, cross-sectional surveys, phenotypic drug susceptibility assays, resistance genotyping and whole-genome sequencing of parasites collected in 2016–2022. Among 539 patients, ASMQ maintains high efficacy, with day-42 cure rates of 98.2–100% and three recrudescences associated with pfk13 mutations and pfmdr1 amplification. Following ASMQ + SLDPQ deployment, piperaquine (PPQ) resistance declines rapidly, pfpm2/3 amplifications disappear, and PPQ survival rates decrease markedly. Although mefloquine susceptibility initially declines, pfmdr1 -multicopy parasites fail to persist and susceptibility subsequently improves. Genomic analyses show collapse of the KEL1/PLA1 lineage after 2018, with only a few, drug-susceptible, lineages persisting. These findings are consistent with a contribution of ASMQ + SLDPQ to the decline of multidrug-resistant P. falciparum .",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "评估柬埔寨改用ASMQ+SLDPQ后对多药耐药恶性疟原虫的影响，ASMQ高效且耐药株快速下降。",
+    "innovation": "整合治疗疗效研究、横断面调查、表型药敏、耐药基因分型与全基因组测序评估全国政策影响 | 揭示ASMQ+SLDPQ部署后PPQ耐药下降、pfpm2/3扩增消失及KEL1/PLA1谱系崩溃",
+    "limitation": "未描述",
+    "study_object": "柬埔寨恶性疟患者/寄生虫样本 + 治疗疗效研究、横断面调查、表型药敏试验、耐药基因分型及全基因组测序",
+    "disease": "多药耐药恶性疟原虫感染",
+    "sample_size": "539例患者（2016–2022年收集的寄生虫样本）",
+    "ai_done": true,
+    "url": "https://doi.org/10.1038/s41467-026-79926-3",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.08.772259",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.08.772259",
+    "title": "Catl-GLM: A Constraint-Aware Transfer Learning Framework for Compositional Data under Generalized Linear Models with Applications to Microbiome Studies",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-12",
+    "authors": "Wang; P.; Zhao; Y.; Chen; W.; Kim; Y.; Schmidt et al.",
+    "abstract": "Background Recent microbiome studies increasingly focus on disease subtypes, rare diseases, and under-represented populations, where limited sample sizes hinder reliable prediction and inference. Growing public microbiome datasets provide opportunities to borrow information, but sub-stantial between-study heterogeneity requires methods that can leverage informative external data while avoiding negative transfer. Methods We developed Catl-GLM, a constraint-aware transfer learning framework under generalized linear models for compositional data. Catl-GLM incorporates a zero-sum constraint for compositional covariates, adaptively borrows information from relevant external datasets, and accounts for between-study heterogeneity. A data-driven source detection procedure identifies transferable datasets and mitigates negative transfer. Confidence intervals are constructed to support statistical inference. Results Simulations demonstrated improved estimation, inference, and prediction compared with competing methods, while source detection effectively mitigated negative transfer from het-erogeneous or invalid sources. Applications to the American Gut Project and Environmental Determinants of Diabetes in the Young (TEDDY) Study showed improved BMI prediction in an underrepresented Asian population and improved prediction of glutamic acid decar-boxylase autoantibody (GADA) onset, respectively. Conclusions Catl-GLM provides an interpretable framework for prediction and inference in compositional microbiome studies by integrating information across heterogeneous datasets while respecting structural constraints. An R package, CatlGLM, implementing the proposed methods is available at https://github.com/peiyao2017/Catl-GLM",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发Catl-GLM约束感知迁移学习框架，用于组成型微生物组数据预测与推断，模拟及两个队列显示可减少负迁移并提升预测。",
+    "innovation": "提出面向组成型数据的约束感知广义线性模型迁移学习框架 | 引入零和约束并自适应借用外部数据、校正研究间异质性 | 数据驱动源检测降低负迁移并提供置信区间推断",
+    "limitation": "未描述",
+    "study_object": "人类微生物组组成型数据（American Gut Project 与 TEDDY 研究）+ 广义线性模型迁移学习；测序技术未描述",
+    "disease": "谷氨酸脱羧酶自身抗体（GADA）阳转",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.08.772259",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.11.773202",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.11.773202",
+    "title": "Inferring robust gene expression variation in eukaryotic metatranscriptomes",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-13",
+    "authors": "Auladell; A.; Marechal; E.; Willis; A. D.; Teichman; S.; Strassert et al.",
+    "abstract": "Metatranscriptomes, sequences of the expressed genes of a community, have great potential to profile the responses of microbial eukaryotes to their environment. However, converting metatranscriptomic sequencing reads into reliable estimates of expression variation remains challenging. Three main challenges stand out. First, changes in species abundance are conflated with changes in gene expression regulation. Second, community sequencing data is compositional and, furthermore, may not accurately reflect the community due to sample preparation and sequencing biases. Third, genes evolve at different rates, meaning that sequences from conserved genes may crossmap to closely-related taxa, whereas sequence homology to distantly-related genes may be difficult to identify. These three problems are compounded by the fact that the majority of protist species remain unsequenced, leading to gaps in reference databases used for sequence mapping. Here we propose a framework to quantify and resolve these problems for two common types of analyses: taxon-centric analysis, which identifies differentially expressed genes across the transcriptome of a species of interest, and a gene-centric analysis, which identifies changes in expression of a gene of interest across the sampled eukaryotic community. For the taxon-centric analysis, we quantify crossmapping of conserved gene sequences in the target species versus sister species and outgroups to determine the taxonomic resolution of each gene. We also suggest detection thresholds for when a species is suffciently abundant in a sample to distinguish signal from noise. For the gene-centric analysis, we place assembled sequences on curated reference phylogenies and apply placement factorization to identify subtrees with significant variation in gene expression in response to environmental gradients. For both analyses, we adopt techniques designed for compositional data, and we adjust for changes in species abundance using two alternative proxies: the expression of a set of housekeeping genes, or abundance estimated from metagenomic data from the same set of samples. We integrate these analyses into a reproducible workflow accompanied by practical recommendations for analysing gene expression in metatranscriptomic datasets.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "ecology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "提出宏转录组基因表达变异分析框架，校正物种丰度与成分偏差，支持物种中心和基因中心分析。",
+    "innovation": "提出同时支持物种中心与基因中心分析的宏转录组表达变异解析框架 | 量化保守基因跨映射以确定分类分辨率，并提出物种丰度检测阈值 | 采用成分数据方法，并用管家基因表达或宏基因组丰度校正物种丰度变化",
+    "limitation": "多数原生生物尚未测序，导致用于序列比对的参考数据库存在缺口 | 群落测序数据具有成分性，且样本制备和测序偏差可能使其不能准确反映群落",
+    "study_object": "环境微生物真核群落 + 宏转录组与宏基因组测序数据",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.11.773202",
+    "topic_hits": [
+      "metagenom\\w*",
+      "metatranscriptom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.08.772434",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.08.772434",
+    "title": "Inter-individual variation in gut microbiome obscures tumor-associated signal in colorectal cancer",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-13",
+    "authors": "Bartholomew; A. L.; Yooseph; S.",
+    "abstract": "Colorectal cancer (CRC) is a leading cause of cancer-related deaths worldwide. There is growing evidence linking CRC to the gut microbiome. We present here a novel analysis of a previously published CRC gut microbiome study (NCBI Bioproject PRJNA743150). The 16S ribosomal RNA (rRNA) sequence dataset in this study was generated from biopsy samples collected from a cohort of 51 patients, 50 of whom contributed both a normal and a tumor tissue sample. Here, we were interested in whether we could predict tumor vs. normal states and also if we could predict CRC recurrence. Analysis of the 16S rRNA-based taxonomic profiles (after centered log-ratio transformation) revealed that paired normal and tumor profiles from the same individual had significantly higher cosine similarity (the dot product of L2-normalized profiles) compared to randomized pairings of normal and tumor profiles (0.72 vs. 0.46, p < 0.0001). This implies that microbiome samples group more closely based on source individual than tissue type. We then examined this inter-individual signal further by training random forest classifiers (RFC) to distinguish tumor from normal tissue on cross validated data grouped by patient such that patients normal and tumor sample was never split between the training and test sets. An RFC trained on individual sample profiles reached an area under the ROC curve (AUC) of 0.75, whereas an RFC trained on the within-patient difference between each patients tumor and normal profile reached an AUC of 0.91. Ordination of the within-patient differences showed a dominant shared axis of tumor-associated change that is not visible when samples are pooled. In contrast, neither design predicted CRC recurrence above chance. Our analysis shows that accounting for inter-individual variation increases prediction accuracy when distinguishing between normal and tumor states.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "本研究重新分析51例结直肠癌患者活检16S rRNA数据，发现校正个体间差异可提高肿瘤与正常组织判别准确度，但无法预测复发。",
+    "innovation": "采用患者内肿瘤-正常配对差异建模，使判别AUC由0.75提升至0.91 | 识别出样本合并时不可见的共享肿瘤相关变化主轴",
+    "limitation": "仅基于已发表的16S rRNA数据集且样本量为51例患者 | 未能预测结直肠癌复发",
+    "study_object": "人类结直肠癌患者 + 活检组织 + 16S rRNA测序",
+    "disease": "结直肠癌",
+    "sample_size": "51例患者（其中50例提供正常和肿瘤配对样本）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.08.772434",
+    "topic_hits": [
+      "16s rrna",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.10.772981",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.10.772981",
+    "title": "Decoupled Host Microbiome Associations in Saliva Distinguish Long COVID",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-14",
+    "authors": "Freire; M.; Matsuoka; M.; Jang; H.; Garcia; C.; Qian et al.",
+    "abstract": "Long COVID affects a substantial minority after SARS-CoV-2 infection, yet its chronic-phase biology and the compartment in which the pathology is mostly active remain unresolved. We profiled matched saliva and plasma from 140 Cardiff participants (70 Long COVID, 70 control) across the salivary microbiome, SARS-CoV-2 antibodies, a 45-plex cytokine panel, and saliva proteomics. Contrary to the persistent-inflammation model, the innate effector arm of saliva was depleted rather than activated. 36 of 71 differentially abundant proteins were lower in Long COVID, with neutrophil-granule members reduced (median 1.44-fold, P = 0.0018) and 35 of 45 phagocyte-machinery proteins lower (binomial P = 2 x 10^-4), while epithelial-junction and mucin proteins rose. The humoral and the innate-effector functions were reciprocally correlated in cases (rho = -0.36, P = 0.003), but not in controls. We therefore define the chronic-phase lesion as a compartment-specific deficit of innate antimicrobial and phagocyte effector proteins alongside an intact-to-elevated humoral response, not systemic immunosuppression. The oral microbiome community by itself was altered (R2 = 0.040, P = 0.001), including two genera higher in disease, Leptotrichia (4.8% versus 26.9%, q = 0.0077) and Fusobacterium (31.7% versus 56.7%, q = 0.030). The microbiome associations with the host showed genus-protein edge directions reversed, and the Streptococcus-S100 association inverted from r = -0.53 to +0.18 (P = 0.001). Genus-genus co-abundance was likewise sparser in disease (10 edges versus 14 at |r| >= 0.3, mean |r| 0.168 versus 0.207), with one pair surviving correction as differentially rewired, Leptotrichia-Streptococcus (q = 0.027; Fig. S1). A classifier combining nine salivary coronavirus antigen measurements with salivary protein module scores separated Long COVID from control subjects at an area under the curve of 0.89. Long COVID is readable in saliva, in a locally disarmed innate compartment with lost host-commensal coupling.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "immunology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "分析140人匹配唾液和血浆多组学，发现Long COVID唾液先天效应蛋白缺陷、宿主-微生物关联解耦，分类AUC 0.89。",
+    "innovation": "匹配唾液和血浆多组学揭示Long COVID慢性期局部先天免疫缺陷而非系统性免疫抑制 | 发现唾液微生物组与宿主蛋白关联方向逆转及共丰度网络解耦 | 构建九项唾液冠状病毒抗原联合蛋白模块评分分类器，AUC 0.89",
+    "limitation": "未描述",
+    "study_object": "人类宿主 + 唾液和血浆 + 唾液微生物组、SARS-CoV-2抗体、45重细胞因子检测、唾液蛋白质组",
+    "disease": "Long COVID",
+    "sample_size": "n=140（70例Long COVID，70例对照）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.10.772981",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.11.26370214",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.11.26370214",
+    "title": "Utility of clinical nanopore long-read whole-genome sequencing for resolving complex genotypes at the OPN1LW/OPN1MW paralogous gene cluster",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-13",
+    "authors": "Buena-Atienza; E.; Gross; C.; Admard; J.; Achberger; K.; Baumann et al.",
+    "abstract": "Background: The utility of long-read genome sequencing (lrGS) for variant detection in clinical genetics is increasingly recognized. However, the extent of its added diagnostic value remains incompletely defined. Comparative assessments are commonly performed against short-read genome and exome sequencing. Although lrGS has demonstrated apparent advantages, its accuracy and robustness in technically challenging loci require systematic investigation, through benchmarking with expert-led custom genotyping strategies that represent the gold-standard for the respective clinical indications. Here we evaluated exemplarily the utility of Nanopore lrGS to reconstruct the order and location of disease-linked variants at the complex OPN1LW/OPN1MW (LW/MW) gene cluster. Methods: We evaluated the performance of lrGS for ten subjects carrying different types of variants within the LW/MW gene cluster, including clinically relevant genotypes causing Blue Cone Monochromacy (BCM) and other LW/MW gene cluster-linked disorders. We compared the usage of longer reads (20-40kb) with standard long-read lengths (10-20kb). Beyond genome-wide alignment-based analysis, we evaluated a dedicated phasing analysis to differentiate paralogous gene copies and annotate variants for interpretation. Furthermore, we applied long-read RNA sequencing to identify which gene copies are expressed in human retina and retinal organoids. Results: We corroborated a deletion in a female carrier of BCM and reconstructed gene-copy order in six diagnostic cases with exon 3 haplotypes, hybrid copies or rare variants, as well as in biosamples from a human postmortem eye donor and two iPSC-derived retinal organoids. Our approach enabled confirmation or exclusion of LW/MW gene cluster-related molecular diagnoses in all samples. An N50 read length of >20kb and super-accuracy basecalling was beneficial for reconstructing the order of gene copies. By analysing haplotypes of LW and MW transcripts, the lrGS-based array order matched the gradient expression model in the human retina while a skewed overrepresentation of MW transcripts was detected in the retinal organoids. Conclusions: We demonstrate the validity of a lrGS-based phasing approach for gene array reconstruction in previously incompletely characterized complex LW/MW genotypes. Thus, lrGS provides an unprecedented clinical utility for this locus because discrimination and the order of disease-bearing copies is essential for unambiguous diagnosis. Full-length transcript analysis can aid to discriminate LW from MW expression.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genetic and genomic medicine"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "评估纳米孔长读长基因组测序重建OPN1LW/OPN1MW基因簇复杂基因型的能力，证实其可用于分子诊断及转录本表达分析。",
+    "innovation": "采用专用定相分析区分旁系同源基因拷贝并注释变异 | 比较20–40kb与10–20kb读长，显示N50>20kb和超高精度碱基识别有利于重建拷贝顺序 | 结合长读长RNA测序分析LW/MW转录本单倍型以区分基因表达",
+    "limitation": "长读长基因组测序的附加诊断价值程度尚未完全明确，复杂位点的准确性和稳健性仍需系统研究 | 研究仅纳入10名受试者及少量眼供体和类器官样本，样本量有限",
+    "study_object": "人类 + 受试者样本、死后眼供体样本及诱导多能干细胞来源视网膜类器官 + 纳米孔长读长基因组测序和长读长RNA测序",
+    "disease": "蓝锥细胞单色视（BCM）及其他OPN1LW/OPN1MW基因簇相关疾病",
+    "sample_size": "10名受试者；1例人死后眼供体；2个诱导多能干细胞来源视网膜类器官",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.11.26370214",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  }
+]

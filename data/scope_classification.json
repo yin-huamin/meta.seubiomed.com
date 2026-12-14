@@ -160667,7 +160667,472 @@
       "classified_at": "2026-12-13",
       "prompt_version": "scope-v1",
       "model": "rule"
+    },
+    "doi:10.64898/2026.12.10.772063": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "草地土壤微生物群落干燥响应的多组学数据集，属环境生态研究，无人类医学或新方法贡献",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "resource"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "soil",
+          "soil microb\\w*"
+        ],
+        "strong_body": [
+          "plants",
+          "rhizosphere",
+          "soil",
+          "soil microb\\w*",
+          "soils"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "e0e010e4b036f984",
+      "classified_at": "2026-12-14",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.11.26370214": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "临床遗传学诊断研究，评估长读长测序在人类患者复杂基因簇变异检测中的效用",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "human"
+        ],
+        "human_title": [
+          "clinical"
+        ],
+        "method": [
+          "benchmarking",
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "6a1fb9cd946c88f5",
+      "classified_at": "2026-12-14",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43181480": {
+      "category": "bioinformatics_method",
+      "confidence": 0.72,
+      "reason": "提出仅用Nanopore的单平台二倍体T2T组装与单倍型分型流程，属方法学贡献，虽用人类样本",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "human"
+        ],
+        "human_title": [],
+        "method": [
+          "genome assembly",
+          "platform",
+          "workflow"
+        ],
+        "method_title": [
+          "genome assembly",
+          "platform"
+        ],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "7edd2a328b2b0b9e",
+      "classified_at": "2026-12-14",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1038/s41467-026-79926-3": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "柬埔寨疟疾患者队列的耐药监测与临床疗效研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "patients"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "07966e818b61995a",
+      "classified_at": "2026-12-14",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1038/s41467-026-80771-7": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "秋葵作物基因组组装与农艺性状研究",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "genome assembly",
+          "resource"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "crop"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "321076acfbed98c7",
+      "classified_at": "2026-12-14",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.08.772259": {
+      "category": "bioinformatics_method",
+      "confidence": 0.9,
+      "reason": "提出Catl-GLM迁移学习统计框架及R包，属方法学工具",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "diabetes"
+        ],
+        "human_title": [],
+        "method": [
+          "framework",
+          "methods"
+        ],
+        "method_title": [
+          "framework"
+        ],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "4c0a31236814a932",
+      "classified_at": "2026-12-14",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.10.772949": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "黄河浮游细菌季节动态的纯生态研究",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "machine learning"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "river"
+        ],
+        "strong_body": [
+          "river",
+          "sediment"
+        ],
+        "weak_body": [
+          "ecolog\\w*",
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "2180a22e3ed02618",
+      "classified_at": "2026-12-14",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.11.773202": {
+      "category": "bioinformatics_method",
+      "confidence": 0.85,
+      "reason": "提出宏转录组基因表达变异推断框架与可复现流程",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "framework",
+          "workflow"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environment",
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "a01314065fd9ca54",
+      "classified_at": "2026-12-14",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.09.772645": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "植物-微生物互作综述与公共数据再分析，无人类医学内容",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "plants"
+        ],
+        "strong_body": [
+          "plant",
+          "plants"
+        ],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "5bb8983ad35b46a2",
+      "classified_at": "2026-12-14",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.12.773316": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "北极生物土壤结皮微生物群落的环境生态研究",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "resource"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "soil"
+        ],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "5aa545fb2f087059",
+      "classified_at": "2026-12-14",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.08.772434": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "结直肠癌患者肠道微生物组与肿瘤状态预测研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "biopsy",
+          "cancer",
+          "cohort",
+          "colorectal",
+          "gut microb\\w*",
+          "patient",
+          "patients",
+          "tumou?r"
+        ],
+        "human_title": [
+          "cancer",
+          "colorectal",
+          "gut microb\\w*",
+          "tumou?r"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "forest"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "88adf06fc6a2f769",
+      "classified_at": "2026-12-14",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.10.772981": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "Long COVID患者唾液微生物组与宿主蛋白的临床队列研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "covid",
+          "oral microb\\w*",
+          "participants",
+          "plasma",
+          "saliva",
+          "sars-cov-2"
+        ],
+        "human_title": [
+          "covid",
+          "saliva"
+        ],
+        "method": [
+          "classifier"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "18bb9f47347f713b",
+      "classified_at": "2026-12-14",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.09.772773": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: broiler",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "broiler"
+        ],
+        "strong_body": [
+          "broiler"
+        ],
+        "weak_body": []
+      },
+      "title_hash": "754ef6a42d8ef759",
+      "classified_at": "2026-12-14",
+      "prompt_version": "scope-v1",
+      "model": "rule"
+    },
+    "doi:10.64898/2026.12.10.772922": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: rhizosphere",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "rhizosphere"
+        ],
+        "strong_body": [
+          "plant",
+          "plants",
+          "rhizosphere",
+          "root-associated"
+        ],
+        "weak_body": []
+      },
+      "title_hash": "beb5b910510426be",
+      "classified_at": "2026-12-14",
+      "prompt_version": "scope-v1",
+      "model": "rule"
+    },
+    "doi:10.64898/2026.12.10.773064": {
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "多个非医学主题信号: animal, animals, marine, seawater",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "marine",
+          "seawater"
+        ],
+        "weak_body": [
+          "animal",
+          "animals"
+        ]
+      },
+      "title_hash": "9f28fe4deb85a247",
+      "classified_at": "2026-12-14",
+      "prompt_version": "scope-v1",
+      "model": "rule"
+    },
+    "doi:10.1101/2025.02.07.637150": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: corn",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "corn"
+        ],
+        "strong_body": [
+          "corn",
+          "plant"
+        ],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "title_hash": "3867224d57270e82",
+      "classified_at": "2026-12-14",
+      "prompt_version": "scope-v1",
+      "model": "rule"
     }
   },
-  "updated": "2026-12-13"
+  "updated": "2026-12-14"
 }
