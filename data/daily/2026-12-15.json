@@ -1,0 +1,1321 @@
+[
+  {
+    "uid": "pmid:43153507",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153507/",
+    "pmid": "43153507",
+    "title": "Sulfide is a keystone metabolite for gut immunity and oral immunization.",
+    "doi": "10.1073/pnas.2624745123",
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issn": "1091-6490",
+    "journal_issn": "1091-6490",
+    "pub_date": "2026-12-15",
+    "authors": "Band Victor I; Gribonika Inta; Stacy Apollo; Bouladoux Nicolas; Mistry Shreni et al.",
+    "abstract": "Hydrogen sulfide is a gaseous, reactive molecule specifically enriched in the gastrointestinal tract. Here, we uncover a nonredundant role for sulfide in the control of immune homeostasis of the gut. Notably, depletion of sulfide via both pharmaceutical and dietary interventions led to a profound collapse of CD4 T cells in the ileum of the small intestine lamina propria and their activation state. Gut CD4 T cells after sulfide depletion were less proliferative and had reduced interferon gamma production. As a result, mice with reduced sulfide within the gut were deficient in their ability to mount T cell-dependent antibody responses to oral immunization. Mechanistically, our results suggest that sulfide could act directly on CD4 T cells via enhanced AP-1 activation, leading to heightened proliferation and cytokine production. This study uncovers sulfide as a keystone component in gut ecology and provides mechanistic insight between diet, gut sulfide production, and mucosal immunity.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "mesh_terms": [
+      "Animals",
+      "Mice",
+      "Immunity, Mucosal",
+      "Sulfides",
+      "Administration, Oral",
+      "CD4-Positive T-Lymphocytes",
+      "Immunization",
+      "Mice, Inbred C57BL",
+      "Intestinal Mucosa",
+      "Hydrogen Sulfide",
+      "Gastrointestinal Microbiome"
+    ],
+    "keywords": [
+      "T cells",
+      "microbiome",
+      "mucosal immunity",
+      "oral vaccination",
+      "sulfide"
+    ],
+    "summary_zh": "研究揭示硫化物通过AP-1促进肠道CD4 T细胞增殖和细胞因子产生，维持肠道免疫稳态及口服免疫应答。",
+    "innovation": "揭示硫化物在肠道免疫稳态中的非冗余作用 | 提出硫化物可直接通过增强AP-1激活作用于CD4 T细胞 | 建立饮食、肠道硫化物产生与黏膜免疫间的机制联系",
+    "limitation": "未描述",
+    "study_object": "小鼠 + 小肠回肠固有层CD4 T细胞 + 药物和饮食干预（技术类型未描述）",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-15"
+  },
+  {
+    "uid": "pmid:42805087",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42805087/",
+    "pmid": "42805087",
+    "title": "Non-β-lactam inhibitors targeting KPC-2 β-lactamase: Structural insights and rational design strategies to combat antimicrobial drug resistance.",
+    "doi": "10.1016/j.ejmech.2026.119347",
+    "journal": "European journal of medicinal chemistry",
+    "issn": "1768-3254",
+    "journal_issn": "1768-3254",
+    "pub_date": "2026-12-15",
+    "authors": "Ibrahim Kashkosh Mustafa Hassan; Verma Saroj",
+    "abstract": "Antimicrobial resistance poses a major global health challenge. Among the clinically significant mechanisms of bacterial resistance, mutational changes in KPC-2 β-lactamase represent a major threat to the therapeutic efficacy of β-lactam antibiotics. The widespread dissemination of KPC-2 has severely compromised the effectiveness of carbapenems, which are often considered antibiotics of last resort. Conventional β-lactamase inhibitors (e.g., clavulanic acid, sulbactam, and tazobactam) exhibit poor inhibitory activity against KPC-2, highlighting the urgent need for structurally distinct non-β-lactam inhibitors. This review critically discusses the rational design, mechanisms of action, and structure-activity relationships (SAR) of non-β-lactam KPC-2 β-lactamase inhibitors, including diazabicyclooctanes (DBOs), boronic acid (BA)-based inhibitors, and emerging scaffolds. The 3-D structural architecture of KPC-2 binding pocket is used to elucidate the key pharmacophoric features responsible for inhibitor binding and activity, including interactions with Ser70, the oxyanion hole, the Ω-loop, and the Thr235/Thr237 carboxylate-binding pocket. The review also provides a comparative mechanistic analysis of β-lactam and non-β-lactam inhibitors, emphasizing their SAR and emerging rational strategies for the design of novel broad-spectrum non-β-lactam β-lactamase inhibitors (BLIs). Furthermore, the impact of resistance-associated mutations on inhibitor binding is discussed to provide insights into the rational design of next-generation, potent BLIs.",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "article_type": "综述",
+    "mesh_terms": [
+      "beta-Lactamase Inhibitors",
+      "Structure-Activity Relationship",
+      "Humans",
+      "Drug Design",
+      "beta-Lactamases",
+      "Anti-Bacterial Agents",
+      "Molecular Structure",
+      "Microbial Sensitivity Tests",
+      "beta Lactam Antibiotics",
+      "Drug Resistance, Bacterial"
+    ],
+    "keywords": [
+      "Antibiotic resistance",
+      "Boronic acid inhibitors",
+      "Carbapenem resistance",
+      "DBO",
+      "Non-β-lactam inhibitors",
+      "SAR",
+      "Serine β-lactamase",
+      "β-lactamase inhibitor"
+    ],
+    "summary_zh": "综述探讨靶向KPC-2的非β-内酰胺类抑制剂的结构基础、作用机制与构效关系，并提出理性设计策略。",
+    "innovation": "系统比较β-内酰胺类与非β-内酰胺类抑制剂的机制及构效关系 | 基于KPC-2结合口袋三维结构解析关键药效团与耐药突变影响 | 提出广谱非β-内酰胺类β-内酰胺酶抑制剂的理性设计策略",
+    "limitation": "未描述",
+    "study_object": "未描述（综述：KPC-2 β-内酰胺酶非β-内酰胺类抑制剂的结构与药物设计）",
+    "disease": "抗菌药物耐药",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-15"
+  },
+  {
+    "uid": "pmid:42994308",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42994308/",
+    "pmid": "42994308",
+    "title": "Bidirectional association and mechanisms between periodontitis and inflammatory bowel disease: A systematic review.",
+    "doi": "10.1016/j.intimp.2026.117639",
+    "journal": "International immunopharmacology",
+    "issn": "1878-1705",
+    "journal_issn": "1878-1705",
+    "pub_date": "2026-12-15",
+    "authors": "Shen Dingle; Lv Yehui; Wu Wanqing",
+    "abstract": "Periodontitis and inflammatory bowel disease are bidirectionally associated, yet the molecular mechanisms linking the two mucosal sites have not been systematically integrated. This systematic review synthesized these bidirectional pathways and identified core immunological hubs, following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 guidelines. Mechanistic studies formed the core evidence, supplemented by population-based epidemiological and Mendelian Randomization studies; evidence strength was graded using a prespecified scoring system with a sensitivity analysis. Thirty-nine studies were included. Most mechanistic evidence derived from dextran sulfate sodium-induced (ulcerative colitis-like) colitis models, whereas validation in Crohn's disease-relevant models was limited. In the forward direction (periodontitis to inflammatory bowel disease), mechanisms comprised microbial translocation, metabolic disturbance, immune cell gut homing, and intestinal barrier disruption. The reverse direction was supported exclusively by preclinical models and is presented as a hypothesis. T helper 17 and regulatory T cell imbalance and dysregulated macrophage polarization constituted two shared hubs, interconnected via interleukin-1 beta and interleukin-17 A crosstalk. Macrophage polarization was the only hub with evidence in both directions, whereas Th17/Treg imbalance was robust only in the forward direction; however, a quality-restricted sensitivity analysis downgraded macrophage polarization to insufficiently supported. Preclinical modulation of either hub concurrently improved colitis and periodontitis, but clinical efficacy remains unestablished. These findings support a bidirectional association with mechanistic plausibility, although definitive causality is unproven. An asymmetrical dual-hub model is proposed for oral-gut axis research, predominantly in ulcerative colitis-like models; extrapolation to Crohn's disease requires independent validation.",
+    "pub_types": [
+      "Journal Article",
+      "Systematic Review"
+    ],
+    "article_type": "系统综述/Meta分析",
+    "mesh_terms": [
+      "Humans",
+      "Periodontitis",
+      "Animals",
+      "Inflammatory Bowel Diseases",
+      "Macrophages",
+      "Th17 Cells"
+    ],
+    "keywords": [
+      "Immunology",
+      "Inflammatory bowel disease",
+      "Microbiome",
+      "Oral-gut axis",
+      "Periodontitis"
+    ],
+    "summary_zh": "系统综述整合牙周炎与炎症性肠病双向机制，纳入39项研究，提出不对称双枢纽模型。",
+    "innovation": "系统整合牙周炎与炎症性肠病的双向关联机制并识别核心免疫枢纽 | 提出口腔-肠道轴的不对称双枢纽模型 | 采用预设评分系统分级证据并开展敏感性分析",
+    "limitation": "机制证据多来自DSS诱导的溃疡性结肠炎样模型，克罗恩病相关模型验证有限 | 反向证据仅来自临床前模型，因果性与临床疗效尚未确立",
+    "study_object": "宿主牙周与肠道黏膜 + 机制研究、人群流行病学及孟德尔随机化研究 + 系统综述",
+    "disease": "牙周炎、炎症性肠病（溃疡性结肠炎样模型、克罗恩病）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-15"
+  },
+  {
+    "uid": "pmid:42731536",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42731536/",
+    "pmid": "42731536",
+    "title": "Synthetically accessible naphthalene-based rigid-core electrolytes as membrane-active antibacterial agents against drug-resistant pathogens.",
+    "doi": "10.1016/j.ejmech.2026.119323",
+    "journal": "European journal of medicinal chemistry",
+    "issn": "1768-3254",
+    "journal_issn": "1768-3254",
+    "pub_date": "2026-12-15",
+    "authors": "Kulkarni Aniket; Jim Tania Jia Min; Lotocki Victor; Bazan Guillermo C",
+    "abstract": "The growing threat of antimicrobial resistance (AMR) underscores the need for antibacterial scaffolds that act through mechanisms distinct from those of conventional antibiotics. Conjugated oligoelectrolytes (COEs) are membrane-active antimicrobials, although stilbene-containing representatives can present scaffold-specific challenges associated with alkene stability and synthetic accessibility. Here, we report a naphthalene-based rigid-core electrolyte (RCE) platform that removes the phenylene-vinylene linker while retaining potent antibacterial activity. The RCEs were accessed through a two-step, transition-metal-free route, and the lead compound N6P displayed activity against the tested ESKAPE representatives (MICs = 1-8 μg/mL), Mycobacterium abscessus (MIC = 4 μg/mL), and Streptococcus pneumoniae (MIC = 1 μg/mL). DiSC3(5) depolarization, ANS uptake, TEM imaging and DAPI/PI imaging were consistent with bacterial membrane perturbation. N6P was rapidly bactericidal against MRSA, retained activity in serum-supplemented medium, produced only a fourfold maximum MIC increase during 14 passages, and reduced viable bacteria in established MRSA biofilms. In a murine MRSA wound model, N6P and N6-Br reduced bacterial burden by 3.2-4.8 log10 CFU at doses of 0.05-0.25 mg/kg. Serum biochemical profiling at 0.25 mg/kg showed no consistent treatment-related changes, while histological examination at doses up to 0.75 mg/kg revealed no overt abnormalities under the conditions evaluated. These findings identify compact scaffold rigidity, linker length, and cation identity as important design variables for this RCE series and support further pharmacokinetic, formulation, and tolerability studies.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "mesh_terms": [
+      "Anti-Bacterial Agents",
+      "Naphthalenes",
+      "Microbial Sensitivity Tests",
+      "Animals",
+      "Mice",
+      "Electrolytes",
+      "Structure-Activity Relationship",
+      "Drug Resistance, Bacterial",
+      "Molecular Structure",
+      "Dose-Response Relationship, Drug",
+      "Methicillin-Resistant Staphylococcus aureus"
+    ],
+    "keywords": [
+      "Antimicrobial resistance",
+      "MRSA",
+      "Membrane-active antibacterials",
+      "Naphthalene",
+      "Rigid-core electrolytes",
+      "Triphenylphosphonium"
+    ],
+    "summary_zh": "开发合成可及萘基刚性核电解质，验证其膜扰动抗菌活性及小鼠MRSA伤口感染疗效。",
+    "innovation": "去除苯撑乙烯连接子的萘基刚性核电解质平台 | 采用两步、无过渡金属合成路线 | 明确刚性、连接子长度和阳离子身份为设计变量",
+    "limitation": "尚需进一步开展药代动力学、制剂和耐受性研究",
+    "study_object": "耐药病原菌与小鼠MRSA伤口模型 + 细菌培养/感染样本 + 抗菌活性、膜扰动成像及动物感染实验",
+    "disease": "耐药病原菌感染（含MRSA伤口感染）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-15"
+  },
+  {
+    "uid": "pmid:43019935",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43019935/",
+    "pmid": "43019935",
+    "title": "Advances in research on the gut microbiota-bile acid-immune homeostasis axis in the regulation of bone metabolism in osteoporosis.",
+    "doi": "10.1016/j.intimp.2026.117679",
+    "journal": "International immunopharmacology",
+    "issn": "1878-1705",
+    "journal_issn": "1878-1705",
+    "pub_date": "2026-12-15",
+    "authors": "Jia Xueru; Zhang Zehan; Hu Yifan; Feng Mei; Li Guangxuan et al.",
+    "abstract": "Osteoporosis is characterized by reduced bone mass, disrupted bone microarchitecture, and an increased risk of fragility fractures. In recent years, the gut microbiota and its metabolites are increasingly recognized as components of an upstream regulatory network linking nutrition, immunity, and bone remodeling. After being metabolized by the gut microbiota, bile acids can influence intestinal barrier function and immune homeostasis through the farnesoid X receptor (FXR), TGR5/GPBAR1, the vitamin D receptor (VDR), and the pregnane X receptor (PXR). This review summarizes the bidirectional regulation between the microbiota and the bile acid pool, FXR/TGR5-mediated osteogenic and osteoclastic signaling, and the effects of bile acid metabolites on Th17/Treg balance and monocyte-macrophage function. It also compares the relevant evidence across different types of osteoporosis. Animal studies support the involvement of this axis in bone mass regulation, whereas human studies are predominantly cross-sectional or small-sample intervention studies and remain insufficient to establish causal relationships between specific bile acids or microbial strains and fracture outcomes. Probiotics, prebiotics, diet, exercise, fecal microbiota transplantation, and bile acid receptor modulators hold potential for clinical application, but strain specificity, host variability, dose- and tissue-dependent effects, and long-term safety still warrant attention. Future research should include standardized longitudinal cohorts, multi-omics causal studies, tissue-specific mechanistic validation, and randomized controlled trials with bone mineral density or fracture as endpoints, thereby promoting the translation of this axis into stratified prevention and treatment strategies.",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "article_type": "综述",
+    "mesh_terms": [
+      "Humans",
+      "Osteoporosis",
+      "Bile Acids and Salts",
+      "Animals",
+      "Gastrointestinal Microbiome",
+      "Homeostasis",
+      "Bone and Bones",
+      "Bone Remodeling",
+      "Receptor, Farnesoid X-Activated",
+      "Receptors, G-Protein-Coupled"
+    ],
+    "keywords": [
+      "Bile acids",
+      "Gut microbiota",
+      "Gut-bone axis",
+      "Immune homeostasis",
+      "Osteoporosis"
+    ],
+    "summary_zh": "综述肠道菌群-胆汁酸-免疫轴调控骨质疏松骨代谢的证据，指出动物支持、人类因果证据不足，需纵向与RCT研究。",
+    "innovation": "系统整合肠道菌群与胆汁酸池双向调节及FXR/TGR5介导的成骨/破骨信号 | 归纳胆汁酸代谢物对Th17/Treg平衡和单核-巨噬细胞功能的影响 | 比较不同类型骨质疏松的相关证据",
+    "limitation": "人类研究多为横断面或小样本干预，不足以建立特定胆汁酸或菌株与骨折结局的因果关系 | 菌株特异性、宿主差异、剂量和组织依赖性效应及长期安全性仍需关注",
+    "study_object": "人类与动物宿主 + 肠道菌群及胆汁酸代谢物 + 综述（动物实验与人类研究）",
+    "disease": "骨质疏松",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-15"
+  },
+  {
+    "uid": "pmid:42880576",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42880576/",
+    "pmid": "42880576",
+    "title": "Size-dependent effects of polystyrene micro- and nanoplastics on gastrointestinal microbiota in mice: Overlooked axial site-specific heterogeneity and radial mucosal-luminal compartment divergence.",
+    "doi": "10.1016/j.envpol.2026.129351",
+    "journal": "Environmental pollution (Barking, Essex : 1987)",
+    "issn": "1873-6424",
+    "journal_issn": "1873-6424",
+    "pub_date": "2026-12-15",
+    "authors": "Liu Junsheng; Chen Shuxi; Huang Jiahong; Lin Daohui; Zhang Luqing",
+    "abstract": "Accumulating evidence links micro- and nanoplastics (MNPs) exposure to gastrointestinal (GI) health impairment, especially via gut microbiota disruption. However, most studies focus on fecal or cecal luminal microbiota, neglecting the inherent spatial heterogeneity of the GI tract and distinct mucosal versus luminal microbial niche responses. In this study, multi-omics was applied to investigate the effects of polystyrene nanoplastics (PS-NPs, 100 nm) and microplastics (PS-MPs, 5 μm) on mouse GI microbiota following 4-week drinking water exposure. 16S rDNA sequencing revealed that MNPs altered mucosal microbiota across the stomach, jejunum, and cecum in a size- and site-specific manner: PS-MPs predominantly disrupted gastric mucosal communities, while PS-NPs dominated perturbations in the jejunal and cecal mucosa. Correlation analysis showed that these microbial dysbioses were significantly associated with hepatorenal functional impairment, as evidenced by elevated serum γ-glutamyl transferase, alanine aminotransferase, and lactate dehydrogenase activities. Strikingly, metagenomic sequencing showed that, in stark contrast to mucosal microbiota, PS-MPs exerted more pronounced effects on the structural and functional profiles of cecal luminal microbiota than PS-NPs. Consistently, untargeted metabolomics identified more differential metabolites in cecal contents of PS-MPs-exposed mice (288) than PS-NPs-exposed counterparts (213). Our results demonstrate that microbial niche heterogeneity and size-dependent effects are critical determinants of MNP gastrointestinal toxicity, which must be incorporated into health risk assessment to guide evidence-based pollution management.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "mesh_terms": [
+      "Animals",
+      "Mice",
+      "Polystyrenes",
+      "Gastrointestinal Microbiome",
+      "Microplastics",
+      "Male",
+      "Particle Size"
+    ],
+    "keywords": [
+      "Bacterial metabolism",
+      "Dysbiosis",
+      "Gut microbiota",
+      "Hepatorenal dysfunction"
+    ],
+    "summary_zh": "多组学揭示4周聚苯乙烯纳米/微塑料暴露对小鼠胃肠菌群呈尺寸与部位特异性影响。",
+    "innovation": "揭示胃肠轴向部位特异性黏膜菌群异质性 | 对比黏膜与腔内容物生态位分化 | 结合16S rDNA、宏基因组与非靶向代谢组多组学分析",
+    "limitation": "未描述",
+    "study_object": "小鼠胃肠黏膜及盲肠内容物 + 16S rDNA测序、宏基因组测序、非靶向代谢组学",
+    "disease": "肝肾功能损伤",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-15"
+  },
+  {
+    "uid": "pmid:43131842",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43131842/",
+    "pmid": "43131842",
+    "title": "A reduction in basal lactoperoxidase expression in nasal epithelial cells and epithelium of chronic rhinosinusitis: Evidence of bacterial cell wall components in downregulating LPO production.",
+    "doi": "10.1016/j.intimp.2026.117779",
+    "journal": "International immunopharmacology",
+    "issn": "1878-1705",
+    "journal_issn": "1878-1705",
+    "pub_date": "2026-12-15",
+    "authors": "Tsai Yih-Jeng; Chang Ting-Chia; Shieh Jiunn-Min; Ma Ming-Chieh; Hsu Mu-Han et al.",
+    "abstract": "Chronic rhinosinusitis (CRS) is a disease diagnosed by the presence of chronic sinonasal inflammation, where epithelial damage and imbalanced/loss of the sinus microbiome have been proposed as crucial factors. Lactoperoxidase (LPO), a mucosal and secretory enzyme expressed by/on the epithelium, produces OSCN- to exert its antimicrobial activity. It was reported that the lpo gene is under-expressed in nasal tissues of CRS. In this study, we showed a decrease in LPO protein expression in the nasal epithelium of human CRS and a murine CRS animal model. Meanwhile, we identified that the bacterial cell wall components peptidoglycan (PGN) and lipopolysaccharide attenuated nasal LPO production in an in vitro human nasal epithelial cell (NEC) model. The pharmacological intervention indicated that the suppression was transcription-dependent and related to proteasomal protein degradation and NF-κB signaling pathways. PGN altered the basal expression profiles of TRAF6, IκBα, and E2 ubiquitin enzymes and the activation kinetics of IKKα/β, IκBα, and NF-κB p65. The NF-κB p65 siRNA knockdown reversed PGN-mediated LPO downregulation. A novel NF-κB binding motif was identified in the human lpo promoter, and it was required for PGN-mediated LPO suppression. Collectively, we speculate that slow NF-κB activation is required for basal LPO production, but the alteration (perturbation) of such activation kinetics by PGN leads to a reduction in LPO expression in human NECs. Therefore, bacterial cell wall components are not only known to be pro-inflammatory, but also may compromise the mucosal LPO antimicrobial system to help bacteria colonize the nasal cavity microenvironment during CRS development/progression.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "mesh_terms": [
+      "Humans",
+      "Rhinosinusitis",
+      "Animals",
+      "Nasal Mucosa",
+      "Cell Wall",
+      "Chronic Disease",
+      "Epithelial Cells",
+      "Lactoperoxidase",
+      "Peptidoglycan",
+      "Down-Regulation",
+      "NF-kappa B",
+      "Lipopolysaccharides",
+      "Mice",
+      "Signal Transduction",
+      "Disease Models, Animal",
+      "Male",
+      "Cells, Cultured",
+      "Promoter Regions, Genetic"
+    ],
+    "keywords": [
+      "CRS",
+      "Cellular signaling",
+      "Chronic rhinosinusitis",
+      "NF-κB binding motif",
+      "Promoter region",
+      "Ubiquitination"
+    ],
+    "summary_zh": "探讨慢性鼻窦炎中鼻上皮LPO表达下降及细菌细胞壁成分下调LPO的机制。",
+    "innovation": "发现PGN和LPS在人鼻上皮细胞体外模型中减弱LPO产生 | 鉴定人lpo启动子中新型NF-κB结合基序且为PGN介导LPO抑制所需 | NF-κB p65敲低可逆转PGN介导的LPO下调",
+    "limitation": "未描述",
+    "study_object": "人类慢性鼻窦炎鼻上皮组织、小鼠CRS模型及人鼻上皮细胞体外模型；蛋白表达与信号通路干预分析",
+    "disease": "慢性鼻窦炎",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-15"
+  },
+  {
+    "uid": "pmid:42784933",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42784933/",
+    "pmid": "42784933",
+    "title": "Targeting amino acid biosynthesis pathways for antibacterial drug discovery: Chemical lessons and design opportunities.",
+    "doi": "10.1016/j.ejmech.2026.119345",
+    "journal": "European journal of medicinal chemistry",
+    "issn": "1768-3254",
+    "journal_issn": "1768-3254",
+    "pub_date": "2026-12-15",
+    "authors": "Ibrahim Ahmed E; Salam Amatus; Wani Naiem A; Salim Musarrat; Ahmad Esraa Y et al.",
+    "abstract": "Antimicrobial resistance (AMR) remains a major health challenge, emphasizing the urgent need for novel antibacterial strategies and unexplored therapeutic targets. Amino acid biosynthesis pathways are largely absent in humans but are central to bacterial growth, virulence, and metabolic adaptation, making them an attractive yet underexploited target space for antibacterial drug discovery. This review examines bacterial amino acid metabolism through a medicinal chemistry lens, focusing on prioritized and emerging enzyme targets with meaningful inhibitor development, structure-activity relationship (SAR), cellular activity, or target validation. Although several amino acid inhibitors have achieved commercial success as herbicides, their limited translation into antibacterial therapeutics is examined through representative case studies that highlight enzyme structural divergence, permeability barriers, target-engagement gaps, resistance risks, and the need for bacterial-specific optimization. We discuss recurring bottlenecks, promising recent advances, and practical design lessons while emphasizing the enzymatic, structural, functional, and regulatory features that define target tractability.",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "article_type": "综述",
+    "mesh_terms": [
+      "Anti-Bacterial Agents",
+      "Amino Acids",
+      "Drug Discovery",
+      "Drug Design",
+      "Humans",
+      "Bacteria",
+      "Structure-Activity Relationship",
+      "Molecular Structure",
+      "Enzyme Inhibitors"
+    ],
+    "keywords": [
+      "Amino acid biosynthesis",
+      "Antibiotic drug development",
+      "Bacterial metabolic enzymes"
+    ],
+    "summary_zh": "综述从药物化学视角评估细菌氨基酸生物合成靶点，总结抑制剂转化瓶颈与抗菌药物设计经验。",
+    "innovation": "从药物化学视角系统审视细菌氨基酸代谢靶点 | 聚焦具抑制剂开发、构效关系、细胞活性或靶点验证的优先与新兴酶靶点 | 通过代表性案例归纳抗菌转化瓶颈与设计经验",
+    "limitation": "作为综述，未产生新的实验数据；氨基酸抑制剂向抗菌治疗转化仍受酶结构差异、通透性屏障、靶点结合缺口和耐药风险等限制",
+    "study_object": "细菌氨基酸生物合成通路/酶靶点（药物化学综述）",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-15"
+  },
+  {
+    "uid": "pmid:43183306",
+    "source": "europepmc",
+    "pmid": "43183306",
+    "doi": "10.1080/19490976.2026.2777046",
+    "title": "Lamtor5 acts through a specific host-microbe interaction to regulate the regenerative potential of intestinal stem cells during homeostasis and aging",
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-14",
+    "authors": "Zhang W; Du Y; Tong Z; Gao W; Mao B et al.",
+    "abstract": "Intestinal regenerative capacity declines with age, yet the underlying mechanisms remain unclear. Herein, we identify Lamtor5 as an age-related factor essential for intestinal stem cell (ISC) activity and intestinal regeneration via regulation of the gut microbiome and metabolism. Specifically, we found that <i>Bifidobacterium pseudolongum</i> (<i>B. pseudolongum</i>) and its metabolite inosine mediated the regulatory effects of Lamtor5 during homeostasis and aging by engaging the A2AR/PKA axis to induce Wnt5a, which drives β‑catenin‑dependent ISC self‑renewal and intestinal organoid regeneration. Moreover, we unveiled that insufficient Lamtor5 in epithelial cells impaired mitochondrial respiration and released excessive ROS into the lumen, thereby creating a harsh gut niche for <i>B. pseudolongum</i>. Accordingly, <i>B. pseudolongum</i> or inosine supplementation improved the regenerative capability of ISCs and mitigated chemical-induced colitis in Lamtor5-deficient and naturally aging mice. Together, the study uncovers a specific gene‒microbe interaction governing ISC stemness, highlighting the potential of probiotic-based strategies to counteract age-related intestinal degeneration.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "Inosine",
+      "Intestinal Stem Cell",
+      "Intestinal Regeneration",
+      "Lamtor5",
+      "B. Pseudolongum"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "研究揭示Lamtor5通过肠道菌群及肌苷调控肠干细胞再生，并验证益生菌干预可缓解衰老相关肠退化。",
+    "innovation": "发现Lamtor5经假长双歧杆菌及其代谢物肌苷、A2AR/PKA-Wnt5a轴调控肠干细胞自更新 | 揭示上皮Lamtor5不足导致线粒体呼吸受损和ROS释放，塑造不利于假长双歧杆菌的肠道生态位 | 证明补充假长双歧杆菌或肌苷可改善Lamtor5缺陷及自然衰老小鼠的肠再生并减轻化学诱导结肠炎",
+    "limitation": "未描述",
+    "study_object": "小鼠 + 肠道/肠干细胞/肠类器官 + 肠道微生物组与代谢及分子机制分析",
+    "disease": "化学诱导结肠炎；衰老相关肠道退化",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43183306/",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "pmid:43183112",
+    "source": "europepmc",
+    "pmid": "43183112",
+    "doi": "10.1080/19490976.2026.2777044",
+    "title": "Identification of gut microbial taxa associated with anxiety-like behavior and functional evaluation of selected strains in mice",
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-14",
+    "authors": "Kim DH; Ahn JS; Choi YJ; Lee JJ; Han EJ et al.",
+    "abstract": "The gut microbiota has been implicated in anxiety-related behaviors, but the roles of microbial taxa remain poorly understood. We used human fecal microbiota transplantation (hFMT) to explore microbial features associated with individual changes in anxiety-like behavior. Pooled fecal microbiota from adult donors meeting general health criteria, without anxiety-specific assessment, were transplanted into antibiotic-treated male C57BL/6J mice. Based on changes in light-dark test latency, mice were retrospectively classified into anxiety-lowering (LA), moderate (MA), and anxiety-heightening (HA) response groups. V3-V4 16S rRNA gene sequencing of gastrointestinal contents from the stomach to the distal colon revealed differences in microbial composition among groups. Differential abundance analyses highlighted taxa provisionally identified as <i>Roseburia faecis</i> and <i>Parabacteroides merdae</i>. Two culture collection strains corresponding to these taxa, <i>R. faecis</i> DSM 16840 and <i>P. merdae</i> GMB3057, were selected for functional evaluation. Both strains reduced oxidative stress-related cellular injury and altered apoptosis- and neurotrophic signaling-related protein levels in hydrogen peroxide-exposed SH-SY5Y cells. In an independent corticosterone-induced mouse model, oral administration of the strains was associated with improvements in selected anxiety- and depression-like behaviors, lower inflammatory markers, partial normalization of neuroendocrine-related markers, and reduced hippocampal histological alterations. Full-length 16S rRNA gene sequencing of gastrointestinal samples from the stomach to the distal colon detected sequences assigned to both taxa, with significant differences in <i>P. merdae</i> relative abundance among groups, although these data reflect taxon-level detection rather than strain-specific persistence. Together, these findings suggest that the selected strains may modulate anxiety-like behavior, potentially involving changes in neurotrophic signaling, inflammation, and neuroendocrine regulation.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "Anxiety",
+      "Gut Microbiome",
+      "Roseburia Faecis",
+      "Parabacteroides Merdae",
+      "Hfmt"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "利用人粪菌移植小鼠模型筛选与焦虑样行为相关的肠道菌群，并对候选菌株进行体外和小鼠功能评估。",
+    "innovation": "采用人粪菌移植并结合光暗箱潜伏期变化回顾性分组筛选焦虑样行为相关菌群 | 对候选 Roseburia faecis 与 Parabacteroides merdae 菌株开展体外细胞及皮质酮小鼠模型功能验证 | 对胃至远端结肠多部位样本进行16S rRNA基因测序分析",
+    "limitation": "供体粪便未进行焦虑特异性评估且采用混合粪菌 | 全长16S rRNA基因测序仅反映分类群水平检测，不能证实菌株特异性定植",
+    "study_object": "抗生素处理雄性C57BL/6J小鼠（人粪菌移植）胃肠道内容物 + 16S rRNA基因测序；SH-SY5Y细胞功能实验",
+    "disease": "焦虑样行为、抑郁样行为",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43183112/",
+    "topic_hits": [
+      "16s rrna",
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "pmid:43181443",
+    "source": "europepmc",
+    "pmid": "43181443",
+    "doi": "10.1080/19490976.2026.2777015",
+    "title": "The interplay between gut microbiota and macrophages",
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-13",
+    "authors": "Jiang Z; Zhu M.",
+    "abstract": "The gut microbiota and intestinal macrophages engage in reciprocal interactions that sustain mucosal homeostasis. Microbial components and metabolites shape macrophage maturation, metabolism, inflammatory responses, barrier-supporting functions, and antimicrobial activity. In turn, macrophages sense microbial cues and limit the translocation of barrier-breaching microbes through phagocytosis, reactive oxygen species production, and support of immunoglobulin A responses. Perturbation of this interplay is implicated in inflammatory bowel disease, colorectal cancer, and intestinal infection. In these settings, disease-associated bacteria and enteric pathogens can modulate macrophage survival, inflammatory signaling, inflammasome activation, and intracellular trafficking through distinct mechanisms. This review synthesizes current evidence on microbiota-dependent regulation of intestinal macrophages, macrophage-mediated microbial containment, and the mechanisms by which specific pathogens disrupt these interactions in inflammatory bowel disease, colorectal cancer, and intestinal infections. We also discuss emerging approaches to restore mucosal homeostasis by targeting microbial factors, macrophage responses, and microbiota composition.",
+    "pub_types": [
+      "Review",
+      "Journal Article"
+    ],
+    "article_type": "综述",
+    "keywords": [
+      "Pathogenic bacteria",
+      "Colorectal Cancer",
+      "Therapeutic Interventions",
+      "Inflammatory Bowel Disease",
+      "Intestinal Infection",
+      "Microbial Metabolites",
+      "Intestinal Macrophages"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "综述肠道菌群与巨噬细胞互作及其在炎症性肠病、结直肠癌和肠道感染中的作用与恢复稳态策略。",
+    "innovation": "系统整合菌群依赖的巨噬细胞调控、巨噬细胞限制微生物及病原体破坏互作的机制 | 讨论靶向微生物因子、巨噬细胞反应和菌群组成以恢复黏膜稳态的新兴策略",
+    "limitation": "为综述性总结，未开展原始实验验证",
+    "study_object": "宿主肠道 + 肠道菌群及肠道巨噬细胞 + 综述（未描述具体技术）",
+    "disease": "炎症性肠病、结直肠癌、肠道感染",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43181443/",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "pmid:43181437",
+    "source": "europepmc",
+    "pmid": "43181437",
+    "doi": "10.1080/19490976.2026.2776961",
+    "title": "Bioactive metabolites of lactic acid bacteria: biosynthesis, mechanisms of action and functional applications",
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-13",
+    "authors": "Xue S; Xin X; Song D; Fan S; Duan T et al.",
+    "abstract": "Lactic acid bacteria (LAB) are widely distributed microorganisms that produce diverse bioactive metabolites, including organic acids, bacteriocins, exopolysaccharides, amino acid derivatives, and B vitamins. These metabolites act as key mediators linking microbial metabolism with host health. This review addresses how LAB-derived metabolites function as an integrated network to modulate gut homeostasis, mediate microbiota-host communication, and influence systemic health. Beyond these conventional classes, the review also describes additional, less-discussed secondary metabolites of LAB, including volatile diketones, C30 carotenoids, siderophores, and terpenoids. The species- and strain-specificity of LAB secondary metabolites is also discussed. By synthesizing current knowledge across metabolite classes around shared mechanisms and complementary functions, this review provides an integrated perspective on LAB functionality and proposes a conceptual framework that highlights convergence on host sensing systems, division of labor in antimicrobial defense, and shared regulatory logic in immune and barrier modulation. Potential applications in food preservation, functional nutrition, and therapeutic development are critically evaluated, and current challenges, including limited production efficiency, stability issues, and incomplete mechanistic understanding, are discussed to guide future research in food and biomedical fields.",
+    "pub_types": [
+      "Review",
+      "Journal Article"
+    ],
+    "article_type": "综述",
+    "keywords": [
+      "Biosynthesis",
+      "Lactic acid bacteria",
+      "Bioactive metabolites",
+      "Gut Microbiota",
+      "Mechanisms Of Action",
+      "Functional Applications"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "该综述整合乳酸菌各类活性代谢物的生物合成与作用机制，提出其通过宿主感应与免疫屏障调控影响肠道稳态的框架，并评估应用前景与挑战。",
+    "innovation": "系统整合乳酸菌多类代谢物，提出汇聚于宿主感应系统、抗菌防御分工及免疫屏障调控共享逻辑的概念框架 | 纳入挥发性二酮、C30类胡萝卜素、铁载体和萜类等较少讨论的次级代谢物 | 强调乳酸菌次级代谢物的种和菌株特异性",
+    "limitation": "生产效率有限、稳定性问题及机制理解不完整 | 本文为综述，未提供原始实验数据",
+    "study_object": "宿主肠道/食品环境 + 乳酸菌代谢物（有机酸、细菌素、胞外多糖、氨基酸衍生物、B族维生素等） + 综述（非测序技术）",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43181437/",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "pmid:41993272",
+    "source": "openalex",
+    "pmid": "41993272",
+    "doi": "10.1186/s13059-026-04373-8",
+    "title": "Fast and reliable association discovery in large-scale microbiome studies and meta-analyses using PALM",
+    "journal": "Genome biology",
+    "issn": "1465-6906",
+    "journal_issn": "1465-6906",
+    "pub_date": "2026-12-14",
+    "authors": "Zhoujingpeng Wei; Qilin Hong; Guanhua Chen; Tina V. Hartert; Christian Rosas‐Salazar et al.",
+    "abstract": "Identifying microbial features associated with various covariates is a long-standing goal in microbiome research. Modern association studies incorporate an ever-increasing number of microbial features, covariates, and datasets from diverse cohorts. However, the complexity of microbiome data challenges analysis, often leading to poor replication of findings. We introduce PALM, a quasi-Poisson regression framework that enables fast and reliable association discovery in large-scale studies and meta-analyses. Extensive, realistic simulations demonstrate PALM’s advantages in controlling false discovery rates, boosting power, improving computational efficiency, and preserving cross-study homogeneity of association effects. Three real-world applications at different scales illustrate PALM’s utility, underscoring its potential to advance microbiome research.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "提出PALM准泊松回归框架，用于大规模微生物组关联和荟萃分析，模拟与应用显示其可控制假发现率、提升功效与效率。",
+    "innovation": "提出准泊松回归框架PALM，实现大规模微生物组关联发现与荟萃分析 | 在控制假发现率、提升统计功效、提高计算效率及保持跨研究关联效应同质性方面具有优势",
+    "limitation": "未描述",
+    "study_object": "未描述宿主/环境 + 微生物组特征与协变量数据 + 准泊松回归框架（PALM）",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41993272/",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.1038/s41467-026-80036-3",
+    "source": "openalex",
+    "pmid": "",
+    "doi": "10.1038/s41467-026-80036-3",
+    "title": "Integrative multi-omics identifies gut microbiome and branched-chain amino acid associations with menstrual irregularity in Asian women",
+    "journal": "Nature Communications",
+    "issn": "2041-1723",
+    "journal_issn": "2041-1723",
+    "pub_date": "2026-12-14",
+    "authors": "Min Gong; Jia Yin Xu; Li Chen; Qian Yang; Eunice Weiling Sim et al.",
+    "abstract": "Menstrual irregularity is common among reproductive-age women and associated with adverse health outcomes, yet its multifactorial biological basis remains unclear. We investigated clinical, genomic, lipidomic, proteomic, metabolomic, and gut microbiome profiles in 757 women from an Asian preconception cohort; 23.4% had irregular menstrual cycles ( < 21 or >35 days). Irregularity was associated with younger age, higher BMI, greater visceral and ectopic fat accumulation, elevated anti-Müllerian hormone, liver enzymes, triglycerides, insulin resistance, and branched-chain amino acids (BCAAs), alongside lower high-density lipoprotein cholesterol. Proteomics and lipidomics analyses identified 10 inflammation-related proteins and 23 altered lipid species, while no genetic variant reached genome-wide significance in this cohort. Gut microbiome analysis showed reduced alpha-diversity and compositional differences, including marked depletion of Turicibacter bilis . Multi-platform integration and mediation analysis suggested that BCAAs statistically mediated the association between T. bilis depletion and menstrual irregularity. These findings highlight a gut microbiota-BCAA association with menstrual irregularity warranting further mechanistic investigation.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "研究757名亚洲孕前女性多组学，发现肠道T. bilis减少与BCAA关联月经不规律。",
+    "innovation": "整合临床、基因组、脂质组、蛋白组、代谢组和肠道微生物组多平台分析 | 发现肠道T. bilis耗竭与支链氨基酸及月经不规律相关 | 中介分析提示支链氨基酸介导T. bilis耗竭与月经不规律的关联",
+    "limitation": "机制尚未验证，摘要提示仍需进一步机制研究",
+    "study_object": "亚洲孕前队列育龄女性 + 临床、多组学及肠道微生物组样本 + 多组学与肠道微生物组分析",
+    "disease": "月经不规律",
+    "sample_size": "757名女性",
+    "ai_done": true,
+    "url": "https://doi.org/10.1038/s41467-026-80036-3",
+    "topic_hits": [
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.1038/s41564-026-02532-y",
+    "source": "openalex",
+    "pmid": "",
+    "doi": "10.1038/s41564-026-02532-y",
+    "title": "Ageing-related gut microbial metabolites alter RNA splicing and chromatin accessibility in the mouse brain",
+    "journal": "Nature Microbiology",
+    "issn": "2058-5276",
+    "journal_issn": "2058-5276",
+    "pub_date": "2026-12-14",
+    "authors": "Meenakshi Chakraborty; Sophia M. Shi; Imani E. Porter; Daniel J. Richard; Georgi K. Marinov et al.",
+    "abstract": "The gut microbiome changes across the lifespan. Given that microbiota-derived metabolites can enter the bloodstream, age-related microbiome changes may affect brain function by altering systemic metabolites. Here, to evaluate this hypothesis, we mine large-scale metabolomics datasets from human cohorts to pinpoint 30 microbiome-associated metabolites whose blood levels change with age. We then use an in vitro transcriptomic assay to identify a subset of metabolites that perturb genes linked to age-related neurodegeneration. Four metabolites were prioritized for further in vivo testing in male mice, using multiomic approaches to evaluate the metabolites’ impact on cellular functions in the brain after acute exposure. Using RNA-seq, we find that trimethylamine N -oxide affects glycolysis, GABAergic signalling and RNA splicing pathways. Using RNA-seq and ATAC-seq, we identify glycodeoxycholate, a microbiome-derived secondary bile acid, as a potent regulator of chromatin accessibility and of genes involved in protecting the brain from age-related stressors. Glycodeoxycholate also acutely reduces locomotion in male but not female mice. Our work reveals age-related microbial metabolites that affect processes related to brain ageing and neurodegeneration.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "通过挖掘人类代谢组并结合体外与小鼠多组学，鉴定影响脑衰老和神经退行相关过程的年龄相关肠道菌群代谢物。",
+    "innovation": "挖掘大规模人类队列代谢组，锁定30种随年龄变化的菌群相关代谢物 | 结合体外转录组与小鼠脑多组学，评估代谢物对RNA剪接和染色质可及性的影响 | 发现甘氨脱氧胆酸调控染色质可及性，并对运动产生雄性特异性急性影响",
+    "limitation": "体内验证使用雄性小鼠且为急性暴露，长期效应未评估",
+    "study_object": "人类队列血液代谢组；小鼠脑组织多组学（RNA-seq、ATAC-seq）及体外转录组",
+    "disease": "年龄相关神经退行性变；脑衰老",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.1038/s41564-026-02532-y",
+    "topic_hits": [
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.11.773177",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.11.773177",
+    "title": "Cross-technology agreement contrasts with limited cross-cohort generalization in pancreatic cancer microbiome studies",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-14",
+    "authors": "Podsiadło; K.; Kaczmarczyk; M.; Cembrowska-Lech; D.; Skonieczna-Zydecka; K.; Marlicz et al.",
+    "abstract": "Pancreatic cancer has a poor prognosis and no validated screening biomarker. Salivary and fecal microbiome signatures have been proposed as non-invasive alternatives, but reported associations vary across studies, and taxon- and sample-level cross-technology concordance remains unquantified in pancreatic cancer. We reprocessed public 16S and shotgun metagenomic datasets comparing pancreatic cancer patients with non-cancer controls across eleven studies, assessing cross-cohort generalization, cross-technology replication, and same-sample concordance. Here, we show that cross-cohort classification generalizes better for feces than saliva in both technologies, including within patients sampled at both sites; that Faecalibacterium depletion (all eight fecal cohort-technology datasets) and Streptococcus/Veillonella enrichment (seven of eight) are directionally consistent; and that 16S and shotgun profiles of the same specimen agree strongly. From an identical training set, crossing a sequencing technology cost about a third as much classification performance as crossing a cohort, so cohort-level validation matters more than the choice of technology.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "再分析11项胰腺癌公共16S与宏基因组数据，比较跨队列与跨技术一致性；粪便泛化优于唾液，同标本技术间高度一致。",
+    "innovation": "系统评估胰腺癌微生物组的跨队列泛化、跨技术重复及同一样本16S与鸟枪法宏基因组一致性 | 发现粪便分类跨队列泛化优于唾液，粪杆菌属耗竭和链球菌属/韦荣球菌属富集方向一致 | 量化跨技术相对跨队列对分类性能的影响，提示队列级验证比技术选择更重要",
+    "limitation": "跨队列泛化有限，且不同研究间报告的微生物组关联不一致",
+    "study_object": "胰腺癌患者及非癌对照的唾液和粪便样本；16S rRNA与鸟枪法宏基因组测序",
+    "disease": "胰腺癌",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.11.773177",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbiom\\w*",
+      "shotgun metagenomic"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.10.773082",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.10.773082",
+    "title": "PlasTracker: A statistical framework for plasmid-host linkage and copy number inference from metagenomic Hi-C data",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-14",
+    "authors": "Chou; J. C.-C.; Wolf; A.",
+    "abstract": "Horizontal gene transfer is an important evolutionary mechanism for bacteria to acquire new traits, including antimicrobial resistance and virulence factors. Plasmids are the primary vehicles of such transfer, yet our ability to study plasmid-host linkages in complex microbial communities remains limited. Current methods including conjugation assays, reporter-based methods, MGE-FISH, and PCR-based methods are restricted to known plasmid sequences and culturable isolates. Hi-C proximity ligation sequencing enables study of novel plasmid-host pairs through physical linkage of spatially related DNA fragments. However, no computational tool currently exists to extract both qualitative and quantitative information on plasmid-host linkages from Hi-C datasets. Here we present PlasTracker, a statistical framework developed to quantitatively determine the copy number of plasmids within bacterial hosts based on metagenomic Hi-C data. PlasTracker models Hi-C contact counts as a function of contig length, number of restriction sites, and sequence abundance using a negative binomial distribution. With this statistical model, we calculate the confidence of plasmid-host assignments and the copy number of each plasmid-host linkage. We have tested PlasTracker with simulated Hi-C datasets to assign plasmid-host linkages, demonstrating improved performance over threshold-based methods. Using simulated short-read shotgun sequencing data, PlasTracker calculates the copy number of 75% of plasmid-host pairs within a 2-fold range of the simulated copy number. PlasTracker presents an opportunity to realize the full power of metagenomic Hi-C data to gain a comprehensive understanding of plasmids and their dynamics in complex microbial communities.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genomics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发PlasTracker统计框架，从宏基因组Hi-C数据推断质粒-宿主连接及拷贝数，模拟数据表现优于阈值法。",
+    "innovation": "将Hi-C接触计数建模为contig长度、限制酶切位点数和序列丰度的负二项分布函数 | 同时推断质粒-宿主连接置信度与各连接中质粒拷贝数 | 在模拟Hi-C数据上优于基于阈值的方法",
+    "limitation": "仅在模拟Hi-C及模拟短读长鸟枪测序数据中验证，未展示真实宏基因组数据验证",
+    "study_object": "复杂微生物群落中的质粒-宿主对 + 宏基因组Hi-C数据 + 模拟Hi-C与模拟短读长鸟枪测序数据",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.10.773082",
+    "topic_hits": [
+      "antimicrobial resistance",
+      "metagenom\\w*",
+      "microbial communities"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.10.773095",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.10.773095",
+    "title": "Mapping the biogeography of bile acid metabolism in the gut with activity-based imaging",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-14",
+    "authors": "Zheng; Q.; Parasar; B.; Yatskar; N.; Kim; H.; Morales et al.",
+    "abstract": "Bile acids are oxidized sterol metabolites that play important roles in digestion, nutrient absorption, and receptor signaling. A limited number of primary bile acids produced in the liver are chemically diversified in the intestines by the gut microbiota into a vast, diverse pool of secondary bile acids. The critical gatekeeping microbial enzymes required for subsequent conversion of liver-derived bile acids into bacterially modified bile acids are bile salt hydrolases (BSHs), which are consequently thought to control the overall composition of the circulating bile acid pool within the host. Despite the importance of these gut bacterial enzymes, the localization of their sites of action within the intestines remains unknown due to a lack of tools to reveal this important spatiotemporal information. Identifying the biogeography of BSH activities in the gut will enable a functional understanding of specific microbes in controlling bile acid metabolism during health and disease. Here, we develop an activity-based imaging strategy termed Bile Salt Hydrolase-Activity Tagging and Localization Across Space (BSH-ATLAS) that leverages clickable probes and fluorescence in situ hybridization to visualize and identify BSH activities in cultured gut anaerobes and intact murine intestinal tissue. Using BSH-ATLAS, we mapped the biogeography of BSH activities in different regions of the intestines and identified BSH activities derived from specific bacterial taxa in their native environment. We envision that this technology will uncover mechanistic insights into the spatial organization of BSH-active microbes in the gut and functional relationships between BSH activities and host physiology.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发BSH-ATLAS活性成像策略，在小鼠肠道及培养厌氧菌中定位并识别BSH活性，绘制其肠道生物地理分布。",
+    "innovation": "开发结合可点击探针与荧光原位杂交的BSH-ATLAS活性成像策略，可可视化并识别BSH活性 | 在完整小鼠肠道组织中绘制BSH活性生物地理分布，并识别特定细菌类群的原位BSH活性",
+    "limitation": "未描述",
+    "study_object": "小鼠肠道组织及培养的肠道厌氧菌 + 基于活性的成像（点击探针与荧光原位杂交）",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.10.773095",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.1101/2024.11.07.622561",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.1101/2024.11.07.622561",
+    "title": "MOSAIC: A Pipeline for MicrobiOme Studies Analytical Integration and Correction",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-14",
+    "authors": "Fu; C.; Lu; J.; Zhao; N.; Ling; W.",
+    "abstract": "Background: Large-scale and consortium microbiome studies have enabled identification of reliable population-level biomedical signals, wherein integration is essential to eliminate unwanted variations between batches or studies while retaining biological signals. Many strategies, each with distinct assumptions, advantages, and limitations, have been adapted or developed for microbiome data. However, the optimal strategy for a given study remains uncertain and needs to be determined on a data-specific, case-by-case basis. Results: We present MicrobiOme Studies Analytical Integration and Correction (MOSAIC), a novel pipeline for convenient, fair, and comprehensive comparison of ten microbiome integration strategies, applicable to real-world data and to embedded simulations that mimic user-provided data. MOSAIC includes modules for pre-processing, integration, and evaluation, using metrics pertaining to common microbiome analyses, including alpha and beta diversity, phenotype prediction, and differential abundance analysis. Using MOSAIC, we benchmarked these strategies on four real-world studies and diverse simulations varying effect sizes, confounding, and data characteristics such as sample size, imbalance, and zero inflation. No strategy excelled in every aspect: the ConQuR family and ComBat-seq best balanced batch removal and condition signal retention in the scenarios investigated, MMUPHin preserved condition signals while controlling false discoveries, and DEBIAS-M was the only strategy to modestly improve prediction in simulations. Conclusion: MOSAIC systematizes data integration for large microbiome studies, enabling data-driven selection of an integration strategy suitable for each study and analytical objective. Our benchmarks underscore the value of such case-by-case evaluation and provide practical guidance for choosing among strategies.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "提出MOSAIC流程比较十种微生物组整合策略，并在四个真实研究及模拟中基准测试，显示无单一策略全面最优。",
+    "innovation": "提出MOSAIC流程，可公平、全面地比较十种微生物组整合策略，并适用于真实数据和嵌入模拟 | 集成预处理、整合与评估模块，评估涵盖alpha/beta多样性、表型预测和差异丰度分析 | 在四个真实研究和多种模拟场景中系统基准测试，为按研究目标选择整合策略提供实践指导",
+    "limitation": "无单一策略在所有评估方面均表现最优，最佳策略需根据具体研究和分析目标逐案评估",
+    "study_object": "微生物组研究数据（真实研究与模拟数据）；样本类型未描述；整合分析流程（测序技术未描述）",
+    "disease": "无",
+    "sample_size": "4个真实世界研究",
+    "ai_done": true,
+    "url": "https://doi.org/10.1101/2024.11.07.622561",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.11.773174",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.11.773174",
+    "title": "Age-Associated Gut Microbiota and Inflammatory Remodeling in Insulin-Like Growth Factor 1-Deficient Deaf Mice",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-14",
+    "authors": "Garcia-Montoya; C.; Beni-Ledesma; J.; Lopez; I. P.; Zubeldia; J. M.; Bernet et al.",
+    "abstract": "Insulin-like growth factor 1 (IGF-1) supports tissue maintenance and auditory function, and its circulating levels decline with age. We investigated whether congenital IGF-1 deficiency is associated with age-dependent alterations in gut microbial ecology and systemic inflammation. Wild-type (WT) and Igf1 knockout; (KO) littermates were studied at 3 and 12 months using auditory brainstem responses, faecal 16S rRNA sequencing, plasma IGF-1 measurements, multiplex protein profiling and RT-qPCR. KO mice exhibited growth restriction, undetectable plasma IGF-1 and early severe auditory dysfunction. Gut microbial community structure differed with genotype and age, with age-associated taxonomic changes including enrichment of Escherichia and Turicibacter and depletion of Alistipes in older KO mice. Plasma inflammatory profiles differed between genotypes, with early interferon-associated and chemotactic changes and broader immune dysregulation at 12 months, including alterations in IL-10 and IL-17A. These findings link congenital IGF-1 deficiency to gut microbial and inflammatory remodeling in a model of severe auditory dysfunction, identifying the microbiota-immune axis as a candidate for investigating age-associated sensory phenotypes under impaired somatotropic signaling.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "neuroscience"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "探讨先天性IGF-1缺乏小鼠年龄相关肠道菌群与炎症改变，发现菌群和炎症随基因型及年龄重塑，并关联严重听觉功能障碍。",
+    "innovation": "将先天性IGF-1缺乏与肠道微生物及炎症重塑相联系 | 发现基因型和年龄相关的肠道菌群分类变化 | 提出微生物群-免疫轴作为研究生长激素信号受损下年龄相关感觉表型的候选方向",
+    "limitation": "未描述",
+    "study_object": "小鼠（野生型与Igf1敲除同窝小鼠）/ 粪便、血浆 / 16S rRNA测序、多重蛋白检测、RT-qPCR",
+    "disease": "先天性IGF-1缺乏；生长受限；严重听觉功能障碍",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.11.773174",
+    "topic_hits": [
+      "16s rrna",
+      "microbial community",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.10.772877",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.10.772877",
+    "title": "The allelic architecture of the urban admixed Uruguayan population",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-14",
+    "authors": "Pereyra; S.; Brignoni; L.; Cappetta; M.; Magliano; J.; Sans et al.",
+    "abstract": "Admixed Latin American populations remain underrepresented in genomic reference resources, limiting characterization of ancestry, diversity, and rare functional variation in these groups. Here we used low-pass whole-genome sequencing with statistical imputation to characterize 50 unrelated Uruguayan individuals. Ancestry estimation using complementary methods confirmed a trihybrid structure in which European ancestry predominates but African and Native American contributions were supported by both ADMIXTURE and qpAdm. Patterns of nucleotide diversity and allele frequency point to a demographic history of population expansion following a founder bottleneck. Mean genomic FROH substantially exceeds historical estimates of genealogical inbreeding in Uruguay, consistent with autozygosity derived predominantly from the reduced effective population size of the founding colonial population rather than from recent recorded consanguinity. Analysis of allele-sharing with the 1000 Genomes reference panel showed that variant differentiation concentrates at the low end of the frequency spectrum, and 338 rare, predicted high-impact candidates among them were annotated against gnomAD and ClinVar. Together, these results underscore the value of genome-wide sequencing approaches for characterizing historically underrepresented, admixed populations and informing ancestry-aware disease-risk assessment and genetic counseling.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genomics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "采用低覆盖全基因组测序与统计填补分析50名乌拉圭无亲缘个体，解析混合祖源、遗传多样性及罕见功能变异。",
+    "innovation": "针对代表性不足的乌拉圭混合人群开展低覆盖全基因组测序与统计填补 | 结合ADMIXTURE和qpAdm确认三源祖源结构并分析等位基因共享 | 注释338个罕见预测高影响候选变异以支持祖源感知的疾病风险评估",
+    "limitation": "样本量较小（50名无亲缘个体），结论外推需谨慎",
+    "study_object": "人类/乌拉圭混合人群 + 未描述样本类型 + 低覆盖全基因组测序与统计填补",
+    "disease": "无",
+    "sample_size": "n=50名无亲缘乌拉圭个体",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.10.772877",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.13.773764",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.13.773764",
+    "title": "Quantitative dissection of feeding responses to microbial metabolites in Drosophila",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-14",
+    "authors": "Sajjadian; A.; Porter; R.; O'Brien; L.; Millington; J.; Huang et al.",
+    "abstract": "The gut microbiome transforms dietary inputs into metabolites that can influence host physiology and behavior, yet its role in shaping feeding decisions remains unclear. Here, we develop FRASSAY, a high-throughput assay that simultaneously quantifies food preference and consumption volume in individual Drosophila melanogaster, and use it to investigate feeding responses to microbe-derived organic acids. We find that flies distinguish among these compounds, exhibiting a structured preference hierarchy in which lactic acid is generally preferred over short-chain fatty acids. Antibiotic-mediated microbiome depletion substantially increased consumption volume while largely preserving relative taste preferences. Across the lifespan, feeding volume declined markedly with age, whereas taste preferences changed more modestly. These behavioral changes accompanied shifts in microbiome composition, and single-fly measurements within age cohorts revealed associations between microbial community composition and preference for specific metabolites. Together, these findings demonstrate that feeding preference and consumption volume are distinct behavioral responses differentially influenced by microbiome state. More broadly, they suggest that feeding decisions reflect not only the nutritional properties of available food but also the microbial communities residing within the host.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发FRASSAY同时量化单只果蝇食物偏好与摄食量，发现二者是受微生物组状态差异影响的不同行为反应。",
+    "innovation": "开发FRASSAY高通量测定，可同时量化单只果蝇的食物偏好和摄食量 | 揭示摄食偏好与摄食量是受微生物组状态差异影响的不同行为反应",
+    "limitation": "未描述",
+    "study_object": "果蝇（Drosophila melanogaster）+ 摄食行为与肠道微生物组 + FRASSAY高通量测定及微生物组组成分析",
+    "disease": "抗生素介导的微生物组耗竭；衰老",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.13.773764",
+    "topic_hits": [
+      "microbial communities",
+      "microbial community",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.11.773262",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.11.773262",
+    "title": "Chromosome-level genome assembly and new official gene set for themilkweed bug Oncopeltus fasciatus, an eco-evo-devo research model",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-14",
+    "authors": "Cunningham; C. B.; Poelchau; M. F.; Fein; I. V.; Panda; N.; Cooksey et al.",
+    "abstract": "The milkweed bug Oncopeltus fasciatus is a well-established research model for phytophagous true bugs (Hemiptera: Heteroptera), and more generally for hemimetabolous insects. Recent progress in tool development and resources supports functional investigations ranging from developmental genetics and molecular evolution to ecophysiological trade-offs. Yet, its genome and official gene set (OGS) have thus far been represented by a fragmented, draft-quality assembly. Here, we present a new chromosome-scale genome assembly ihOncFasc1.1, based on long read and Hi-C gDNA data, and accompanying gene set OGSv2.0, through rigorous integration of filtered automatic gene annotation and manual curation. We recover the expected seven autosomes and identify the X and Y sex chromosomes. All nine chromosomes include a hemipteran-specific telomere repeat variant, with potentially telomere-to-telomere assembly for six of these. Long-read sequencing also supports the assembly of previously undocumented tandem paralogues, likely capturing recent gene births. Gene curation confirms high levels of contiguity and synteny, including for large, multi-exonic loci as well as histone and hsp70 clusters. We also recover the complete mitochondrial genome and gene set, including confirmation of the mitochondrial translation code in this species. Altogether, we present a high-quality new genomic resource, supported by a dedicated genome browser hosted at the i5k Workspace@NAL, to foster ongoing research on this key insect species. We also discuss insights arising for tuning EGAPx annotations to hemipteran-specific genome features as well as both benefits and challenges of long read sequencing data, particularly for rapidly-evolving, tandemly clustered gene families.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genomics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "报道乳草蝽染色体级基因组组装及OGSv2.0，提升资源质量并支持生态演化发育研究。",
+    "innovation": "构建基于长读长和Hi-C的染色体级基因组ihOncFasc1.1及配套OGSv2.0 | 恢复7条常染色体和X/Y性染色体，并鉴定半翅目特异性端粒重复序列 | 组装此前未记录的串联旁系同源基因并恢复完整线粒体基因组 | 提供i5k Workspace@NAL专用基因组浏览器",
+    "limitation": "长读长测序对快速进化、串联成簇基因家族仍存在挑战 | 仅6条染色体可能实现端粒到端粒组装，并非全部确认",
+    "study_object": "乳草蝽（Oncopeltus fasciatus）基因组DNA + 长读长测序和Hi-C",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.11.773262",
+    "topic_hits": [
+      "genome assembly"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.11.773188",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.11.773188",
+    "title": "Exposure to BPA and/or PFOA disrupts human intestinal organoid homeostasis: focus on the protective capacity of a probiotic formulation",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-14",
+    "authors": "Giommi; C.; Lombo; M.; Santoni; C.; Giorgini; E.; Diaz et al.",
+    "abstract": "Background: Bisphenol A (BPA) and perfluorooctanoic acid (PFOA) are widespread environmental contaminants that may affect intestinal homeostasis, yet their effects on the human intestinal epithelium, particularly under combined exposure, remain poorly characterized. Here, we investigated the effects of BPA and PFOA, alone and in combination, in a human intestinal organoid model and evaluated the potential protective effects of the probiotic formulation SLAB51. Methods: Human intestinal organoids derived from non-pathological tissue were exposed to BPA and/or PFOA over a broad concentration range, with or without probiotic co-administration. Organoid morphometry and viability were assessed together with intestinal cell-type markers, proliferation, lipid alterations, and DNA damage and repair. An integrated morphometric, molecular, immunostaining and Fourier-transform infrared (FTIRI) spectroscopy approach was used to characterize the biological responses. Results: The exposure to BPA and PFOA singularly reduced organoid area over a broad concentration range, with non-monotonic responses that were not consistently associated with reduced viability or changes in the organoid composition in terms of the major intestinal cell populations. Ki-67 did not show significant alterations, suggesting that impaired proliferation alone does not account for the morphological changes. Both contaminants, individually and in combination, were associated with increased lipid peroxidation and lipid saturation. Furthermore, BPA and/or PFOA increased TUNEL-positive cells and PARP1 levels, indicating enhanced DNA damage and activation of DNA damage-response pathways. Probiotic administration attenuated several of these alterations, including contaminants-induced changes in organoid area, lipid homeostasis and DNA fragmentation. Conclusions: These findings demonstrate that BPA and PFOA, both alone or in combination, can disrupt multiple aspects of human intestinal epithelial homeostasis in a physiologically relevant human 3D model, including morphometry, lipid homeostasis and genomic stability. The results further provide initial evidence that probiotic co-administration may protect against contaminant-induced intestinal toxicity. Human intestinal organoids may therefore represent a valuable platform for investigating environmental exposures toxicity and potential microbiota-based strategies against these effects.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "pharmacology and toxicology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "利用人肠道类器官评估BPA和/或PFOA对肠上皮稳态的影响及益生菌SLAB51的保护作用。",
+    "innovation": "在人肠道类器官模型中评估BPA与PFOA单独及联合暴露对肠上皮稳态的影响 | 整合形态测量、分子、免疫染色和FTIRI光谱表征生物响应 | 提供益生菌SLAB51减轻污染物诱导肠道毒性的初步证据",
+    "limitation": "益生菌保护作用仅为初步证据，仍需进一步验证",
+    "study_object": "人非病理组织来源肠道类器官；环境污染物BPA和/或PFOA暴露及益生菌SLAB51干预；形态测量、分子、免疫染色和FTIRI光谱技术",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.11.773188",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.13.773775",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.13.773775",
+    "title": "Genome-resolved metagenomics attributes gut resistome expansion after hematopoietic cell transplantation to a narrow set of bacterial hosts",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-14",
+    "authors": "Lim; P.; Zhao; L.; Sorgen; A. A.; Ajulo; S.; Hill et al.",
+    "abstract": "Read-based resistome profiling quantifies antimicrobial resistance genes (ARGs) without identifying the organisms that carry them. We assembled metagenome-assembled genomes using 436 longitudinal stool samples from 84 adults undergoing autologous or allogeneic hematopoietic cell transplantation (HCT) at two centers, built a genome database for each patient, and profiled every sample against that patients own database, assigning each ARG to a microbial host genome. Taxonomic -diversity fell after transplant and recovered after day 60, while ARG -diversity declined only transiently; taxonomic and resistome composition shifted away from baseline, no longer differing significantly by day 90 and day 60 respectively. Patients accumulating more new gene-order pairings (\"high-acquirers\") were disproportionately allogeneic recipients with longer antibiotic exposure and carried fewer taxa but a more diverse resistome relative to \"low-acquirers\". Determinants enriched after intravenous vancomycin or anaerobically active {beta}-lactam exposure were predominantly intrinsic enterococcal genes whose coverage tracked host genome coverage and expansion, together with liaR and liaS substitutions in Enterococcus faecium associated with daptomycin non-susceptibility. All nine liaR/liaS substitution carriers were treated at one center and eight shared a single E. faecium lineage at [&ge;] 99.71% average nucleotide identity. The exception to host-linked expansion was msr(D), spread across 11 Streptococcus species and co-detected with mef(A) in the same host at near-equimolar coverage, consistent with a mobile MEGA-type element. Among determinants recoverable by genome-resolved binning, post-transplant resistome changes principally reflected expansion of resistant lineages rather than movement of genes between hosts.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "84例HCT患者436份粪便的基因组解析宏基因组分析显示，将耐药基因定位至宿主后，移植后耐药组扩张主要源于少数耐药谱系扩增。",
+    "innovation": "构建每位患者个体化基因组数据库并将耐药基因定位至微生物宿主基因组 | 发现移植后耐药组变化主要反映耐药谱系扩增而非基因跨宿主转移 | 发现msr(D)跨11种链球菌并与mef(A)共检出，提示可移动MEGA型元件",
+    "limitation": "仅限基因组解析分箱可回收的耐药决定簇",
+    "study_object": "成人造血干细胞移植患者 + 纵向粪便样本 + 基因组解析宏基因组（MAG组装）",
+    "disease": "造血干细胞移植（自体或异基因）",
+    "sample_size": "84例成人（436份纵向粪便样本，两中心）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.13.773775",
+    "topic_hits": [
+      "antimicrobial resistance",
+      "args?\\b",
+      "binning",
+      "metagenom\\w*",
+      "metagenome-assembled",
+      "resistome"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.10.772972",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.10.772972",
+    "title": "Paleogenomic evidence of bacterial pathogen infections in Mexico following European Colonization",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-14",
+    "authors": "Carrillo-Olivas; L.; Perez-Alvarado; I. D.; Roca-Rada; X.; Jimenez-Sotelo; M.; Bustamante-Lira et al.",
+    "abstract": "European colonization altered the American disease landscape, yet genomic traits of introduced pathogens remain poorly characterized. We analyzed the genomes and metagenomes of 95 individuals from colonial-period epidemic and non-epidemic contexts from Mexico City, uncovering a suite of bacterial infections and an ancestry-biased pathogen distribution. Pathogens with the genetic potential to cause systemic infections, including S. enterica, S. pneumoniae and S. pyogenes, concentrated among one African and non-admixed Indigenous individuals, whereas periodontal ''Red Complex'' bacteria were ubiquitous across ancestries. We identify new introductions for S. pneumoniae, T. denticola, and P. gingivalis and reveal typhoidal/non-typhoidal S. enterica co-circulation. Our findings suggest that colonization created social structures that disproportionately affected the health of Indigenous peoples, offering a historical framework for understanding the emergence of health disparities in colonized societies.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genomics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "分析墨西哥殖民时期95人的基因组与宏基因组，揭示细菌感染及祖先偏向性病原分布，提示殖民社会结构加剧原住民健康不平等。",
+    "innovation": "揭示殖民时期病原感染的祖先偏向性分布 | 识别肺炎链球菌、齿垢密螺旋体、牙龈卟啉单胞菌的新引入及伤寒/非伤寒沙门氏菌共循环",
+    "limitation": "未描述",
+    "study_object": "殖民时期墨西哥城人类个体样本 + 基因组与宏基因组",
+    "disease": "细菌感染；牙周“红复合体”细菌感染",
+    "sample_size": "n=95",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.10.772972",
+    "topic_hits": [
+      "metagenom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.12.773517",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.12.773517",
+    "title": "Programmable co-transcriptional regulators of gene expression",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-14",
+    "authors": "Robson; J. M.; Jafarbeglou; F.; Aragon; C. C.; Chen; R.; Dunlop et al.",
+    "abstract": "Existing RNA-based transcriptional regulators have strict sequence recognition requirements that severely limit their use in RNA sensing. Here, we introduce SIESTA (Sequence-Independent Enhanced Synthetic Transcriptional Attenuator) and FIESTA (Fully Independent Engineered Synthetic Transcriptional Activator), a pair of complementary RNA devices that repress and activate transcription in response to a target RNA of choice, without requiring regulatory proteins. A pooled screen of 2000 orthogonal sequence and structural SIESTA and FIESTA variants shows that both architectures function across four natural terminator scaffolds, and a 24-member panel of individually characterized SIESTAs and FIESTAs show crosstalk below 10% of the cognate response. Thermodynamic and kinetic folding simulations indicate that folding kinetics, in addition to equilibrium free energy, are associated with SIESTA and FIESTA performance, which informs their design. We show that SIESTAs and FIESTAs compute multi-input logic entirely in RNA and that closed-loop negative-autoregulatory attenuators generate autonomous, protein-free, stochastic pulsatile dynamics. We finally demonstrate that SIESTAs and FIESTAs can be forward-engineered against a clinically relevant antibiotic resistance transcript to create target RNA-dependent kill switches that eliminate resistant bacteria through conjugative delivery. Together, SIESTAs and FIESTAs are a readily programmable, modular, and kinetically informed co-transcriptional platform that enables RNA-level logic, feedback dynamics, and programmable antimicrobial killing.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "synthetic biology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发不依赖蛋白的RNA共转录调控器SIESTA/FIESTA，经筛选模拟验证可感应目标RNA并实现逻辑运算和抗菌杀灭。",
+    "innovation": "不依赖调控蛋白、可响应任选目标RNA的SIESTA/FIESTA互补RNA装置 | 2000个正交变体混合筛选及24成员面板显示低串扰，并覆盖4种天然终止子支架 | 折叠动力学模拟指导设计，实现RNA逻辑运算、自主脉动动态和靶向耐药菌的杀灭开关",
+    "limitation": "未描述",
+    "study_object": "耐药细菌 + 合成RNA调控装置 + 混合筛选、折叠模拟与共转录调控",
+    "disease": "抗生素耐药",
+    "sample_size": "2000个正交变体混合筛选；24个单独表征成员",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.12.773517",
+    "topic_hits": [
+      "antibiotic resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.11.772577",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.11.772577",
+    "title": "SRPK governs hierarchical and directional post-translational modulation of Fragile-X Related protein function",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-14",
+    "authors": "Czapnik; P. J.; Liczmanska; M.; Sovakova; M.; Hogg; E. K.; Brown et al.",
+    "abstract": "Intellectual disabilities (ID) are common neurodevelopmental disorders characterised by defective cognitive and adaptive capability. A major cause of ID is dysregulation ofsignalling pathways that modulate neuronal transcription and translation. Here, we uncover a novel pathway in which Ser-Arg Protein Kinase (SRPK) directly phosphorylates the C-terminus of FXR2, a member of the Fragile-X Related RNA binding protein family that is mutated in Fragile-X Syndrome and regulates translation in neurons. Quantitative interactomics reveals a major role for SRPK in modulating recruitment of signalling complexes to FXR2, including Casein Kinase 2. SRPK phosphorylation of FXR2 at basophilic motifs blocks CK2 recruitment, preventing phosphorylation of acidophilic motifs and FXR2 methylation. This in turn creates an electrostatic switch by which SRPK promotes FXR2 mRNA binding. Our results therefore reveal a C-terminal regulatory hub from which SRPK governs FXR2 protein:protein interactions and post-translational regulation of function. Furthermore, these data suggest strategies by which FXR protein function can be directionally modulated using protein kinase inhibitors, which may have utility in treating Fragile-X Syndrome.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "neuroscience"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "定量互作组学揭示SRPK磷酸化FXR2 C端、阻断CK2招募并促进mRNA结合，提示脆性X综合征干预策略。",
+    "innovation": "揭示SRPK直接磷酸化FXR2 C端的新通路 | 定量互作组学发现SRPK调控信号复合物（含CK2）招募 | 提出静电开关机制解释SRPK促进FXR2 mRNA结合",
+    "limitation": "未描述",
+    "study_object": "神经元FXR2蛋白 + 未描述样本类型 + 定量互作组学",
+    "disease": "智力障碍；脆性X综合征",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.11.772577",
+    "topic_hits": [
+      "args?\\b"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.11.773318",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.11.773318",
+    "title": "Nuclear genome assembly and comparative genomics of Tetraedron caudatum (Hydrodictyaceae, Chlorophyceae)",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-14",
+    "authors": "Xiao; Y.; Liu; Q.; Liu; M.; Le; Z.; Chen et al.",
+    "abstract": "etraedron caudatum (Sphaeropleales, Chlorophyceae) is a unicellular freshwater green alga of the Hydrodictyaceae, a family encompassing diverse cellular and coenobial morphologies. We present the first draft nuclear genome assembly of T. caudatum SAG 23.81, generated using Oxford Nanopore and Illumina sequencing. The 154,078,621 bp assembly comprises 89 contigs, with a contig N50 of 3.08 Mb. This genome provides a reference for comparative genomic, phylogenetic, and evolutionary studies of Hydrodictyaceae.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genomics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "首次利用纳米孔与Illumina测序组装尾四角藻核基因组草图，为绿藻科比较与进化研究提供参考。",
+    "innovation": "首次发布Tetraedron caudatum SAG 23.81的核基因组草图组装 | 结合Oxford Nanopore与Illumina测序获得154,078,621 bp、89 contigs的组装 | 为Hydrodictyaceae比较基因组、系统发育和进化研究提供参考",
+    "limitation": "仅为核基因组草图（draft），非完整基因组 | 未描述",
+    "study_object": "淡水单细胞绿藻Tetraedron caudatum SAG 23.81 + 核基因组DNA + Oxford Nanopore与Illumina测序",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.11.773318",
+    "topic_hits": [
+      "genome assembly"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.11.773342",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.11.773342",
+    "title": "Restore Intestinal Vitamin D Receptor to Slow Down Progression of Amyotrophic Lateral Sclerosis",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-14",
+    "authors": "Zhang; Y.; Jiang; Q.; Walton; E. I.; Xia; Y.; Sun et al.",
+    "abstract": "Amyotrophic lateral sclerosis (ALS) is a progressive neurodegenerative disease. Vitamin D deficiency is associated with a higher risk of ALS. Vitamin D/vitamin D receptor (VDR) play critical roles in regulating microbiome, barrier function, and innate immunity. However, the role of intestinal VDR in the development of ALS is unknown. Here, we test our hypothesis that enhancing intestinal epithelial VDR might contribute to delayed ALS progression. SOD1G93A and TDP43 mice were used to test intestinal VDR expression during ALS progression via Western blots (WB), real-time PCR, and IHC staining. We then treated mice with sodium butyrate or probiotics, known for their therapeutic roles in intestinal inflammation and dysbiosis, to investigate the correlation of intestinal VDR with ALS progression. Before ALS onset, 2-month-old SOD1G93A mice already had significantly lower expression of intestinal VDR. At the molecular level, VDR target gene Claudin-5 and lysosome were reduced in SOD1G93A mice. At 4-month-old mice, a late stage of ALS, intestinal VDR, Claudin-5, and Lysosome were further decreased. SOD1G93A mice with butyrate treatment showed increased intestinal epithelial VDR. The TDP43 mice also had significantly lower intestinal VDR, Claudin-5, and lysosome. TDP43 mice with butyrate or probiotic VSL#3 treatment showed increased the expression of intestinal VDR, Claudin-5, and lysosome. The enhanced VDR was correlated with longer rotarod test time, indicating enhanced muscle function. We have demonstrated a novel link between intestinal VDR and ALS progression. Our study provides a potential therapeutic strategy and mechanism by enhancing VDR expression to treat ALS through a gut-microbiome-neuron axis.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "neuroscience"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究肠道维生素D受体在ALS进展中的作用，并评估丁酸盐或益生菌提升VDR能否延缓病程。",
+    "innovation": "证实肠道VDR表达下降与ALS进展相关的新联系 | 提出通过肠道菌群-神经元轴增强VDR治疗ALS的潜在策略",
+    "limitation": "未描述",
+    "study_object": "小鼠（SOD1G93A、TDP43） + 肠道组织/肠上皮 + 蛋白印迹、实时定量PCR、免疫组化及丁酸盐/益生菌干预",
+    "disease": "肌萎缩侧索硬化（ALS）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.11.773342",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.13.773750",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.13.773750",
+    "title": "The contact-dependent growth inhibition locus cdiBAI contributes to UPEC survival during prolonged ampicillin exposure in a bladder epithelial infection model",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-14",
+    "authors": "Obrebski; M.; Czarnecki; J.; Kiełkiewicz; R.; Piwowarski; J. P.; Rownicki et al.",
+    "abstract": "Uropathogenic Escherichia coli (UPEC) can persist within bladder epithelial cells despite antibiotic treatment, providing a potential source of recurrent urinary tract infections. Contact-dependent growth inhibition (CDI) promotes antibiotic persistence in bacterial cultures, but its contribution to UPEC survival under antibiotic pressure in the epithelial environment remains unclear. Here, we show that CDI contributes to intracellular UPEC recovery after prolonged ampicillin exposure in a T24 bladder epithelial infection model. Deletion of the CDI locus in UPEC 536 reduced intracellular bacterial recovery by approximately 27% across three independent experiments, and plasmid-based complementation restored recovery. This phenotype occurred in strains with comparable planktonic growth kinetics and identical ampicillin susceptibility, without evidence of stable resistance among recovered bacteria. Fluorescence imaging confirmed renewed reporter expression after ampicillin withdrawal, and longitudinal monitoring of both WT and {Delta}CDI revealed heterogeneous kinetics of regrowth. Differences in bacterial transcript levels were most pronounced immediately after antibiotic withdrawal: wild-type-infected monolayers contained higher 16S rRNA-normalized murA, ftsZ, rpoD, and lon transcript levels than mutant-infected monolayers. These differences largely disappeared by 4 h, while cdiA transcript abundance in wild type declined during recovery. CDI status was also associated with differences in extracellular IL-8 accumulation during a compartment-and phase-dependent epithelial response. These findings extend the role of CDI from culture-based antibiotic persistence to UPEC survival under prolonged antibiotic pressure in an epithelial infection model, providing a basis for investigating bacterial interaction systems in host-associated reservoirs relevant to recurrent urinary tract infections.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究CDI是否促进UPEC在T24膀胱上皮感染模型中长期氨苄西林暴露后的胞内恢复，发现cdiBAI缺失降低恢复且互补可恢复。",
+    "innovation": "证明CDI促进UPEC在T24膀胱上皮感染模型中长期氨苄西林暴露后的胞内恢复 | 通过缺失与质粒互补验证cdiBAI的作用 | 揭示CDI状态与恢复期细菌转录及上皮IL-8反应差异相关",
+    "limitation": "仅基于T24膀胱上皮细胞感染模型，未提供体内验证",
+    "study_object": "人T24膀胱上皮细胞感染模型中的尿路致病性大肠杆菌（UPEC 536），结合基因缺失/互补、荧光成像和转录水平分析",
+    "disease": "复发性尿路感染",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.13.773750",
+    "topic_hits": [
+      "16s rrna"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.12.773516",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.12.773516",
+    "title": "Density-dependent activation of the sedentary chromosomal integron drives phage defense in Vibrio cholerae",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-14",
+    "authors": "Kibby; E.; Seed; K.",
+    "abstract": "Bacteria have evolved hundreds of defenses to protect themselves from viruses (phages), yet the factors regulating defense system expression in native contexts remain largely unknown. In the human pathogen Vibrio cholerae, many defenses reside in the sedentary chromosomal integron (SCI), which is traditionally viewed as a transcriptionally silent gene reservoir whose cassettes are expressed only when positioned near the active cassette promoter, despite cassette order being highly stable across pandemic isolates. Here, we show that V. cholerae employs quorum sensing to activate SCI expression at high cell density, conferring enhanced phage defense without cassette shuffling. Transcriptomic profiling and transcription start site mapping reveal widespread density-dependent upregulation driven by numerous internal SCI promoters. This density-dependent activation extends to contemporary clinical isolates, and leveraging low-cell-density host strains improves phage detection from patient stool samples. Together, our findings reveal how V. cholerae dynamically harnesses its native SCI defense repertoire to counter phages.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究揭示霍乱弧菌通过群体感应在高细胞密度激活染色体整合子表达，增强噬菌体防御且无需盒重排。",
+    "innovation": "发现群体感应在高细胞密度激活SCI表达并增强噬菌体防御，且不依赖盒重排 | 揭示多个SCI内部启动子驱动广泛的密度依赖性上调 | 利用低细胞密度宿主菌提高患者粪便样本的噬菌体检测能力",
+    "limitation": "未描述",
+    "study_object": "人类病原霍乱弧菌（临床分离株及患者粪便样本）+ 转录组分析与转录起始位点定位",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.12.773516",
+    "topic_hits": [
+      "integron"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.10.772643",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.10.772643",
+    "title": "A gut-bladder axis primes bladder complement responses exploited by uropathogenic E. coli",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-14",
+    "authors": "Olson; B. S.; Qian; X.; Peng; Y.; Zhang; L.; Puri et al.",
+    "abstract": "Approximately 50-60% of women will experience a urinary tract infection (UTI) in their lifetime, yet host determinants of susceptibility remain poorly defined. We show a microbiota-dependent gut-bladder axis regulates bladder complement expression and is hijacked by uropathogenic E. coli (UPEC) during UTI pathogenesis. Compared to germ-free (GF) mice, microbiota colonized animals exhibited increased UPEC burden, intracellular bacterial community (IBC) formation, and uroepithelial exfoliation during infection. Single-cell RNA sequencing, flow cytometry, and 3D-imaging in gnotobiotic mice, with bladder organoid studies identified complement C3 as a microbiota-induced bladder factor that promotes UPEC invasion and IBC formation. Human microbiotas, stratified by C3-inducing capacity, conferred differential susceptibility to UPEC infection when transplanted into GF mice, demonstrating that gut microbial composition determines bladder complement activity that can be exploited by bacteria in a distal organ.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究揭示肠道微生物群经肠-膀胱轴调控膀胱补体C3表达，促进尿路致病性大肠杆菌感染，人菌群组成决定易感性。",
+    "innovation": "揭示微生物群依赖的肠-膀胱轴调控膀胱补体表达并被尿路致病性大肠杆菌劫持 | 鉴定补体C3为微生物诱导的膀胱因子，可促进细菌侵袭和细胞内细菌群落形成 | 按C3诱导能力分层的人肠道微生物群移植显示对尿路感染易感性的差异",
+    "limitation": "未描述",
+    "study_object": "小鼠（无菌/定植）及人源微生物群移植模型 + 膀胱组织与膀胱类器官 + 单细胞转录组测序、流式细胞术、三维成像",
+    "disease": "尿路感染",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.10.772643",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.07.10.737016",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.07.10.737016",
+    "title": "elDORS: An elevated Database Of RNA Sequences",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-14",
+    "authors": "Dutta; N.; Vicens; Q.",
+    "abstract": "Massive, integrated sequence databases have revolutionized computational protein structure prediction, underscoring the value of similarly consolidated, large-scale repositories for advancing RNA modeling. To bridge this gap, we present elDORS (elevated Database Of RNA Sequences), a comprehensive repository integrating diverse genomic, transcriptomic, and metagenomic sequence data. We engineered an 80% sequence-identity clustered release optimized for seamless integration with established multiple sequence alignment pipelines, including rMSA and RNAcmap3. Systematic benchmarking across diverse RNA targets shows that elDORS-augmented workflows match or exceed legacy databases in alignment depth while preserving base-pairing covariation, effectively rescuing shallow-MSA targets from sequence retrieval failures. elDORS and its raw master dataset are freely available on the AWS Open Data Registry (https://registry.opendata.aws/eldors_v1/) to empower homology searches, RNA language model training, prediction of RNA structure and properties, and other downstream tasks.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "构建整合基因组、转录组和宏基因组RNA序列的elDORS数据库，并基准测试显示其可提升RNA多序列比对深度与检索效果。",
+    "innovation": "整合多类组学RNA序列构建elDORS综合数据库 | 采用80%序列一致性聚类发布并兼容rMSA、RNAcmap3等比对流程 | 基准测试显示可挽救浅层MSA靶标的序列检索失败",
+    "limitation": "未描述",
+    "study_object": "未描述宿主/环境；整合基因组、转录组和宏基因组RNA序列数据；数据库构建与多序列比对基准测试",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.07.10.737016",
+    "topic_hits": [
+      "metagenom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.11.773385",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.11.773385",
+    "title": "empiROAR: a next-generation toolkit for biobank-scale genetic studies",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-15",
+    "authors": "Jakubosky; D.; Avila; R.; Bartell; E.; Romer; Z.; Stepanovich et al.",
+    "abstract": "Large-scale biobanks offer unprecedented opportunities for genetic discovery and therapeutic target identification. However, as their size and diversity increase, so do computational costs. Biobank-scale genome-wide association studies (GWAS) must account for population structure, relatedness and case-control imbalance, while multi-ancestry studies require ancestry-stratified GWAS and meta-analysis across populations, often in pay-for-use cloud environments. Here, we introduce empiROAR, an open-source toolkit integrating genetic data processing, whole-genome regression, ancestry-stratified GWAS and meta-analysis. empiROAR's unified architecture leverages ROAR, a highly-compressed format encoding genotypes as Roaring bitmaps, optimized for cloud streaming and sparse operations. With performance that substantially exceeds state-of-the-art tools across common genetic operations and association testing, empiROAR enables ancestry-stratified GWAS and meta-analysis in a single pass. We apply empiROAR to whole-genome sequencing data from 504,425 All of Us participants, performing ancestry-stratified GWAS and meta-analysis across 4,189 binary traits, and generating over one trillion associations at less than one-twentieth the cost of comparable analyses.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发开源工具empiROAR，整合基因数据处理、全基因组回归及按祖先分层GWAS与荟萃分析，并在50万参与者中验证高效低成本。",
+    "innovation": "采用将基因型编码为Roaring bitmaps的高压缩ROAR格式，优化云端流式与稀疏操作 | 单次运行即可完成按祖先分层GWAS和荟萃分析 | 在超大规模样本中生成超万亿关联且成本低于同类分析二十分之一",
+    "limitation": "未描述",
+    "study_object": "人类 + 全基因组测序数据 + 生物样本库规模遗传关联分析（GWAS/荟萃分析）",
+    "disease": "无",
+    "sample_size": "504,425名All of Us参与者",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.11.773385",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  }
+]
