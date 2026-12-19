@@ -1,153 +1,132 @@
-2026-12-18 20:00:02 [INFO] ▶ 开始每日更新...
-2026-12-18 20:00:02 [INFO] ===== 开始每日更新 2026-12-18 =====
-2026-12-18 20:00:02 [INFO] 需要补全 PubMed 数据: ['2026-12-18']
-2026-12-18 20:00:02 [INFO] 
+2026-12-19 20:00:03 [INFO] ▶ 开始每日更新...
+2026-12-19 20:00:03 [INFO] ===== 开始每日更新 2026-12-19 =====
+2026-12-19 20:00:03 [INFO] 需要补全 PubMed 数据: ['2026-12-19']
+2026-12-19 20:00:03 [INFO] 
 ==================================================
-抓取 PubMed 2026-12-18
+抓取 PubMed 2026-12-19
 ==================================================
-2026-12-18 20:00:04 [INFO] 已加载期刊过滤表: 1016 个期刊（IF>=5 + JCR Q1/Q2 + 中科院1/2区，来自 journal_info.tsv）
-2026-12-18 20:00:04 [INFO] 已有 5501 篇文献记录，不再重复检索
-2026-12-18 20:00:04 [INFO] 正在搜索 2026/12/18 的新论文...
-2026-12-18 20:00:06 [INFO] 搜索到 5 篇 PMID
-2026-12-18 20:00:06 [INFO]   其中新增 5 篇（过滤已有 0 篇）
-2026-12-18 20:00:09 [INFO]   内容过滤: 排除 0 篇，保留 5 篇
-2026-12-18 20:00:09 [INFO]   期刊过滤: 排除 5 篇，保留 0 篇
-2026-12-18 20:00:09 [INFO] 
-2026-12-18 20:00:09 [INFO] ================================================================================
-2026-12-18 20:00:09 [INFO]   📋 本次搜索论文汇总（共 5 篇）
-2026-12-18 20:00:09 [INFO] ================================================================================
-2026-12-18 20:00:09 [INFO]   📵 期刊过滤排除 (5 篇):
-2026-12-18 20:00:09 [INFO]     [1] PMID 43207571 | International journal of environmental health research
-2026-12-18 20:00:09 [INFO]         Environmental reservoirs and high-risk clones of Pseudomonas aeruginosa: genomic adaptation, antimicrobial resistance evolution, and clinical transmission.
-2026-12-18 20:00:09 [INFO]         原因: 期刊不在 journal_info.tsv 中: International journal of environmental health research
-2026-12-18 20:00:09 [INFO]     [2] PMID 43107668 | Functional plant biology : FPB
-2026-12-18 20:00:09 [INFO]         Micro- and nanoplastics in agricultural soils: impacts on soil functions, microbial dynamics, and plant health.
-2026-12-18 20:00:09 [INFO]         原因: 期刊不在 journal_info.tsv 中: Functional plant biology : FPB
-2026-12-18 20:00:09 [INFO]     [3] PMID 43044065 | ACS chemical biology
-2026-12-18 20:00:09 [INFO]         Inhibitors of Gut Bacterial l-Dopa Decarboxylation with Reduced Susceptibility to Host Metabolism.
-2026-12-18 20:00:09 [INFO]         原因: 期刊不在 journal_info.tsv 中: ACS chemical biology
-2026-12-18 20:00:09 [INFO]     [4] PMID 43142685 | ACS chemical biology
-2026-12-18 20:00:09 [INFO]         Improving Anti-vancomycin Resistance Activity of Class I Lasso Peptides by Natural Diversity-Inspired Engineering.
-2026-12-18 20:00:09 [INFO]         原因: 期刊不在 journal_info.tsv 中: ACS chemical biology
-2026-12-18 20:00:09 [INFO]     [5] PMID 43207634 | Critical reviews in food science and nutrition
-2026-12-18 20:00:09 [INFO]         Recrystallized starch: preparation strategies, multiscale structural analysis and in vivo digestive evaluation.
-2026-12-18 20:00:09 [INFO]         原因: 期刊不在 journal_info.tsv 中: Critical reviews in food science and nutrition
-2026-12-18 20:00:09 [INFO] ================================================================================
-2026-12-18 20:00:09 [INFO] 
-2026-12-18 20:00:10 [INFO] 今日无新增论文
-2026-12-18 20:00:10 [INFO] 
+2026-12-19 20:00:05 [INFO] 已加载期刊过滤表: 1016 个期刊（IF>=5 + JCR Q1/Q2 + 中科院1/2区，来自 journal_info.tsv）
+2026-12-19 20:00:05 [INFO] 已有 5505 篇文献记录，不再重复检索
+2026-12-19 20:00:05 [INFO] 正在搜索 2026/12/19 的新论文...
+2026-12-19 20:00:07 [INFO] 搜索到 1 篇 PMID
+2026-12-19 20:00:07 [INFO]   其中新增 1 篇（过滤已有 0 篇）
+2026-12-19 20:00:09 [INFO]   内容过滤: 排除 0 篇，保留 1 篇
+2026-12-19 20:00:09 [INFO]   期刊过滤: 排除 1 篇，保留 0 篇
+2026-12-19 20:00:09 [INFO] 
+2026-12-19 20:00:09 [INFO] ================================================================================
+2026-12-19 20:00:09 [INFO]   📋 本次搜索论文汇总（共 1 篇）
+2026-12-19 20:00:09 [INFO] ================================================================================
+2026-12-19 20:00:09 [INFO]   📵 期刊过滤排除 (1 篇):
+2026-12-19 20:00:09 [INFO]     [1] PMID 43212321 | European journal of clinical microbiology & infectious diseases : official publication of the European Society of Clinical Microbiology
+2026-12-19 20:00:09 [INFO]         Bacterial recovery and antimicrobial resistance phenotypes in pediatric sputum cultures: an eight-year retrospective laboratory study.
+2026-12-19 20:00:09 [INFO]         原因: 期刊不在 journal_info.tsv 中: European journal of clinical microbiology & infectious diseases : official publication of the European Society of Clinical Microbiology
+2026-12-19 20:00:09 [INFO] ================================================================================
+2026-12-19 20:00:09 [INFO] 
+2026-12-19 20:00:10 [INFO] 今日无新增论文
+2026-12-19 20:00:10 [INFO] 
 ==================================================
 期刊与预印本抓取
 ==================================================
-2026-12-18 20:00:10 [INFO] 期刊 13 本 / ISSN 23 个，窗口 2026-12-16 ~ 2026-12-18
-2026-12-18 20:00:10 [INFO] Europe PMC ISSN 批次 1: 0017-5749 ... 2058-5276
-2026-12-18 20:00:23 [ERROR] OpenAlex 批次失败: 请求失败 https://api.openalex.org/works?filter=primary_location.source.issn%3A0017-5749%7C0028-0836%7C0036-8075%7C0092-8674%7C1061-4036%7C1087-0156%7C1095-9203%7C1097-4172%7C1465-6906%7C1468-3288%7C1474-760X%7C1476-4687%7C1546-1696%7C1546-1718%7C1548-7091%7C1548-7105%7C1931-3128%7C1934-6069%7C1949-0976%7C1949-0984%7C2041-1723%7C2049-2618%7C2058-5276%2Cfrom_publication_date%3A2026-12-16%2Cto_publication_date%3A2026-12-18%2Ctype%3Aarticle%7Creview&sort=publication_date%3Adesc&per-page=200&cursor=IlsxNzk3Mzc5MjAwMDAwLCAnLUluZmluaXR5JywgMCwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1c3MjUyNTgxNDc5J10i&select=id%2Cdoi%2Cids%2Ctitle%2Cpublication_date%2Ctype%2Cprimary_location%2Cabstract_inverted_index%2Cauthorships&mailto=yinhm17%40126.com: HTTP Error 401: Unauthorized
-2026-12-18 20:00:23 [INFO] 统计: {'epmc': 62, 'openalex': 200, 'topic_skip': 242, 'excluded': 3, 'existing': 6, 'wrong_journal': 0} | 主题命中待入库 8 篇
-2026-12-18 20:00:23 [INFO] 写入 2026-12-18.json: 新增 8 篇（本地去重后）
-2026-12-18 20:00:23 [INFO] 预印本窗口 2026-12-16 ~ 2026-12-18，servers=['biorxiv', 'medrxiv']，categories=[]
-2026-12-18 20:00:23 [INFO]   biorxiv
-2026-12-18 20:11:12 [INFO]   medrxiv
-2026-12-18 20:11:49 [INFO] 统计: {'seen': 921, 'topic_skip': 854, 'existing': 32, 'excluded': 12, 'published_dup': 0} | 主题命中 23 篇
-2026-12-18 20:11:49 [INFO] 写入 2026-12-18.json: 新增 23 篇（本地去重后）
-2026-12-18 20:11:49 [INFO] 
+2026-12-19 20:00:10 [INFO] 期刊 13 本 / ISSN 23 个，窗口 2026-12-17 ~ 2026-12-19
+2026-12-19 20:00:10 [INFO] Europe PMC ISSN 批次 1: 0017-5749 ... 2058-5276
+2026-12-19 20:04:03 [INFO] 统计: {'epmc': 50, 'openalex': 188, 'topic_skip': 224, 'excluded': 1, 'existing': 8, 'wrong_journal': 0} | 主题命中待入库 4 篇
+2026-12-19 20:04:03 [INFO] 写入 2026-12-19.json: 新增 4 篇（本地去重后）
+2026-12-19 20:04:03 [INFO] 预印本窗口 2026-12-17 ~ 2026-12-19，servers=['biorxiv', 'medrxiv']，categories=[]
+2026-12-19 20:04:03 [INFO]   biorxiv
+2026-12-19 20:07:11 [INFO]   medrxiv
+2026-12-19 20:07:42 [INFO] 统计: {'seen': 811, 'topic_skip': 763, 'existing': 18, 'excluded': 11, 'published_dup': 0} | 主题命中 19 篇
+2026-12-19 20:07:42 [INFO] 写入 2026-12-19.json: 新增 19 篇（本地去重后）
+2026-12-19 20:07:42 [INFO] 
 ==================================================
-处理 2026-12-18：主题分类 + AI 摘要
+处理 2026-12-19：主题分类 + AI 摘要
 ==================================================
-2026-12-18 20:11:49 [INFO] 待处理记录 31 篇（source=daily, date=2026-12-18)
-2026-12-18 20:11:49 [INFO] 共 31 篇：复用 0 篇，规则排除 4 篇，待 LLM 27 篇
-2026-12-18 20:11:49 [INFO] LLM 批次数 3，并发 4，模型 deepseek-chat
-2026-12-18 20:11:52 [INFO] 进度 3/3 批，已完成 31 篇
-2026-12-18 20:11:52 [INFO] 分类分布: {'non_medical': 11, 'medical': 13, 'bioinformatics_method': 7}
-2026-12-18 20:11:52 [INFO] 决策: {'exclude': 11, 'keep': 20} | 低置信度 1 | LLM失败 0 | 人工覆盖 0
-2026-12-18 20:11:52 [INFO] 排除样例（前 11 条）:
-2026-12-18 20:11:52 [INFO]   doi:10.1186/s40168-026-02598-0 | non_medical 0.85 | 多个非医学主题信号: agricultur\w*, environment
-2026-12-18 20:11:52 [INFO]   doi:10.64898/2026.12.16.774548 | non_medical 0.85 | 多个非医学主题信号: animal, ecolog\w*, environmental, leaves
-2026-12-18 20:11:52 [INFO]   doi:10.64898/2026.12.15.774443 | non_medical 0.85 | 多个非医学主题信号: ecolog\w*, freshwater
-2026-12-18 20:11:52 [INFO]   doi:10.64898/2026.12.16.774580 | non_medical 0.85 | 多个非医学主题信号: ecolog\w*, marine, ocean, seawater
-2026-12-18 20:11:52 [INFO]   doi:10.64898/2026.12.15.774384 | non_medical 0.90 | 研究对象为森林植物病原真菌 Austropuccinia psidii 的 eDNA 监测，属植物/生态领域，未提出通用新工具。
-2026-12-18 20:11:52 [INFO]   doi:10.64898/2026.12.17.774759 | non_medical 0.95 | 南极冷泉沉积物微生物组与甲烷生物地球化学，属环境生态研究。
-2026-12-18 20:11:52 [INFO]   doi:10.64898/2026.12.16.774511 | non_medical 0.85 | 肉鸡发育遗传调控资源，属畜牧/农业研究
-2026-12-18 20:11:52 [INFO]   doi:10.64898/2026.12.16.774556 | non_medical 0.90 | 奶牛乳腺体细胞计数与比较基因组，属兽医畜牧
-2026-12-18 20:11:52 [INFO]   doi:10.64898/2026.12.16.774132 | non_medical 0.95 | 全球土壤古菌图谱，属环境生态研究
-2026-12-18 20:11:52 [INFO]   doi:10.64898/2026.12.16.774493 | non_medical 0.70 | 野生鼩鼱病毒监测与比较基因组，属野生动物病毒生态，非人类医学
-2026-12-18 20:11:52 [INFO]   doi:10.64898/2026.10.23.761399 | non_medical 0.95 | 入侵植物豚草内生细菌群落研究，属植物生态，无医学或方法学贡献
-2026-12-18 20:11:53 [INFO] 排除清单 1393 篇 -> D:\project\meta-seubiomed\data\excluded_pmids.json
-2026-12-18 20:11:53 [INFO] 复核队列 18 行 -> D:\project\meta-seubiomed\data\scope_review.tsv
-2026-12-18 20:11:53 [INFO] 已从 daily 移除 11 篇排除项
-2026-12-18 20:11:53 [INFO] 共需处理 1 个文件
-2026-12-18 20:11:53 [INFO] 处理: 2026-12-18.json
-2026-12-18 20:11:53 [INFO]   [1/20] PMID 43203136 | The pioneering gut microbiota acquired via different deliver
-2026-12-18 20:11:57 [INFO]   [2/20] PMID 43202982 | Targeted multispecies probiotic for proton pump inhibitor-as
-2026-12-18 20:12:04 [INFO]   [3/20] PMID 43200223 | Microbial regulation of host reproductive life histories
-2026-12-18 20:12:09 [INFO]   [4/20] PMID 43200198 | Gut-derived inflammation engages hippocampal adaptive blood-
-2026-12-18 20:12:14 [INFO]   [5/20] PMID  | PrimalScheme: open-source community resources for low-cost v
-2026-12-18 20:12:21 [INFO]   [6/20] PMID  | Unveiling the hidden biodiversity of chemosensitive microorg
-2026-12-18 20:12:27 [INFO]   [7/20] PMID  | Screening hospital discharge letters with scalable natural l
-2026-12-18 20:12:32 [INFO]   [8/20] PMID  | digestome: a licence-clean marker-gene panel for functional 
-2026-12-18 20:12:37 [INFO]   [9/20] PMID  | Metagenomic Cas9 mining and accessible Nanopore PAM profilin
-2026-12-18 20:12:45 [INFO]   [10/20] PMID  | Plant Strand-seq resolves fine-scale genome structure and re
-2026-12-18 20:12:49 [INFO]   [11/20] PMID  | A Study on Strain-Level SNV Signatures in Tongue Coating Mic
-2026-12-18 20:12:55 [INFO]   [12/20] PMID  | Muribaculaceae colonize complex gut microbiotas and reshape 
-2026-12-18 20:13:00 [INFO]   [13/20] PMID  | Protein language model enables metagenomic-scale reconstruct
-2026-12-18 20:13:04 [INFO]   [14/20] PMID  | Reconstructing the global spread of human parechoviruses fro
-2026-12-18 20:13:10 [INFO]   [15/20] PMID  | Genomic relatedness and phenotypic similarity of Escherichia
-2026-12-18 20:13:14 [INFO]   [16/20] PMID  | Oxygen gradients rewire interaction networks in the oral-res
-2026-12-18 20:13:21 [INFO]   [17/20] PMID  | A middle ear pneumococcal isolate with a truncated amiE exhi
-2026-12-18 20:13:29 [INFO]   [18/20] PMID  | Hospital sink drains harbour species-rich microbial communit
-2026-12-18 20:13:32 [INFO]   [19/20] PMID  | Genome-scale metabolic models for predicting metabolic activ
-2026-12-18 20:13:35 [INFO]   [20/20] PMID  | Early economic modelling of metagenomics for severe presenta
-2026-12-18 20:13:44 [INFO]   ✓ 已更新 2026-12-18.json（共 20 篇，本次处理 20 篇）
-2026-12-18 20:13:44 [INFO] 
+2026-12-19 20:07:42 [INFO] 待处理记录 23 篇（source=daily, date=2026-12-19)
+2026-12-19 20:07:42 [INFO] 共 23 篇：复用 0 篇，规则排除 3 篇，待 LLM 20 篇
+2026-12-19 20:07:42 [INFO] LLM 批次数 2，并发 4，模型 deepseek-chat
+2026-12-19 20:07:45 [INFO] 进度 2/2 批，已完成 23 篇
+2026-12-19 20:07:45 [INFO] 分类分布: {'non_medical': 5, 'medical': 10, 'bioinformatics_method': 8}
+2026-12-19 20:07:45 [INFO] 决策: {'exclude': 5, 'keep': 18} | 低置信度 1 | LLM失败 0 | 人工覆盖 0
+2026-12-19 20:07:45 [INFO] 排除样例（前 5 条）:
+2026-12-19 20:07:45 [INFO]   doi:10.64898/2026.12.17.774907 | non_medical 0.85 | 多个非医学主题信号: crop, plant, seed, seeds
+2026-12-19 20:07:45 [INFO]   doi:10.64898/2026.12.18.775128 | non_medical 0.90 | 标题命中非医学主题: sediment
+2026-12-19 20:07:45 [INFO]   doi:10.64898/2026.12.17.774913 | non_medical 0.90 | 标题命中非医学主题: plant, plant growth, soybean
+2026-12-19 20:07:45 [INFO]   doi:10.64898/2026.12.17.774743 | non_medical 0.90 | 动物食草性演化的肠道微生物功能趋同，纯生态进化研究
+2026-12-19 20:07:45 [INFO]   doi:10.64898/2026.12.11.772514 | non_medical 0.90 | 牛瘤胃细菌代谢模型研究，属畜牧/反刍动物领域
+2026-12-19 20:07:46 [INFO] 排除清单 1398 篇 -> D:\project\meta-seubiomed\data\excluded_pmids.json
+2026-12-19 20:07:46 [INFO] 复核队列 12 行 -> D:\project\meta-seubiomed\data\scope_review.tsv
+2026-12-19 20:07:46 [INFO] 已从 daily 移除 5 篇排除项
+2026-12-19 20:07:46 [INFO] 共需处理 1 个文件
+2026-12-19 20:07:46 [INFO] 处理: 2026-12-19.json
+2026-12-19 20:07:46 [INFO]   [1/18] PMID 43209520 | Bidirectional roles of gut bacteria in colorectal cancer: me
+2026-12-19 20:07:50 [INFO]   [2/18] PMID  | Engineered probiotics producing aromatic lactic acids suppre
+2026-12-19 20:07:53 [INFO]   [3/18] PMID  | Diaphorobacter sp. inhibited lung adenocarcinoma progression
+2026-12-19 20:07:57 [INFO]   [4/18] PMID  | Engineered probiotic-mediated retinoic acid delivery for acn
+2026-12-19 20:08:03 [INFO]   [5/18] PMID  | ab1tools: a command-line toolkit and web app bridging sequen
+2026-12-19 20:08:12 [INFO]   [6/18] PMID  | Fermented foods modulate gut microbiota composition and meta
+2026-12-19 20:08:18 [INFO]   [7/18] PMID  | ANDROMEDA: A Non-Redundant Gene Catalog Integrates Functiona
+2026-12-19 20:08:22 [INFO]   [8/18] PMID  | Association of AdeIJK inactivation with phenotypic heterogen
+2026-12-19 20:08:31 [INFO]   [9/18] PMID  | Contrasting microbiome histories reveal distinct microbiome 
+2026-12-19 20:08:38 [INFO]   [10/18] PMID  | A catalog of genetic variation in the MHC region obtained by
+2026-12-19 20:08:43 [INFO]   [11/18] PMID  | KmerFormer: k-mer Transformers for Short-Read Metagenomic Ta
+2026-12-19 20:08:49 [INFO]   [12/18] PMID  | Novel Small Molecule Inhibitors of a Fungal Lipid Transfer P
+2026-12-19 20:08:57 [INFO]   [13/18] PMID  | Haplotype-resolved genome assembly of the Australian mullowa
+2026-12-19 20:09:01 [INFO]   [14/18] PMID  | An advanced genetic-based microbial isolation strategy enabl
+2026-12-19 20:09:07 [INFO]   [15/18] PMID  | PRIoriT: Revealing the Origins of Transfer Across the Prokar
+2026-12-19 20:09:12 [INFO]   [16/18] PMID  | DeepGeneFinder: a fast, accurate gene caller for prokaryotes
+2026-12-19 20:09:16 [INFO]   [17/18] PMID  | Shigellosis caused by Shigella flexneri differs by phylogrou
+2026-12-19 20:09:20 [INFO]   [18/18] PMID  | Case-ascertained household study of SARS-CoV-2 transmission 
+2026-12-19 20:09:25 [INFO]   ✓ 已更新 2026-12-19.json（共 18 篇，本次处理 18 篇）
+2026-12-19 20:09:25 [INFO] 
 Step: 整合数据
-2026-12-18 20:13:44 [INFO] 累积基础 4782 篇 + daily 新增 40 篇 = 共 4822 篇（排除清单跳过 0 篇）
-2026-12-18 20:13:44 [INFO] Journal lookup loaded: 2154 names, 3083 ISSNs
-2026-12-18 20:13:44 [INFO] 分区过滤: 排除 20 篇（IF<5 或 JCR Q3/Q4 或 CAS 3/4区），豁免 581 篇（预印本/可信来源），保留 4802 篇
-2026-12-18 20:13:45 [INFO] 已写入 D:\project\meta-seubiomed\web\data.json (5199 KB)
-2026-12-18 20:13:45 [INFO]   2015: 61 篇 -> 2015.json
-2026-12-18 20:13:45 [INFO]   2016: 69 篇 -> 2016.json
-2026-12-18 20:13:45 [INFO]   2017: 58 篇 -> 2017.json
-2026-12-18 20:13:45 [INFO]   2018: 77 篇 -> 2018.json
-2026-12-18 20:13:45 [INFO]   2019: 139 篇 -> 2019.json
-2026-12-18 20:13:45 [INFO]   2020: 307 篇 -> 2020.json
-2026-12-18 20:13:45 [INFO]   2021: 360 篇 -> 2021.json
-2026-12-18 20:13:45 [INFO]   2022: 455 篇 -> 2022.json
-2026-12-18 20:13:45 [INFO]   2023: 444 篇 -> 2023.json
-2026-12-18 20:13:45 [INFO]   2024: 528 篇 -> 2024.json
-2026-12-18 20:13:45 [INFO]   2025: 623 篇 -> 2025.json
-2026-12-18 20:13:45 [INFO]   2026: 1681 篇 -> 2026.json
-2026-12-18 20:13:45 [INFO] 已写入 D:\project\meta-seubiomed\web\data\index.json（12 个年份）
-2026-12-18 20:13:45 [INFO] 已写入 D:\project\meta-seubiomed\web\stats.json
-2026-12-18 20:13:45 [INFO] 已写入 D:\project\meta-seubiomed\web\memory.json
-2026-12-18 20:13:45 [INFO] 已发布日志 D:\project\meta-seubiomed\web\logs\daily.log
-2026-12-18 20:13:46 [INFO] 审计: web=4802 分片合计=4802 stats=4802
-2026-12-18 20:13:46 [INFO] ✅ 未发现排除项残留
-2026-12-18 20:13:46 [INFO] 
+2026-12-19 20:09:25 [INFO] 累积基础 4802 篇 + daily 新增 38 篇 = 共 4840 篇（排除清单跳过 0 篇）
+2026-12-19 20:09:25 [INFO] Journal lookup loaded: 2154 names, 3083 ISSNs
+2026-12-19 20:09:25 [INFO] 分区过滤: 排除 20 篇（IF<5 或 JCR Q3/Q4 或 CAS 3/4区），豁免 599 篇（预印本/可信来源），保留 4820 篇
+2026-12-19 20:09:25 [INFO] 已写入 D:\project\meta-seubiomed\web\data.json (5221 KB)
+2026-12-19 20:09:25 [INFO]   2015: 61 篇 -> 2015.json
+2026-12-19 20:09:25 [INFO]   2016: 69 篇 -> 2016.json
+2026-12-19 20:09:25 [INFO]   2017: 58 篇 -> 2017.json
+2026-12-19 20:09:25 [INFO]   2018: 77 篇 -> 2018.json
+2026-12-19 20:09:25 [INFO]   2019: 139 篇 -> 2019.json
+2026-12-19 20:09:25 [INFO]   2020: 307 篇 -> 2020.json
+2026-12-19 20:09:25 [INFO]   2021: 360 篇 -> 2021.json
+2026-12-19 20:09:25 [INFO]   2022: 455 篇 -> 2022.json
+2026-12-19 20:09:25 [INFO]   2023: 444 篇 -> 2023.json
+2026-12-19 20:09:25 [INFO]   2024: 528 篇 -> 2024.json
+2026-12-19 20:09:25 [INFO]   2025: 623 篇 -> 2025.json
+2026-12-19 20:09:25 [INFO]   2026: 1699 篇 -> 2026.json
+2026-12-19 20:09:25 [INFO] 已写入 D:\project\meta-seubiomed\web\data\index.json（12 个年份）
+2026-12-19 20:09:25 [INFO] 已写入 D:\project\meta-seubiomed\web\stats.json
+2026-12-19 20:09:25 [INFO] 已写入 D:\project\meta-seubiomed\web\memory.json
+2026-12-19 20:09:25 [INFO] 已发布日志 D:\project\meta-seubiomed\web\logs\daily.log
+2026-12-19 20:09:25 [INFO] 审计: web=4820 分片合计=4820 stats=4820
+2026-12-19 20:09:25 [INFO] ✅ 未发现排除项残留
+2026-12-19 20:09:25 [INFO] 
 ==================================================
-2026-12-18 20:13:46 [INFO] ===== 完成！共 4802 篇文献 =====
-2026-12-18 20:13:46 [INFO] 已补全 1 天的 PubMed 数据
-2026-12-18 20:13:46 [INFO] ==================================================
-2026-12-18 20:13:46 [INFO] ✓ 每日更新完成
-2026-12-18 20:13:46 [INFO] ▶ 开始整合数据...
-2026-12-18 20:13:46 [INFO] 累积基础 4802 篇 + daily 新增 20 篇 = 共 4822 篇（排除清单跳过 0 篇）
-2026-12-18 20:13:46 [INFO] Journal lookup loaded: 2154 names, 3083 ISSNs
-2026-12-18 20:13:47 [INFO] 分区过滤: 排除 20 篇（IF<5 或 JCR Q3/Q4 或 CAS 3/4区），豁免 581 篇（预印本/可信来源），保留 4802 篇
-2026-12-18 20:13:47 [INFO] 已写入 D:\project\meta-seubiomed\web\data.json (5199 KB)
-2026-12-18 20:13:47 [INFO]   2015: 61 篇 -> 2015.json
-2026-12-18 20:13:47 [INFO]   2016: 69 篇 -> 2016.json
-2026-12-18 20:13:47 [INFO]   2017: 58 篇 -> 2017.json
-2026-12-18 20:13:47 [INFO]   2018: 77 篇 -> 2018.json
-2026-12-18 20:13:47 [INFO]   2019: 139 篇 -> 2019.json
-2026-12-18 20:13:47 [INFO]   2020: 307 篇 -> 2020.json
-2026-12-18 20:13:47 [INFO]   2021: 360 篇 -> 2021.json
-2026-12-18 20:13:47 [INFO]   2022: 455 篇 -> 2022.json
-2026-12-18 20:13:47 [INFO]   2023: 444 篇 -> 2023.json
-2026-12-18 20:13:47 [INFO]   2024: 528 篇 -> 2024.json
-2026-12-18 20:13:47 [INFO]   2025: 623 篇 -> 2025.json
-2026-12-18 20:13:47 [INFO]   2026: 1681 篇 -> 2026.json
-2026-12-18 20:13:47 [INFO] 已写入 D:\project\meta-seubiomed\web\data\index.json（12 个年份）
-2026-12-18 20:13:47 [INFO] 已写入 D:\project\meta-seubiomed\web\stats.json
-2026-12-18 20:13:47 [INFO] 已写入 D:\project\meta-seubiomed\web\memory.json
-2026-12-18 20:13:47 [INFO] 已发布日志 D:\project\meta-seubiomed\web\logs\daily.log
-2026-12-18 20:13:47 [INFO] ✓ 整合完成！共 4802 篇文献
-2026-12-18 20:13:48 [INFO] 审计: web=4802 分片合计=4802 stats=4802
-2026-12-18 20:13:48 [INFO] ✅ 未发现排除项残留
+2026-12-19 20:09:25 [INFO] ===== 完成！共 4820 篇文献 =====
+2026-12-19 20:09:25 [INFO] 已补全 1 天的 PubMed 数据
+2026-12-19 20:09:25 [INFO] ==================================================
+2026-12-19 20:09:25 [INFO] ✓ 每日更新完成
+2026-12-19 20:09:26 [INFO] ▶ 开始整合数据...
+2026-12-19 20:09:26 [INFO] 累积基础 4820 篇 + daily 新增 20 篇 = 共 4840 篇（排除清单跳过 0 篇）
+2026-12-19 20:09:26 [INFO] Journal lookup loaded: 2154 names, 3083 ISSNs
+2026-12-19 20:09:26 [INFO] 分区过滤: 排除 20 篇（IF<5 或 JCR Q3/Q4 或 CAS 3/4区），豁免 599 篇（预印本/可信来源），保留 4820 篇
+2026-12-19 20:09:26 [INFO] 已写入 D:\project\meta-seubiomed\web\data.json (5221 KB)
+2026-12-19 20:09:26 [INFO]   2015: 61 篇 -> 2015.json
+2026-12-19 20:09:26 [INFO]   2016: 69 篇 -> 2016.json
+2026-12-19 20:09:26 [INFO]   2017: 58 篇 -> 2017.json
+2026-12-19 20:09:26 [INFO]   2018: 77 篇 -> 2018.json
+2026-12-19 20:09:26 [INFO]   2019: 139 篇 -> 2019.json
+2026-12-19 20:09:26 [INFO]   2020: 307 篇 -> 2020.json
+2026-12-19 20:09:26 [INFO]   2021: 360 篇 -> 2021.json
+2026-12-19 20:09:26 [INFO]   2022: 455 篇 -> 2022.json
+2026-12-19 20:09:26 [INFO]   2023: 444 篇 -> 2023.json
+2026-12-19 20:09:26 [INFO]   2024: 528 篇 -> 2024.json
+2026-12-19 20:09:26 [INFO]   2025: 623 篇 -> 2025.json
+2026-12-19 20:09:26 [INFO]   2026: 1699 篇 -> 2026.json
+2026-12-19 20:09:26 [INFO] 已写入 D:\project\meta-seubiomed\web\data\index.json（12 个年份）
+2026-12-19 20:09:26 [INFO] 已写入 D:\project\meta-seubiomed\web\stats.json
+2026-12-19 20:09:26 [INFO] 已写入 D:\project\meta-seubiomed\web\memory.json
+2026-12-19 20:09:26 [INFO] 已发布日志 D:\project\meta-seubiomed\web\logs\daily.log
+2026-12-19 20:09:26 [INFO] ✓ 整合完成！共 4820 篇文献
+2026-12-19 20:09:26 [INFO] 审计: web=4820 分片合计=4820 stats=4820
+2026-12-19 20:09:26 [INFO] ✅ 未发现排除项残留

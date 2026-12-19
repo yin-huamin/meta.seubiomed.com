@@ -1,8 +1,8 @@
 {
-  "total": 4802,
+  "total": 4820,
   "by_type": {
-    "研究论文": 3611,
-    "综述": 631,
+    "研究论文": 3628,
+    "综述": 632,
     "Benchmark": 159,
     "临床试验": 150,
     "其他": 108,
@@ -10,7 +10,7 @@
     "案例报告": 71
   },
   "by_year": {
-    "2026": 1681,
+    "2026": 1699,
     "2025": 623,
     "2024": 528,
     "2023": 444,
@@ -25,17 +25,17 @@
   },
   "by_source": {
     "pubmed": 4221,
-    "biorxiv": 334,
-    "europepmc": 111,
-    "medrxiv": 73,
-    "openalex": 63
+    "biorxiv": 346,
+    "europepmc": 112,
+    "medrxiv": 75,
+    "openalex": 66
   },
-  "preprint_total": 407,
+  "preprint_total": 421,
   "top_journals": {
-    "bioRxiv": 334,
-    "Gut microbes": 319,
+    "bioRxiv": 346,
+    "Gut microbes": 320,
     "Nature communications": 208,
-    "Microbiome": 188,
+    "Microbiome": 190,
     "Nucleic acids research": 127,
     "Frontiers in immunology": 97,
     "Nature microbiology": 88,
@@ -43,8 +43,8 @@
     "Nutrients": 88,
     "Genome biology": 87,
     "Briefings in bioinformatics": 81,
+    "medRxiv": 75,
     "Cell host & microbe": 75,
-    "medRxiv": 73,
     "Gut": 65,
     "Journal of translational medicine": 65,
     "Proceedings of the National Academy of Sciences of the United States of America": 58,
@@ -54,7 +54,7 @@
     "The Journal of infection": 43
   },
   "top_diseases": {
-    "结直肠癌": 100,
+    "结直肠癌": 102,
     "肥胖": 49,
     "溃疡性结肠炎": 41,
     "克罗恩病": 38,

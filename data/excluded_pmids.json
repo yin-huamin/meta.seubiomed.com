@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": {
     "pmid:24926861": {
       "uid": "pmid:24926861",
@@ -19502,6 +19502,76 @@
       "reason": "南极冷泉沉积物微生物组与甲烷生物地球化学，属环境生态研究。",
       "method": "llm",
       "date": "2026-12-18",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.11.772514": {
+      "uid": "doi:10.64898/2026.12.11.772514",
+      "pmid": "",
+      "doi": "10.64898/2026.12.11.772514",
+      "title": "Model-predicted short-chain fatty acid production in response to medium composition and hydrogen availability in Xylanibacter ruminicola",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-18",
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "牛瘤胃细菌代谢模型研究，属畜牧/反刍动物领域",
+      "method": "llm",
+      "date": "2026-12-19",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.17.774743": {
+      "uid": "doi:10.64898/2026.12.17.774743",
+      "pmid": "",
+      "doi": "10.64898/2026.12.17.774743",
+      "title": "Convergent microbial solutions to the independent evolution of herbivory",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-18",
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "动物食草性演化的肠道微生物功能趋同，纯生态进化研究",
+      "method": "llm",
+      "date": "2026-12-19",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.17.774907": {
+      "uid": "doi:10.64898/2026.12.17.774907",
+      "pmid": "",
+      "doi": "10.64898/2026.12.17.774907",
+      "title": "Leveraging the Angiosperms353 Probe Set for Biomonitoring: a Case Study in Apera spica-venti",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-18",
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "多个非医学主题信号: crop, plant, seed, seeds",
+      "method": "rule",
+      "date": "2026-12-19",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.17.774913": {
+      "uid": "doi:10.64898/2026.12.17.774913",
+      "pmid": "",
+      "doi": "10.64898/2026.12.17.774913",
+      "title": "Microbial Hub Taxa Increase Soybean Plant Growth and Bradyrhizobium Activity Under Low-Moisture Conditions",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-18",
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: plant, plant growth, soybean",
+      "method": "rule",
+      "date": "2026-12-19",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.18.775128": {
+      "uid": "doi:10.64898/2026.12.18.775128",
+      "pmid": "",
+      "doi": "10.64898/2026.12.18.775128",
+      "title": "Conductive particles do not favour electric syntrophy in sediment slurries from a restored coastal lagoon",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-18",
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: sediment",
+      "method": "rule",
+      "date": "2026-12-19",
       "source": "biorxiv"
     }
   }

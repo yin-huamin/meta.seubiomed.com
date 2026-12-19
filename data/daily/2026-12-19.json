@@ -1,0 +1,623 @@
+[
+  {
+    "uid": "pmid:43209520",
+    "source": "europepmc",
+    "pmid": "43209520",
+    "doi": "10.1080/19490976.2026.2778847",
+    "title": "Bidirectional roles of gut bacteria in colorectal cancer: mechanisms and therapeutic applications",
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-18",
+    "authors": "Du Z; Zhang G; Li L; Li Y.",
+    "abstract": "Colorectal cancer (CRC) is the third most common malignant tumor in the world and poses a major threat to health. A prominent feature of CRC is its close association with gut microbiota, especially bacteria. Increasing evidence shows that gut bacteria disorder is not only a consequence of CRC, but also a key factor in its occurrence, development, and drug resistance. Some harmful bacteria induce tumors by sending inflammatory signals, evading the immune system, and damaging DNA. On the other hand, probiotics can enhance the epithelial barrier, improve immune surveillance, and use metabolites to help the body fight tumors. Gut bacteria also significantly affect the efficacy of common therapy, highlighting their importance as a factor affecting prognosis and treatment response. Given the key role of gut bacteria in CRC, it is time to systematically review how to use intestinal bacteria to assist CRC treatment. This article conducts an in-depth study of bacteria dysbiosis related to CRC, as well as explores the mechanism of action of common probiotics and tumor-promoting bacteria. This article also summarizes advances in using gut bacteria as diagnostic and prognostic biomarkers, their potential as novel drug-delivery systems, and emerging therapeutic strategies aimed at modulating the bacterial ecosystem, from enhancing probiotics to selectively eliminating harmful bacteria. In a word, this article emphasizes the potential of gut bacteria regulation in improving the efficacy of precise treatment for CRC.",
+    "pub_types": [
+      "Review",
+      "Journal Article"
+    ],
+    "article_type": "综述",
+    "keywords": [
+      "Probiotics",
+      "Biomarkers",
+      "Colorectal Cancer",
+      "Adjuvant Therapy",
+      "Tumor-promoting Bacteria"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "综述肠道细菌在结直肠癌中的双向作用，探讨致病与益生机制，并总结其作为标志物、药物递送系统及菌群调控治疗策略的潜力。",
+    "innovation": "系统阐述肠道细菌在结直肠癌发生发展、耐药及治疗反应中的双向作用 | 总结肠道细菌作为诊断和预后标志物、新型药物递送系统及菌群调控治疗策略的进展",
+    "limitation": "为综述性文章，未开展原始实验验证",
+    "study_object": "结直肠癌宿主 + 肠道细菌 + 文献综述",
+    "disease": "结直肠癌",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43209520/",
+    "topic_hits": [
+      "drug resistance",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.1186/s40168-026-02616-1",
+    "source": "openalex",
+    "pmid": "",
+    "doi": "10.1186/s40168-026-02616-1",
+    "title": "Engineered probiotics producing aromatic lactic acids suppress colorectal cancer: association with aryl hydrocarbon receptor signaling and apoptosis",
+    "journal": "Microbiome",
+    "issn": "2049-2618",
+    "journal_issn": "2049-2618",
+    "pub_date": "2026-12-18",
+    "authors": "Donggyu Kim; 배은환; Junho Wang; Jisoo Shin; Jong‐Ho Cha et al.",
+    "abstract": "Colorectal cancer (CRC) remains a major cause of cancer mortality worldwide, with increasing evidence implicating the gut microbiota in its pathogenesis and prevention. Although certain bacterial genera have been associated with a reduced risk of CRC, the specific metabolites and molecular mechanisms through which they act remain poorly understood. This study aimed to identify bacterial genera differentially associated with CRC, define their functional metabolites, and characterize the mechanisms underlying their anti-tumor activity. We identified the bacterial genus Bifidobacterium as significantly enriched in the gut microbiome of healthy individuals compared with CRC patients. Through comprehensive metabolomic analysis, we demonstrated that Bifidobacterium produces aromatic lactic acids, specifically indole-3-lactic acid (ILA) and 3-phenyllactic acid (PLA), which inhibit the growth of CRC cells. We characterized a Bifidobacterium -specific lactate dehydrogenase that converts aromatic pyruvic acids into ILA and PLA without concurrent lactate production. Engineered probiotic strains overproducing these compounds selectively reduced the viability of CRC cells while sparing normal colon cells. Oral administration of the live engineered probiotics significantly reduced tumor number and weight in the AOM/DSS colitis-associated CRC model, and their culture supernatants suppressed tumor growth in the colitis-independent CT-26 subcutaneous model and in ex vivo tumor slice cultures. Mechanistically, ILA downregulated aryl hydrocarbon receptor (AHR) target and downstream AHR-associated functional genes while inducing apoptosis. Our findings demonstrate that microbial production of aromatic lactic acids represents a mechanism by which Bifidobacterium is associated with suppression of CRC in preclinical models. The development of engineered probiotics capable of overproducing ILA and PLA offers a promising therapeutic strategy for CRC prevention and treatment, providing a foundation for microbiome-based interventions in cancer therapy.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "双歧杆菌产生芳香乳酸抑制结直肠癌细胞，工程益生菌在动物模型中减少肿瘤并诱导凋亡。",
+    "innovation": "鉴定双歧杆菌特异性乳酸脱氢酶，可同时生成ILA和PLA而不产生乳酸 | 构建过表达ILA/PLA的工程益生菌，选择性杀伤CRC细胞且不损伤正常结肠细胞 | 揭示ILA下调AHR靶基因并诱导凋亡的抑癌机制",
+    "limitation": "结论主要基于AOM/DSS及CT-26等临床前模型，尚未在人体中验证 | 具体分子机制仅聚焦AHR信号与凋亡，未全面阐明",
+    "study_object": "人体肠道菌群（健康人与CRC患者）+ 小鼠结直肠癌模型 + 宏基因组/代谢组与细胞实验",
+    "disease": "结直肠癌",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.1186/s40168-026-02616-1",
+    "topic_hits": [
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.1186/s40168-026-02606-3",
+    "source": "openalex",
+    "pmid": "",
+    "doi": "10.1186/s40168-026-02606-3",
+    "title": "Diaphorobacter sp. inhibited lung adenocarcinoma progression by downregulating GlcNAc-1P and inducing ferroptosis",
+    "journal": "Microbiome",
+    "issn": "2049-2618",
+    "journal_issn": "2049-2618",
+    "pub_date": "2026-12-18",
+    "authors": "Yalan Ni; Xiaoyu Shen; Deli Yi; Chunjing Yu; Yilin Ren et al.",
+    "abstract": "Background Lung adenocarcinoma (LUAD) is one of the most common malignancies with a high fatality worldwide. The intratumor microbiota have been increasingly implicated in cancer development; however, their role in LUAD remains largely unclear. In this study, we profiled the microbiome, metabolome, and transcriptome of tumor and tumor-adjacent tissues from 65 LUAD patients to characterize lung host-microbiome interactions in LUAD. Cancer tissues (TT) and adjacent non-malignant tissues (TN) were collected and analyzed by 16S rRNA gene sequencing, RNA-seq, metabolomics, and integrated multi-omics approaches. The spontaneous lung cancer and subcutaneous tumor mouse model, LUAD cell lines, and observational cohorts were used to investigate the effects of Diaphorobacter in LUAD. Results Diaphorobacter was enriched in TN, and showed a negative association with the metabolite N-acetylglucosamine 1-phosphate (GlcNAc-1P). Intratracheal inoculation with Diaphorobacter nitroreducens (D. nitroreducens) suppressed tumor progression in the spontaneous lung cancer mouse model, whereas gavage administration of GlcNAc-1P promoted LUAD progression in a subcutaneous tumor mouse model. RNA-seq analysis suggested that GlcNAc-1P is associated with the upregulation of cell cycle-related pathways, potentially involving phosphatidylinositol 3-kinase (PI3K) and mitogen-activated protein kinase (MAPK) signaling pathways. Mechanistically, the anti-tumor effects of D. nitroreducens were associated with reduced levels of GlcNAc-1P and ferroptosis-related changes, as evidenced by modulation of key ferroptosis-related molecules including NRF2 (nuclear factor erythroid 2-related factor 2), SLC7A11 (solute carrier family 7 member 11), and GPX4 (glutathione peroxidase 4). Conclusions These results provide in vivo and in vitro experimental evidence that D. nitroreducens inhibits LUAD progression, and suggest that this effect may involve suppression of GlcNAc-1P and modulation of the NRF2/SLC7A11/GPX4 ferroptosis pathway.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "对65例肺腺癌患者肿瘤与癌旁组织行多组学分析并结合小鼠与细胞实验，发现Diaphorobacter下调GlcNAc-1P、诱导铁死亡从而抑制肺腺癌进展。",
+    "innovation": "整合微生物组、代谢组与转录组多组学刻画肺腺癌肿瘤与癌旁组织的宿主-微生物互作 | 发现癌旁富集的Diaphorobacter与代谢物GlcNAc-1P呈负相关，并在体内外验证其抑瘤作用 | 揭示D. nitroreducens通过下调GlcNAc-1P并调控NRF2/SLC7A11/GPX4铁死亡通路抑制肺腺癌进展",
+    "limitation": "未描述",
+    "study_object": "人类肺腺癌患者肿瘤及癌旁组织 + 16S rRNA基因测序、RNA-seq、代谢组学多组学；另用自发肺癌与皮下瘤小鼠模型及肺腺癌细胞系",
+    "disease": "肺腺癌",
+    "sample_size": "65例肺腺癌患者的肿瘤及癌旁组织",
+    "ai_done": true,
+    "url": "https://doi.org/10.1186/s40168-026-02606-3",
+    "topic_hits": [
+      "16s rrna",
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.1038/s41467-026-81139-7",
+    "source": "openalex",
+    "pmid": "",
+    "doi": "10.1038/s41467-026-81139-7",
+    "title": "Engineered probiotic-mediated retinoic acid delivery for acne vulgaris treatment",
+    "journal": "Nature Communications",
+    "issn": "2041-1723",
+    "journal_issn": "2041-1723",
+    "pub_date": "2026-12-18",
+    "authors": "Mengxue Gao; Lina Wang; Haibin Yuan; Jiahao Wu; Jianan Yin et al.",
+    "abstract": "Rapid advances in synthetic biology have enabled novel delivery strategies using engineered probiotics capable of targeted molecular delivery and intelligent microenvironment sensing. Here, we develop EcNRA7, an engineered probiotic featuring: (1) modular heterologous retinoic acid biosynthesis, and (2) an environmentally responsive circuit integrating synchronized lysis with optogenetic repression through an NIMPLY logic gate, ensuring darkness-specific retinoic acid release. EcNRA7 achieves transient skin colonization with oscillatory population dynamics, demonstrating both short- and long-term safety without phototoxicity. The engineered probiotic exerts multimodal anti-acne effects through Cutibacterium acnes suppression and continuous retinoic acid-mediated modulation of local inflammation and lipid metabolism. This work establishes a foundation for microbiome-based precision therapy in dermatology and provides a platform for developing living biotherapeutics with clinical translation potential.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "研究论文",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "开发工程益生菌EcNRA7，通过光控裂解释放视黄酸，抑制痤疮丙酸杆菌并调节炎症和脂代谢，安全改善痤疮。",
+    "innovation": "模块化异源视黄酸生物合成通路 | 基于NIMPLY逻辑门的环境响应回路，整合同步裂解与光遗传抑制，实现黑暗特异性视黄酸释放",
+    "limitation": "未描述",
+    "study_object": "皮肤微环境 + 工程益生菌EcNRA7 + 合成生物学与光遗传学",
+    "disease": "寻常痤疮",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.1038/s41467-026-81139-7",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.17.773724",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.17.773724",
+    "title": "ab1tools: a command-line toolkit and web app bridging sequencing data and Sanger chromatogram (AB1) files",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-18",
+    "authors": "Li; Q.; Huang; L.; Adhikari; K.; Qian; F.",
+    "abstract": "Motivation: Sanger chromatograms (AB1 files) remain the form in which many laboratories inspect sequence variants, and mature viewers exist for them. Tools exist to read and analyse AB1 files, but to our knowledge none writes them or builds them from next-generation sequencing (NGS) reads, so results from amplicon sequencing cannot be reviewed in the same software. Results: ab1tools is a command-line toolkit, with a web app for single files, that writes, reads, plots, converts, compares, trims and extracts AB1 files, and generates idealised chromatograms from aligned reads or sequences, with allele fractions shown as proportional peak heights. Such a trace is a view of the same reads, not an independent confirmation. Mixed positions are reported from the read pileup: in public Nanopore 16S reads of two strains with known rRNA operon sequences, all 13 positions at which the operon copies differ were detected, although in one strain only 8 of the 25 reported positions corresponded to a known difference. Two trace-based callers are included at an early stage. SDVC (signal deconvolution-based variant calling; beta) calls substitutions from peak heights. On public Sanger traces of clonal cell lines with known genotypes it found all 8 heterozygous knock-in variants, but without a control it also made 145 other calls per 1,000 bases; called against a wild-type control read from the same experiment it found 7 of the 7 that had a control, called none of 17 wild-type sites and made 17 other calls per 1,000 bases over whole reads and 1.9 in the read core (2.3 on 42 further traces of other loci). A threshold on the basecaller's quality values located the same sites with fewer false flags. Variants at low allele fraction were tested only on simulated traces. An experimental indel-sizing pipeline that includes a cepstrum-based estimator recovered a known 7-bp deletion in one real sample but also reports indels where none is known. AB1 files from seven Sanger sources were read and processed. Availability: https://github.com/snailQH/ab1tools (Python, MIT); pip install ab1tools; Docker: snailqh/ab1tools; web app: https://snailqh.github.io/ab1tools/app/ (mirror for Asia: https://nextseq.cn/en/tools/ab1tools); documentation: https://snailqh.github.io/ab1tools/; archived at https://doi.org/10.5281/zenodo.24965629.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发ab1tools命令行工具与网页应用，生成并处理AB1色谱图，在公开数据中评估变异检出并揭示假阳性限制。",
+    "innovation": "据作者所知首个可从NGS读段写入/构建AB1文件并生成理想化色谱图的工具 | 按等位基因比例显示峰高，并从读段pileup报告混合位点 | 包含早期阶段的基于信号反卷积的变异检出器SDVC",
+    "limitation": "低等位基因分数变异仅在模拟轨迹上测试 | 无对照时SDVC产生大量假阳性调用，实验性indel流程也会报告无已知indel",
+    "study_object": "两株菌的16S rRNA操纵子、克隆细胞系；公开Nanopore 16S读段、Sanger AB1色谱图；AB1文件处理工具评估",
+    "disease": "无",
+    "sample_size": "2株菌；7个Sanger来源的AB1文件；42条额外轨迹",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.17.773724",
+    "topic_hits": [
+      "amplicon sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.17.774856",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.17.774856",
+    "title": "Fermented foods modulate gut microbiota composition and metabolism in the fecal fermentation MicroColon model: potential implications for gastrointestinal health and the gut-brain axis",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-18",
+    "authors": "Kortman; G. A. M.; Hester; E. R.; Vecchini-Santaella; N.; Nugroho; A. D. W.; Jung et al.",
+    "abstract": "Fermented foods are increasingly associated with health benefits, potentially through modulation of the gut microbiota and gut-microbiota-brain axis. Given their diversity, biologically relevant high-throughput methods are needed to screen their effects on the gut microbiome. In this study, an adapted INFOGEST upper gastrointestinal digestion protocol was combined with an ex vivo colonic fermentation model (MicroColon), using fecal microbiota from 10 healthy adult donors. Microbial responses were assessed by shotgun metagenomics and targeted metabolomics, including short-chain fatty acids (SCFAs), tryptophan metabolites, biogenic amines, indoles, and neurotransmitters. Fermented foods modulated microbial composition and metabolism in a product-specific and donor-dependent manner. Production of SCFAs, {gamma}-aminobutyric acid (GABA), and tryptophan-derived metabolites increased. Product-associated taxa were detected after fermentation, while butyrate-producing species were enriched. Collectively, these findings demonstrate that the integrated digestion-MicroColon platform provides a biologically relevant approach for screening fermented foods, generating mechanistic hypotheses, and informing future human intervention studies.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "用INFOGEST消化联合MicroColon粪便发酵及多组学，发现发酵食品产品特异、供体依赖地调节菌群与代谢。",
+    "innovation": "将INFOGEST上消化道消化与离体结肠发酵MicroColon模型整合用于发酵食品筛选 | 结合鸟枪法宏基因组和靶向代谢组学评估微生物组成与代谢响应 | 揭示发酵食品对微生物组成和代谢呈产品特异性和供体依赖性调节",
+    "limitation": "仅采用离体MicroColon粪便发酵模型且供体数为10名健康成人，尚需未来人体干预研究验证",
+    "study_object": "健康成人粪便微生物 + 离体结肠发酵MicroColon模型 + 鸟枪法宏基因组和靶向代谢组学",
+    "disease": "健康成人",
+    "sample_size": "n=10（健康成人供体）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.17.774856",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.17.774874",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.17.774874",
+    "title": "ANDROMEDA: A Non-Redundant Gene Catalog Integrates Functional and Taxonomic Investigation of the Human Oral Microbiome",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-18",
+    "authors": "Chaudry; I.; France; M.; Ravel; J.",
+    "abstract": "Despite growing evidence supporting a role for the oral microbiome in human health, limited mechanistic and functional insight hinders the development of tractable clinical interventions that leverage the microbiome. State-of-the-art omics approaches that can provide such insight include shotgun metagenomics and metatranscriptomics, which assess microbial community composition and transcriptional activity, respectively. However, analyzing and interpreting these complex datasets remains challenging. To facilitate these efforts, we developed ANDROMEDA, a non-redundant gene catalog for the oral microbiome and a complementary analytical framework. Over a 100,000 microbial genomes and metagenome-assembled genomes were processed to generate the ~ 7 million non-redundant genes in ANDROMEDA. The genes are annotated with taxonomic and functional information, enabling the characterization of microbial composition, functional potential, and gene expression. This approach allows ANDROMEDA to attribute specific functions to individual taxa, thereby providing a detailed investigation of the oral microbiome. As we demonstrate, ANDROMEDA provides a foundational resource and analytical framework to advance mechanistic understanding of the oral microbiome, which will accelerate translational applications.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "构建人类口腔微生物组非冗余基因目录ANDROMEDA及分析框架，整合分类与功能注释以解析组成和表达。",
+    "innovation": "构建约700万非冗余基因的人类口腔微生物组基因目录 | 整合分类与功能注释，可表征微生物组成、功能潜力和基因表达 | 可将特定功能归因于单个分类群",
+    "limitation": "未描述",
+    "study_object": "人类口腔微生物组；微生物基因组与宏基因组组装基因组；宏基因组与宏转录组",
+    "disease": "无",
+    "sample_size": "超过100,000个微生物基因组和宏基因组组装基因组",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.17.774874",
+    "topic_hits": [
+      "metagenom\\w*",
+      "metagenome-assembled",
+      "metatranscriptom\\w*",
+      "microbial community",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.17.775027",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.17.775027",
+    "title": "Association of AdeIJK inactivation with phenotypic heterogeneity and stress adaptation in Acinetobacter baumannii",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-18",
+    "authors": "Jin; Y.; Foong; W. E.; Chen; Y.; Ooi; J. P.; Huang et al.",
+    "abstract": "Background: The emergence of tigecycline-resistant Acinetobacter baumannii poses a major challenge to antimicrobial therapy. However, how subinhibitory antibiotic exposure influences antimicrobial tolerance and population heterogeneity in A. baumannii remains poorly understood. This study investigated the effects of low-dose tigecycline exposure on the wildtype ATCC19606 strain and its isogenic efflux pump knockout mutants. Results: Tigecycline exposure revealed distinct growth phenotypes within the {Delta}adeIJ population, from which two morphologically distinct subpopulations were isolated, opaque, MacConkey-positive (AdeIJMP) and translucent, MacConkey-negative (AdeIJMN) variants. Both variants exhibited increased tolerance to tigecycline and tetracycline relative to the parental {Delta}adeIJ strain, whereas AdeIJMP showed enhanced tolerance to meropenem and doripenem. In contrast, AdeIJMN displayed impaired growth under host-mimicking conditions, increased biofilm formation, and markedly attenuated virulence in the G. mellonella infection model. Whole-genome sequencing identified an ISAba11 insertion in the putative gne1 gene in AdeIJMN, potentially affecting surface polysaccharide biosynthesis. Conclusion: Inactivation of adeIJ is associated with the emergence of distinct phenotypic subpopulations exhibiting contrasting antimicrobial tolerance, host-associated growth, biofilm formation, and virulence. These findings highlight a broader role for the AdeIJK efflux pump in shaping population heterogeneity and bacterial adaptation, providing insight into how antibiotic exposure and efflux pump disruption may influence the physiological diversity of A. baumannii populations.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究低剂量替加环素对鲍曼不动杆菌野生型及adeIJ敲除株的影响，揭示adeIJ失活产生表型异质亚群并差异影响耐受、生物膜和毒力。",
+    "innovation": "发现ΔadeIJ群体在替加环素暴露下分离出两种形态和MacConkey反应不同的亚群（AdeIJMP与AdeIJMN），其抗菌药耐受、宿主模拟生长、生物膜形成和毒力存在差异 | 全基因组测序发现AdeIJMN的gne1基因存在ISAba11插入，可能影响表面多糖生物合成",
+    "limitation": "研究仅基于ATCC19606及其adeIJ敲除株和蜡螟感染模型，未涉及临床样本或人体验证",
+    "study_object": "体外低剂量替加环素暴露环境 + 鲍曼不动杆菌ATCC19606野生型及adeIJ敲除突变株 + 表型分析、全基因组测序及蜡螟感染模型",
+    "disease": "替加环素耐药",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.17.775027",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.18.775118",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.18.775118",
+    "title": "Contrasting microbiome histories reveal distinct microbiome and host epigenetic development in the wood mouse",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-18",
+    "authors": "Wolf; S. E.; Bancroft; R. E.; Richards; J.; Little; T. J.; Pedersen et al.",
+    "abstract": "A microbiome's past may shape not only how it develops, but also how its host ages. We investigated this possibility in two closely related colonies of wood mice (Apodemus sylvaticus) with contrasting microbial histories: Wild-like mice that retain wild-associated gut communities in captivity, whereas Lab-like mice which were established through caesarean rederivation and fostering by conventional laboratory mice (Mus musculus domesticus). We assessed gut microbiomes, DNA methylation (DNAm), and epigenetic ageing at weaning and older adults (11 months) in 45 mice. Despite increasing overlap in their core microbiomes, the colonies maintained distinct community compositions. Shannon diversity increased in Wild-like mice, and phylogenetic diversity increased in both colonies over time. Although average epigenetic-ageing rates were comparable, Wild-like mice showed nearly twice the variability in individual ageing slopes and 14% greater genome-wide CpG methylation change, biased towards methylation gains. Mean methylation and methylation entropy also followed different developmental trajectories across colonies. Longitudinal microbiome changes were not significantly associated with methylation reorganization. However, adult microbial composition along one Bray-Curtis gradient was associated with epigenetic age acceleration, accounting for initial epigenetic age. Together, these findings suggest that contrasting microbial histories are associated with distinct patterns of microbial development and host epigenetic variation, without necessarily altering average epigenetic-ageing rates. Whether specific microbial functions contribute to these differences remains a key question for future research.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究比较不同微生物历史的林姬鼠肠道菌群与宿主表观遗传发育，发现群落组成及甲基化轨迹不同，但平均表观遗传衰老速率无显著差异。",
+    "innovation": "在两种微生物历史对比的林姬鼠群体中同时评估肠道微生物组、DNA甲基化和表观遗传衰老 | 发现微生物历史与宿主表观遗传变异及个体衰老斜率变异性相关，而非平均衰老速率 | 发现成年期某一微生物组成梯度与表观遗传年龄加速相关",
+    "limitation": "具体微生物功能是否导致这些差异尚不明确，需未来研究 | 研究结果主要为关联性，未确立因果关系",
+    "study_object": "林姬鼠（木鼠）宿主 + 肠道微生物组及DNA甲基化（具体样本类型未描述） + 微生物组分析、DNA甲基化检测与表观遗传年龄评估",
+    "disease": "无",
+    "sample_size": "45只小鼠",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.18.775118",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.17.773841",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.17.773841",
+    "title": "A catalog of genetic variation in the MHC region obtained by whole-genome sequencing of public datasets",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-18",
+    "authors": "Andrade; H. S.; Silva; N. S. B.; Marostica; A. S.; Neyra; J. E. M.; Vince et al.",
+    "abstract": "Understanding the genetic architecture and evolutionary history of the MHC region requires investigating HLA alleles within their broader genomic context. However, most available genomic resources do not integrate high-resolution HLA allele calls with phased genetic variation across the MHC. Here, we generated a genomic resource that combines genetic variants, high-resolution HLA alleles calls, and extended MHC haplotypes across diverse human populations. To do so, we analyzed whole-genome sequencing data from 5,352 individuals from the 1000 Genomes Project, the Human Genome Diversity Project, and the Brazilian SABE cohort using a computational pipeline that first remapped reads with hla-mapper to minimize alignment bias, followed by variant calling, read-aware and probabilistic haplotype phasing, and HLA allele reconstruction. The resulting dataset comprises phased SNPs and InDels spanning 3.45 Mb of the MHC, along with allele calls at up to 4-field resolution for 16 classical and non-classical HLA and non-HLA genes within the MHC. All genetic variants are presented using the same coordinates as the GRCh38 reference genome, enabling the integration of MHC variation into genome-wide analyses. Comparisons with independent HLA typing and long-read sequencing datasets supported the accuracy of HLA allele calls and extended MHC haplotypes. We demonstrate the potential of this resource by exploring the relationships between HLA diversity, demographic history, genetic ancestry, and extended haplotype structure. By integrating multiple levels of variation within a common genomic framework, this resource opens new opportunities to investigate MHC diversity and evolution, develop HLA imputation strategies, and interpret disease associations across diverse populations.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genomics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "整合多人群全基因组数据构建MHC遗传变异与高分辨率HLA等位基因资源，并验证准确性、探索多样性与进化关系。",
+    "innovation": "整合MHC遗传变异、高分辨率HLA等位基因与扩展单倍型于统一GRCh38坐标 | 采用重比对、变异检测、read-aware概率定相与HLA重建流程 | 覆盖多人群公共全基因组数据并验证HLA等位基因与扩展单倍型准确性",
+    "limitation": "未描述",
+    "study_object": "人类 + 全基因组测序数据 + 多人群公共队列",
+    "disease": "无",
+    "sample_size": "5,352名个体",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.17.773841",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.18.775114",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.18.775114",
+    "title": "KmerFormer: k-mer Transformers for Short-Read Metagenomic Taxonomic Classification and Systematic Comparison with Genomic Foundation Models",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-18",
+    "authors": "Yang; M.-J.; Chen; C.-Y.; Yen; T.-Y.; Liu; J. T.-Y.",
+    "abstract": "Short-read metagenomic taxonomic classification increasingly relies on machine learning, but published comparisons differ in training data, tokenization, and evaluation design, and often evaluate reads simulated from the training reference genomes. We introduce KmerFormer, a transformer trained from scratch for genus-level short-read classification that extends MetaTransformer with up to 29 pre-norm layers, a two-layer classification head and reverse-complement augmentation. We compare KmerFormer with Nucleotide Transformer v2 (NT-v2), a pre-trained genomic foundation model adapted with LoRA, MetaTransformer, and Kraken 2. Evaluations cover gut and soil benchmarks, genomes with varying degrees of divergence from the training references within known genera, and community-level profiling under incomplete reference coverage. NT-v2 leads KmerFormer when labeled reads are scarce. At a 50M-read budget, however, KmerFormer using NT-v2's 6-mer tokenizer reaches 69.5% versus 67.1% for NT-v2 on reference-derived gut reads while storing 77x fewer parameters. The same shift in relative performance occurs between the tested low and high training budgets on soil. Exact 13-mer KmerFormer also outperforms MetaTransformer on reference-derived gut reads at the same 50M-read budget. Longer 13-mers yield higher in-distribution accuracy, but this advantage reverses as test genomes become more divergent from the training references, with 6-mers retaining substantially higher accuracy. As divergence increases, Kraken 2 increasingly leaves reads unassigned, whereas neural classifiers without confidence thresholds assign every read, highlighting distinct trade-offs among read classification, abundance estimation, and taxon detection. These results support KmerFormer as a practical from-scratch alternative when labeled data are abundant and show that model and tokenizer selection should account for divergence from the training references, computational resources, and the intended task.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "提出从头训练的KmerFormer用于短读长属级分类，并与基因组基础模型等系统比较，显示标签充足时具实用优势。",
+    "innovation": "从头训练属级短读长分类Transformer，扩展MetaTransformer至最多29层并加入双层分类头与反向互补增强 | 系统比较KmerFormer与NT-v2（LoRA适配）、MetaTransformer和Kraken 2，涵盖肠道/土壤、参考分歧及不完整参考覆盖场景",
+    "limitation": "标注读长稀缺时NT-v2优于KmerFormer | 13-mer优势随测试基因组与训练参考分歧增大而反转，6-mer更稳健",
+    "study_object": "肠道和土壤环境样本 + 短读长宏基因组测序数据 + Transformer分类模型",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.18.775114",
+    "topic_hits": [
+      "metagenom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.17.774956",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.17.774956",
+    "title": "Novel Small Molecule Inhibitors of a Fungal Lipid Transfer ProteinBlock Nakaseomyces glabratus Growth and Persistence In Vitro",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-18",
+    "authors": "Kidwell; A. N.; Espitia; A. M.; Lanke; S.; Popejoy; K. E.; Cannon et al.",
+    "abstract": "Invasive fungal infections present a public health threat due to rising levels of multi-drug resistance with high mortality rates. Novel antimycotic drug development has been an area of active investigation with a recent emphasis on agents that target cellular trafficking processes. Targeting the lipid transfer protein Sec14 that participates in phosphoinositide signaling and Golgi trafficking offers a novel antimycotic strategy. Small molecule inhibitors (SMIs) of Sec14 were developed in Saccharomyces cerevisiae models and found to induce potent growth defects as competitive inhibitors of the native Sec14 ligand. Among pathogenic fungi, Nakaseomyces glabratus (formerly Candida glabrata) is the closest in phylogenetic homology to S. cervisiae and served as a suitable pathogenic yeast model to assess inhibitors of Sec14. In this study, novel SMIs were evaluated for antimycotic activity and confirmed to be fungistatic agents against N. glabratus CBS138 at a clinically relevant potency by CLSI M27 guidelines. N. glabratus retained MIC potency under 30 serial passages for SMIs C2 and C8, indicating no immediate concern for adaptive resistance in vitro. In addition, SMIs were found to inhibit virulence processes of N. glabratus including biofilm formation and extracellular protease activity. The phenotype of Sec14 blockade induced by SMIs was confirmed by transmission electron microscopy and vacuolar trafficking assays, which showed derangements of secretory and endocytic cargo. Furthermore, in silico molecular docking supported the mechanism of SMIs C2 and C8 as competitive inhibitors of the N. glabratus Sec14 lipid binding pocket. In sum, we demonstrate that novel SMIs of fungal Sec14 formulate a promising candidate antimycotic strategy with fungistatic, anti-biofilm, and anti-virulence properties.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "评估新型Sec14小分子抑制剂对光滑念珠菌的抑菌、抗生物膜和抗毒力作用及机制。",
+    "innovation": "开发靶向真菌脂质转移蛋白Sec14的新型小分子抑制剂 | 证实C2和C8经30次连续传代仍保持MIC效力、体外无明显适应性耐药 | 结合电镜、液泡运输实验和分子对接揭示分泌/内吞货物运输紊乱及竞争性结合机制",
+    "limitation": "仅开展体外研究，未描述体内感染模型中的疗效和安全性",
+    "study_object": "体外培养的光滑念珠菌CBS138（Nakaseomyces glabratus，原Candida glabrata） + 小分子抑制剂处理 + CLSI M27药敏、透射电镜、液泡运输实验和分子对接",
+    "disease": "侵袭性真菌感染",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.17.774956",
+    "topic_hits": [
+      "drug resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.17.775036",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.17.775036",
+    "title": "Haplotype-resolved genome assembly of the Australian mulloway (Argyrosomus japonicus)",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-18",
+    "authors": "Subramanian; S.; Freeman; M.; Hughes; J.; Becker; A.",
+    "abstract": "Mulloway (Argyrosomus japonicus) is a saltwater fish species found in Australia and distributed across the Pacific and Indian Oceans. It is an important target species for recreational, commercial and cultural fisheries in Australian estuaries and coastal regions... Whole-genome data provide an ideal resource for understanding fine-scale genetic structure among populations and is useful for fisheries management approaches such as stocking, where the translocation of genes and outbreeding depression is a risk. As a complete nuclear genome sequence for Australian mulloway is currently unavailable, the primary aim of this study was to generate a high-quality reference genome. Using Hi-C and HiFi sequencing technologies, the genome sequence data reads were generated, which were used to reconstruct the whole genome through de novo assembly at the chromosomal level. The resulting high-quality haplotype-resolved genome assembly has a total size of 696 Mb, with scaffold and contig N50 values of 30.46 Mb and 19.59 Mb, respectively. Benchmarking Universal Single-Copy Orthologs (BUSCO) analysis showed completeness scores of 99.7% for the genome and 99.6% for the proteome. Compleasm benchmarking produced similarly high completeness scores of 99.9% and 99.7% for the genome and proteome, respectively. Genome annotation identified 23,295 protein-coding genes. This study will provide a foundation for resequencing mulloway from various locations, which will help to understand the genetic structure, evolution of those populations and sustainable management of the species.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "genomics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "为填补参考基因组空白，利用Hi-C和HiFi构建mulloway单倍型解析基因组，大小696 Mb，注释23,295个基因。",
+    "innovation": "填补澳大利亚mulloway完整核基因组序列缺失 | 构建染色体水平、单倍型解析的高质量参考基因组 | 组装完整性高（BUSCO 99.7%，Compleasm 99.9%）并注释23,295个蛋白编码基因",
+    "limitation": "未描述",
+    "study_object": "澳大利亚mulloway（Argyrosomus japonicus）海水鱼 + 全基因组DNA + Hi-C和HiFi测序",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.17.775036",
+    "topic_hits": [
+      "genome assembly"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.17.775011",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.17.775011",
+    "title": "An advanced genetic-based microbial isolation strategy enables the construction of a synthetic anaerobic microbial consortium",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-18",
+    "authors": "Giangeri; G.; Hong Lin; M. K. T.; Campanaro; S.; Angelidaki; I.",
+    "abstract": "Understanding the intricate dynamics of anaerobic microbial communities is crucial for advancing applications in bioeconomy-related environmental biotechnology. This study presents a novel high-throughput method for isolating and cultivating anaerobic microorganisms, either as single cells or as co-cultures of two syntrophic species. The method was demonstrated on enriched archaeal methanogenic microbial communities. The strategy combines fluorescence in-situ hybridization of molecular beacons with a single-cell dispensing technology. By targeting methanogenic marker genes, the method enabled isolation of viable methanogens, such as Methanosarcina barkeri DTU3, and other mutualistic partners. Tailored media are critical for fostering cooperation among community members. For this reason, minimal media supporting methane production and syntrophic interactions were selected for the cultivation of isolated cells. To demonstrate the effectiveness of the method, a co-culture exposed to different conditions was analyzed through metagenomic sequencing. This analysis revealed the presence of three species characterized by complementary metabolic functions, with acetate metabolism and amino acid dependencies playing a central role in community stability. This method provides a robust platform to select and isolate microorganisms for the design of tailored microbial communities, and has applications in bioenergy production, bioremediation, and discovery of novel microorganisms for the production of value-added molecules.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发分子信标FISH结合单细胞分配的高通量厌氧微生物分离法，在富集产甲烷古菌群落中验证并构建共培养。",
+    "innovation": "提出可分离单细胞或两株互营共培养物的高通量厌氧微生物分离策略 | 将分子信标荧光原位杂交与单细胞分配技术结合，靶向产甲烷标记基因分离活体产甲烷菌 | 采用支持产甲烷和互营互作的简化培养基培养分离细胞",
+    "limitation": "仅在富集产甲烷古菌群落中验证",
+    "study_object": "富集产甲烷古菌群落/厌氧微生物群落 + 厌氧微生物样本 + 分子信标荧光原位杂交、单细胞分配、宏基因组测序",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.17.775011",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbial communities"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.17.774924",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.17.774924",
+    "title": "PRIoriT: Revealing the Origins of Transfer Across the Prokaryotic Tree of Life",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-18",
+    "authors": "Ben-Shir; O.; Burstein; D.",
+    "abstract": "Horizontal gene transfer (HGT) is a key driver of the rising rates of antibiotic resistance, a significant threat to human health. One of the main modes of HGT is plasmid conjugation. To initiate conjugation, the relaxase protein binds to the origin of transfer (oriT), the only DNA element required in cis by the plasmid. Immediately downstream of the oriT lies the leading region, which has recently been shown to harbor diverse anti-defense islands, vital in the plasmid evasion of bacterial immunity during conjugation. Despite its crucial role and location, the majority of plasmids, including those with well-annotated conjugation systems, lack any oriT annotations. Here, we introduce PRIoriT (PRedictive Identification of oriT), a framework combining classical machine learning with methods adapted from object detection that integrates genomic context, secondary structure, and local physicochemical attributes to accurately detect oriT sites across the prokaryotic tree of life. We evaluated the model on external validation sets and in out-of- distribution settings, testing its ability to detect oriTs that vary from the training set in the sequence, host taxonomic order, and even mobility group, achieving high predictive accuracy. Characterization of plasmid mobility in the IMG/PR database using PRIoriT resulted in a ten-fold increase in annotated oriTs, spanning diverse ecosystems, mobility groups, and host phylogenies, including hosts from 23 distinct phyla lacking any prior oriT annotations in this database. This expansion uncovers the mobilization strategy for numerous plasmids, vastly increasing the set of known hijacker plasmids, and reveals multiple putative novel relaxases. By mapping horizontal gene transfer within the mobilome, our findings could improve the prediction and surveillance of antibiotic resistance spread, while the extended dataset of oriTs enables the discovery of novel anti-defense genes in the leading region, providing avenues for microbiome intervention.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "提出PRIoriT预测原核生物oriT，整合基因组上下文、二级结构和理化属性，使IMG/PR注释增加十倍。",
+    "innovation": "结合经典机器学习与目标检测方法，整合基因组上下文、二级结构和局部理化属性预测oriT | 在序列、宿主分类目和移动群分布外设置中验证模型 | 在IMG/PR数据库中使oriT注释增加十倍，并发现多个推定新型relaxase",
+    "limitation": "未描述",
+    "study_object": "原核生物质粒及oriT位点 + 质粒基因组序列 + 机器学习与目标检测",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.17.774924",
+    "topic_hits": [
+      "antibiotic resistance",
+      "microbiom\\w*",
+      "mobilome"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.12.773494",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.12.773494",
+    "title": "DeepGeneFinder: a fast, accurate gene caller for prokaryotes and metagenomes",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-18",
+    "authors": "Zorea; A.; Burstein; D.",
+    "abstract": "Identifying protein-coding genes in DNA is a key step in analyzing prokaryotic genomes and metagenomes. As sequencing expands, accurate, high-throughput gene prediction becomes increasingly important. We present DeepGeneFinder, a gene caller based on a compact neural network. It uses only short windows around each start codon and shares upstream features across overlapping candidates. Across 100 held-out bacterial genomes, it predicted start sites of curated Swiss-Prot proteins more accurately than Prodigal and GeneMarkS-2. It also achieved the highest accuracy on starts mapped experimentally in Escherichia coli. On the CAMI II metagenomic benchmark, F1 reached 0.876, versus 0.861 for MetaGeneMark-2 and 0.846 for metagenomic Prodigal. DeepGeneFinder's throughput was 3.7 and 76.3 times that of Prodigal and MetaGeneMark-2, respectively. A faster variant, with accuracy comparable to MetaGeneMark-2, reached 341 Mbp per second, 24 times that of Prodigal. Although trained only on bacteria, the model generalized to archaea. DeepGeneFinder enables accurate annotation and re-annotation of large prokaryotic genome and metagenome collections on a single laptop GPU.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "提出紧凑神经网络基因预测工具DeepGeneFinder，在细菌基因组与宏基因组上起始位点准确率及速度均优于现有方法。",
+    "innovation": "基于紧凑神经网络，仅使用起始密码子周边短窗口并跨重叠候选共享上游特征 | 在100个留出细菌基因组和CAMI II宏基因组基准上准确率超过Prodigal、GeneMarkS-2与MetaGeneMark-2 | 快速变体速度达341 Mbp/s，准确率与MetaGeneMark-2相当",
+    "limitation": "模型仅在细菌数据上训练（摘要指出其可泛化至古菌）",
+    "study_object": "无特定宿主/环境 + 原核生物基因组与宏基因组DNA序列 + 神经网络基因预测（计算工具）",
+    "disease": "无",
+    "sample_size": "100个留出细菌基因组（另有大肠杆菌实验验证起始位点及CAMI II宏基因组基准）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.12.773494",
+    "topic_hits": [
+      "metagenom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.17.26370741",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.17.26370741",
+    "title": "Shigellosis caused by Shigella flexneri differs by phylogroup and is associated with pINV instability",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-18",
+    "authors": "Chong; C. E.; Bengtsson; R. J.; De Silva; P. M.; Xiong; X.; Tennant et al.",
+    "abstract": "Shigella spp. are the leading bacterial cause of moderate-to-severe childhood diarrhoea in lower- and middle- income countries (LMICs) and a WHO antimicrobial resistance (AMR) priority organism, owing to increasing resistance and the lack of widely available licensed vaccine. Understanding pathogen-specific factors responsible influencing disease is critical to inform future treatment and management strategies but, the genetic determinants that contribute to disease manifestation are incompletely understood. To identify key genetic determinants of clinical disease we performed bacterial Genome Wide Association Studies (bGWAS) on 629 Shigella flexneri isolates from South Asia and sub-Saharan Africa coupled with case-control and clinical severity data. We find that specific S. flexneri genotypes are associated with disease and clinical severity and further identified 339 genetic variants associated with disease status. These were enriched (9-fold) on the virulence plasmid and experimental data indicates that virulence plasmid instability in Phylogroup 1 (comprised of 66.7% serotype 1b) drives its enrichment among asymptomatic individuals. This, and other credible genetic variants identified, represent candidates for disease biomarkers and/or targets for novel therapeutics.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "infectious diseases"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "对629株志贺氏菌开展bGWAS，发现与疾病和严重程度相关的遗传变异，并提示毒力质粒不稳定与无症状携带相关。",
+    "innovation": "对629株S. flexneri分离株开展细菌全基因组关联研究（bGWAS），并结合病例对照和临床严重程度数据 | 鉴定出339个与疾病状态相关的遗传变异，且这些变异在毒力质粒上富集9倍 | 实验数据提示Phylogroup 1（66.7%为1b血清型）的毒力质粒不稳定驱动其在无症状个体中富集",
+    "limitation": "未描述",
+    "study_object": "人类（南亚和撒哈拉以南非洲儿童腹泻相关） + 志贺氏菌临床分离株 + 细菌全基因组关联研究（bGWAS）",
+    "disease": "志贺菌病（Shigella flexneri感染）及儿童腹泻",
+    "sample_size": "629株S. flexneri分离株",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.17.26370741",
+    "topic_hits": [
+      "amr\\b",
+      "antimicrobial resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.16.26370708",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.16.26370708",
+    "title": "Case-ascertained household study of SARS-CoV-2 transmission across the pre-vaccine to vaccine era in Southeast Michigan, 2020-2022",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-18",
+    "authors": "Uelmen; J. A.; Svenson; E. L.; Gibes; S.; Petrie; J. G.; McSpadden et al.",
+    "abstract": "Although challenging to conduct, case-ascertained household studies offer a consistent setting for comparative studies of transmission as the pandemic evolved from pre-vaccination circulation to infection in the context of high vaccination rates. MHome, a case-ascertained household study in Southeast Michigan, was established in 2020 to characterize household transmission across multiple SARS-CoV-2 variants and rising vaccination coverage. From November 18, 2020, to March 1, 2022, 149 symptomatic, PCR-positive index cases identified at the University of Michigan Health System and their 222 household contacts (371 participants from 149 households) were enrolled. Nasal specimens were self-collected from all household contacts on days 0, 5, and 10 regardless of symptoms, with daily symptom diaries for 14 days; variants were assigned by whole-genome sequencing. Of 222 household contacts, 117 became laboratory-confirmed secondary cases (secondary attack rate [SAR] = 52.7%; 95% CI 46.1-59.3), with a mean serial interval of 4.3 days (3.1-5.4). Among secondary cases with a severity classification, 96.2% were symptomatic, and only 2 contacts (1.9%), neither vaccinated at the time of infection, were hospitalized. Contacts of fully vaccinated index cases had a lower SAR than contacts of unvaccinated index cases (40.6% vs 58.2%; adjusted odds ratio 0.40, 95% CI 0.19-0.83), although infections after full vaccination were common (48 index cases and 27 contacts). Severe illness was too infrequent to estimate an effect of vaccination on severity. Children <12 years, who were ineligible for vaccination during the majority of the study period, and their parents (ages 30-50) had the highest attack rates. The Alpha variant produced the highest SAR (61.9%), while Delta and early Omicron infections, which occurred as vaccination coverage rose, showed lower attack rates, shorter serial intervals, and milder illness. These comparisons, made within a single study using consistent methods, inform vaccination strategy and pandemic preparedness for respiratory pathogens.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "研究论文",
+    "keywords": [
+      "infectious diseases"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "通过家庭病例确认研究追踪SARS-CoV-2传播，发现接种指数病例接触者SAR较低，Alpha最高，Delta/Omicron较低。",
+    "innovation": "在单一研究中采用一致方法比较不同变异株及疫苗接种覆盖率变化下的家庭传播 | 对家庭接触者无论症状均在第0、5、10天自采鼻标本并进行14天症状日记 | 覆盖疫苗前至高接种率时期的病例确认家庭研究",
+    "limitation": "重症病例过少，无法估计疫苗接种对疾病严重程度的影响",
+    "study_object": "人群家庭接触者 + 鼻拭子 + PCR检测与全基因组测序",
+    "disease": "SARS-CoV-2感染",
+    "sample_size": "371名参与者（149名指示病例和222名家庭接触者，来自149个家庭）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.16.26370708",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  }
+]
