@@ -15,6 +15,8 @@ import urllib.parse
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
+from paper_types import FALLBACK_TYPE, TYPE_PRIORITY_TEXT, TYPE_RULES_TEXT, normalize_type
+
 # ──────────────────────────── 配置区 ──────────────────────────────
 BASE_DIR = Path(__file__).resolve().parent.parent
 DAILY_DIR = BASE_DIR / "data" / "daily"
@@ -68,6 +70,9 @@ SYSTEM_PROMPT = """你是宏基因组/微生物组论文信息抽取助手。
 - study_object：优先提取“宿主/环境 + 样本类型 + 技术类型”
 - disease：仅填写摘要中明确出现的疾病、健康状态或宿主表型；否则填“无”
 - sample_size：仅提取明确数字样本量，如“n=120”“3个队列共200例”；否则填“未描述”
+- article_type：论文唯一主类型，只能从下列六类中选一个；同时符合多个时按优先级取靠前者；无法判断填“{FALLBACK_TYPE}”：
+{TYPE_RULES_TEXT}
+  优先级：{TYPE_PRIORITY_TEXT}
 
 返回：
 {
@@ -76,8 +81,13 @@ SYSTEM_PROMPT = """你是宏基因组/微生物组论文信息抽取助手。
   "limitation": "",
   "study_object": "",
   "disease": "",
-  "sample_size": ""
+  "sample_size": "",
+  "article_type": ""
 }"""
+SYSTEM_PROMPT = (SYSTEM_PROMPT
+                 .replace("{FALLBACK_TYPE}", FALLBACK_TYPE)
+                 .replace("{TYPE_RULES_TEXT}", TYPE_RULES_TEXT)
+                 .replace("{TYPE_PRIORITY_TEXT}", TYPE_PRIORITY_TEXT))
 
 
 def call_llm(title: str, abstract: str) -> dict:
@@ -133,7 +143,11 @@ def call_llm(title: str, abstract: str) -> dict:
     missing = [f for f in AI_FIELDS if not str(result.get(f) or "").strip()]
     if missing:
         raise ValueError(f"LLM 返回缺少字段: {', '.join(missing)}")
-    return {f: str(result[f]).strip() for f in AI_FIELDS}
+    output = {f: str(result[f]).strip() for f in AI_FIELDS}
+    article_type = normalize_type(result.get("article_type"))
+    if article_type:
+        output["article_type"] = article_type
+    return output
 
 
 def _empty_ai() -> dict:

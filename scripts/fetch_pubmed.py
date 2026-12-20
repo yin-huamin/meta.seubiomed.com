@@ -631,23 +631,23 @@ def _extract_article(article) -> dict:
 
 
 def _classify_type(pub_types: list, title: str, abstract: str) -> str:
-    """根据发表类型和文本关键词推断文章大类"""
+    """根据发表类型和文本关键词给出初始类型（v2 六类体系，摘要 LLM 会复核）"""
     pts = " ".join(pub_types).lower()
     txt = (title + " " + abstract).lower()
 
-    if "systematic review" in pts or "meta-analysis" in pts:
-        return "系统综述/Meta分析"
-    if "review" in pts:
-        return "综述"
-    if "benchmark" in txt or "comparison" in txt and "tool" in txt:
-        return "Benchmark"
     if "clinical trial" in pts or "randomized" in pts:
         return "临床试验"
-    if "case report" in pts or "case study" in pts:
-        return "案例报告"
-    if "journal article" in pts:
-        return "研究论文"
-    return "其他"
+    if "systematic review" in pts or "meta-analysis" in pts or "review" in pts:
+        return "综述"
+    if "benchmark" in txt or ("comparison" in txt and "tool" in txt):
+        return "Benchmark"
+    if any(k in txt for k in ("database", "atlas", "repository", "resource",
+                              "collection", "dataset", "catalog")):
+        return "资源型"
+    if any(k in txt for k in ("algorithm", "pipeline", "software", "tool",
+                              "framework", "model", "workflow", "toolkit")):
+        return "软件与算法"
+    return "实验型"
 
 
 # ──────────────────────────── 主流程 ──────────────────────────────

@@ -89,7 +89,7 @@ def parse_item(item: dict, server: str):
         "authors": author_str,
         "abstract": str(item.get("abstract") or "").strip(),
         "pub_types": ["Preprint"],
-        "article_type": "研究论文",
+        "article_type": "实验型",
         "keywords": [str(item.get("category") or "")],
         "is_preprint": True,
         "trusted_source": True,

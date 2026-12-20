@@ -313,6 +313,19 @@ python metaweb.py classify-scope --materialize-only    # 复用缓存，只写�
 {"pmid:123456": {"decision": "keep", "category": "medical", "reason": "人工复核"}}
 ```
 
+### `python metaweb.py reclassify` - 论文类型重分类
+
+论文类型为单标签六类：资源型、实验型、综述、软件与算法、Benchmark、临床试验（另有兜底“其他”）；同时符合多类时按此优先级取主类型。新抓取的论文先由规则给出初始类型，摘要阶段由 LLM 复核；存量论文可批量重分：
+
+```bash
+python metaweb.py reclassify --dry-run          # 查看待处理数量
+python metaweb.py reclassify --limit 20         # 先试 20 篇
+python metaweb.py reclassify --workers 4        # 全量重分（断点续跑）
+python metaweb.py reclassify --force            # 忽略缓存全部重分
+```
+
+旧类型保存在 `article_type_v1` 字段，缓存写入 `data/type_reclass_state.json`。
+
 ### `python metaweb.py scope-purge` / `scope-audit` - 物理清除与审计
 
 ```bash

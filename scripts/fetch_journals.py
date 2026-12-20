@@ -420,7 +420,7 @@ def run(start_date=None, end_date=None, days=7, sources_file=None,
     # 仍无摘要的非综述记录不入库（无法生成有意义的 AI 摘要）
     no_abs = [uid for uid, r in found.items()
               if not (r.get("abstract") or "").strip()
-              and r.get("article_type") not in ("综述", "系统综述/Meta分析")]
+              and r.get("article_type") not in ("综述",)]
     for uid in no_abs:
         found.pop(uid, None)
     if no_abs:

@@ -151,6 +151,16 @@ def cmd_daily(args):
     log.info("✓ 每日更新完成")
 
 
+def cmd_reclassify(args):
+    """论文类型重分类（v2 六类）"""
+    import reclassify_types
+
+    reclassify_types.run(
+        dry_run=args.dry_run, limit=args.limit, force=args.force,
+        workers=args.workers, batch_size=args.batch_size,
+    )
+
+
 def cmd_classify_scope(args):
     """主题范围分类"""
     import classify_scope
@@ -381,6 +391,15 @@ def main():
                             help="设置搜索关键词（可多个，空格分隔）")
     parser_set.add_argument("--check", action="store_true", help="查看当前搜索关键词")
     parser_set.set_defaults(func=cmd_set)
+
+    # ── reclassify 命令 ──
+    p_type = subparsers.add_parser("reclassify", help="论文类型重分类（v2 六类，LLM 批量）")
+    p_type.add_argument("--dry-run", action="store_true")
+    p_type.add_argument("--limit", type=int, default=None)
+    p_type.add_argument("--force", action="store_true")
+    p_type.add_argument("--workers", type=int, default=4)
+    p_type.add_argument("--batch-size", type=int, default=20)
+    p_type.set_defaults(func=cmd_reclassify)
 
     # ── classify-scope 命令 ──
     p_scope = subparsers.add_parser("classify-scope", help="文献主题范围分类")

@@ -79,6 +79,8 @@
   --safranin-soft: #e9efff;
   --iodine: #0b8f8f;         /* teal */
   --iodine-soft: #e6f4f4;
+  --amber: #b45309;
+  --rose: #be123c;
   --radius: 3px;
   --font-display: "STIX Two Text", "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif;
   --font-ui: "IBM Plex Sans", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
@@ -382,6 +384,80 @@ select:focus, .if-filter input:focus { border-color: var(--green); }
 .btn-primary:hover { background: var(--green); border-color: var(--green); color: #fff; }
 .btn-sm { height: 28px; padding: 0 8px; font-size: 11px; }
 
+/* ── Multi-select filters ─────────────────────────────────── */
+.ms { position: relative; }
+.ms-btn {
+  height: 34px;
+  padding: 0 9px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  font-size: 12.5px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.ms-btn:hover { border-color: var(--rule-strong); }
+.ms.open .ms-btn { border-color: var(--green); }
+.ms-count { color: var(--muted); font-family: var(--font-mono); font-size: 10.5px; }
+.ms-caret {
+  width: 0; height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 5px solid var(--muted);
+  transition: transform .15s;
+}
+.ms.open .ms-caret { transform: rotate(180deg); }
+.ms-panel {
+  display: none;
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  z-index: 200;
+  min-width: 210px;
+  padding: 6px;
+  background: var(--surface);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .12);
+}
+.ms.open .ms-panel { display: block; }
+.ms-opt {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: var(--radius);
+  font-size: 12.5px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.ms-opt:hover { background: var(--paper-2); }
+.ms-opt input { margin: 0; accent-color: var(--green); }
+.ms-actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 4px;
+  padding-top: 6px;
+  border-top: 1px solid var(--rule);
+}
+.ms-actions button {
+  flex: 1;
+  height: 26px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  font-size: 11px;
+  cursor: pointer;
+}
+.ms-actions button:hover { background: var(--paper-2); }
+
 .view-toggle { display: flex; border: 1px solid var(--rule); border-radius: var(--radius); overflow: hidden; }
 .view-toggle .btn { border: 0; border-radius: 0; height: 32px; padding: 0 10px; background: var(--surface); }
 .view-toggle .btn + .btn { border-left: 1px solid var(--rule); }
@@ -561,11 +637,14 @@ tbody tr.high-quality:hover td { background: var(--safranin-soft) !important; }
   white-space: nowrap;
 }
 .tag::before { content: ""; width: 6px; height: 6px; background: var(--green); }
-.tag-review::before { background: var(--iodine); }
+.tag-review::before { background: var(--violet); }
 .tag-meta::before { background: var(--safranin); }
-.tag-bench::before { background: var(--violet); }
-.tag-clinical::before { background: var(--green); }
+.tag-bench::before { background: var(--rose); }
+.tag-clinical::before { background: var(--safranin); }
 .tag-other::before { background: var(--muted); }
+.tag-resource::before { background: var(--iodine); }
+.tag-experimental::before { background: var(--green); }
+.tag-software::before { background: var(--amber); }
 .tag-preprint { color: var(--violet); }
 .tag-preprint::before { background: var(--violet); }
 .tag-journal { color: var(--iodine); }
@@ -937,6 +1016,8 @@ tbody tr.high-quality:hover td { background: var(--safranin-soft) !important; }
     --safranin-soft: #141d33;
     --iodine: #3dd9c5;
     --iodine-soft: #102c2c;
+    --amber: #fbbf24;
+    --rose: #fb7185;
   }
   .support-card img { background: #fff; }
   .paper-card:hover { background: var(--paper-2); }
@@ -1074,21 +1155,19 @@ tbody tr.high-quality:hover td { background: var(--safranin-soft) !important; }
     </svg>
   </div>
 
-  <select id="typeFilter" onchange="onFilter()">
-    <option value="">全部类型</option>
-    <option value="研究论文">研究论文</option>
-    <option value="综述">综述</option>
-    <option value="系统综述">系统综述/Meta分析</option>
-    <option value="Benchmark">Benchmark</option>
-    <option value="临床试验">临床试验</option>
-  </select>
+  <div class="ms" id="typeMs">
+    <button type="button" class="ms-btn" id="typeMsBtn" aria-haspopup="true" aria-expanded="false">
+      <span>论文类型</span><span class="ms-count" id="typeMsCount">全部</span><i class="ms-caret"></i>
+    </button>
+    <div class="ms-panel" id="typeMsPanel" role="group" aria-label="论文类型"></div>
+  </div>
 
-  <select id="sourceFilter" onchange="onFilter()">
-    <option value="">全部来源</option>
-    <option value="pubmed">PubMed</option>
-    <option value="journal">期刊（Europe PMC / OpenAlex）</option>
-    <option value="preprint">预印本</option>
-  </select>
+  <div class="ms" id="sourceMs">
+    <button type="button" class="ms-btn" id="sourceMsBtn" aria-haspopup="true" aria-expanded="false">
+      <span>来源</span><span class="ms-count" id="sourceMsCount">全部</span><i class="ms-caret"></i>
+    </button>
+    <div class="ms-panel" id="sourceMsPanel" role="group" aria-label="文献来源"></div>
+  </div>
 
   <select id="yearFilter" onchange="onYearChange()">
     <option value="">全部年份</option>
@@ -1198,6 +1277,16 @@ let sortDir       = "desc";
 let currentView   = window.innerWidth < 768 ? "card" : "table"; // P1-8: 移动端默认卡片视图
 let searchQuery   = "";
 let loadingYear   = null; // 正在加载的年份
+
+// ── 多选筛选状态（空集合 = 全部）──
+const TYPE_OPTIONS = ["资源型", "实验型", "综述", "软件与算法", "Benchmark", "临床试验", "其他"];
+const SOURCE_OPTIONS = [
+  { value: "pubmed",   label: "PubMed" },
+  { value: "journal",  label: "期刊（Europe PMC / OpenAlex）" },
+  { value: "preprint", label: "预印本" },
+];
+let selectedTypes = new Set();
+let selectedSources = new Set();
 
 // 统一记录键：兼容历史 pmid-only、DOI 预印本与 uid
 function recordKey(r) {
@@ -1359,11 +1448,100 @@ function getUrlParams() {
   };
 }
 
+// ═══════════════════════ MULTI-SELECT FILTERS ═══════════════════════
+let msBound = false;
+
+function msIsActive(set, total) {
+  return set.size > 0 && set.size < total;
+}
+
+function msLabelText(size, total) {
+  return (size === 0 || size === total) ? "全部" : size + " 项";
+}
+
+function updateMsLabels() {
+  const t = document.getElementById("typeMsCount");
+  const s = document.getElementById("sourceMsCount");
+  if (t) t.textContent = msLabelText(selectedTypes.size, TYPE_OPTIONS.length);
+  if (s) s.textContent = msLabelText(selectedSources.size, SOURCE_OPTIONS.length);
+}
+
+function renderMsPanel(panelId, options, state) {
+  const panel = document.getElementById(panelId);
+  if (!panel) return;
+  panel.innerHTML = options.map(o =>
+    `<label class="ms-opt"><input type="checkbox" value="${esc(o.value)}"${state.has(o.value) ? " checked" : ""}><span>${esc(o.label)}</span></label>`
+  ).join("") +
+    `<div class="ms-actions"><button type="button" data-act="all">全选</button><button type="button" data-act="none">清空</button></div>`;
+}
+
+function syncMsBoxes() {
+  document.querySelectorAll("#typeMsPanel input[type=checkbox]").forEach(cb => { cb.checked = selectedTypes.has(cb.value); });
+  document.querySelectorAll("#sourceMsPanel input[type=checkbox]").forEach(cb => { cb.checked = selectedSources.has(cb.value); });
+  updateMsLabels();
+}
+
+function closeAllMs() {
+  document.querySelectorAll(".ms.open").forEach(el => {
+    el.classList.remove("open");
+    const b = el.querySelector(".ms-btn");
+    if (b) b.setAttribute("aria-expanded", "false");
+  });
+}
+
+function initMultiSelects() {
+  renderMsPanel("typeMsPanel", TYPE_OPTIONS.map(v => ({ value: v, label: v })), selectedTypes);
+  renderMsPanel("sourceMsPanel", SOURCE_OPTIONS, selectedSources);
+  updateMsLabels();
+  if (msBound) return;
+  msBound = true;
+
+  document.querySelectorAll(".ms").forEach(ms => {
+    const btn = ms.querySelector(".ms-btn");
+    const panel = ms.querySelector(".ms-panel");
+    if (!btn || !panel) return;
+    const stateFor = () => ms.id === "typeMs" ? selectedTypes : selectedSources;
+
+    btn.addEventListener("click", ev => {
+      ev.stopPropagation();
+      const wasOpen = ms.classList.contains("open");
+      closeAllMs();
+      if (!wasOpen) {
+        ms.classList.add("open");
+        btn.setAttribute("aria-expanded", "true");
+      }
+    });
+    panel.addEventListener("click", ev => ev.stopPropagation());
+    panel.addEventListener("change", ev => {
+      const cb = ev.target.closest('input[type="checkbox"]');
+      if (!cb) return;
+      const set = stateFor();
+      if (cb.checked) set.add(cb.value); else set.delete(cb.value);
+       updateMsLabels();
+      onFilter();
+    });
+    panel.addEventListener("click", ev => {
+      const b = ev.target.closest("button[data-act]");
+      if (!b) return;
+      const set = stateFor();
+      const boxes = panel.querySelectorAll('input[type="checkbox"]');
+      set.clear();
+      if (b.dataset.act === "all") boxes.forEach(x => { x.checked = true; set.add(x.value); });
+      else boxes.forEach(x => { x.checked = false; });
+      updateMsLabels();
+      onFilter();
+    });
+  });
+
+  document.addEventListener("click", closeAllMs);
+  document.addEventListener("keydown", ev => { if (ev.key === "Escape") closeAllMs(); });
+}
+
 function updateUrl() {
   const params = new URLSearchParams();
   if (searchQuery) params.set('q', searchQuery);
-  if (document.getElementById("typeFilter").value) params.set('type', document.getElementById("typeFilter").value);
-  if (document.getElementById("sourceFilter").value) params.set('source', document.getElementById("sourceFilter").value);
+  if (msIsActive(selectedTypes, TYPE_OPTIONS.length)) params.set('type', Array.from(selectedTypes).join(','));
+  if (msIsActive(selectedSources, SOURCE_OPTIONS.length)) params.set('source', Array.from(selectedSources).join(','));
   if (document.getElementById("yearFilter").value) params.set('year', document.getElementById("yearFilter").value);
   const ifMin = parseFloat(document.getElementById("ifFilter").value) || 0;
   if (ifMin > 0) params.set('if_min', ifMin);
@@ -1383,8 +1561,12 @@ function applyUrlParams() {
     searchQuery = p.q;
     document.getElementById("searchInput").value = p.q;
   }
-  if (p.type) document.getElementById("typeFilter").value = p.type;
-  if (p.source) document.getElementById("sourceFilter").value = p.source;
+  if (p.type) {
+    selectedTypes = new Set(p.type.split(",").map(s => s.trim()).filter(v => TYPE_OPTIONS.includes(v)));
+  }
+  if (p.source) {
+    selectedSources = new Set(p.source.split(",").map(s => s.trim()).filter(v => SOURCE_OPTIONS.some(o => o.value === v)));
+  }
   if (p.year) document.getElementById("yearFilter").value = p.year;
   if (p.if_min > 0) document.getElementById("ifFilter").value = p.if_min;
   if (p.size) {
@@ -1404,6 +1586,7 @@ function applyUrlParams() {
 // ═══════════════════════ INIT ═══════════════════════
 function init() {
   console.log("init() called, allData.length =", allData.length);
+  initMultiSelects();
   updateStatsChips();
   applyFiltersAndSort();
   updateSortHeaders();
@@ -1560,8 +1743,9 @@ function onPageSizeChange() {
 function clearFilters() {
   document.getElementById("searchInput").value = "";
   searchQuery = "";
-  document.getElementById("typeFilter").value  = "";
-  document.getElementById("sourceFilter").value = "";
+  selectedTypes.clear();
+  selectedSources.clear();
+  syncMsBoxes();
   document.getElementById("yearFilter").value  = "";
   document.getElementById("ifFilter").value    = "";
   currentPage = 1;
@@ -1571,16 +1755,17 @@ function clearFilters() {
 
 function applyFiltersAndSort() {
   const q     = searchQuery;
-  const type  = document.getElementById("typeFilter").value;
-  const source = document.getElementById("sourceFilter").value;
   const year  = document.getElementById("yearFilter").value;
   const ifMin = parseFloat(document.getElementById("ifFilter").value) || 0;
+  const typeActive = msIsActive(selectedTypes, TYPE_OPTIONS.length);
+  const sourceActive = msIsActive(selectedSources, SOURCE_OPTIONS.length);
 
   filteredData = allData.filter(r => {
-    if (type && !(r.article_type || "").includes(type)) return false;
-    if (source === "pubmed" && r.source !== "pubmed") return false;
-    if (source === "journal" && !["europepmc", "openalex"].includes(r.source || "")) return false;
-    if (source === "preprint" && !r.is_preprint) return false;
+    if (typeActive && !selectedTypes.has(r.article_type || "其他")) return false;
+    if (sourceActive) {
+      const grp = r.is_preprint ? "preprint" : (r.source === "pubmed" ? "pubmed" : "journal");
+      if (!selectedSources.has(grp)) return false;
+    }
     if (year && !(r.pub_date || "").startsWith(year))    return false;
     if (ifMin > 0) {
       const ifVal = parseFloat(r.journal_if);
@@ -1668,11 +1853,13 @@ function updateSortHeaders() {
 // ═══════════════════════ RENDER TABLE ═══════════════════════
 function typeTag(t) {
   const map = {
-    "研究论文":       "tag-research",
-    "综述":          "tag-review",
-    "系统综述/Meta分析":"tag-meta",
-    "Benchmark":     "tag-bench",
-    "临床试验":      "tag-clinical",
+    "资源型":    "tag-resource",
+    "实验型":    "tag-experimental",
+    "综述":      "tag-review",
+    "软件与算法": "tag-software",
+    "Benchmark": "tag-bench",
+    "临床试验":  "tag-clinical",
+    "其他":      "tag-other",
   };
   const cls = map[t] || "tag-other";
   return `<span class="tag ${cls}">${t || "其他"}</span>`;
