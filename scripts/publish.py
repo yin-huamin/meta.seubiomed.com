@@ -35,6 +35,7 @@ common.load_env()
 GENERATED_ROOTS = (
     "data/",
     "web/data/",
+    "web/data.json",
     "web/logs/",
     "web/stats.json",
     "web/memory.json",
