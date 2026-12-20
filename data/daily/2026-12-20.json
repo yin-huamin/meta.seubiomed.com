@@ -1,0 +1,276 @@
+[
+  {
+    "uid": "pmid:43212097",
+    "source": "europepmc",
+    "pmid": "43212097",
+    "doi": "10.1136/gutjnl-2026-338553",
+    "title": "eIF2A K486 lactylation links lactate metabolism to stress-adaptive translation and lenvatinib resistance in hepatocellular carcinoma",
+    "journal": "Gut",
+    "issn": "0017-5749",
+    "journal_issn": "0017-5749",
+    "pub_date": "2026-12-18",
+    "authors": "Huang Y; Gao J; Zhang X; Lin S; Ma A et al.",
+    "abstract": "<h4>Background</h4>Persistent activation of the integrated stress response (ISR) suppresses canonical translation initiation, but tumour cells may maintain selective protein synthesis during therapeutic stress. The mechanisms supporting this adaptation in lenvatinib-resistant hepatocellular carcinoma (HCC) remain incompletely understood.<h4>Objective</h4>To investigate whether lactate-dependent protein modification supports stress-adaptive translation in lenvatinib-resistant HCC and to identify potentially targetable components of this pathway.<h4>Design</h4>Lenvatinib-resistant HCC cell lines, patient-derived organoids, orthotopic xenografts and patient-derived xenografts were studied using metabolic, proteomic, ribosome-profiling, biochemical and genetic approaches. Paired pre-/post-lenvatinib biopsies and a retrospectively selected post-lenvatinib surgical cohort were used for exploratory human-tissue analyses. Structure-guided screening was used to identify compounds targeting the AARS1-eIF2A interaction.<h4>Results</h4>Lenvatinib-resistant models exhibited increased lactate metabolism and maintained partial protein synthesis despite persistent ISR activation. Lactate-dependent eIF2A K486 lactylation enhanced eIF2A-eIF5B binding and eIF5B recruitment to the 40S ribosomal subunit. Genetic substitution of K486 reduced stress-adaptive translation, upstream open reading frame (uORF)-dependent translation of LGR4 and other stemness-associated programmes and lenvatinib resistance. AARS1 mediated eIF2A K486 lactylation in the experimental models. Structure-guided screening identified T9219, which bound AARS1, disrupted its interaction with eIF2A, reduced K486 lactylation and enhanced lenvatinib activity in organoid and xenograft models. Associations between K486 lactylation, radiological response and survival in the selected post-treatment cohort were exploratory and were not statistically significant after adjustment for Barcelona Clinic Liver Cancer (BCLC) stage.<h4>Conclusions</h4>These findings identify a lactate-AARS1-eIF2A pathway that supports stress-adaptive translation and lenvatinib resistance in experimental HCC models. Disruption of the AARS1-eIF2A interaction warrants further investigation as a therapeutic strategy, but its clinical and pharmacological relevance requires prospective validation.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "Stress",
+      "Drug resistance",
+      "Hepatocellular carcinoma",
+      "Proteomics",
+      "Drug Development"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "研究乐伐替尼耐药肝癌中eIF2A K486乳酰化支持应激适应性翻译的机制；实验模型证实乳酸-AARS1-eIF2A通路促耐药，T9219可增敏。",
+    "innovation": "揭示乳酸依赖的eIF2A K486乳酰化增强eIF2A-eIF5B结合并支持应激适应性翻译 | 明确AARS1介导eIF2A K486乳酰化并促进乐伐替尼耐药 | 结构导向筛选获得靶向AARS1-eIF2A相互作用的化合物T9219",
+    "limitation": "人组织分析为探索性，K486乳酰化与影像学反应及生存的关联经BCLC分期校正后无统计学显著性 | 临床及药理学相关性仍需前瞻性验证",
+    "study_object": "肝细胞癌 + 乐伐替尼耐药细胞系、患者来源类器官、原位异种移植/患者来源异种移植及人组织活检 + 代谢、蛋白组、核糖体谱、生化与遗传分析",
+    "disease": "肝细胞癌（HCC）；乐伐替尼耐药",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212097/",
+    "topic_hits": [
+      "drug resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.1186/s40168-026-02603-6",
+    "source": "openalex",
+    "pmid": "",
+    "doi": "10.1186/s40168-026-02603-6",
+    "title": "Retrievable bacterial strain diversity of the infant nasopharyngeal microbiome during the first year of life",
+    "journal": "Microbiome",
+    "issn": "2049-2618",
+    "journal_issn": "2049-2618",
+    "pub_date": "2026-12-19",
+    "authors": "Camila Gazolla Volpiano; Louise M. Judd; Taylor Harshegyi; Ryan R. Wick; Peter David Sly et al.",
+    "abstract": "Background Microbial colonisation of the human body begins immediately after birth, with each body site forming a distinct ecological niche. While early gut microbial dynamics and their links to paediatric health have been extensively studied, the bacterial colonisation of the nasopharynx in early infancy remains poorly sampled and understood, particularly at the species and strain level. Results Here, we generated and analysed genomes for 925 isolates from six dominant genera in archival nasopharyngeal samples collected during periods of health from 58 infants enrolled in the Childhood Asthma Study (CAS) in Western Australia at 2, 6, and 12 months of age. Our results expanded genomic reference catalogues and resolved multiple strain clusters in dominant infant nasopharyngeal taxa. Plate-sweep metagenomics recovered four microbiome profile groups (MPGs) with age-dependent membership, consistent with prior observations while enabling high-resolution species and strain analyses. Within the recovered fraction, the dominant taxon shifted from early Staphylococcus aureus dominance to increased Moraxella catarrhalis dominance by 12 months of age. Taxa known to be sensitive to long-term frozen storage (e.g. Haemophilus) were poorly retrieved from archival samples. Conclusions Our study substantially expands the publicly available reference genome collection for cultured paediatric nasopharyngeal bacteria, revealing taxon-specific colonisation patterns within retrieved organisms. This work also provides a foundation for functional follow-up studies of the early-life nasopharyngeal microbiota and respiratory outcomes.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "资源型",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "分析58名婴儿1岁内鼻咽存档样本的925株分离株基因组与平板扫描宏基因组，扩展参考基因组并揭示年龄相关定植模式。",
+    "innovation": "生成并分析925株婴儿鼻咽分离株基因组，扩展公共参考基因组集合并解析优势类群多个菌株簇 | 结合平板扫描宏基因组回收4个年龄依赖的微生物组谱组，支持种和株水平分析",
+    "limitation": "对长期冻存敏感的类群（如Haemophilus）在存档样本中回收率低",
+    "study_object": "婴儿鼻咽部 + 存档鼻咽样本 + 分离株基因组测序与平板扫描宏基因组",
+    "disease": "健康状态（健康期）",
+    "sample_size": "58名婴儿；925株分离株",
+    "ai_done": true,
+    "url": "https://doi.org/10.1186/s40168-026-02603-6",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.1080/19490976.2026.2781016",
+    "source": "openalex",
+    "pmid": "",
+    "doi": "10.1080/19490976.2026.2781016",
+    "title": "A novel Faecalibacterium prausnitzii strain ZSJE4 with enhanced rhamnose metabolism suppresses Clostridioides difficile infection",
+    "journal": "Gut Microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-19",
+    "authors": "Na Wang; Jing Fan; Xianbo Geng; Shujuan Zhang; Shujun Liu et al.",
+    "abstract": "Clostridioides difficile infection (CDI) is a severe clinical challenge driven by gut dysbiosis. Faecalibacterium prausnitzii is a key gut commensal bacterium and plays a key role in maintaining colonization resistance against C. difficile. However, F. prausnitzii exhibits extensive intra-species genetic heterogeneity and the specific metabolic mechanisms underlying commensal-pathogen interaction remain poorly understood. In this study, we isolated a phylogenetically distinct strain, F. prausnitzii ZSJE4, characterized by an expanded capacity for expanded carbohydrate utilization, including L-rhamnose. During co-culture, L-rhamnose provides a specific metabolic advantage for ZSJE4, enabling it to effectively outcompete the pathogen for essential oligopeptides. The resulting nutrient depletion induces acute starvation in C. difficile, triggering a systemic SOS response that activates prophages into the lytic cycle. In a male BALB/c mouse model of CDI, co-administration of ZSJE4 and L-rhamnose drove sustained weight recovery, minimized cecal toxins, and significantly reduced C. difficile load, outperforming reference strains. Besides, ZSJE4-mediated cross-feeding enriched beneficial genus including Anaerostipes and Lactobacillus, successfully reshaping a resilient gut microbiota network. Ultimately, by establishing a targeted metabolic advantage, this co-supplementation strategy promotes pathogen clearance and restores intestinal homeostasis, offering a highly translatable, antibiotic-free paradigm for CDI management.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "实验型",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "分离新型普拉梭菌ZSJE4，通过共培养与小鼠模型揭示其利用鼠李糖竞争寡肽诱导艰难梭菌裂解并缓解感染。",
+    "innovation": "分离系统发育独特且碳水化合物利用能力扩展的普拉梭菌ZSJE4 | 揭示L-鼠李糖赋予ZSJE4竞争寡肽优势并诱导艰难梭菌SOS反应及原噬菌体裂解 | 提出ZSJE4联合L-鼠李糖的无抗生素CDI干预策略",
+    "limitation": "未描述",
+    "study_object": "雄性BALB/c小鼠 + 肠道/盲肠 + 共培养与CDI小鼠模型",
+    "disease": "艰难梭菌感染",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.1080/19490976.2026.2781016",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.18.775050",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.18.775050",
+    "title": "Structural and Functional Characterization of rpoB mutations I491F and V170F in Mycobacterium tuberculosis",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-19",
+    "authors": "Amofa; J. O.; Boateng; W.; NGOM NGOM; J. T.; Nabukeera; K. C.; Moyo et al.",
+    "abstract": "Rifampicin-resistant tuberculosis (RR-TB) poses a significant challenge to global TB control, especially in regions with high HIV burden. While most rifampicin resistance in Mycobacterium tuberculosis (Mtb) is attributable to mutations within the rifampicin resistance-determining region (RRDR) of the rpoB (RNA polymerase {beta}-subunit) gene, resistance-conferring mutations outside this region, notably I491F and V170F, are increasingly recognized as diagnostically significant. Because several widely used molecular assays primarily target the RRDR, mutations outside this region may remain undetected, potentially leading to false rifampicin-susceptible results. This study investigates the structural and functional consequences of the I491F and V170F mutations in the Mtb rpoB. By combining in silico structural modelling, drug-binding analysis, and phenotypic drug susceptibility testing (pDST), we explore how these mutations alter RNA polymerase structure, disrupt rifampicin binding, and affect drug resistance profiles. Our findings demonstrate that both I491F and V170F mutations induce significant conformational changes in the rifampicin-binding pocket, potentially reducing drug affinity and contributing to diagnostic escape. These findings highlight a critical limitation of the current routine TB diagnostic assays, which may fail to detect non-RRDR mutations. They further highlight the importance of integrating sequencing-based approaches into TB diagnostic and surveillance strategies to improve the detection of non-RRDR mutations. Overall, this study provides insights into the structural mechanisms of rifampicin resistance and highlights the need to strengthen diagnostic approaches to ensure more comprehensive detection of resistance-associated mutations, inform appropriate treatment decisions and support efforts to curb the transmission of drug-resistant Mtb strains.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "结合结构建模、药物结合分析与表型药敏试验，揭示rpoB I491F和V170F突变改变结合口袋并致利福平耐药。",
+    "innovation": "结合计算机结构建模、药物结合分析与表型药敏试验表征非RRDR突变I491F和V170F | 揭示两突变引起利福平结合口袋显著构象变化并可能降低药物亲和力 | 指出非RRDR突变可导致常规分子检测漏检并造成假敏感结果",
+    "limitation": "现行常规结核诊断方法主要靶向RRDR，可能漏检非RRDR突变并产生假利福平敏感结果",
+    "study_object": "结核分枝杆菌rpoB I491F/V170F突变体 + 计算机结构建模、药物结合分析及表型药敏试验",
+    "disease": "利福平耐药结核病（RR-TB）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.18.775050",
+    "topic_hits": [
+      "drug resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.18.775269",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.18.775269",
+    "title": "Metabolic cycling of intracellular nitric oxide promotes phenotypic drug resistance in Pseudomonas aeruginosa",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-19",
+    "authors": "Bhat; V.; Lonergan; Z. R.",
+    "abstract": "Nitric oxide (NO) is a short-lived free radical with distinct roles in microbial communities, from host-pathogen interactions to rhizosphere colonization. While NO can serve as a signaling molecule and a key respiratory intermediate, it is also cytotoxic. Defining how microbes respond to NO will clarify these contrasting roles across ecosystems. To study the fate of NO within the cell, we developed an inducible NO delivery system in which rhamnose-induced {beta}-galactosidase cleaves {beta}-gal-NONOate to release NO intracellularly. Tunable intracellular NO production inhibited growth of several organisms, including the opportunistic pathogen Pseudomonas aeruginosa, in part by lowering membrane potential. P. aeruginosa detoxifies NO with two systems usually active in distinct metabolic contexts: nitric oxide reductase (NOR), part of the denitrification pathway, and Flavohemoglobin (Fhp), which is not directly coupled to respiration. We found both are required to mitigate intracellular NO toxicity. Dissecting this requirement revealed that nitrate, the oxidation product of Fhp-mediated detoxification, likely serves as a substrate for the dissimilatory nitrate reductase (NAR) of denitrification. This metabolic cycling combined with lower membrane potential permitted growth in the presence of aminoglycoside and fluoroquinolone antibiotics, whose uptake depends on heightened membrane potential. Organisms that can detoxify NO with Fhp but lack the denitrification pathway, including Acinetobacter baumannii, failed to grow under these conditions. These findings illustrate how converting intracellular NO into a respiratory substrate promotes metabolic cycling and couples NO detoxification to antibiotic resistance in denitrifying bacteria.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "建立胞内NO释放系统，发现铜绿假单胞菌经NOR与Fhp解毒并把NO转为硝酸盐参与反硝化循环，膜电位降低使其耐药生长。",
+    "innovation": "开发可诱导的胞内NO递送系统（rhamnose诱导β-gal切割β-gal-NONOate） | 揭示NOR与Fhp在胞内NO解毒中的协同必要，并提示NO→硝酸盐→NAR的代谢循环 | 将NO解毒与膜电位依赖的氨基糖苷类、氟喹诺酮类抗生素耐药表型关联",
+    "limitation": "未描述",
+    "study_object": "细菌（铜绿假单胞菌等）+ 培养菌株 + 可诱导胞内NO递送系统及表型/生长分析",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.18.775269",
+    "topic_hits": [
+      "antibiotic resistance",
+      "drug resistance",
+      "microbial communities"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.18.775401",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.18.775401",
+    "title": "Oral Microbiome Classification of Elevated Blood Pressure in Adolescents",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-19",
+    "authors": "Alqaderi; H.; Alkandari; A.; Kochumon; S.; Malik; M.; Alkandari et al.",
+    "abstract": "Background: The human microbiome is associated with metabolic syndrome, of which elevated blood pressure is a key component. Although the relationship between the gut microbiome and hypertension has been extensively studied, the role of the oral microbiome remains less explored. Oral microbiome sampling offers a minimally invasive approach for research and testing. This study evaluates the ability of oral microbiome profiles to classify blood pressure status in adolescents. Methods: In a cross-sectional cohort of 150 adolescents aged 11-21 years (median age 16 years), oral microbiome profiles (417 species) and 323 blood metabolites were analyzed. Three regularized random-forest classifiers, oral microbiome, blood metabolites, and combined, each including age, sex, body mass index and diabetes status as covariates, were evaluated by stratified five-fold cross-validation with all preprocessing performed inside training folds. Performance was estimated from pooled out-of-fold predictions in metabolomics-eligible participants. Alpha and beta diversity were assessed in all 150 participants. Results: The oral microbiome classifier had the highest observed area under the curve (AUC 0.696, 95% CI 0.586-0.784), compared with 0.629 (95% CI 0.522-0.729) for the blood-metabolite comparator; combining both modalities did not improve discrimination (0.674, 0.564-0.768). Shannon diversity did not differ between groups (p = 0.092), whereas Bray-Curtis community composition did, with a small effect (PERMANOVA R2 = 0.036, p = 0.001). Porphyromonas catoniae ranked highest among microbial features. Conclusions: Saliva-derived microbial profiles classified blood pressure status above chance in adolescents and had a higher observed AUC than blood metabolites in this cohort.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "本研究在150名青少年中评估口腔微生物组分类血压升高的能力，并与血液代谢物比较，发现口腔微生物组AUC更高。",
+    "innovation": "在青少年中评估口腔微生物组对血压状态的分类能力 | 比较口腔微生物组、血液代谢物及联合模型的分类表现",
+    "limitation": "横断面设计无法推断因果关系 | 仅采用内部交叉验证，未报告外部验证",
+    "study_object": "青少年 + 唾液/口腔微生物组 + 随机森林分类",
+    "disease": "血压升高",
+    "sample_size": "n=150名青少年",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.18.775401",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.15.770732",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.15.770732",
+    "title": "Long-read genome assembly and annotation of the European larch Larix decidua",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-20",
+    "authors": "Hinsinger; D. D.; Berard; A.; Le Clainche; I.; Echarafi; Y.; Canaguier et al.",
+    "abstract": "European larch (Larix decidua Mill.) is a widespread conifer of the mountains of central and eastern Europe. We sequenced one individual with PacBio HiFi long reads (314 Gb from three SMRT cells) and assembled its nuclear genome into 1,044 contigs spanning 11.0 Gb, with a contig N50 of 71.7 Mb. The assembly contains 94.8% of the expected single-copy orthologs and has a consensus quality value of 69.4. We also assembled the plastid genome (122,539 bp) and part of the mitochondrial genome (4.9 Mb in five contigs). Repeats were annotated and masked (74.5% of the genome). Gene prediction combined RNA-seq data from L. decidua and related Larix species with protein homology evidence and produced 41,713 protein-coding genes (50,404 transcripts), 88% of whose transcripts carry a functional annotation. Reads, assemblies, annotations and quality-control tables are available in public repositories and can be reused for population genomics, comparative genomics and studies of conservation and breeding in larch.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "资源型",
+    "keywords": [
+      "genomics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究对欧洲落叶松1个个体进行PacBio HiFi长读长测序，组装并注释其11.0 Gb核基因组及细胞器基因组，公开数据资源。",
+    "innovation": "完成欧洲落叶松PacBio HiFi长读长核基因组组装与注释 | 同时组装叶绿体基因组和部分线粒体基因组 | 整合RNA-seq与蛋白同源证据进行基因预测并公开数据",
+    "limitation": "仅基于1个个体，未体现种内多样性 | 组装为contig水平，未描述染色体级别挂载",
+    "study_object": "欧洲落叶松（Larix decidua）个体 + 基因组DNA/RNA样本 + PacBio HiFi长读长测序与RNA-seq",
+    "disease": "无",
+    "sample_size": "1个个体（n=1）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.15.770732",
+    "topic_hits": [
+      "genome assembly"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.14.773100",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.14.773100",
+    "title": "A Scalable, Gene-Centric Framework for Tracking blaKPC Dissemination",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-20",
+    "authors": "Docherty-Kenny; M.; Roughan; M.; Williams; O.; Llamas; B.; Sheppard et al.",
+    "abstract": "Antimicrobial resistance (AMR) poses a major threat to public health and is driven by the widespread dissemination of AMR genes among microorganisms via mobile genetic elements. Current transmission models rely largely on vertical inheritance and chromosomal variation, limiting their ability to account for horizontal gene transfer. Although plasmid-based analyses partially address this limitation, they cannot adequately capture genes that frequently mobilise between plasmids within cells. To overcome this, we developed a novel methodology to track AMR gene dissemination through analysis of the genomic context surrounding an AMR gene. By treating the gene itself as the unit of inheritance, bacterial genome sequences can be analysed and compared based on shared AMR gene context, enabling the detection of gene mobility and transmission relationships between isolates. The blaKPC gene was investigated because it encodes a clinically important carbapenemase and is commonly associated with the active Tn4401 transposon. Frequent mobilisation of blaKPC between plasmids and bacterial species in some settings makes transmission difficult to resolve without extensive manual investigation. Using a globally distributed collection of publicly available bacterial genomes containing blaKPC, we developed a scalable framework to measure evolutionary distance between isolates using blaKPC as the unit of inheritance. Evolutionary distance was defined using variation in Tn4401, including both single nucleotide and structural variation, together with variation in the genomic regions flanking the transposon, termed genomic context distance. Distances derived from these variants were visualised as networks, with clusters of isolates with identical blaKPC genomic contexts visually spaced using an additional repulsive force. The methodology was validated using published blaKPC outbreak datasets, demonstrating its accuracy, scalability, and applicability in real-world epidemiological investigations.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "软件与算法",
+    "keywords": [
+      "genomics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发以blaKPC为遗传单元的基因组上下文距离框架，用于追踪耐药基因传播并验证其准确性。",
+    "innovation": "将AMR基因本身作为遗传单元，基于共享基因上下文比较细菌基因组 | 结合Tn4401单核苷酸与结构变异及侧翼区域变异定义基因组上下文距离 | 以网络可视化基因传播关系并用已发表暴发数据验证",
+    "limitation": "未描述",
+    "study_object": "细菌（全球公开基因组） + 携带blaKPC的细菌基因组 + 基因组上下文距离与网络分析",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.14.773100",
+    "topic_hits": [
+      "amr\\b",
+      "antimicrobial resistance"
+    ]
+  }
+]

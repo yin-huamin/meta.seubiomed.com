@@ -4392,3 +4392,13 @@ doi:10.64898/2026.12.17.775011		keep	bioinformatics_method	0.60	weak_method,low_
 doi:10.64898/2026.12.17.775036		keep	bioinformatics_method	0.95	method_anchor_override	Haplotype-resolved genome assembly of the Australian mulloway (Argyrosomus japonicus)	bioRxiv	鱼类参考基因组组装，属水产/渔业研究 | rule: method title anchor
 doi:10.64898/2026.12.18.775118		keep	medical	0.85	human_anchor_override	Contrasting microbiome histories reveal distinct microbiome and host epigenetic development in the wood mouse	bioRxiv	木鼠肠道菌群与表观遗传衰老研究，属动物生态模型 | rule: human title anchor
 doi:10.64898/2026.12.18.775128		exclude	non_medical	0.90		Conductive particles do not favour electric syntrophy in sediment slurries from a restored coastal lagoon	bioRxiv	标题命中非医学主题: sediment
+doi:10.1186/s40168-026-02587-3		exclude	non_medical	0.80		A cascade of localized transitions drives system-wide microbial collapse	Microbiome	厌氧生物反应器甲烷生态系统的生态崩溃研究，非人类医学；EDM应用非新工具
+doi:10.64898/2026.12.13.770247		exclude	non_medical	0.90		Corals as Microbial Habitats: Deviation from Neutral Ecological Theory Reveals Distinct Taxonomic & Functional Assemblages within the Coral 	bioRxiv	标题命中非医学主题: coral
+doi:10.64898/2026.12.14.773826		exclude	non_medical	0.95		Host sex shapes true hoppers' symbiont abundance but rarely occurrence	bioRxiv	昆虫（叶蝉类）共生菌与宿主性别关系研究，属昆虫生态，非人类医学
+doi:10.64898/2026.12.15.770732		keep	bioinformatics_method	0.95	method_anchor_override	Long-read genome assembly and annotation of the European larch Larix decidua	bioRxiv	欧洲落叶松基因组组装与注释，属植物基因组研究，无人类医学或新方法贡献 | rule: method title anchor
+doi:10.64898/2026.12.15.771850		exclude	non_medical	0.90		Delayed recovery of microscopic biodiversity compared to macroscopic biodiversity in restored seagrass meadow sediments	bioRxiv	标题命中非医学主题: biodiversity
+doi:10.64898/2026.12.15.774304		exclude	non_medical	0.90		Multi-omic characterization of the glycoprotein component in hagfish defensive slime	bioRxiv	盲鳗防御黏液糖蛋白的多组学研究，属动物生物学，非人类医学
+doi:10.64898/2026.12.16.774411		exclude	non_medical	0.85		Xinjiang desert microbiomes reveal exceptional taxonomic novelty and functional diversity	bioRxiv	多个非医学主题信号: biodiversity, ecosystem, soil
+doi:10.64898/2026.12.17.774120		exclude	non_medical	0.95		Eco-evolutionary trajectories of marine bacteria under seasonal environmental fluctuations	bioRxiv	海洋细菌季节性环境波动的生态进化研究，纯环境生态
+doi:10.64898/2026.12.18.775256		exclude	non_medical	0.97		Whole genome sequence of Cope's Gray Treefrog, Dryophytes (Hyla) chrysoscelis	bioRxiv	树蛙全基因组测序，非医学、非微生物组方法
+doi:10.64898/2026.12.18.775373		exclude	non_medical	0.95		A single clonal lineage dominates populations of Phytophthora infestans across Southern South America: an integrated characterization for du	bioRxiv	马铃薯晚疫病菌群体与抗性育种研究，属农业植物病理
