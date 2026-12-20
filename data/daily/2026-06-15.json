@@ -87,7 +87,7 @@
       "Journal Article",
       "Case Reports"
     ],
-    "article_type": "案例报告",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Male",
@@ -112,7 +112,8 @@
     "disease": "脑脓肿（热带念珠菌感染）",
     "sample_size": "1例（59岁男性）",
     "ai_done": true,
-    "fetch_date": "2026-06-15"
+    "fetch_date": "2026-06-15",
+    "article_type_v1": "案例报告"
   },
   {
     "pmid": "42244408",
@@ -126,7 +127,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Fusobacterium nucleatum",
@@ -156,6 +157,7 @@
     "disease": "结直肠癌",
     "sample_size": "691",
     "ai_done": true,
-    "fetch_date": "2026-06-15"
+    "fetch_date": "2026-06-15",
+    "article_type_v1": "研究论文"
   }
 ]

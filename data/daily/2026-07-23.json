@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "临床试验",
     "mesh_terms": [],
     "keywords": [
       "chenodeoxycholic",
@@ -26,7 +26,8 @@
     "disease": "胆汁酸吸收不良",
     "sample_size": "24例（最终纳入22例）",
     "ai_done": true,
-    "fetch_date": "2026-07-23"
+    "fetch_date": "2026-07-23",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42488935",
@@ -40,7 +41,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [
       "bioinformatics",
@@ -57,6 +58,7 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-23"
+    "fetch_date": "2026-07-23",
+    "article_type_v1": "研究论文"
   }
 ]

@@ -16,7 +16,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Phosphorylation",
       "Phosphoenolpyruvate Sugar Phosphotransferase System",
@@ -38,7 +38,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-12-04"
+    "fetch_date": "2026-12-04",
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:43133712",
@@ -57,7 +58,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [
       "Helicobacter pylori",
@@ -73,7 +74,8 @@
     "disease": "消化不良、消化性溃疡病、胃腺癌、胃癌",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-12-04"
+    "fetch_date": "2026-12-04",
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:43134082",
@@ -92,7 +94,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "资源型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "重建VMH 2.0知识库，整合人类与微生物代谢、营养、药物和疾病数据，并支持检索与分析。",
@@ -102,7 +104,8 @@
     "disease": "遗传性代谢病",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-12-04"
+    "fetch_date": "2026-12-04",
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:43130305",
@@ -120,7 +123,7 @@
       "IM",
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [],
     "is_preprint": false,
     "trusted_source": true,
@@ -134,7 +137,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43130305/",
     "topic_hits": [
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1038/s41467-026-80177-5",
@@ -151,7 +155,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "临床试验",
     "keywords": [],
     "is_preprint": false,
     "trusted_source": true,
@@ -168,7 +172,8 @@
       "microbial community",
       "microbiom\\w*",
       "shotgun metagenomic"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.02.770897",
@@ -185,7 +190,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "资源型",
     "keywords": [
       "microbiology"
     ],
@@ -202,7 +207,8 @@
     "url": "https://doi.org/10.64898/2026.12.02.770897",
     "topic_hits": [
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.02.770823",
@@ -219,7 +225,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "genetics"
     ],
@@ -237,7 +243,8 @@
     "topic_hits": [
       "amr\\b",
       "antimicrobial resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.01.768588",
@@ -254,7 +261,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "systems biology"
     ],
@@ -272,7 +279,8 @@
     "topic_hits": [
       "16s rrna",
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.02.770830",
@@ -289,7 +297,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "immunology"
     ],
@@ -306,7 +314,8 @@
     "url": "https://doi.org/10.64898/2026.12.02.770830",
     "topic_hits": [
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.02.770770",
@@ -323,7 +332,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -340,7 +349,8 @@
     "url": "https://doi.org/10.64898/2026.12.02.770770",
     "topic_hits": [
       "antibiotic resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.02.770816",
@@ -357,7 +367,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "bioinformatics"
     ],
@@ -377,7 +387,8 @@
       "metagenom\\w*",
       "metagenomic next-generation",
       "mngs"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.03.768610",
@@ -394,7 +405,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "immunology"
     ],
@@ -411,7 +422,8 @@
     "url": "https://doi.org/10.64898/2026.12.03.768610",
     "topic_hits": [
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.02.770970",
@@ -428,7 +440,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -445,7 +457,8 @@
     "url": "https://doi.org/10.64898/2026.12.02.770970",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1101/2025.02.01.636056",
@@ -462,7 +475,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "bioinformatics"
     ],
@@ -479,7 +492,8 @@
     "url": "https://doi.org/10.1101/2025.02.01.636056",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.03.771057",
@@ -496,7 +510,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -514,7 +528,8 @@
     "topic_hits": [
       "microbial communities",
       "microbial community"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.02.770947",
@@ -531,7 +546,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -548,7 +563,8 @@
     "url": "https://doi.org/10.64898/2026.12.02.770947",
     "topic_hits": [
       "16s rrna"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.04.14.26350823",
@@ -565,7 +581,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "public and global health"
     ],
@@ -582,7 +598,8 @@
     "url": "https://doi.org/10.64898/2026.04.14.26350823",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.02.26369364",
@@ -599,7 +616,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "public and global health"
     ],
@@ -618,7 +635,8 @@
       "amr\\b",
       "metagenom\\w*",
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.01.26369425",
@@ -635,7 +653,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "dermatology"
     ],
@@ -652,7 +670,8 @@
     "url": "https://doi.org/10.64898/2026.12.01.26369425",
     "topic_hits": [
       "drug resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.02.26369349",
@@ -669,7 +688,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "资源型",
     "keywords": [
       "infectious diseases"
     ],
@@ -686,7 +705,8 @@
     "url": "https://doi.org/10.64898/2026.12.02.26369349",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.02.26369545",
@@ -703,7 +723,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "pharmacology and therapeutics"
     ],
@@ -721,6 +741,7 @@
     "topic_hits": [
       "amr\\b",
       "antimicrobial resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   }
 ]

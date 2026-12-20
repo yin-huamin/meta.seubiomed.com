@@ -14,7 +14,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "Microglia",
       "Fucoxanthin",
@@ -34,7 +34,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43167581/",
     "topic_hits": [
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:43167557",
@@ -134,7 +135,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "Butyrate",
       "IgG",
@@ -160,7 +161,8 @@
     "topic_hits": [
       "microbiom\\w*",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1038/s41467-026-80092-9",
@@ -177,7 +179,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "临床试验",
     "keywords": [],
     "is_preprint": false,
     "trusted_source": true,
@@ -191,7 +193,8 @@
     "url": "https://doi.org/10.1038/s41467-026-80092-9",
     "topic_hits": [
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.09.772388",
@@ -208,7 +211,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "immunology"
     ],
@@ -225,7 +228,8 @@
     "url": "https://doi.org/10.64898/2026.12.09.772388",
     "topic_hits": [
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.09.771959",
@@ -242,7 +246,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -259,7 +263,8 @@
     "url": "https://doi.org/10.64898/2026.12.09.771959",
     "topic_hits": [
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.08.772163",
@@ -276,7 +281,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -297,7 +302,8 @@
       "metagenome-assembled",
       "microbiom\\w*",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.09.772542",
@@ -314,7 +320,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -331,7 +337,8 @@
     "url": "https://doi.org/10.64898/2026.12.09.772542",
     "topic_hits": [
       "antimicrobial resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.09.772222",
@@ -348,7 +355,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -367,7 +374,8 @@
       "16s rrna",
       "microbial community",
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.08.772437",
@@ -384,7 +392,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -402,7 +410,8 @@
     "topic_hits": [
       "16s rrna",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.08.772156",
@@ -419,7 +428,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "genetics"
     ],
@@ -436,7 +445,8 @@
     "url": "https://doi.org/10.64898/2026.12.08.772156",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.09.772588",
@@ -453,7 +463,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "genomics"
     ],
@@ -470,7 +480,8 @@
     "url": "https://doi.org/10.64898/2026.12.09.772588",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.09.772496",
@@ -487,7 +498,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "genomics"
     ],
@@ -504,7 +515,8 @@
     "url": "https://doi.org/10.64898/2026.12.09.772496",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.10.772787",
@@ -521,7 +533,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -538,7 +550,8 @@
     "url": "https://doi.org/10.64898/2026.12.10.772787",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.11.773167",
@@ -555,7 +568,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "资源型",
     "keywords": [
       "microbiology"
     ],
@@ -572,7 +585,8 @@
     "url": "https://doi.org/10.64898/2026.12.11.773167",
     "topic_hits": [
       "genome assembly"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.10.772943",
@@ -589,7 +603,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -607,7 +621,8 @@
     "topic_hits": [
       "16s rrna",
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.09.11.750934",
@@ -624,7 +639,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "evolutionary biology"
     ],
@@ -641,7 +656,8 @@
     "url": "https://doi.org/10.64898/2026.09.11.750934",
     "topic_hits": [
       "args?\\b"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.09.772586",
@@ -658,7 +674,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -676,7 +692,8 @@
     "topic_hits": [
       "microbial communities",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.10.772750",
@@ -693,7 +710,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -711,7 +728,8 @@
     "topic_hits": [
       "metagenom\\w*",
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.09.23.26363603",
@@ -728,7 +746,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "infectious diseases"
     ],
@@ -747,7 +765,8 @@
       "metagenom\\w*",
       "microbial communities",
       "microbial community"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.10.26370143",
@@ -764,7 +783,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "infectious diseases"
     ],
@@ -783,7 +802,8 @@
       "16s rrna",
       "amplicon sequencing",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.09.26370107",
@@ -800,7 +820,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "其他",
     "keywords": [
       "health economics"
     ],
@@ -817,7 +837,8 @@
     "url": "https://doi.org/10.64898/2026.12.09.26370107",
     "topic_hits": [
       "drug resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.09.26370082",
@@ -834,7 +855,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "hiv aids"
     ],
@@ -851,7 +872,8 @@
     "url": "https://doi.org/10.64898/2026.12.09.26370082",
     "topic_hits": [
       "drug resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.10.26368145",
@@ -868,7 +890,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "otolaryngology"
     ],
@@ -886,6 +908,7 @@
     "topic_hits": [
       "16s rrna",
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   }
 ]

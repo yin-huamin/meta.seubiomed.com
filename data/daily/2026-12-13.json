@@ -14,7 +14,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "Williams Syndrome",
       "Microbial Dysbiosis",
@@ -34,7 +34,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43177767/",
     "topic_hits": [
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:43177761",
@@ -51,7 +52,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "polycyclic aromatic hydrocarbons",
       "Metaproteomics",
@@ -73,7 +74,8 @@
     "topic_hits": [
       "16s rrna",
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1080/19490976.2026.2776983",
@@ -90,7 +92,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [],
     "is_preprint": false,
     "trusted_source": true,
@@ -106,7 +108,8 @@
       "16s rrna",
       "metagenom\\w*",
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1038/s41467-026-80319-9",
@@ -123,7 +126,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [],
     "is_preprint": false,
     "trusted_source": true,
@@ -137,7 +140,8 @@
     "url": "https://doi.org/10.1038/s41467-026-80319-9",
     "topic_hits": [
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.09.771494",
@@ -154,7 +158,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "genomics"
     ],
@@ -171,6 +175,7 @@
     "url": "https://doi.org/10.64898/2026.12.09.771494",
     "topic_hits": [
       "metagenom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   }
 ]

@@ -16,7 +16,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Myelodysplastic Syndromes",
@@ -38,7 +38,8 @@
     "disease": "骨髓增生异常综合征（MDS）",
     "sample_size": "n=708例MDS患者",
     "ai_done": true,
-    "fetch_date": "2026-12-08"
+    "fetch_date": "2026-12-08",
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:43149923",
@@ -94,7 +95,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Antimicrobial resistance",
@@ -110,7 +111,8 @@
     "disease": "复杂性尿路感染",
     "sample_size": "333例患者",
     "ai_done": true,
-    "fetch_date": "2026-12-08"
+    "fetch_date": "2026-12-08",
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:43150864",
@@ -129,7 +131,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "资源型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "GENCODE整合长读长转录组等数据更新人鼠参考基因注释，蛋白编码转录本约增三倍，并开发LEAP等流程。",
@@ -139,7 +141,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-12-08"
+    "fetch_date": "2026-12-08",
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:43112455",
@@ -158,7 +161,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Copper",
       "Hydrogen Sulfide",
@@ -183,7 +186,8 @@
     "disease": "肠上皮SQOR缺陷（高硫化氢暴露小鼠模型）",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-12-08"
+    "fetch_date": "2026-12-08",
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.03.771163",
@@ -200,7 +204,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "pharmacology and toxicology"
     ],
@@ -217,7 +221,8 @@
     "url": "https://doi.org/10.64898/2026.12.03.771163",
     "topic_hits": [
       "antimicrobial resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.02.769020",
@@ -234,7 +239,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -253,7 +258,8 @@
       "metagenom\\w*",
       "microbiom\\w*",
       "mngs"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.02.27.708567",
@@ -270,7 +276,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -288,7 +294,8 @@
     "topic_hits": [
       "antimicrobial resistance",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.05.20.726564",
@@ -305,7 +312,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "bioinformatics"
     ],
@@ -324,7 +331,8 @@
       "metagenom\\w*",
       "microbial communities",
       "strain-resolved"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.05.771644",
@@ -341,7 +349,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "pharmacology and toxicology"
     ],
@@ -361,7 +369,8 @@
       "microbiom\\w*",
       "microbiota",
       "shotgun metagenomic"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.06.771789",
@@ -378,7 +387,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "资源型",
     "keywords": [
       "genomics"
     ],
@@ -395,7 +404,8 @@
     "url": "https://doi.org/10.64898/2026.12.06.771789",
     "topic_hits": [
       "genome assembly"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.06.771694",
@@ -412,7 +422,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "microbiology"
     ],
@@ -431,7 +441,8 @@
       "metagenom\\w*",
       "microbial community",
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.08.31.748414",
@@ -448,7 +459,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "cancer biology"
     ],
@@ -465,7 +476,8 @@
     "url": "https://doi.org/10.64898/2026.08.31.748414",
     "topic_hits": [
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.10.21.760772",
@@ -482,7 +494,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "microbiology"
     ],
@@ -505,7 +517,8 @@
       "metagenom\\w*",
       "microbiom\\w*",
       "resistome"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.03.771250",
@@ -522,7 +535,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -539,7 +552,8 @@
     "url": "https://doi.org/10.64898/2026.12.03.771250",
     "topic_hits": [
       "amr\\b"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.03.771216",
@@ -556,7 +570,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -573,7 +587,8 @@
     "url": "https://doi.org/10.64898/2026.12.03.771216",
     "topic_hits": [
       "antibiotic resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.03.771240",
@@ -590,7 +605,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "资源型",
     "keywords": [
       "genomics"
     ],
@@ -607,7 +622,8 @@
     "url": "https://doi.org/10.64898/2026.12.03.771240",
     "topic_hits": [
       "genome assembly"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.03.770735",
@@ -624,7 +640,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "developmental biology"
     ],
@@ -641,7 +657,8 @@
     "url": "https://doi.org/10.64898/2026.12.03.770735",
     "topic_hits": [
       "args?\\b"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.08.21.26361050",
@@ -658,7 +675,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "资源型",
     "keywords": [
       "genetic and genomic medicine"
     ],
@@ -675,7 +692,8 @@
     "url": "https://doi.org/10.64898/2026.08.21.26361050",
     "topic_hits": [
       "genome assembly"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.05.28.26354339",
@@ -692,7 +710,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "genetic and genomic medicine"
     ],
@@ -709,7 +727,8 @@
     "url": "https://doi.org/10.64898/2026.05.28.26354339",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.10.11.26364704",
@@ -726,7 +745,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "Benchmark",
     "keywords": [
       "infectious diseases"
     ],
@@ -745,7 +764,8 @@
       "amplicon sequencing",
       "metagenom\\w*",
       "shotgun metagenomic"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.09.04.26362177",
@@ -762,7 +782,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "genetic and genomic medicine"
     ],
@@ -779,7 +799,8 @@
     "url": "https://doi.org/10.64898/2026.09.04.26362177",
     "topic_hits": [
       "amr\\b"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.06.05.26354997",
@@ -796,7 +817,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "genetic and genomic medicine"
     ],
@@ -813,6 +834,7 @@
     "url": "https://doi.org/10.64898/2026.06.05.26354997",
     "topic_hits": [
       "amr\\b"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   }
 ]

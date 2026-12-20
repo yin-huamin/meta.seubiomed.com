@@ -14,7 +14,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [],
     "is_preprint": false,
     "trusted_source": true,
@@ -28,7 +28,8 @@
     "url": "https://doi.org/10.1186/s40168-026-02594-4",
     "topic_hits": [
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1186/s13059-026-04376-5",
@@ -45,7 +46,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "综述",
     "keywords": [],
     "is_preprint": false,
     "trusted_source": true,
@@ -60,7 +61,8 @@
     "topic_hits": [
       "microbial communities",
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.06.02.729649",
@@ -77,7 +79,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "ecology"
     ],
@@ -94,7 +96,8 @@
     "url": "https://doi.org/10.64898/2026.06.02.729649",
     "topic_hits": [
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1101/2025.03.21.644136",
@@ -111,7 +114,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "genomics"
     ],
@@ -132,7 +135,8 @@
       "antimicrobial resistance",
       "integron",
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.04.771429",
@@ -149,7 +153,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "evolutionary biology"
     ],
@@ -166,7 +170,8 @@
     "url": "https://doi.org/10.64898/2026.12.04.771429",
     "topic_hits": [
       "drug resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.01.769435",
@@ -183,7 +188,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "systems biology"
     ],
@@ -200,7 +205,8 @@
     "url": "https://doi.org/10.64898/2026.12.01.769435",
     "topic_hits": [
       "microbial community"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.03.770054",
@@ -217,7 +223,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "biochemistry"
     ],
@@ -234,7 +240,8 @@
     "url": "https://doi.org/10.64898/2026.12.03.770054",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1101/2025.11.04.25339370",
@@ -251,7 +258,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "pediatrics"
     ],
@@ -269,7 +276,8 @@
     "topic_hits": [
       "16s rrna",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.05.08.26352648",
@@ -286,7 +294,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "genetic and genomic medicine"
     ],
@@ -303,7 +311,8 @@
     "url": "https://doi.org/10.64898/2026.05.08.26352648",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.03.26369608",
@@ -320,7 +329,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "cardiovascular medicine"
     ],
@@ -337,7 +346,8 @@
     "url": "https://doi.org/10.64898/2026.12.03.26369608",
     "topic_hits": [
       "amr\\b"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.02.26369398",
@@ -354,7 +364,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "genetic and genomic medicine"
     ],
@@ -371,6 +381,7 @@
     "url": "https://doi.org/10.64898/2026.12.02.26369398",
     "topic_hits": [
       "amr\\b"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   }
 ]

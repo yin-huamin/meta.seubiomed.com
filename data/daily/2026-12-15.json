@@ -16,7 +16,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Mice",
@@ -44,7 +44,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-12-15"
+    "fetch_date": "2026-12-15",
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:42805087",
@@ -114,7 +115,7 @@
       "Journal Article",
       "Systematic Review"
     ],
-    "article_type": "系统综述/Meta分析",
+    "article_type": "综述",
     "mesh_terms": [
       "Humans",
       "Periodontitis",
@@ -137,7 +138,8 @@
     "disease": "牙周炎、炎症性肠病（溃疡性结肠炎样模型、克罗恩病）",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-12-15"
+    "fetch_date": "2026-12-15",
+    "article_type_v1": "系统综述/Meta分析"
   },
   {
     "uid": "pmid:42731536",
@@ -156,7 +158,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Anti-Bacterial Agents",
       "Naphthalenes",
@@ -185,7 +187,8 @@
     "disease": "耐药病原菌感染（含MRSA伤口感染）",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-12-15"
+    "fetch_date": "2026-12-15",
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:43019935",
@@ -251,7 +254,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Mice",
@@ -274,7 +277,8 @@
     "disease": "肝肾功能损伤",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-12-15"
+    "fetch_date": "2026-12-15",
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:43131842",
@@ -293,7 +297,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Rhinosinusitis",
@@ -329,7 +333,8 @@
     "disease": "慢性鼻窦炎",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-12-15"
+    "fetch_date": "2026-12-15",
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:42784933",
@@ -390,7 +395,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "Inosine",
       "Intestinal Stem Cell",
@@ -410,7 +415,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43183306/",
     "topic_hits": [
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:43183112",
@@ -427,7 +433,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "Anxiety",
       "Gut Microbiome",
@@ -449,7 +455,8 @@
       "16s rrna",
       "microbiom\\w*",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:43181443",
@@ -545,7 +552,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [],
     "is_preprint": false,
     "trusted_source": true,
@@ -559,7 +566,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/41993272/",
     "topic_hits": [
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1038/s41467-026-80036-3",
@@ -576,7 +584,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [],
     "is_preprint": false,
     "trusted_source": true,
@@ -591,7 +599,8 @@
     "topic_hits": [
       "microbiom\\w*",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1038/s41564-026-02532-y",
@@ -608,7 +617,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [],
     "is_preprint": false,
     "trusted_source": true,
@@ -623,7 +632,8 @@
     "topic_hits": [
       "microbiom\\w*",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.11.773177",
@@ -640,7 +650,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "Benchmark",
     "keywords": [
       "microbiology"
     ],
@@ -659,7 +669,8 @@
       "metagenom\\w*",
       "microbiom\\w*",
       "shotgun metagenomic"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.10.773082",
@@ -676,7 +687,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "genomics"
     ],
@@ -695,7 +706,8 @@
       "antimicrobial resistance",
       "metagenom\\w*",
       "microbial communities"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.10.773095",
@@ -712,7 +724,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -729,7 +741,8 @@
     "url": "https://doi.org/10.64898/2026.12.10.773095",
     "topic_hits": [
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1101/2024.11.07.622561",
@@ -746,7 +759,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "bioinformatics"
     ],
@@ -763,7 +776,8 @@
     "url": "https://doi.org/10.1101/2024.11.07.622561",
     "topic_hits": [
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.11.773174",
@@ -780,7 +794,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "neuroscience"
     ],
@@ -799,7 +813,8 @@
       "16s rrna",
       "microbial community",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.10.772877",
@@ -816,7 +831,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "genomics"
     ],
@@ -833,7 +848,8 @@
     "url": "https://doi.org/10.64898/2026.12.10.772877",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.13.773764",
@@ -850,7 +866,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "microbiology"
     ],
@@ -869,7 +885,8 @@
       "microbial communities",
       "microbial community",
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.11.773262",
@@ -886,7 +903,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "资源型",
     "keywords": [
       "genomics"
     ],
@@ -903,7 +920,8 @@
     "url": "https://doi.org/10.64898/2026.12.11.773262",
     "topic_hits": [
       "genome assembly"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.11.773188",
@@ -920,7 +938,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "pharmacology and toxicology"
     ],
@@ -937,7 +955,8 @@
     "url": "https://doi.org/10.64898/2026.12.11.773188",
     "topic_hits": [
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.13.773775",
@@ -954,7 +973,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -976,7 +995,8 @@
       "metagenom\\w*",
       "metagenome-assembled",
       "resistome"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.10.772972",
@@ -993,7 +1013,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "genomics"
     ],
@@ -1010,7 +1030,8 @@
     "url": "https://doi.org/10.64898/2026.12.10.772972",
     "topic_hits": [
       "metagenom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.12.773517",
@@ -1027,7 +1048,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "synthetic biology"
     ],
@@ -1044,7 +1065,8 @@
     "url": "https://doi.org/10.64898/2026.12.12.773517",
     "topic_hits": [
       "antibiotic resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.11.772577",
@@ -1061,7 +1083,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "neuroscience"
     ],
@@ -1078,7 +1100,8 @@
     "url": "https://doi.org/10.64898/2026.12.11.772577",
     "topic_hits": [
       "args?\\b"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.11.773318",
@@ -1095,7 +1118,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "资源型",
     "keywords": [
       "genomics"
     ],
@@ -1112,7 +1135,8 @@
     "url": "https://doi.org/10.64898/2026.12.11.773318",
     "topic_hits": [
       "genome assembly"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.11.773342",
@@ -1129,7 +1153,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "neuroscience"
     ],
@@ -1146,7 +1170,8 @@
     "url": "https://doi.org/10.64898/2026.12.11.773342",
     "topic_hits": [
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.13.773750",
@@ -1163,7 +1188,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -1180,7 +1205,8 @@
     "url": "https://doi.org/10.64898/2026.12.13.773750",
     "topic_hits": [
       "16s rrna"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.12.773516",
@@ -1197,7 +1223,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -1214,7 +1240,8 @@
     "url": "https://doi.org/10.64898/2026.12.12.773516",
     "topic_hits": [
       "integron"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.10.772643",
@@ -1231,7 +1258,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -1248,7 +1275,8 @@
     "url": "https://doi.org/10.64898/2026.12.10.772643",
     "topic_hits": [
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.07.10.737016",
@@ -1265,7 +1293,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "资源型",
     "keywords": [
       "bioinformatics"
     ],
@@ -1282,7 +1310,8 @@
     "url": "https://doi.org/10.64898/2026.07.10.737016",
     "topic_hits": [
       "metagenom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.11.773385",
@@ -1299,7 +1328,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "bioinformatics"
     ],
@@ -1316,6 +1345,7 @@
     "url": "https://doi.org/10.64898/2026.12.11.773385",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   }
 ]

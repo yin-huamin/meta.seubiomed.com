@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "mesh_terms": [],
     "keywords": [
       "CP: microbiology",
@@ -34,7 +34,8 @@
     "disease": "结直肠癌",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-08-13"
+    "fetch_date": "2026-08-13",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42595650",
@@ -48,7 +49,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Allergic sensitization",
@@ -64,7 +65,8 @@
     "disease": "过敏性鼻炎，多重致敏",
     "sample_size": "278例",
     "ai_done": true,
-    "fetch_date": "2026-08-13"
+    "fetch_date": "2026-08-13",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42594838",
@@ -110,7 +112,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Receptors, Aryl Hydrocarbon",
@@ -145,7 +147,8 @@
     "disease": "肺缺血再灌注损伤",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-08-13"
+    "fetch_date": "2026-08-13",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42596550",
@@ -159,7 +162,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "本研究用脆弱拟杆菌负载树突状细胞疫苗，通过交叉呈递激活CD8+T细胞，增强抗PD-1免疫治疗效果。",
@@ -169,6 +172,7 @@
     "disease": "肿瘤",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-08-13"
+    "fetch_date": "2026-08-13",
+    "article_type_v1": "研究论文"
   }
 ]

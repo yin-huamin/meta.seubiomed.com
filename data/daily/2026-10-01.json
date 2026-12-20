@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [
       "Parkinson’s disease",
@@ -31,7 +31,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-10-01"
+    "fetch_date": "2026-10-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42535384",
@@ -83,7 +84,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [
       "enteric nervous system",
@@ -100,7 +101,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-10-01"
+    "fetch_date": "2026-10-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42697040",
@@ -402,7 +404,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Female",
@@ -436,7 +438,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-10-01"
+    "fetch_date": "2026-10-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42761474",
@@ -498,7 +501,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "mesh_terms": [],
     "keywords": [
       "Imaging",
@@ -513,7 +516,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-10-01"
+    "fetch_date": "2026-10-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41951862",
@@ -527,7 +531,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "未描述",
@@ -537,7 +541,8 @@
     "disease": "肾细胞癌（RCC）",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-10-01"
+    "fetch_date": "2026-10-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42624911",
@@ -551,7 +556,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "临床试验",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "一项针对食物过敏患者开展粪菌移植的I期临床试验。",
@@ -561,7 +566,8 @@
     "disease": "食物过敏",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-10-01"
+    "fetch_date": "2026-10-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42419418",
@@ -575,7 +581,7 @@
     "pub_types": [
       "Letter"
     ],
-    "article_type": "其他",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "报告宏基因组二代测序用于诊断一例复杂脓毒症患者的播散性结核分枝杆菌感染。",
@@ -585,7 +591,8 @@
     "disease": "播散性结核分枝杆菌感染、复杂脓毒症",
     "sample_size": "1例患者",
     "ai_done": true,
-    "fetch_date": "2026-10-01"
+    "fetch_date": "2026-10-01",
+    "article_type_v1": "其他"
   },
   {
     "pmid": "42733517",
@@ -655,7 +662,7 @@
       "Editorial",
       "Comment"
     ],
-    "article_type": "其他",
+    "article_type": "临床试验",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "CFMATTERS试验显示，微生物组靶向抗生素在囊性纤维化肺部急性加重期间未带来额外的微生物学或炎症获益。",
@@ -665,7 +672,8 @@
     "disease": "囊性纤维化肺部急性加重",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-10-01"
+    "fetch_date": "2026-10-01",
+    "article_type_v1": "其他"
   },
   {
     "pmid": "41964456",
@@ -679,7 +687,7 @@
     "pub_types": [
       "Letter"
     ],
-    "article_type": "其他",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "diagnosis",
@@ -696,7 +704,8 @@
     "disease": "足菌肿",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-10-01"
+    "fetch_date": "2026-10-01",
+    "article_type_v1": "其他"
   },
   {
     "pmid": "42805210",
@@ -779,7 +788,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Mitochondria",
@@ -808,7 +817,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-10-01"
+    "fetch_date": "2026-10-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42624309",
@@ -822,7 +832,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Chemical and Drug Induced Liver Injury",
@@ -856,7 +866,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-10-01"
+    "fetch_date": "2026-10-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42603366",
@@ -870,7 +881,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Adult",
@@ -904,7 +915,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-10-01"
+    "fetch_date": "2026-10-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42492747",
@@ -1040,7 +1052,7 @@
       "Journal Article",
       "Observational Study"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Microbiota",
       "Humans",
@@ -1066,7 +1078,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-10-01"
+    "fetch_date": "2026-10-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42275736",
@@ -1152,7 +1165,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "（待生成）",
@@ -1162,7 +1175,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-10-01"
+    "fetch_date": "2026-10-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41539598",
@@ -1176,7 +1190,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Cecum",
@@ -1205,7 +1219,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-10-01"
+    "fetch_date": "2026-10-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41558536",
@@ -1219,7 +1234,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "（待生成）",
@@ -1229,7 +1244,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-10-01"
+    "fetch_date": "2026-10-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42674358",
@@ -1290,7 +1306,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Amidohydrolases",
@@ -1317,7 +1333,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-10-01"
+    "fetch_date": "2026-10-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42562480",
@@ -1413,7 +1430,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Cerebral Small Vessel Diseases",
@@ -1443,7 +1460,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-10-01"
+    "fetch_date": "2026-10-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42520457",
@@ -1496,7 +1514,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Circadian Rhythm",
@@ -1524,7 +1542,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-10-01"
+    "fetch_date": "2026-10-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42401089",
@@ -1538,7 +1557,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Kidney",
@@ -1567,7 +1586,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-10-01"
+    "fetch_date": "2026-10-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42364328",
@@ -1581,7 +1601,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Male",
@@ -1616,7 +1636,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-10-01"
+    "fetch_date": "2026-10-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42127772",
@@ -1631,7 +1652,7 @@
       "Journal Article",
       "Comparative Study"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "mesh_terms": [
       "Gas Chromatography-Mass Spectrometry",
       "Metabolomics",
@@ -1655,7 +1676,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-10-01"
+    "fetch_date": "2026-10-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41325894",
@@ -1669,7 +1691,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "其他",
     "mesh_terms": [
       "Humans",
       "Irritable Bowel Syndrome",
@@ -1687,7 +1709,8 @@
     "disease": "肠易激综合征（IBS）伴焦虑或抑郁症状",
     "sample_size": "59例IBS伴焦虑或抑郁症状患者",
     "ai_done": true,
-    "fetch_date": "2026-10-01"
+    "fetch_date": "2026-10-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42587158",
@@ -1701,7 +1724,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Female",
@@ -1730,6 +1753,7 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-10-01"
+    "fetch_date": "2026-10-01",
+    "article_type_v1": "研究论文"
   }
 ]

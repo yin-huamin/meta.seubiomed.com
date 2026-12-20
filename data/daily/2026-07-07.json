@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "Benchmark",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [
       "Gut microbiome",
@@ -28,7 +28,8 @@
     "disease": "代谢综合征",
     "sample_size": "897例参与者",
     "ai_done": true,
-    "fetch_date": "2026-07-07"
+    "fetch_date": "2026-07-07",
+    "article_type_v1": "Benchmark"
   },
   {
     "pmid": "42415063",
@@ -67,7 +68,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Bacteria",
@@ -94,7 +95,8 @@
     "disease": "胰腺导管腺癌",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-07"
+    "fetch_date": "2026-07-07",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42413530",
@@ -133,7 +135,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Atopic Dermatitis",
@@ -149,7 +151,8 @@
     "disease": "特应性皮炎",
     "sample_size": "n=200（基线），n=124（随访），其中蛋白组n=20，微生物组n=48",
     "ai_done": true,
-    "fetch_date": "2026-07-07"
+    "fetch_date": "2026-07-07",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42415118",
@@ -163,7 +166,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Colibactin",
@@ -180,7 +183,8 @@
     "disease": "结直肠癌",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-07"
+    "fetch_date": "2026-07-07",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42415234",
@@ -194,7 +198,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Bacteroides",
@@ -210,7 +214,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-07"
+    "fetch_date": "2026-07-07",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42412611",
@@ -224,7 +229,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "CP: cancer",
@@ -247,6 +252,7 @@
     "disease": "结肠癌",
     "sample_size": "19种人类粪便微生物群",
     "ai_done": true,
-    "fetch_date": "2026-07-07"
+    "fetch_date": "2026-07-07",
+    "article_type_v1": "研究论文"
   }
 ]

@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "分析三个前瞻性队列，发现术后谵妄患者血浆Tau与肠道微生物及IPA相关，微生物-Tau互作可能参与发病。",
@@ -21,7 +21,8 @@
     "disease": "术后谵妄",
     "sample_size": "筛查491例，血液生物标志物139例，肠道微生物86例",
     "ai_done": true,
-    "fetch_date": "2026-08-30"
+    "fetch_date": "2026-08-30",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42669029",
@@ -35,7 +36,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Inhalation",
@@ -52,6 +53,7 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-08-30"
+    "fetch_date": "2026-08-30",
+    "article_type_v1": "研究论文"
   }
 ]

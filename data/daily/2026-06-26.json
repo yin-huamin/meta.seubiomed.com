@@ -43,7 +43,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "研究肠道细菌代谢物咪唑丙酸（ImP）对阿尔茨海默病病理的影响，发现ImP与认知下降和AD标志物相关，并在小鼠中加剧病理。",
@@ -53,7 +53,8 @@
     "disease": "阿尔茨海默病及相关痴呆（ADRD）",
     "sample_size": "1196",
     "ai_done": true,
-    "fetch_date": "2026-06-26"
+    "fetch_date": "2026-06-26",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42362550",
@@ -67,7 +68,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "通过宏基因组测序分析89人禁食前后肠道病毒组，发现禁食导致病毒多样性下降、毒力噬菌体增加，病毒-细菌网络重塑，持续三个月。",
@@ -77,7 +78,8 @@
     "disease": "无",
     "sample_size": "89人，241份样本",
     "ai_done": true,
-    "fetch_date": "2026-06-26"
+    "fetch_date": "2026-06-26",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42361405",
@@ -91,7 +93,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Caesarean delivery",
@@ -108,7 +110,8 @@
     "disease": "儿童超重/肥胖",
     "sample_size": "683名儿童，1672份粪便样本",
     "ai_done": true,
-    "fetch_date": "2026-06-26"
+    "fetch_date": "2026-06-26",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42360629",
@@ -122,7 +125,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Cost-effectiveness analysis",
@@ -138,7 +141,8 @@
     "disease": "肺部感染",
     "sample_size": "522例（55-69岁，其中168例同时接受mNGS和培养检测）",
     "ai_done": true,
-    "fetch_date": "2026-06-26"
+    "fetch_date": "2026-06-26",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42363400",
@@ -176,7 +180,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Mice",
@@ -209,7 +213,8 @@
     "disease": "可卡因成瘾",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-06-26"
+    "fetch_date": "2026-06-26",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42362124",
@@ -287,7 +292,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Cholangitis",
@@ -307,7 +312,8 @@
     "disease": "胆管炎",
     "sample_size": "295,671份ICI相关不良反应报告",
     "ai_done": true,
-    "fetch_date": "2026-06-26"
+    "fetch_date": "2026-06-26",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42359789",
@@ -321,7 +327,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Mucins",
       "Animals",
@@ -351,6 +357,7 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-06-26"
+    "fetch_date": "2026-06-26",
+    "article_type_v1": "研究论文"
   }
 ]

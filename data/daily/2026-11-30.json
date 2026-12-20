@@ -16,7 +16,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Vibrio parahaemolyticus",
       "Humans",
@@ -48,7 +48,8 @@
     "disease": "人感染（食源性感染）",
     "sample_size": "239株副溶血弧菌分离株（来自2378份海产品）",
     "ai_done": true,
-    "fetch_date": "2026-11-30"
+    "fetch_date": "2026-11-30",
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:42859003",
@@ -67,7 +68,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "beta-Glucans",
       "Humans",
@@ -95,7 +96,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-11-30"
+    "fetch_date": "2026-11-30",
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:42859015",
@@ -114,7 +116,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Metagenome",
       "Alcoholic Beverages",
@@ -143,7 +145,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-11-30"
+    "fetch_date": "2026-11-30",
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:43109109",
@@ -199,7 +202,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Biofilms",
       "Probiotics",
@@ -226,7 +229,8 @@
     "disease": "无",
     "sample_size": "22株细菌分离株",
     "ai_done": true,
-    "fetch_date": "2026-11-30"
+    "fetch_date": "2026-11-30",
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1038/s41467-026-79847-1",
@@ -243,7 +247,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [],
     "is_preprint": false,
     "trusted_source": true,
@@ -257,7 +261,8 @@
     "url": "https://doi.org/10.1038/s41467-026-79847-1",
     "topic_hits": [
       "antimicrobial resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.28.769932",
@@ -274,7 +279,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "bioengineering"
     ],
@@ -291,7 +296,8 @@
     "url": "https://doi.org/10.64898/2026.11.28.769932",
     "topic_hits": [
       "binning"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.01.05.697599",
@@ -308,7 +314,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "bioinformatics"
     ],
@@ -327,7 +333,8 @@
       "metagenom\\w*",
       "microbial community",
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.04.764119",
@@ -344,7 +351,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "bioinformatics"
     ],
@@ -361,7 +368,8 @@
     "url": "https://doi.org/10.64898/2026.11.04.764119",
     "topic_hits": [
       "metagenom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.07.16.738988",
@@ -378,7 +386,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -396,7 +404,8 @@
     "topic_hits": [
       "metagenom\\w*",
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.04.10.717786",
@@ -413,7 +422,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "genetics"
     ],
@@ -430,7 +439,8 @@
     "url": "https://doi.org/10.64898/2026.04.10.717786",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.24.769077",
@@ -447,7 +457,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -464,7 +474,8 @@
     "url": "https://doi.org/10.64898/2026.11.24.769077",
     "topic_hits": [
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.27.769564",
@@ -481,7 +492,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "bioinformatics"
     ],
@@ -501,7 +512,8 @@
       "metagenom\\w*",
       "metagenome-assembled",
       "mobilome"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.17.767181",
@@ -518,7 +530,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "cancer biology"
     ],
@@ -535,7 +547,8 @@
     "url": "https://doi.org/10.64898/2026.11.17.767181",
     "topic_hits": [
       "drug resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.24.26368765",
@@ -552,7 +565,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "infectious diseases"
     ],
@@ -569,6 +582,7 @@
     "url": "https://doi.org/10.64898/2026.11.24.26368765",
     "topic_hits": [
       "amplicon sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   }
 ]

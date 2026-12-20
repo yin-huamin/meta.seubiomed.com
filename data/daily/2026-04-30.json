@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Colon",
@@ -46,7 +46,8 @@
     "disease": "未描述",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-04-30"
+    "fetch_date": "2026-04-30",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41355723",
@@ -104,7 +105,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "利用大语言模型DeepSeMS从全球海洋微生物组BGC序列预测次级代谢产物结构，发现6万余种新化合物，揭示化学多样性和抗生素潜力。",
@@ -114,7 +115,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-04-30"
+    "fetch_date": "2026-04-30",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42062589",
@@ -128,7 +130,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Gestational diabetes",
@@ -143,7 +145,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-04-30"
+    "fetch_date": "2026-04-30",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42059891",
@@ -157,7 +160,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Longitudinal study",
@@ -172,7 +175,8 @@
     "disease": "妊娠期高血压",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-04-30"
+    "fetch_date": "2026-04-30",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42062458",
@@ -186,7 +190,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "研究驱虫治疗对埃塞俄比亚儿童肠道微生物组的影响，发现基线蠕虫感染状态调节微生物组变化。",
@@ -196,7 +200,8 @@
     "disease": "土壤传播蠕虫感染",
     "sample_size": "132（基线），67（随访）",
     "ai_done": true,
-    "fetch_date": "2026-04-30"
+    "fetch_date": "2026-04-30",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42060722",
@@ -210,7 +215,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Porphyromonas gingivalis",
       "Animals",
@@ -240,7 +245,8 @@
     "disease": "呼吸道合胞病毒感染 | 仙台病毒感染",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-04-30"
+    "fetch_date": "2026-04-30",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42063218",
@@ -254,7 +260,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "efficacy",
@@ -271,7 +277,8 @@
     "disease": "癌症",
     "sample_size": "370例",
     "ai_done": true,
-    "fetch_date": "2026-04-30"
+    "fetch_date": "2026-04-30",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42062245",
@@ -285,7 +292,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Fecal Microbiota Transplantation",
       "Hippocampus",
@@ -312,6 +319,7 @@
     "disease": "神经性厌食症",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-04-30"
+    "fetch_date": "2026-04-30",
+    "article_type_v1": "研究论文"
   }
 ]

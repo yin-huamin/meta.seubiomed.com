@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "其他",
     "mesh_terms": [
       "Humans",
       "Skin Microbiome",
@@ -27,7 +27,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-08-27"
+    "fetch_date": "2026-08-27",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42658613",
@@ -41,7 +42,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "未描述",
@@ -51,7 +52,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-08-27"
+    "fetch_date": "2026-08-27",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42657534",
@@ -65,7 +67,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Latent Tuberculosis",
@@ -96,7 +98,8 @@
     "disease": "HIV感染，潜伏性结核感染，活动性结核",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-08-27"
+    "fetch_date": "2026-08-27",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42657533",
@@ -151,7 +154,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "本研究以小鼠为模型，发现母体抗生素致微生物组紊乱通过胆汁酸代谢导致子代卵巢储备减退，粪菌移植或补充胆汁酸可缓解。",
@@ -161,7 +164,8 @@
     "disease": "卵巢储备功能减退（DOR）",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-08-27"
+    "fetch_date": "2026-08-27",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42658680",
@@ -175,7 +179,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "CP: genomics",
@@ -194,6 +198,7 @@
     "disease": "炎症性肠病",
     "sample_size": "1150个完整基因组",
     "ai_done": true,
-    "fetch_date": "2026-08-27"
+    "fetch_date": "2026-08-27",
+    "article_type_v1": "研究论文"
   }
 ]

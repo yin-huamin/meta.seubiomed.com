@@ -16,7 +16,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "beta-Lactamase Inhibitors",
       "Animals",
@@ -45,7 +45,8 @@
     "disease": "产金属β-内酰胺酶病原体感染（包括产MBL大肠杆菌感染及多重耐药超级细菌感染）",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-12-05"
+    "fetch_date": "2026-12-05",
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:42822705",
@@ -233,7 +234,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Escherichia coli",
       "Klebsiella pneumoniae",
@@ -264,7 +265,8 @@
     "disease": "多重耐药（大肠埃希菌和肺炎克雷伯菌）",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-12-05"
+    "fetch_date": "2026-12-05",
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:42594676",
@@ -283,7 +285,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Carbon Quantum Dots",
       "Anti-Bacterial Agents",
@@ -316,7 +318,8 @@
     "disease": "感染伤口",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-12-05"
+    "fetch_date": "2026-12-05",
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:43133156",
@@ -333,7 +336,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "Immune response",
       "Adenocarcinoma",
@@ -353,7 +356,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43133156/",
     "topic_hits": [
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:43133157",
@@ -370,7 +374,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "Sex difference",
       "Proteomics",
@@ -391,7 +395,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43133157/",
     "topic_hits": [
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.03.771094",
@@ -408,7 +413,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "资源型",
     "keywords": [
       "microbiology"
     ],
@@ -427,7 +432,8 @@
       "metagenom\\w*",
       "microbiom\\w*",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.03.768039",
@@ -444,7 +450,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "genomics"
     ],
@@ -461,7 +467,8 @@
     "url": "https://doi.org/10.64898/2026.12.03.768039",
     "topic_hits": [
       "metagenom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.03.771104",
@@ -478,7 +485,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "genomics"
     ],
@@ -496,7 +503,8 @@
     "topic_hits": [
       "metagenom\\w*",
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.05.03.722494",
@@ -513,7 +521,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "biochemistry"
     ],
@@ -530,7 +538,8 @@
     "url": "https://doi.org/10.64898/2026.05.03.722494",
     "topic_hits": [
       "drug resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.03.771133",
@@ -547,7 +556,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -566,7 +575,8 @@
       "metatranscriptom\\w*",
       "microbial community",
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.03.771285",
@@ -583,7 +593,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -600,7 +610,8 @@
     "url": "https://doi.org/10.64898/2026.12.03.771285",
     "topic_hits": [
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.03.770916",
@@ -617,7 +628,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "genetics"
     ],
@@ -634,7 +645,8 @@
     "url": "https://doi.org/10.64898/2026.12.03.770916",
     "topic_hits": [
       "antibiotic resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.02.770900",
@@ -651,7 +663,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "资源型",
     "keywords": [
       "bioinformatics"
     ],
@@ -671,7 +683,8 @@
       "antimicrobial resistance",
       "metagenom\\w*",
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1101/2025.09.22.677729",
@@ -688,7 +701,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "microbiology"
     ],
@@ -705,6 +718,7 @@
     "url": "https://doi.org/10.1101/2025.09.22.677729",
     "topic_hits": [
       "drug resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   }
 ]

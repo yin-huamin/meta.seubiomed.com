@@ -16,7 +16,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Porins",
       "Carbapenems",
@@ -46,7 +46,8 @@
     "disease": "亚胺培南耐药",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-11-24"
+    "fetch_date": "2026-11-24",
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:43056287",
@@ -65,7 +66,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Plasmids",
       "Gene Transfer, Horizontal",
@@ -91,7 +92,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-11-24"
+    "fetch_date": "2026-11-24",
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:42956390",
@@ -111,7 +113,7 @@
       "Journal Article",
       "Case Reports"
     ],
-    "article_type": "案例报告",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Female",
@@ -130,7 +132,8 @@
     "disease": "多发性硬化；B细胞耗竭；Potosi病毒致死性神经侵袭性疾病",
     "sample_size": "1例",
     "ai_done": true,
-    "fetch_date": "2026-11-24"
+    "fetch_date": "2026-11-24",
+    "article_type_v1": "案例报告"
   },
   {
     "uid": "pmid:43069517",
@@ -215,7 +218,7 @@
       "IM",
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [],
     "is_preprint": false,
     "trusted_source": true,
@@ -231,7 +234,8 @@
       "16s rrna",
       "metagenom\\w*",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.19.767610",
@@ -248,7 +252,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -265,7 +269,8 @@
     "url": "https://doi.org/10.64898/2026.11.19.767610",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.09.01.748531",
@@ -282,7 +287,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "neuroscience"
     ],
@@ -300,7 +305,8 @@
     "topic_hits": [
       "16s rrna",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.20.768025",
@@ -317,7 +323,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -335,7 +341,8 @@
     "topic_hits": [
       "microbiom\\w*",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.21.765608",
@@ -352,7 +359,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "bioinformatics"
     ],
@@ -370,7 +377,8 @@
     "topic_hits": [
       "metagenom\\w*",
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.20.768016",
@@ -387,7 +395,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "microbiology"
     ],
@@ -405,7 +413,8 @@
     "topic_hits": [
       "antibiotic resistance",
       "antimicrobial resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.10.05.753853",
@@ -422,7 +431,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "cancer biology"
     ],
@@ -441,7 +450,8 @@
       "microbial community",
       "microbiom\\w*",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.19.26368475",
@@ -458,7 +468,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "health informatics"
     ],
@@ -475,7 +485,8 @@
     "url": "https://doi.org/10.64898/2026.11.19.26368475",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.19.26368536",
@@ -492,7 +503,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "primary care research"
     ],
@@ -510,7 +521,8 @@
     "topic_hits": [
       "microbiom\\w*",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.21.26368656",
@@ -527,7 +539,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "hiv aids"
     ],
@@ -545,7 +557,8 @@
     "topic_hits": [
       "metagenom\\w*",
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.20.26368586",
@@ -562,7 +575,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "transplantation"
     ],
@@ -579,7 +592,8 @@
     "url": "https://doi.org/10.64898/2026.11.20.26368586",
     "topic_hits": [
       "metagenom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.19.26368539",
@@ -596,7 +610,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "neurology"
     ],
@@ -615,7 +629,8 @@
       "16s rrna",
       "microbiom\\w*",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.21.26368660",
@@ -632,7 +647,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "obstetrics and gynecology"
     ],
@@ -650,7 +665,8 @@
     "topic_hits": [
       "metagenom\\w*",
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.21.26368630",
@@ -667,7 +683,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "其他",
     "keywords": [
       "public and global health"
     ],
@@ -685,6 +701,7 @@
     "topic_hits": [
       "amr\\b",
       "antimicrobial resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   }
 ]

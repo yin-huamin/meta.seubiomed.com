@@ -36,7 +36,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "本研究整合机器学习、贝叶斯优化和高通量群落构建，探索膳食纤维与肠道微生物的协同作用，发现了一种高度产丁酸的生态基序，并展示了设计合成微生物群落的框架。",
@@ -46,7 +46,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-27"
+    "fetch_date": "2026-07-27",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42507910",
@@ -60,7 +61,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "gut microbiome",
@@ -76,7 +77,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-27"
+    "fetch_date": "2026-07-27",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42505077",
@@ -90,7 +92,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "资源型",
     "mesh_terms": [],
     "keywords": [
       "antibiotic resistance genes",
@@ -106,7 +108,8 @@
     "disease": "呼吸道健康与疾病",
     "sample_size": "12273",
     "ai_done": true,
-    "fetch_date": "2026-07-27"
+    "fetch_date": "2026-07-27",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42515932",
@@ -154,7 +157,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "BioFire",
@@ -171,7 +174,8 @@
     "disease": "诺如病毒感染",
     "sample_size": "185例BF-GIP阳性结果，42个pouch深度测序",
     "ai_done": true,
-    "fetch_date": "2026-07-27"
+    "fetch_date": "2026-07-27",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42509022",
@@ -215,7 +219,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Anaerobutyricum hallii",
@@ -233,6 +237,7 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-27"
+    "fetch_date": "2026-07-27",
+    "article_type_v1": "研究论文"
   }
 ]

@@ -60,7 +60,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [
       "antimicrobial peptides",
@@ -77,7 +77,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-22"
+    "fetch_date": "2026-07-22",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42482070",
@@ -91,7 +92,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "研究剖腹产诱导的肠道菌群失调对高脂饮食肥胖小鼠代谢疾病的影响，通过小鼠实验和粪便移植证实因果，并发现脆弱拟杆菌可改善代谢。",
@@ -101,7 +102,8 @@
     "disease": "肥胖、胰岛素抵抗",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-22"
+    "fetch_date": "2026-07-22",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42485357",
@@ -115,7 +117,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "通过小鼠淋巴瘤模型和单细胞转录组分析，发现肠道微生物驱动CAR-T治疗后内源性T细胞活化，并鉴定出Turicibacter和Parvibactor两种关键菌株。",
@@ -125,7 +127,8 @@
     "disease": "淋巴瘤",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-22"
+    "fetch_date": "2026-07-22",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42484379",
@@ -139,7 +142,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "HIV Infections",
@@ -169,7 +172,8 @@
     "disease": "严重非艾滋病事件（SNAE）和HIV感染",
     "sample_size": "92例（82例HIV患者和10例非HIV对照）",
     "ai_done": true,
-    "fetch_date": "2026-07-22"
+    "fetch_date": "2026-07-22",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42486971",
@@ -183,7 +187,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "资源型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "构建大堡礁微生物基因组数据库，包含原核、真核和病毒基因组，用于识别指示类群预测管理效果。",
@@ -193,7 +197,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-22"
+    "fetch_date": "2026-07-22",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42485436",
@@ -207,7 +212,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Immunotherapy",
@@ -230,6 +235,7 @@
     "disease": "膀胱癌",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-22"
+    "fetch_date": "2026-07-22",
+    "article_type_v1": "研究论文"
   }
 ]

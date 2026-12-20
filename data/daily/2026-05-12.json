@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Clusters",
@@ -29,7 +29,8 @@
     "disease": "结直肠癌",
     "sample_size": "18对配对组织和15例龈下沟样本",
     "ai_done": true,
-    "fetch_date": "2026-05-12"
+    "fetch_date": "2026-05-12",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41734379",
@@ -43,7 +44,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "研究纤维摄入与多发性骨髓瘤患者治疗反应及肠道微生物组变化的关系。",
@@ -53,6 +54,7 @@
     "disease": "多发性骨髓瘤",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-12"
+    "fetch_date": "2026-05-12",
+    "article_type_v1": "研究论文"
   }
 ]

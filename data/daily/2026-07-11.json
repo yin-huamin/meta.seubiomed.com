@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Male",
@@ -42,7 +42,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-11"
+    "fetch_date": "2026-07-11",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42434882",
@@ -119,7 +120,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Alphaviruses",
@@ -135,7 +136,8 @@
     "disease": "辛德毕斯病毒神经系统感染",
     "sample_size": "4例",
     "ai_done": true,
-    "fetch_date": "2026-07-11"
+    "fetch_date": "2026-07-11",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42435962",
@@ -149,7 +151,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "临床试验",
     "mesh_terms": [],
     "keywords": [
       "Hyaluronic acid, Glycine and Hydrogen Peroxide Mouthwash",
@@ -165,7 +167,8 @@
     "disease": "牙周炎",
     "sample_size": "13名",
     "ai_done": true,
-    "fetch_date": "2026-07-11"
+    "fetch_date": "2026-07-11",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42435986",
@@ -179,7 +182,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "allergy",
@@ -195,6 +198,7 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-11"
+    "fetch_date": "2026-07-11",
+    "article_type_v1": "研究论文"
   }
 ]

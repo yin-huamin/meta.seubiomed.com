@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "临床试验",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "一项随机II期试验评估卡铂联合nivolumab对比卡铂治疗转移性三阴性乳腺癌，未改善总体PFS，但在PD-L1阳性亚组显示获益趋势，并发现微生物组尿素循环失调等潜在预测因子。",
@@ -21,6 +21,7 @@
     "disease": "转移性三阴性乳腺癌",
     "sample_size": "75例患者（mITT 62例）",
     "ai_done": true,
-    "fetch_date": "2026-05-16"
+    "fetch_date": "2026-05-16",
+    "article_type_v1": "研究论文"
   }
 ]

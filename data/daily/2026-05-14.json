@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Male",
@@ -39,7 +39,8 @@
     "disease": "无",
     "sample_size": "110",
     "ai_done": true,
-    "fetch_date": "2026-05-14"
+    "fetch_date": "2026-05-14",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42133449",
@@ -98,7 +99,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Lactobacillus intestinalis",
@@ -116,7 +117,8 @@
     "disease": "脑膜瘤",
     "sample_size": "80",
     "ai_done": true,
-    "fetch_date": "2026-05-14"
+    "fetch_date": "2026-05-14",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42134306",
@@ -131,7 +133,7 @@
       "Journal Article",
       "Comparative Study"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Male",
@@ -172,7 +174,8 @@
     "disease": "无",
     "sample_size": "n=322",
     "ai_done": true,
-    "fetch_date": "2026-05-14"
+    "fetch_date": "2026-05-14",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42134371",
@@ -186,7 +189,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "Benchmark",
+    "article_type": "软件与算法",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "研究开发了直接从阳性血培养中利用牛津纳米孔测序的宏基因组流程，实现快速病原体鉴定和耐药预测，相比传统方法提前约10小时得到结果。",
@@ -196,7 +199,8 @@
     "disease": "血流感染",
     "sample_size": "273（211阳性血培养、62阴性血培养）",
     "ai_done": true,
-    "fetch_date": "2026-05-14"
+    "fetch_date": "2026-05-14",
+    "article_type_v1": "Benchmark"
   },
   {
     "pmid": "42133231",
@@ -249,7 +253,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "对186名早产儿纵向多组学分析，发现NICU抗生素暴露抑制厌氧菌和多胺代谢，通过中介分析揭示其影响免疫成熟的关键机制。",
@@ -259,7 +263,8 @@
     "disease": "坏死性小肠结肠炎（NEC）和败血症",
     "sample_size": "186例早产儿",
     "ai_done": true,
-    "fetch_date": "2026-05-14"
+    "fetch_date": "2026-05-14",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42135319",
@@ -273,7 +278,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "柚皮苷通过直接激活AMPK/Nrf2通路和抑制NLRP3炎症小体缓解牙周炎，并重塑肠道菌群增加Arg-Gln水平放大AMPK激活。",
@@ -283,6 +288,7 @@
     "disease": "牙周炎",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-14"
+    "fetch_date": "2026-05-14",
+    "article_type_v1": "研究论文"
   }
 ]

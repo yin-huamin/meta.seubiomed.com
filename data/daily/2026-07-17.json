@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "利用宏转录组学管道从肠道微生物组中鉴定出新型蛋白BMG-1，通过抑制中性粒细胞弹性蛋白酶保护结肠上皮屏障，为IBD提供新治疗策略。",
@@ -21,7 +21,8 @@
     "disease": "炎症性肠病（IBD）",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-17"
+    "fetch_date": "2026-07-17",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42464261",
@@ -35,7 +36,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Airway Inflammation",
@@ -52,7 +53,8 @@
     "disease": "哮喘",
     "sample_size": "人类1021例",
     "ai_done": true,
-    "fetch_date": "2026-07-17"
+    "fetch_date": "2026-07-17",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42029478",
@@ -66,7 +68,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "通过核磁共振分析卵巢癌患者术前尿液代谢物，发现甘氨酸、丙氨酸和柠檬酸组成的三代谢物特征可非侵入性识别高风险患者，优于传统临床因素。",
@@ -76,6 +78,7 @@
     "disease": "卵巢癌",
     "sample_size": "199例",
     "ai_done": true,
-    "fetch_date": "2026-07-17"
+    "fetch_date": "2026-07-17",
+    "article_type_v1": "研究论文"
   }
 ]

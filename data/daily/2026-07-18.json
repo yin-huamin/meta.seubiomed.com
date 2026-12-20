@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Candida",
@@ -28,7 +28,8 @@
     "disease": "无",
     "sample_size": "123",
     "ai_done": true,
-    "fetch_date": "2026-07-18"
+    "fetch_date": "2026-07-18",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42471503",
@@ -42,7 +43,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "研究通过基因组挖掘发现HACEK细菌Eikenella spp.产生二烷基间苯二酚，作为芳烃受体激动剂降低免疫细胞炎症因子，揭示菌群免疫调节分子机制。",
@@ -52,7 +53,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-18"
+    "fetch_date": "2026-07-18",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42470923",
@@ -99,7 +101,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Ageing",
@@ -115,6 +117,7 @@
     "disease": "多病共病（年龄相关疾病累积）",
     "sample_size": "7199",
     "ai_done": true,
-    "fetch_date": "2026-07-18"
+    "fetch_date": "2026-07-18",
+    "article_type_v1": "研究论文"
   }
 ]

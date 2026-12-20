@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Indoles",
@@ -43,7 +43,8 @@
     "disease": "代谢疾病（潜在治疗相关性）；糖代谢异常",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-11-06"
+    "fetch_date": "2026-11-06",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42992936",
@@ -89,7 +90,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "VANISH-like and BloSSUM-like taxa",
@@ -109,7 +110,8 @@
     "disease": "无",
     "sample_size": "261只狗（排除近期抗生素暴露后257只）",
     "ai_done": true,
-    "fetch_date": "2026-11-06"
+    "fetch_date": "2026-11-06",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42992852",
@@ -123,7 +125,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Pseudomonas aeruginosa",
@@ -142,7 +144,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-11-06"
+    "fetch_date": "2026-11-06",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42992548",

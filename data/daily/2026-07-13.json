@@ -109,7 +109,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Lipid-lowering peptides",
@@ -126,7 +126,8 @@
     "disease": "代谢功能障碍相关脂肪性肝病 (MASLD)",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-13"
+    "fetch_date": "2026-07-13",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42443941",
@@ -140,7 +141,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Antibiotic resistance",
@@ -156,7 +157,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-13"
+    "fetch_date": "2026-07-13",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42443904",
@@ -170,7 +172,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Airway barrier function",
@@ -185,6 +187,7 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-07-13"
+    "fetch_date": "2026-07-13",
+    "article_type_v1": "研究论文"
   }
 ]

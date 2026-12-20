@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "通过纵向分析162名儿童粪便样本，发现高Bacteroides与早期感染风险及抗生素治疗后微生物组稳定性相关。",
@@ -21,7 +21,8 @@
     "disease": "儿童感染",
     "sample_size": "162名儿童（1176份粪便样本）",
     "ai_done": true,
-    "fetch_date": "2026-06-11"
+    "fetch_date": "2026-06-11",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42270509",
@@ -66,7 +67,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Helicobacter pylori",
@@ -81,6 +82,7 @@
     "disease": "幽门螺杆菌感染",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-06-11"
+    "fetch_date": "2026-06-11",
+    "article_type_v1": "研究论文"
   }
 ]

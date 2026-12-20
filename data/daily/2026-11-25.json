@@ -16,7 +16,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "T-2 Toxin",
@@ -48,7 +48,8 @@
     "disease": "T-2毒素诱导的神经毒性和认知障碍",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-11-25"
+    "fetch_date": "2026-11-25",
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:43078988",
@@ -114,7 +115,7 @@
       "Multicenter Study",
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "Anastomosis",
       "Leakage",
@@ -138,7 +139,8 @@
       "microbiom\\w*",
       "microbiota",
       "shotgun metagenomic"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:43073519",
@@ -155,7 +157,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "资源型",
     "keywords": [],
     "is_preprint": false,
     "trusted_source": true,
@@ -169,7 +171,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43073519/",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.23.768625",
@@ -186,7 +189,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "bioinformatics"
     ],
@@ -204,7 +207,8 @@
     "topic_hits": [
       "genome assembly",
       "metagenom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.14.766667",
@@ -221,7 +225,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "bioinformatics"
     ],
@@ -238,7 +242,8 @@
     "url": "https://doi.org/10.64898/2026.11.14.766667",
     "topic_hits": [
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.22.768438",
@@ -255,7 +260,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "bioinformatics"
     ],
@@ -272,7 +277,8 @@
     "url": "https://doi.org/10.64898/2026.11.22.768438",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.23.768597",
@@ -289,7 +295,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -309,7 +315,8 @@
       "amplicon sequencing",
       "microbiom\\w*",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.23.768572",
@@ -326,7 +333,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "genomics"
     ],
@@ -343,7 +350,8 @@
     "url": "https://doi.org/10.64898/2026.11.23.768572",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.23.768163",
@@ -360,7 +368,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "bioinformatics"
     ],
@@ -378,7 +386,8 @@
     "topic_hits": [
       "genome assembly",
       "long-read assembly"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.23.768510",
@@ -395,7 +404,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "bioinformatics"
     ],
@@ -413,7 +422,8 @@
     "topic_hits": [
       "microbial communities",
       "microbial community"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.23.768569",
@@ -430,7 +440,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "Benchmark",
     "keywords": [
       "microbiology"
     ],
@@ -447,7 +457,8 @@
     "url": "https://doi.org/10.64898/2026.11.23.768569",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.05.15.725552",
@@ -464,7 +475,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "genomics"
     ],
@@ -482,7 +493,8 @@
     "topic_hits": [
       "metatranscriptom\\w*",
       "microbial communities"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.22.768488",
@@ -499,7 +511,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "immunology"
     ],
@@ -516,7 +528,8 @@
     "url": "https://doi.org/10.64898/2026.11.22.768488",
     "topic_hits": [
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.09.01.748571",
@@ -533,7 +546,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "Benchmark",
     "keywords": [
       "microbiology"
     ],
@@ -551,7 +564,8 @@
     "topic_hits": [
       "16s rrna",
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.23.768542",
@@ -568,7 +582,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "bioinformatics"
     ],
@@ -585,7 +599,8 @@
     "url": "https://doi.org/10.64898/2026.11.23.768542",
     "topic_hits": [
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.01.18.26344367",
@@ -602,7 +617,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "epidemiology"
     ],
@@ -619,6 +634,7 @@
     "url": "https://doi.org/10.64898/2026.01.18.26344367",
     "topic_hits": [
       "genomic epidemiology"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   }
 ]

@@ -89,7 +89,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "Taurine",
       "Immunosenescence",
@@ -111,7 +111,8 @@
     "topic_hits": [
       "metagenom\\w*",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:43147705",
@@ -128,7 +129,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "Retinoic acid",
       "Kynurenine",
@@ -149,7 +150,8 @@
     "topic_hits": [
       "metagenom\\w*",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:43147643",
@@ -166,7 +168,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "Aging",
       "Oxidative stress",
@@ -186,7 +188,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43147643/",
     "topic_hits": [
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:41415462",
@@ -203,7 +206,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [],
     "is_preprint": false,
     "trusted_source": true,
@@ -217,7 +220,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/41415462/",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1038/s41467-026-80071-0",
@@ -234,7 +238,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [],
     "is_preprint": false,
     "trusted_source": true,
@@ -248,7 +252,8 @@
     "url": "https://doi.org/10.1038/s41467-026-80071-0",
     "topic_hits": [
       "antibiotic resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1038/s41467-026-80190-8",
@@ -265,7 +270,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [],
     "is_preprint": false,
     "trusted_source": true,
@@ -279,7 +284,8 @@
     "url": "https://doi.org/10.1038/s41467-026-80190-8",
     "topic_hits": [
       "drug resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.04.771437",
@@ -296,7 +302,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "genetics"
     ],
@@ -313,7 +319,8 @@
     "url": "https://doi.org/10.64898/2026.12.04.771437",
     "topic_hits": [
       "args?\\b"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.04.771238",
@@ -330,7 +337,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "bioinformatics"
     ],
@@ -348,7 +355,8 @@
     "topic_hits": [
       "antimicrobial resistance",
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.04.771461",
@@ -365,7 +373,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "bioinformatics"
     ],
@@ -382,7 +390,8 @@
     "url": "https://doi.org/10.64898/2026.12.04.771461",
     "topic_hits": [
       "amplicon sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.04.771530",
@@ -399,7 +408,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "bioinformatics"
     ],
@@ -418,7 +427,8 @@
       "metagenom\\w*",
       "microbial community",
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.02.769323",
@@ -435,7 +445,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "bioinformatics"
     ],
@@ -452,7 +462,8 @@
     "url": "https://doi.org/10.64898/2026.12.02.769323",
     "topic_hits": [
       "metagenom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.04.771407",
@@ -469,7 +480,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "systems biology"
     ],
@@ -486,7 +497,8 @@
     "url": "https://doi.org/10.64898/2026.12.04.771407",
     "topic_hits": [
       "microbial communities"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.04.771359",
@@ -503,7 +515,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "cancer biology"
     ],
@@ -524,7 +536,8 @@
       "microbiom\\w*",
       "microbiota",
       "shotgun metagenomic"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.07.772071",
@@ -541,7 +554,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -559,7 +572,8 @@
     "topic_hits": [
       "microbial communities",
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.03.771105",
@@ -576,7 +590,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -595,7 +609,8 @@
       "16s rrna",
       "microbiom\\w*",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.03.771196",
@@ -612,7 +627,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "molecular biology"
     ],
@@ -630,7 +645,8 @@
     "topic_hits": [
       "microbial community",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.13.766611",
@@ -647,7 +663,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -664,7 +680,8 @@
     "url": "https://doi.org/10.64898/2026.11.13.766611",
     "topic_hits": [
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.02.06.26345722",
@@ -681,7 +698,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "其他",
     "keywords": [
       "public and global health"
     ],
@@ -698,7 +715,8 @@
     "url": "https://doi.org/10.64898/2026.02.06.26345722",
     "topic_hits": [
       "metagenom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.10.26367577",
@@ -715,7 +733,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "oncology"
     ],
@@ -734,7 +752,8 @@
       "metagenom\\w*",
       "microbiom\\w*",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.08.26369663",
@@ -751,7 +770,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "infectious diseases"
     ],
@@ -769,7 +788,8 @@
     "topic_hits": [
       "amr\\b",
       "antimicrobial resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.01.26369372",
@@ -786,7 +806,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "genetic and genomic medicine"
     ],
@@ -803,6 +823,7 @@
     "url": "https://doi.org/10.64898/2026.12.01.26369372",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   }
 ]

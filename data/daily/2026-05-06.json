@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "全基因组选择性清除是肠道微生物组细菌分化的普遍机制，导致全球性种群结构并与宿主疾病相关。",
@@ -21,7 +21,8 @@
     "disease": "结肠直肠癌、炎症性肠病、2型糖尿病",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-06"
+    "fetch_date": "2026-05-06",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42090264",
@@ -35,7 +36,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Gastrointestinal Microbiome",
       "Humans",
@@ -61,7 +62,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-06"
+    "fetch_date": "2026-05-06",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42093272",
@@ -75,7 +77,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "",
@@ -91,6 +93,7 @@
     "disease": "黑色素瘤",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-06"
+    "fetch_date": "2026-05-06",
+    "article_type_v1": "研究论文"
   }
 ]

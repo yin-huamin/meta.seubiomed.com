@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Proton Pump Inhibitors",
@@ -47,6 +47,7 @@
     "disease": "MASLD（代谢功能障碍相关脂肪肝病）",
     "sample_size": "3个队列共9628例（减肥手术队列122例，HELIUS队列2440例，FINRISK队列7066例）",
     "ai_done": true,
-    "fetch_date": "2026-05-03"
+    "fetch_date": "2026-05-03",
+    "article_type_v1": "研究论文"
   }
 ]

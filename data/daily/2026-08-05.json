@@ -88,7 +88,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "开发基于甲基化差异的EpiMeta-seq，利用HpaII酶富集微生物cfDNA，在临床样本中平均实现10倍富集。",
@@ -98,6 +98,7 @@
     "disease": "感染",
     "sample_size": "23例临床血浆样本",
     "ai_done": true,
-    "fetch_date": "2026-08-05"
+    "fetch_date": "2026-08-05",
+    "article_type_v1": "研究论文"
   }
 ]

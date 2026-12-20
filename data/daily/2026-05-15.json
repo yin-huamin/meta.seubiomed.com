@@ -50,7 +50,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "通过城市庭院野化实验，发现邻里枯木和野化可调节皮肤和口腔微生物组及炎症信号，支持生物多样性假说。",
@@ -60,7 +60,8 @@
     "disease": "无",
     "sample_size": "36个庭院（21个野化，15个对照）",
     "ai_done": true,
-    "fetch_date": "2026-05-15"
+    "fetch_date": "2026-05-15",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42139090",
@@ -74,7 +75,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "其他",
     "mesh_terms": [
       "Humans",
       "HIV Infections",
@@ -93,7 +94,8 @@
     "disease": "HIV感染；代谢并发症；中枢神经系统感染",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-15"
+    "fetch_date": "2026-05-15",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42140665",
@@ -107,7 +109,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "提出midi-metagenomics，结合细胞分选和无需扩增的DNA提取，实现高质量环境样本MAG重建，优于传统方法。",
@@ -117,7 +119,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-15"
+    "fetch_date": "2026-05-15",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42141123",
@@ -131,7 +134,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "分析863人宏基因组数据，揭示结直肠癌中肠道质粒组成、功能影响及多组学互作网络。",
@@ -141,7 +144,8 @@
     "disease": "结直肠癌",
     "sample_size": "863",
     "ai_done": true,
-    "fetch_date": "2026-05-15"
+    "fetch_date": "2026-05-15",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42138193",
@@ -271,7 +275,7 @@
       "Journal Article",
       "Practice Guideline"
     ],
-    "article_type": "研究论文",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [
       "Antibiotics",
@@ -288,7 +292,8 @@
     "disease": "炎症性肠病合并艰难梭菌感染",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-15"
+    "fetch_date": "2026-05-15",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42138826",
@@ -302,7 +307,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Cyclocarya paliurus polysaccharide",
@@ -316,6 +321,7 @@
     "disease": "溃疡性结肠炎",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-15"
+    "fetch_date": "2026-05-15",
+    "article_type_v1": "研究论文"
   }
 ]

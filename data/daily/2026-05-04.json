@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Atherosclerosis",
@@ -28,7 +28,8 @@
     "disease": "颈动脉粥样硬化",
     "sample_size": "359",
     "ai_done": true,
-    "fetch_date": "2026-05-04"
+    "fetch_date": "2026-05-04",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42083059",
@@ -42,7 +43,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Cancer",
@@ -62,7 +63,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-05-04"
+    "fetch_date": "2026-05-04",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41671385",
@@ -76,7 +78,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Carcinoma, Renal Cell",
@@ -102,7 +104,8 @@
     "disease": "透明细胞肾细胞癌",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-04"
+    "fetch_date": "2026-05-04",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42083308",
@@ -202,7 +205,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "基于人群队列，发现女性抑郁与血浆吲哚-3-乙酸、葫芦巴碱及产甲烷古菌相关，男性仅与犬尿酸相关，揭示性别特异性微生物-代谢物互作。",
@@ -212,7 +215,8 @@
     "disease": "抑郁症",
     "sample_size": "女性419例，男性383例",
     "ai_done": true,
-    "fetch_date": "2026-05-04"
+    "fetch_date": "2026-05-04",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42076937",
@@ -226,7 +230,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "临床试验",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "通过随机双盲安慰剂对照试验，评估益生菌含片联合非手术牙周治疗对牙周炎患者微生物组、临床和免疫指标的影响，发现益生菌可短期减少病原菌并改善出血指数和牙周袋深度。",
@@ -236,7 +240,8 @@
     "disease": "牙周炎",
     "sample_size": "80例（完成61例）",
     "ai_done": true,
-    "fetch_date": "2026-05-04"
+    "fetch_date": "2026-05-04",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42082531",
@@ -250,7 +255,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "本研究通过PD小鼠模型发现支链氨基酸降低与肠道CD4+ T细胞免疫炎症相关，补充BCAA可缓解便秘症状。",
@@ -260,6 +265,7 @@
     "disease": "帕金森病",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-04"
+    "fetch_date": "2026-05-04",
+    "article_type_v1": "研究论文"
   }
 ]

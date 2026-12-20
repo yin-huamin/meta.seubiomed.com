@@ -53,7 +53,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "比较NTS与NMgS对176份临床感染标本的病原及耐药快速诊断性能，显示NTS更敏感。",
@@ -63,7 +63,8 @@
     "disease": "急性侵袭性感染",
     "sample_size": "n=176例残余临床标本（152例培养阳性，24例培养阴性）",
     "ai_done": true,
-    "fetch_date": "2026-11-19"
+    "fetch_date": "2026-11-19",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "43055535",
@@ -77,7 +78,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Male",
@@ -113,6 +114,7 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-11-19"
+    "fetch_date": "2026-11-19",
+    "article_type_v1": "研究论文"
   }
 ]

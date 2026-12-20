@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [
       "cerebral hemorrhage",
@@ -32,7 +32,8 @@
     "disease": "中风",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-01"
+    "fetch_date": "2026-07-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41946922",
@@ -96,7 +97,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Bile Acids and Salts",
@@ -118,7 +119,8 @@
     "disease": "症状性手部骨关节炎",
     "sample_size": "发现队列1359例，验证队列142例",
     "ai_done": true,
-    "fetch_date": "2026-07-01"
+    "fetch_date": "2026-07-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42208345",
@@ -132,7 +134,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Humans",
@@ -163,7 +165,8 @@
     "disease": "慢性肾病",
     "sample_size": "17例CKD患者和12例健康志愿者",
     "ai_done": true,
-    "fetch_date": "2026-07-01"
+    "fetch_date": "2026-07-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41698463",
@@ -249,7 +252,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Crohn Disease",
@@ -280,7 +283,8 @@
     "disease": "克罗恩病",
     "sample_size": "M0: 139例, M6: 125例",
     "ai_done": true,
-    "fetch_date": "2026-07-01"
+    "fetch_date": "2026-07-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41619222",
@@ -296,7 +300,7 @@
       "Systematic Review",
       "Review"
     ],
-    "article_type": "系统综述/Meta分析",
+    "article_type": "综述",
     "mesh_terms": [
       "Humans",
       "Dermatitis, Atopic",
@@ -323,7 +327,8 @@
     "disease": "特应性皮炎",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-01"
+    "fetch_date": "2026-07-01",
+    "article_type_v1": "系统综述/Meta分析"
   },
   {
     "pmid": "41201496",
@@ -337,7 +342,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Hypoxia-Inducible Factor 1, alpha Subunit",
@@ -373,7 +378,8 @@
     "disease": "糖尿病视网膜病变",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-01"
+    "fetch_date": "2026-07-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41920102",
@@ -429,7 +435,7 @@
       "Journal Article",
       "Observational Study"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Mupirocin",
@@ -466,7 +472,8 @@
     "disease": "无症状MRSA携带",
     "sample_size": "34例（去定植组），116例（参考组）",
     "ai_done": true,
-    "fetch_date": "2026-07-01"
+    "fetch_date": "2026-07-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41975041",
@@ -481,7 +488,7 @@
       "Systematic Review",
       "Journal Article"
     ],
-    "article_type": "系统综述/Meta分析",
+    "article_type": "综述",
     "mesh_terms": [
       "Humans",
       "Rectal Neoplasms",
@@ -498,7 +505,8 @@
     "disease": "直肠癌",
     "sample_size": "842例",
     "ai_done": true,
-    "fetch_date": "2026-07-01"
+    "fetch_date": "2026-07-01",
+    "article_type_v1": "系统综述/Meta分析"
   },
   {
     "pmid": "41296011",
@@ -663,7 +671,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "基于四大注册中心30263例患者，发现合并糖尿病的支气管扩张患者病情更重、结局更差、菌群改变。",
@@ -673,7 +681,8 @@
     "disease": "支气管扩张症和糖尿病",
     "sample_size": "30263例",
     "ai_done": true,
-    "fetch_date": "2026-07-01"
+    "fetch_date": "2026-07-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41690350",
@@ -687,7 +696,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Male",
@@ -728,7 +737,8 @@
     "disease": "哮喘",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-01"
+    "fetch_date": "2026-07-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41580145",
@@ -786,7 +796,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Child",
@@ -812,7 +822,8 @@
     "disease": "无",
     "sample_size": "总样本量661例（训练集461例，测试集200例）",
     "ai_done": true,
-    "fetch_date": "2026-07-01"
+    "fetch_date": "2026-07-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41943884",
@@ -947,7 +958,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Female",
@@ -974,7 +985,8 @@
     "disease": "无",
     "sample_size": "13",
     "ai_done": true,
-    "fetch_date": "2026-07-01"
+    "fetch_date": "2026-07-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42177352",
@@ -988,7 +1000,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "资源型",
     "mesh_terms": [
       "Humans",
       "Hematologic Neoplasms",
@@ -1015,7 +1027,8 @@
     "disease": "血液恶性肿瘤（淋巴瘤、白血病、浆细胞肿瘤）",
     "sample_size": "计划400例",
     "ai_done": true,
-    "fetch_date": "2026-07-01"
+    "fetch_date": "2026-07-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42380754",
@@ -1180,7 +1193,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Lectins, C-Type",
@@ -1213,7 +1226,8 @@
     "disease": "牙周炎",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-01"
+    "fetch_date": "2026-07-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41949699",
@@ -1267,7 +1281,7 @@
     "pub_types": [
       "Editorial"
     ],
-    "article_type": "其他",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "微生物组科学从描述生态学转向感染性疾病临床决策。",
@@ -1277,7 +1291,8 @@
     "disease": "感染性疾病",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-01"
+    "fetch_date": "2026-07-01",
+    "article_type_v1": "其他"
   },
   {
     "pmid": "41944002",
@@ -1334,7 +1349,7 @@
       "Systematic Review",
       "Review"
     ],
-    "article_type": "系统综述/Meta分析",
+    "article_type": "综述",
     "mesh_terms": [
       "Humans",
       "Metagenomics",
@@ -1356,7 +1371,8 @@
     "disease": "眼部感染",
     "sample_size": "1219只眼（21项研究）",
     "ai_done": true,
-    "fetch_date": "2026-07-01"
+    "fetch_date": "2026-07-01",
+    "article_type_v1": "系统综述/Meta分析"
   },
   {
     "pmid": "42061771",
@@ -1410,7 +1426,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Ethanol",
@@ -1432,7 +1448,8 @@
     "disease": "酒精相关性肝病",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-01"
+    "fetch_date": "2026-07-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41666295",
@@ -1446,7 +1463,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Female",
@@ -1473,7 +1490,8 @@
     "disease": "膀胱过度活动症",
     "sample_size": "n=152",
     "ai_done": true,
-    "fetch_date": "2026-07-01"
+    "fetch_date": "2026-07-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41981263",
@@ -1487,7 +1505,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "研究通过肠道微生物组和母乳探讨代际对话。",
@@ -1497,7 +1515,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-01"
+    "fetch_date": "2026-07-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42205184",
@@ -1511,7 +1530,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "IgA nephropathy",
@@ -1527,7 +1546,8 @@
     "disease": "IgA肾病",
     "sample_size": "64例（32例患者和32例健康对照）",
     "ai_done": true,
-    "fetch_date": "2026-07-01"
+    "fetch_date": "2026-07-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42342687",
@@ -1544,7 +1564,7 @@
       "Systematic Review",
       "Review"
     ],
-    "article_type": "系统综述/Meta分析",
+    "article_type": "综述",
     "mesh_terms": [
       "Humans",
       "Balamuthia mandrillaris",
@@ -1577,7 +1597,8 @@
     "disease": "Balamuthia mandrillaris肉芽肿性阿米巴脑炎",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-01"
+    "fetch_date": "2026-07-01",
+    "article_type_v1": "系统综述/Meta分析"
   },
   {
     "pmid": "42208810",
@@ -1591,7 +1612,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Anti-Bacterial Agents",
@@ -1620,7 +1641,8 @@
     "disease": "无",
     "sample_size": "164",
     "ai_done": true,
-    "fetch_date": "2026-07-01"
+    "fetch_date": "2026-07-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41831535",
@@ -1634,7 +1656,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Female",
@@ -1661,7 +1683,8 @@
     "disease": "焦虑样行为",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-01"
+    "fetch_date": "2026-07-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41933853",
@@ -1714,7 +1737,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Ferroptosis",
@@ -1751,6 +1774,7 @@
     "disease": "放射性肠损伤",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-01"
+    "fetch_date": "2026-07-01",
+    "article_type_v1": "研究论文"
   }
 ]

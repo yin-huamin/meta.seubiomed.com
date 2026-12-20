@@ -48,7 +48,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "adjuvant therapy",
@@ -69,7 +69,8 @@
     "disease": "黑色素瘤（高危，已切除）",
     "sample_size": "674",
     "ai_done": true,
-    "fetch_date": "2026-06-25"
+    "fetch_date": "2026-06-25",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42209192",
@@ -83,7 +84,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "ANTIBACTERIAL PEPTIDE",
@@ -98,7 +99,8 @@
     "disease": "炎症性肠病（IBD）和结肠炎",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-06-25"
+    "fetch_date": "2026-06-25",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42034052",
@@ -112,7 +114,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Lactobacillus plantarum",
@@ -133,7 +135,8 @@
     "disease": "肝性脑病",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-06-25"
+    "fetch_date": "2026-06-25",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42351291",
@@ -147,7 +150,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "Benchmark",
     "mesh_terms": [],
     "keywords": [
       "Batch effects",
@@ -162,7 +165,8 @@
     "disease": "无",
     "sample_size": "671",
     "ai_done": true,
-    "fetch_date": "2026-06-25"
+    "fetch_date": "2026-06-25",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42350492",
@@ -176,7 +180,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "整合宏基因组、代谢组、蛋白质组和培养实验，揭示猫科动物肠道菌群在肉食性氨基酸代谢中的关键功能。",
@@ -186,7 +190,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-06-25"
+    "fetch_date": "2026-06-25",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42351162",
@@ -224,7 +229,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "通过靶向代谢组学和宏基因组学分析血浆样本，构建机器学习模型预测免疫检查点抑制剂疗效，发现组氨酸等代谢物与预后相关。",
@@ -234,6 +239,7 @@
     "disease": "晚期癌症",
     "sample_size": "1714名患者",
     "ai_done": true,
-    "fetch_date": "2026-06-25"
+    "fetch_date": "2026-06-25",
+    "article_type_v1": "研究论文"
   }
 ]

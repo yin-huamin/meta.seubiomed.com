@@ -47,7 +47,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Cutibacterium",
@@ -65,7 +65,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-10-23"
+    "fetch_date": "2026-10-23",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42919656",
@@ -79,7 +80,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "BRAIN/GUT INTERACTION",
@@ -94,7 +95,8 @@
     "disease": "阿尔茨海默病",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-10-23"
+    "fetch_date": "2026-10-23",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42919974",
@@ -166,7 +168,7 @@
       "Journal Article",
       "Randomized Controlled Trial"
     ],
-    "article_type": "临床试验",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Diabetes Mellitus, Type 2",
@@ -193,7 +195,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-10-23"
+    "fetch_date": "2026-10-23",
+    "article_type_v1": "临床试验"
   },
   {
     "pmid": "42919965",
@@ -207,7 +210,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "本文围绕人类微生物组与慢性病，提出研究与公共卫生领域的十项战略优先事项。",
@@ -217,7 +220,8 @@
     "disease": "慢性病（仅标题提及）",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-10-23"
+    "fetch_date": "2026-10-23",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42920146",
@@ -231,7 +235,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Staphylococcus aureus",
       "Animals",
@@ -263,7 +267,8 @@
     "disease": "金黄色葡萄球菌鼻腔携带（易感内源性感染）",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-10-23"
+    "fetch_date": "2026-10-23",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42918359",
@@ -308,7 +313,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Colon",
@@ -338,6 +343,7 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-10-23"
+    "fetch_date": "2026-10-23",
+    "article_type_v1": "研究论文"
   }
 ]

@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Alzheimer Disease",
@@ -53,7 +53,8 @@
     "disease": "阿尔茨海默病",
     "sample_size": "260例",
     "ai_done": true,
-    "fetch_date": "2026-05-24"
+    "fetch_date": "2026-05-24",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42178721",
@@ -67,7 +68,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Dysbiosis",
@@ -100,6 +101,7 @@
     "disease": "实体器官移植",
     "sample_size": "48例移植受体（心脏11例、肾脏10例、肝脏27例）和16例健康对照",
     "ai_done": true,
-    "fetch_date": "2026-05-24"
+    "fetch_date": "2026-05-24",
+    "article_type_v1": "研究论文"
   }
 ]

@@ -53,7 +53,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "Biosynthetic pathway",
       "Mash",
@@ -72,7 +72,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43112839/",
     "topic_hits": [
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:43112837",
@@ -89,7 +90,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "Mash",
       "Asplca",
@@ -108,7 +109,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43112837/",
     "topic_hits": [
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:43112835",
@@ -125,7 +127,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "临床试验",
     "keywords": [
       "Fermentation",
       "Obesity",
@@ -151,7 +153,8 @@
     "topic_hits": [
       "microbiom\\w*",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.04.08.717138",
@@ -168,7 +171,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "Benchmark",
     "keywords": [
       "bioinformatics"
     ],
@@ -187,7 +190,8 @@
       "amr\\b",
       "drug resistance",
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.30.770276",
@@ -204,7 +208,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "Benchmark",
     "keywords": [
       "bioinformatics"
     ],
@@ -221,7 +225,8 @@
     "url": "https://doi.org/10.64898/2026.11.30.770276",
     "topic_hits": [
       "metagenom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1101/2025.11.17.686825",
@@ -238,7 +243,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -255,7 +260,8 @@
     "url": "https://doi.org/10.1101/2025.11.17.686825",
     "topic_hits": [
       "antibiotic resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.30.769182",
@@ -272,7 +278,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -290,7 +296,8 @@
     "topic_hits": [
       "args?\\b",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1101/2025.10.07.680347",
@@ -307,7 +314,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "genetics"
     ],
@@ -324,7 +331,8 @@
     "url": "https://doi.org/10.1101/2025.10.07.680347",
     "topic_hits": [
       "args?\\b"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.05.26.727915",
@@ -341,7 +349,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "genomics"
     ],
@@ -358,7 +366,8 @@
     "url": "https://doi.org/10.64898/2026.05.26.727915",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.10.01.755998",
@@ -375,7 +384,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "evolutionary biology"
     ],
@@ -392,7 +401,8 @@
     "url": "https://doi.org/10.64898/2026.10.01.755998",
     "topic_hits": [
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.08.18.745395",
@@ -409,7 +419,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "资源型",
     "keywords": [
       "genomics"
     ],
@@ -426,7 +436,8 @@
     "url": "https://doi.org/10.64898/2026.08.18.745395",
     "topic_hits": [
       "genome assembly"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.10.18.759956",
@@ -443,7 +454,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "bioinformatics"
     ],
@@ -460,7 +471,8 @@
     "url": "https://doi.org/10.64898/2026.10.18.759956",
     "topic_hits": [
       "metagenom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1101/2024.06.03.597234",
@@ -477,7 +489,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "pharmacology and toxicology"
     ],
@@ -494,7 +506,8 @@
     "url": "https://doi.org/10.1101/2024.06.03.597234",
     "topic_hits": [
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.30.770130",
@@ -511,7 +524,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "biochemistry"
     ],
@@ -528,7 +541,8 @@
     "url": "https://doi.org/10.64898/2026.11.30.770130",
     "topic_hits": [
       "antibiotic resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.01.770427",
@@ -545,7 +559,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "bioinformatics"
     ],
@@ -563,7 +577,8 @@
     "topic_hits": [
       "metagenom\\w*",
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.30.26369059",
@@ -580,7 +595,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "psychiatry and clinical psychology"
     ],
@@ -598,6 +613,7 @@
     "topic_hits": [
       "metagenom\\w*",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   }
 ]

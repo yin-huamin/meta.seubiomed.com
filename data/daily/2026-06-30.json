@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [
       "CT",
@@ -29,7 +29,8 @@
     "disease": "心血管疾病; 癌症治疗相关心脏功能障碍; 高血压",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-06-30"
+    "fetch_date": "2026-06-30",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42376755",
@@ -43,7 +44,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Colorectal cancer microbiome",
@@ -64,7 +65,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-06-30"
+    "fetch_date": "2026-06-30",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42373816",
@@ -78,7 +80,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "生酮饮食通过调节肠道微生物群抑制JAK2/STAT3/RORγt/IL-17A通路，减轻急性辐射诱导的肠道损伤。",
@@ -88,7 +90,8 @@
     "disease": "急性辐射诱导的肠道损伤",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-06-30"
+    "fetch_date": "2026-06-30",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42374181",
@@ -134,7 +137,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Regeneration",
@@ -160,6 +163,7 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-06-30"
+    "fetch_date": "2026-06-30",
+    "article_type_v1": "研究论文"
   }
 ]

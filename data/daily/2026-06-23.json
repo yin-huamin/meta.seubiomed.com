@@ -42,7 +42,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "mesh_terms": [
       "Proteome",
       "Bacterial Proteins",
@@ -63,7 +63,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-06-23"
+    "fetch_date": "2026-06-23",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42329003",
@@ -77,7 +78,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "其他",
     "mesh_terms": [],
     "keywords": [
       "Clostridioides difficile",
@@ -96,7 +97,8 @@
     "disease": "复发性艰难梭菌感染",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-06-23"
+    "fetch_date": "2026-06-23",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42296370",
@@ -110,7 +112,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Receptors, Purinergic P2X7",
@@ -140,6 +142,7 @@
     "disease": "血吸虫病相关肺动脉高压（Sch-PH）",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-06-23"
+    "fetch_date": "2026-06-23",
+    "article_type_v1": "研究论文"
   }
 ]

@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "资源型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "构建proMGE2数据库，收录超1640万个原核生物可移动遗传元件，支持基因组与宏基因组中MGE鉴定。",
@@ -21,6 +21,7 @@
     "disease": "无",
     "sample_size": "67万高质量分离基因组、18万MAGs、约5万份环境微生物组样本",
     "ai_done": true,
-    "fetch_date": "2026-11-14"
+    "fetch_date": "2026-11-14",
+    "article_type_v1": "研究论文"
   }
 ]

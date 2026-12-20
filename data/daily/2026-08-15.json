@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "探讨利用肠道微生物组管理MASLD的机会与挑战。",
@@ -21,7 +21,8 @@
     "disease": "代谢功能障碍相关脂肪性肝病",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-08-15"
+    "fetch_date": "2026-08-15",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42203014",
@@ -77,7 +78,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Copper",
@@ -101,6 +102,7 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-08-15"
+    "fetch_date": "2026-08-15",
+    "article_type_v1": "研究论文"
   }
 ]

@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [
       "critical care",
@@ -27,7 +27,8 @@
     "disease": "危重症",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-08-26"
+    "fetch_date": "2026-08-26",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42649392",
@@ -109,7 +110,7 @@
       "Journal Article",
       "Review"
     ],
-    "article_type": "综述",
+    "article_type": "其他",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "提出创建符合FAIR原则的微生物菌株收藏路线图，指导从规划到保藏的全过程。",
@@ -119,7 +120,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-08-26"
+    "fetch_date": "2026-08-26",
+    "article_type_v1": "综述"
   },
   {
     "pmid": "42647759",
@@ -163,7 +165,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Bifidobacterium",
@@ -188,7 +190,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-08-26"
+    "fetch_date": "2026-08-26",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42645614",
@@ -376,7 +379,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Aerosol dispersion",
@@ -393,7 +396,8 @@
     "disease": "军团病（Legionnaires' disease）",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-08-26"
+    "fetch_date": "2026-08-26",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42648293",
@@ -407,7 +411,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Enterobacteriaceae",
@@ -428,6 +432,7 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-08-26"
+    "fetch_date": "2026-08-26",
+    "article_type_v1": "研究论文"
   }
 ]

@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Liver Neoplasms",
       "Carcinoma, Hepatocellular",
@@ -31,7 +31,8 @@
     "disease": "肝细胞癌（HCC）",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-11-02"
+    "fetch_date": "2026-11-02",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42969400",
@@ -76,7 +77,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "其他",
     "mesh_terms": [
       "Carcinoma, Hepatocellular",
       "Humans",
@@ -93,7 +94,8 @@
     "disease": "肝细胞癌",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-11-02"
+    "fetch_date": "2026-11-02",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42969360",
@@ -107,7 +109,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "18β-glycyrrhetinic acid",
@@ -124,7 +126,8 @@
     "disease": "脓毒症",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-11-02"
+    "fetch_date": "2026-11-02",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42969355",
@@ -138,7 +141,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "immunocompromised hosts",
@@ -154,6 +157,7 @@
     "disease": "侵袭性霉菌病（IMD）；免疫抑制状态",
     "sample_size": "94例侵袭性霉菌病患者和62例无IMD患者（共156例）",
     "ai_done": true,
-    "fetch_date": "2026-11-02"
+    "fetch_date": "2026-11-02",
+    "article_type_v1": "研究论文"
   }
 ]

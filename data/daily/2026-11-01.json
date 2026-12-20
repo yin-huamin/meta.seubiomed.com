@@ -44,7 +44,7 @@
     "pub_types": [
       "Editorial"
     ],
-    "article_type": "其他",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "未描述",
@@ -54,7 +54,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-11-01"
+    "fetch_date": "2026-11-01",
+    "article_type_v1": "其他"
   },
   {
     "pmid": "42372901",
@@ -92,7 +93,7 @@
     "pub_types": [
       "Letter"
     ],
-    "article_type": "其他",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "未描述",
@@ -102,7 +103,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-11-01"
+    "fetch_date": "2026-11-01",
+    "article_type_v1": "其他"
   },
   {
     "pmid": "42173442",
@@ -183,7 +185,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Ferroptosis",
       "Lipocalin-2",
@@ -212,7 +214,8 @@
     "disease": "胰腺导管腺癌（PDAC）",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-11-01"
+    "fetch_date": "2026-11-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42337354",
@@ -349,7 +352,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Microplastics",
@@ -372,7 +375,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-11-01"
+    "fetch_date": "2026-11-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42705729",
@@ -386,7 +390,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Arginine",
       "Animals",
@@ -417,7 +421,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-11-01"
+    "fetch_date": "2026-11-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42725392",
@@ -519,7 +524,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Diet, High-Fat",
@@ -553,7 +558,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-11-01"
+    "fetch_date": "2026-11-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42264215",
@@ -567,7 +573,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Skin Microbiome",
@@ -603,7 +609,8 @@
     "disease": "WHIM综合征（疣、低丙种球蛋白血症、反复细菌性皮肤和气道感染、骨髓粒细胞滞留）；皮肤疣",
     "sample_size": "14例WHIM综合征患者",
     "ai_done": true,
-    "fetch_date": "2026-11-01"
+    "fetch_date": "2026-11-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42379260",
@@ -617,7 +624,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Multiomics",
@@ -648,7 +655,8 @@
     "disease": "C级磨牙切牙型牙周炎（C/MIP）",
     "sample_size": "31例C/MIP患者和31例健康对照（共62例）",
     "ai_done": true,
-    "fetch_date": "2026-11-01"
+    "fetch_date": "2026-11-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42542576",
@@ -724,7 +732,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "mesh_terms": [
       "Machine Learning",
       "RNA, Ribosomal, 16S",
@@ -750,7 +758,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-11-01"
+    "fetch_date": "2026-11-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42567032",
@@ -810,7 +819,7 @@
       "Systematic Review",
       "Review"
     ],
-    "article_type": "系统综述/Meta分析",
+    "article_type": "综述",
     "mesh_terms": [
       "Microbiota",
       "Artificial Intelligence",
@@ -833,7 +842,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-11-01"
+    "fetch_date": "2026-11-01",
+    "article_type_v1": "系统综述/Meta分析"
   },
   {
     "pmid": "42342198",
@@ -886,7 +896,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Lupus Erythematosus, Systemic",
@@ -911,7 +921,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-11-01"
+    "fetch_date": "2026-11-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42730708",
@@ -1119,7 +1130,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Polystyrenes",
@@ -1149,7 +1160,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-11-01"
+    "fetch_date": "2026-11-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42905905",
@@ -1292,7 +1304,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Cholestasis",
@@ -1323,7 +1335,8 @@
     "disease": "胆汁淤积",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-11-01"
+    "fetch_date": "2026-11-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42547826",
@@ -1338,7 +1351,7 @@
       "Consensus Statement",
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "其他",
     "mesh_terms": [
       "Humans",
       "Delphi Technique",
@@ -1353,7 +1366,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-11-01"
+    "fetch_date": "2026-11-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42425294",
@@ -1444,7 +1458,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Fermentation",
       "Polysaccharides",
@@ -1469,7 +1483,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-11-01"
+    "fetch_date": "2026-11-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42377761",

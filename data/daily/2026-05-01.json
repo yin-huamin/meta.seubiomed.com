@@ -43,7 +43,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Gastrointestinal Microbiome",
@@ -70,7 +70,8 @@
     "disease": "晚期肝胆癌",
     "sample_size": "168例（训练集72，测试集1:31，测试集2:65）",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41197738",
@@ -123,7 +124,7 @@
       "Journal Article",
       "Multicenter Study"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Saliva",
@@ -151,7 +152,8 @@
     "disease": "无",
     "sample_size": "298",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41922110",
@@ -165,7 +167,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Aspirin",
@@ -198,7 +200,8 @@
     "disease": "慢性肝病（肝纤维化）",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42067956",
@@ -212,7 +215,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Fontan",
@@ -226,7 +229,8 @@
     "disease": "Fontan循环",
     "sample_size": "20名患者和20名对照，共40例",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42068047",
@@ -282,7 +286,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Gastrointestinal Microbiome",
@@ -315,7 +319,8 @@
     "disease": "胰腺导管腺癌",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "40812589",
@@ -330,7 +335,7 @@
       "Journal Article",
       "Observational Study"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Prospective Studies",
       "Case-Control Studies",
@@ -370,7 +375,8 @@
     "disease": "克罗恩病",
     "sample_size": "100例CD患者，49例健康对照",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41985330",
@@ -385,7 +391,7 @@
       "Journal Article",
       "Randomized Controlled Trial"
     ],
-    "article_type": "临床试验",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Metformin",
@@ -419,7 +425,8 @@
     "disease": "2型糖尿病伴二甲双胍不耐受",
     "sample_size": "34名参与者（68份粪便样本）",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "临床试验"
   },
   {
     "pmid": "41698473",
@@ -471,7 +478,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "未描述",
@@ -481,7 +488,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41519378",
@@ -496,7 +504,7 @@
       "Journal Article",
       "Multicenter Study"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Male",
@@ -528,7 +536,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41707756",
@@ -587,7 +596,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Female",
@@ -614,7 +623,8 @@
     "disease": "头颈部鳞状细胞癌",
     "sample_size": "312例",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41402129",
@@ -628,7 +638,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Dysbiosis",
@@ -661,7 +671,8 @@
     "disease": "脓毒症",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41707761",
@@ -765,7 +776,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Glomerular Filtration Rate",
@@ -800,7 +811,8 @@
     "disease": "无",
     "sample_size": "SCAPIS队列9788例，MOS队列2080例，共11868例",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41891974",
@@ -904,7 +916,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Gut microbiome",
@@ -922,7 +934,8 @@
     "disease": "慢性自发性荨麻疹",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41974263",
@@ -1069,7 +1082,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Artificial Intelligence",
@@ -1096,7 +1109,8 @@
     "disease": "癌症",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41674063",
@@ -1111,7 +1125,7 @@
       "Journal Article",
       "Observational Study"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Biofilms",
       "Humans",
@@ -1140,7 +1154,8 @@
     "disease": "持续根尖周炎",
     "sample_size": "17个根尖",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41651131",
@@ -1154,7 +1169,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Female",
@@ -1188,7 +1203,8 @@
     "disease": "肥胖、抑郁症状",
     "sample_size": "107",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41926670",
@@ -1276,7 +1292,7 @@
     "pub_types": [
       "Letter"
     ],
-    "article_type": "其他",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "重新审视克罗恩病全食物饮食试验中微生物组与维持效果的声明。",
@@ -1286,7 +1302,8 @@
     "disease": "克罗恩病",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "其他"
   },
   {
     "pmid": "41638450",
@@ -1412,7 +1429,7 @@
       "Multicenter Study",
       "Evaluation Study"
     ],
-    "article_type": "研究论文",
+    "article_type": "Benchmark",
     "mesh_terms": [
       "Humans",
       "Metagenomics",
@@ -1434,7 +1451,8 @@
     "disease": "中枢神经系统感染",
     "sample_size": "15个CSF样品参考面板，127个实验室",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42031439",
@@ -1527,7 +1545,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Extracellular Vesicles",
       "Gastrointestinal Microbiome",
@@ -1558,7 +1576,8 @@
     "disease": "代谢功能障碍相关脂肪性肝炎（MASH）",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42070645",
@@ -1604,7 +1623,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Dermatophagoides pteronyssinus",
@@ -1620,7 +1639,8 @@
     "disease": "过敏性鼻炎和哮喘",
     "sample_size": "全球1,171个室外空气样本，新加坡室内161个、室外156个空气样本",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41692350",
@@ -1634,7 +1654,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Receptor, EphA2",
@@ -1660,7 +1680,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41173342",
@@ -1743,7 +1764,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "其他",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "通过肠道微生物组相互作用预测健康和疾病状态",
@@ -1753,7 +1774,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42068031",
@@ -1767,7 +1789,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Syndecan-1",
@@ -1802,7 +1824,8 @@
     "disease": "炎症性肠病（IBD）",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41831475",
@@ -1845,7 +1868,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Neoadjuvant Therapy",
@@ -1873,7 +1896,8 @@
     "disease": "局部晚期口腔鳞状细胞癌",
     "sample_size": "42",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41887962",
@@ -1887,7 +1911,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [
       "ADAM17",
@@ -1908,7 +1932,8 @@
     "disease": "代谢疾病",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "41748753",
@@ -1956,7 +1981,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Biofilms",
       "Saliva",
@@ -1986,6 +2011,7 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-01"
+    "fetch_date": "2026-05-01",
+    "article_type_v1": "研究论文"
   }
 ]

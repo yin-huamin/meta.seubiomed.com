@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "资源型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "构建犬粪便微生物组多平台数据集，评估DNA提取、文库和测序方法的影响，包含超深度短读长和长读长序列、纵向样本及引物比较。",
@@ -21,6 +21,7 @@
     "disease": "无",
     "sample_size": "1份单犬粪便样本 + 40份纵向样本（8只犬）",
     "ai_done": true,
-    "fetch_date": "2026-06-09"
+    "fetch_date": "2026-06-09",
+    "article_type_v1": "研究论文"
   }
 ]

@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Microbiome, microbiota, microbial, metabolites, parity, pregnancy, perinatal, metabolism"
@@ -23,7 +23,8 @@
     "disease": "无",
     "sample_size": "52名孕妇",
     "ai_done": true,
-    "fetch_date": "2026-07-15"
+    "fetch_date": "2026-07-15",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42458961",
@@ -37,7 +38,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Gut microbiome",
@@ -53,7 +54,8 @@
     "disease": "肥胖",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-15"
+    "fetch_date": "2026-07-15",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42454489",
@@ -68,7 +70,7 @@
       "Journal Article",
       "Clinical Trial"
     ],
-    "article_type": "临床试验",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Adolescent",
@@ -98,7 +100,8 @@
     "disease": "肥胖",
     "sample_size": "220例严重肥胖青少年和67例健康体重对照（n=287）",
     "ai_done": true,
-    "fetch_date": "2026-07-15"
+    "fetch_date": "2026-07-15",
+    "article_type_v1": "临床试验"
   },
   {
     "pmid": "42455161",
@@ -112,7 +115,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "综述慢性自发性荨麻疹的多因素发病机制，包括自身过敏和自身免疫内型，以及非IgE依赖途径，强调知识空白和精准治疗需求。",
@@ -122,7 +125,8 @@
     "disease": "慢性自发性荨麻疹",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-15"
+    "fetch_date": "2026-07-15",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42457309",
@@ -136,7 +140,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "DIVERTICULAR DISEASE",
@@ -150,7 +154,8 @@
     "disease": "结肠憩室病",
     "sample_size": "5646",
     "ai_done": true,
-    "fetch_date": "2026-07-15"
+    "fetch_date": "2026-07-15",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42454784",
@@ -164,7 +169,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Humans",
@@ -200,7 +205,8 @@
     "disease": "非小细胞肺癌",
     "sample_size": "117例非小细胞肺癌患者",
     "ai_done": true,
-    "fetch_date": "2026-07-15"
+    "fetch_date": "2026-07-15",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42458730",
@@ -214,7 +220,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Behavioral intervention",
@@ -230,7 +236,8 @@
     "disease": "肥胖",
     "sample_size": "150",
     "ai_done": true,
-    "fetch_date": "2026-07-15"
+    "fetch_date": "2026-07-15",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42455761",
@@ -244,7 +251,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "AAA repair",
@@ -260,7 +267,8 @@
     "disease": "腹主动脉瘤",
     "sample_size": "4442名社区老年人",
     "ai_done": true,
-    "fetch_date": "2026-07-15"
+    "fetch_date": "2026-07-15",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42455902",
@@ -274,7 +282,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "资源型",
     "mesh_terms": [
       "Humans",
       "Microbiota",
@@ -293,6 +301,7 @@
     "disease": "鼻咽癌",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-07-15"
+    "fetch_date": "2026-07-15",
+    "article_type_v1": "研究论文"
   }
 ]

@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "atrial fibrillation",
@@ -25,7 +25,8 @@
     "disease": "心房颤动（低危患者）",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-11-10"
+    "fetch_date": "2026-11-10",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "43006240",
@@ -39,7 +40,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Substrate Specificity",
       "Enzyme Stability",
@@ -57,7 +58,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-11-10"
+    "fetch_date": "2026-11-10",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42753826",
@@ -71,7 +73,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Colorectal Neoplasms",
@@ -99,7 +101,8 @@
     "disease": "结直肠癌",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-11-10"
+    "fetch_date": "2026-11-10",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "43004170",
@@ -113,7 +116,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "Benchmark",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Gastroenteritis",
@@ -146,7 +149,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-11-10"
+    "fetch_date": "2026-11-10",
+    "article_type_v1": "Benchmark"
   },
   {
     "pmid": "42838456",
@@ -160,7 +164,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Hyaluronic Acid",
       "Animals",
@@ -193,7 +197,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-11-10"
+    "fetch_date": "2026-11-10",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "43006134",
@@ -207,7 +212,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "资源型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "发布gcPathogen 2.0多组学数据库，整合基因组、转录组及MAGs，扩展病原体监测并发现抗菌肽。",
@@ -217,6 +222,7 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-11-10"
+    "fetch_date": "2026-11-10",
+    "article_type_v1": "研究论文"
   }
 ]

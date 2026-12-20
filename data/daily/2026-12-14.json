@@ -16,7 +16,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "提出仅用纳米孔测序的流程，结合超长读段与染色质接触数据，对23个个体的二倍体基因组完成无缺口组装与单倍型解析三维基因组图谱。",
@@ -26,7 +26,8 @@
     "disease": "无",
     "sample_size": "23个遗传多样性个体（另含HG002组装）",
     "ai_done": true,
-    "fetch_date": "2026-12-14"
+    "fetch_date": "2026-12-14",
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1038/s41467-026-79926-3",
@@ -43,7 +44,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [],
     "is_preprint": false,
     "trusted_source": true,
@@ -57,7 +58,8 @@
     "url": "https://doi.org/10.1038/s41467-026-79926-3",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.08.772259",
@@ -74,7 +76,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "microbiology"
     ],
@@ -91,7 +93,8 @@
     "url": "https://doi.org/10.64898/2026.12.08.772259",
     "topic_hits": [
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.11.773202",
@@ -108,7 +111,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "ecology"
     ],
@@ -126,7 +129,8 @@
     "topic_hits": [
       "metagenom\\w*",
       "metatranscriptom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.08.772434",
@@ -143,7 +147,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "bioinformatics"
     ],
@@ -161,7 +165,8 @@
     "topic_hits": [
       "16s rrna",
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.10.772981",
@@ -178,7 +183,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "immunology"
     ],
@@ -195,7 +200,8 @@
     "url": "https://doi.org/10.64898/2026.12.10.772981",
     "topic_hits": [
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.11.26370214",
@@ -212,7 +218,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "Benchmark",
     "keywords": [
       "genetic and genomic medicine"
     ],
@@ -229,6 +235,7 @@
     "url": "https://doi.org/10.64898/2026.12.11.26370214",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   }
 ]

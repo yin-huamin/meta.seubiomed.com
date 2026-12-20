@@ -126,3 +126,7 @@ Step: 整合数据
 2026-12-19 20:09:26 [INFO] 已写入 D:\project\meta-seubiomed\web\data\index.json（12 个年份）
 2026-12-19 20:09:26 [INFO] 已写入 D:\project\meta-seubiomed\web\stats.json
 2026-12-19 20:09:26 [INFO] 已写入 D:\project\meta-seubiomed\web\memory.json
+2026-12-19 20:09:26 [INFO] 已发布日志 D:\project\meta-seubiomed\web\logs\daily.log
+2026-12-19 20:09:26 [INFO] ✓ 整合完成！共 4820 篇文献
+2026-12-19 20:09:26 [INFO] 审计: web=4820 分片合计=4820 stats=4820
+2026-12-19 20:09:26 [INFO] ✅ 未发现排除项残留

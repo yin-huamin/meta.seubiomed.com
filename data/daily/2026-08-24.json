@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "探讨微生物组失调预测疾病的作用，并呼吁政策行动。",
@@ -21,7 +21,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-08-24"
+    "fetch_date": "2026-08-24",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42635063",
@@ -66,7 +67,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "CD4-Positive T-Lymphocytes",
@@ -97,7 +98,8 @@
     "disease": "HIV-1感染",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-08-24"
+    "fetch_date": "2026-08-24",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42636377",
@@ -111,7 +113,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Animals",
       "Dogs",
@@ -136,7 +138,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-08-24"
+    "fetch_date": "2026-08-24",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42636981",
@@ -150,7 +153,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "bacterial meningitis",
@@ -165,7 +168,8 @@
     "disease": "中枢神经系统感染",
     "sample_size": "136例患者",
     "ai_done": true,
-    "fetch_date": "2026-08-24"
+    "fetch_date": "2026-08-24",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42637526",
@@ -206,7 +210,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "antibiotics",
@@ -223,7 +227,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-08-24"
+    "fetch_date": "2026-08-24",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42635437",
@@ -237,7 +242,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "colorectal cancer",
@@ -251,7 +256,8 @@
     "disease": "结直肠癌",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-08-24"
+    "fetch_date": "2026-08-24",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42636890",
@@ -297,7 +303,7 @@
       "Journal Article",
       "Observational Study"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Bariatric Surgery",
@@ -330,7 +336,8 @@
     "disease": "严重肥胖；2型糖尿病",
     "sample_size": "85例肥胖患者和21例正常体重对照",
     "ai_done": true,
-    "fetch_date": "2026-08-24"
+    "fetch_date": "2026-08-24",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42635401",
@@ -344,7 +351,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "临床试验",
     "mesh_terms": [
       "Humans",
       "Pilot Projects",
@@ -384,7 +391,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-08-24"
+    "fetch_date": "2026-08-24",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42635406",
@@ -398,7 +406,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Feces",
@@ -423,6 +431,7 @@
     "disease": "无",
     "sample_size": "63",
     "ai_done": true,
-    "fetch_date": "2026-08-24"
+    "fetch_date": "2026-08-24",
+    "article_type_v1": "研究论文"
   }
 ]

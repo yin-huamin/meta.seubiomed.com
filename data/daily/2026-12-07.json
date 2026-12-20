@@ -14,7 +14,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "Hepatocellular carcinoma",
       "Toll-like receptor 4",
@@ -36,7 +36,8 @@
     "topic_hits": [
       "16s rrna",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:43142264",
@@ -129,7 +130,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "Drug resistance",
       "Immune response",
@@ -149,7 +150,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/42173678/",
     "topic_hits": [
       "drug resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:41856524",
@@ -166,7 +168,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "lipid metabolism",
       "Colorectal Cancer",
@@ -185,7 +187,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/41856524/",
     "topic_hits": [
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1101/2025.03.26.645388",
@@ -202,7 +205,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "bioinformatics"
     ],
@@ -219,7 +222,8 @@
     "url": "https://doi.org/10.1101/2025.03.26.645388",
     "topic_hits": [
       "metagenom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1101/2025.11.13.688364",
@@ -236,7 +240,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "bioinformatics"
     ],
@@ -255,7 +259,8 @@
       "antimicrobial resistance",
       "metagenom\\w*",
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1101/2025.11.20.689451",
@@ -272,7 +277,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "资源型",
     "keywords": [
       "bioinformatics"
     ],
@@ -289,7 +294,8 @@
     "url": "https://doi.org/10.1101/2025.11.20.689451",
     "topic_hits": [
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.07.06.736880",
@@ -306,7 +312,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "immunology"
     ],
@@ -325,7 +331,8 @@
       "metagenom\\w*",
       "microbiom\\w*",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.12.04.26369658",
@@ -342,7 +349,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "public and global health"
     ],
@@ -359,6 +366,7 @@
     "url": "https://doi.org/10.64898/2026.12.04.26369658",
     "topic_hits": [
       "metagenom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   }
 ]

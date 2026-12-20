@@ -13,7 +13,7 @@
       "Systematic Review",
       "Meta-Analysis"
     ],
-    "article_type": "系统综述/Meta分析",
+    "article_type": "综述",
     "mesh_terms": [
       "Humans",
       "Gastrointestinal Microbiome",
@@ -41,7 +41,8 @@
     "disease": "多种健康/疾病状态；危重症；抗生素暴露",
     "sample_size": "19个队列共3242例",
     "ai_done": true,
-    "fetch_date": "2026-11-11"
+    "fetch_date": "2026-11-11",
+    "article_type_v1": "系统综述/Meta分析"
   },
   {
     "pmid": "43012523",
@@ -55,7 +56,7 @@
     "pub_types": [
       "Letter"
     ],
-    "article_type": "其他",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "metagenomics",
@@ -69,7 +70,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-11-11"
+    "fetch_date": "2026-11-11",
+    "article_type_v1": "其他"
   },
   {
     "pmid": "42953972",
@@ -107,7 +109,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Candida albicans",
@@ -122,6 +124,7 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-11-11"
+    "fetch_date": "2026-11-11",
+    "article_type_v1": "研究论文"
   }
 ]

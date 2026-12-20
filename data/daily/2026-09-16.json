@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Cardio-oncology",
@@ -25,7 +25,8 @@
     "disease": "免疫检查点抑制剂相关心肌炎",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-09-16"
+    "fetch_date": "2026-09-16",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42747315",
@@ -39,7 +40,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Humans",
       "Gastrointestinal Microbiome",
@@ -66,7 +67,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-09-16"
+    "fetch_date": "2026-09-16",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42747286",
@@ -80,7 +82,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Vibrio cholerae",
       "Biofilms",
@@ -103,6 +105,7 @@
     "disease": "霍乱",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-09-16"
+    "fetch_date": "2026-09-16",
+    "article_type_v1": "研究论文"
   }
 ]

@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [
       "Female",
       "Animals",
@@ -35,7 +35,8 @@
     "disease": "（待生成）",
     "sample_size": "（待生成）",
     "ai_done": true,
-    "fetch_date": "2026-10-02"
+    "fetch_date": "2026-10-02",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42823565",
@@ -49,7 +50,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Acute myocardial infarction",
@@ -65,7 +66,8 @@
     "disease": "急性心肌梗死",
     "sample_size": "24例AMI患者和24例健康对照（共48例）",
     "ai_done": true,
-    "fetch_date": "2026-10-02"
+    "fetch_date": "2026-10-02",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42825349",

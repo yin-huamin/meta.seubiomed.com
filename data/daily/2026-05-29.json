@@ -82,7 +82,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Bradyrhizobium",
@@ -99,7 +99,8 @@
     "disease": "干眼病",
     "sample_size": "1262",
     "ai_done": true,
-    "fetch_date": "2026-05-29"
+    "fetch_date": "2026-05-29",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42216291",
@@ -113,7 +114,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "adipose tissue",
@@ -129,7 +130,8 @@
     "disease": "肥胖、血脂异常",
     "sample_size": "125例",
     "ai_done": true,
-    "fetch_date": "2026-05-29"
+    "fetch_date": "2026-05-29",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42209510",
@@ -143,7 +145,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "临床试验",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "利用高精度宏基因组学分析发现，伊维菌素-阿苯达唑联合疗法在高剂量时对肠道菌群有显著脱靶效应。",
@@ -153,7 +155,8 @@
     "disease": "鞭虫感染",
     "sample_size": "204",
     "ai_done": true,
-    "fetch_date": "2026-05-29"
+    "fetch_date": "2026-05-29",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42213775",
@@ -167,7 +170,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Bacteroides fragilis",
@@ -185,7 +188,8 @@
     "disease": "结直肠癌",
     "sample_size": "31例患者",
     "ai_done": true,
-    "fetch_date": "2026-05-29"
+    "fetch_date": "2026-05-29",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42214402",
@@ -199,7 +203,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "通过多中心前瞻性队列研究，揭示贝那利珠单抗治疗重度嗜酸性粒细胞性哮喘的急性加重特征，发现主要由感染引起。",
@@ -209,7 +213,8 @@
     "disease": "重度嗜酸性粒细胞性哮喘",
     "sample_size": "156例个体，121次急性加重事件",
     "ai_done": true,
-    "fetch_date": "2026-05-29"
+    "fetch_date": "2026-05-29",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42215593",
@@ -223,7 +228,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "利用循环微生物组DNA构建机器学习模型，实现早期胃癌的高效检测。",
@@ -233,7 +238,8 @@
     "disease": "胃癌",
     "sample_size": "训练测试队列586例，验证队列299例",
     "ai_done": true,
-    "fetch_date": "2026-05-29"
+    "fetch_date": "2026-05-29",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42216230",
@@ -247,7 +253,7 @@
     "pub_types": [
       "Letter"
     ],
-    "article_type": "其他",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "呼吁在肠易激综合征中采用严格统计、数字疗法和微生物组驱动的精准来重新评估益生菌疗效。",
@@ -257,7 +263,8 @@
     "disease": "肠易激综合征",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-29"
+    "fetch_date": "2026-05-29",
+    "article_type_v1": "其他"
   },
   {
     "pmid": "42213059",
@@ -271,7 +278,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Dietary imbalance",
@@ -287,6 +294,7 @@
     "disease": "营养不良、生长迟缓",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-29"
+    "fetch_date": "2026-05-29",
+    "article_type_v1": "研究论文"
   }
 ]

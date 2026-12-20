@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "本综述整合早发性结直肠癌肿瘤免疫微环境证据，与传统晚发性结直肠癌对比，并探讨其免疫预防和治疗启示。",
@@ -21,7 +21,8 @@
     "disease": "早发性结直肠癌",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-10-28"
+    "fetch_date": "2026-10-28",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42949268",
@@ -35,7 +36,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "mesh_terms": [],
     "keywords": [
       "Lacticaseibacillus rhamnosus",
@@ -55,7 +56,8 @@
     "disease": "无",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-10-28"
+    "fetch_date": "2026-10-28",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42949032",
@@ -69,7 +71,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "综述总结CDI及复发性CDI的预防证据，强调抗菌药物管理、微生物组恢复和个体化预防策略。",
@@ -79,6 +81,7 @@
     "disease": "Clostridioides difficile感染（CDI）、复发性CDI、炎症性肠病",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-10-28"
+    "fetch_date": "2026-10-28",
+    "article_type_v1": "研究论文"
   }
 ]

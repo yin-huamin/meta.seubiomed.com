@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Aortic dissection",
@@ -27,7 +27,8 @@
     "disease": "主动脉夹层",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-20"
+    "fetch_date": "2026-05-20",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42159017",
@@ -41,7 +42,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Staphylococcus spp",
@@ -58,6 +59,7 @@
     "disease": "特应性皮炎（AD）和疱疹性湿疹（EH）",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-05-20"
+    "fetch_date": "2026-05-20",
+    "article_type_v1": "研究论文"
   }
 ]

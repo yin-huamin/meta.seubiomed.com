@@ -16,7 +16,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [],
     "summary_zh": "构建光响应磁性益生菌纳米杂化体，在磁场和光照下通过铁死亡协同杀伤SW-620结肠癌细胞。",
@@ -26,7 +26,8 @@
     "disease": "结肠癌",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-11-27"
+    "fetch_date": "2026-11-27",
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "pmid:43036101",
@@ -130,7 +131,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [],
     "is_preprint": false,
     "trusted_source": true,
@@ -144,7 +145,8 @@
     "url": "https://doi.org/10.1038/s41467-026-79508-3",
     "topic_hits": [
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1038/s41467-026-79152-x",
@@ -161,7 +163,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [],
     "is_preprint": false,
     "trusted_source": true,
@@ -175,7 +177,8 @@
     "url": "https://doi.org/10.1038/s41467-026-79152-x",
     "topic_hits": [
       "antimicrobial resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1186/s40168-026-02582-8",
@@ -192,7 +195,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [],
     "is_preprint": false,
     "trusted_source": true,
@@ -208,7 +211,8 @@
       "metagenom\\w*",
       "microbial communities",
       "shotgun metagenomic"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1080/19490976.2026.2769715",
@@ -225,7 +229,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "综述",
     "keywords": [],
     "is_preprint": false,
     "trusted_source": true,
@@ -239,7 +243,8 @@
     "url": "https://doi.org/10.1080/19490976.2026.2769715",
     "topic_hits": [
       "microbial community"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1186/s40168-026-02586-4",
@@ -256,7 +261,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [],
     "is_preprint": false,
     "trusted_source": true,
@@ -270,7 +275,8 @@
     "url": "https://doi.org/10.1186/s40168-026-02586-4",
     "topic_hits": [
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.25.769263",
@@ -287,7 +293,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "evolutionary biology"
     ],
@@ -305,7 +311,8 @@
     "topic_hits": [
       "antibiotic resistance",
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.25.769087",
@@ -322,7 +329,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "bioinformatics"
     ],
@@ -339,7 +346,8 @@
     "url": "https://doi.org/10.64898/2026.11.25.769087",
     "topic_hits": [
       "drug resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.24.769059",
@@ -356,7 +364,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "cancer biology"
     ],
@@ -376,7 +384,8 @@
       "microbial community",
       "microbiom\\w*",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.25.769135",
@@ -393,7 +402,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "pathology"
     ],
@@ -410,7 +419,8 @@
     "url": "https://doi.org/10.64898/2026.11.25.769135",
     "topic_hits": [
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.23.767945",
@@ -427,7 +437,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "immunology"
     ],
@@ -447,7 +457,8 @@
       "microbial communities",
       "microbiom\\w*",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.26.769370",
@@ -464,7 +475,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -481,7 +492,8 @@
     "url": "https://doi.org/10.64898/2026.11.26.769370",
     "topic_hits": [
       "antimicrobial resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.10.05.756759",
@@ -498,7 +510,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -515,7 +527,8 @@
     "url": "https://doi.org/10.64898/2026.10.05.756759",
     "topic_hits": [
       "microbiom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.25.769124",
@@ -532,7 +545,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -552,7 +565,8 @@
       "metagenom\\w*",
       "microbiom\\w*",
       "strain-resolved"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.23.768714",
@@ -569,7 +583,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "软件与算法",
     "keywords": [
       "bioinformatics"
     ],
@@ -586,7 +600,8 @@
     "url": "https://doi.org/10.64898/2026.11.23.768714",
     "topic_hits": [
       "metagenom\\w*"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.1101/2024.10.15.618589",
@@ -603,7 +618,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "neuroscience"
     ],
@@ -621,7 +636,8 @@
     "topic_hits": [
       "microbial communities",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.09.20.747267",
@@ -638,7 +654,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "microbiology"
     ],
@@ -657,7 +673,8 @@
       "16s rrna",
       "microbiom\\w*",
       "microbiota"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.04.29.26351683",
@@ -674,7 +691,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "Benchmark",
     "keywords": [
       "infectious diseases"
     ],
@@ -695,7 +712,8 @@
       "amr\\b",
       "antimicrobial resistance",
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.23.26368566",
@@ -712,7 +730,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "genetic and genomic medicine"
     ],
@@ -729,7 +747,8 @@
     "url": "https://doi.org/10.64898/2026.11.23.26368566",
     "topic_hits": [
       "whole-genome sequencing"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   },
   {
     "uid": "doi:10.64898/2026.11.24.26368907",
@@ -746,7 +765,7 @@
     "pub_types": [
       "Preprint"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "keywords": [
       "public and global health"
     ],
@@ -764,6 +783,7 @@
     "topic_hits": [
       "amr\\b",
       "antimicrobial resistance"
-    ]
+    ],
+    "article_type_v1": "研究论文"
   }
 ]

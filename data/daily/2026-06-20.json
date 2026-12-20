@@ -11,7 +11,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "综述",
     "mesh_terms": [],
     "keywords": [
       "Antitumor immunity",
@@ -29,7 +29,8 @@
     "disease": "实体瘤（黑色素瘤、肺癌、肝胆癌）",
     "sample_size": "未描述",
     "ai_done": true,
-    "fetch_date": "2026-06-20"
+    "fetch_date": "2026-06-20",
+    "article_type_v1": "研究论文"
   },
   {
     "pmid": "42321612",
@@ -43,7 +44,7 @@
     "pub_types": [
       "Journal Article"
     ],
-    "article_type": "研究论文",
+    "article_type": "实验型",
     "mesh_terms": [],
     "keywords": [
       "Dietary patterns",
@@ -59,6 +60,7 @@
     "disease": "MASLD",
     "sample_size": "5058",
     "ai_done": true,
-    "fetch_date": "2026-06-20"
+    "fetch_date": "2026-06-20",
+    "article_type_v1": "研究论文"
   }
 ]
