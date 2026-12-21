@@ -4402,3 +4402,7 @@ doi:10.64898/2026.12.16.774411		exclude	non_medical	0.85		Xinjiang desert microb
 doi:10.64898/2026.12.17.774120		exclude	non_medical	0.95		Eco-evolutionary trajectories of marine bacteria under seasonal environmental fluctuations	bioRxiv	海洋细菌季节性环境波动的生态进化研究，纯环境生态
 doi:10.64898/2026.12.18.775256		exclude	non_medical	0.97		Whole genome sequence of Cope's Gray Treefrog, Dryophytes (Hyla) chrysoscelis	bioRxiv	树蛙全基因组测序，非医学、非微生物组方法
 doi:10.64898/2026.12.18.775373		exclude	non_medical	0.95		A single clonal lineage dominates populations of Phytophthora infestans across Southern South America: an integrated characterization for du	bioRxiv	马铃薯晚疫病菌群体与抗性育种研究，属农业植物病理
+doi:10.64898/2026.05.16.725171		keep	bioinformatics_method	0.90	weak_method	Geometric averaging provides normalization-invariant group-level feature rankings in compositional sequencing data	bioRxiv	提出成分数据组间特征排序的归一化不变方法学
+doi:10.64898/2026.06.23.734071		keep	bioinformatics_method	0.75	method_anchor_override	A genetic toolkit to reduce known immunogenic celiac disease epitopes in wheat	bioRxiv	小麦遗传育种研究，虽涉及乳糜泻但主体为作物改良，无人类医学证据或生信方法贡献 | rule: method title anchor
+doi:10.64898/2026.12.12.773594		keep	bioinformatics_method	0.95	weak_method	Bayesian Differential Abundance Analysis with Negative Binomial Softmax Regression	bioRxiv	提出NBSR贝叶斯差异丰度分析模型，属新统计方法
+doi:10.64898/2026.12.14.774011		exclude	non_medical	0.90		Ultra-fine recombination landscape of rice	bioRxiv	标题命中非医学主题: rice

@@ -167164,7 +167164,202 @@
       "classified_at": "2026-12-20",
       "prompt_version": "scope-v1",
       "model": "rule"
+    },
+    "pmid:43219270": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "讨论人类营养与免疫反应个体差异及临床干预，涉及人体健康",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "gut microb\\w*",
+          "human"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "efb99ce4c9c79dd6",
+      "classified_at": "2026-12-21",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.06.23.734071": {
+      "category": "bioinformatics_method",
+      "confidence": 0.75,
+      "reason": "小麦遗传育种研究，虽涉及乳糜泻但主体为作物改良，无人类医学证据或生信方法贡献 | rule: method title anchor",
+      "flags": [
+        "method_anchor_override"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "patients"
+        ],
+        "human_title": [],
+        "method": [
+          "annotation",
+          "genome assembly",
+          "toolkit"
+        ],
+        "method_title": [
+          "toolkit"
+        ],
+        "strong_title": [
+          "wheat"
+        ],
+        "strong_body": [
+          "wheat"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "6f7ca89d4bfe2247",
+      "classified_at": "2026-12-21",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.09.27.754834": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "临床铜绿假单胞菌分离株的噬菌体-抗生素交叉耐药研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical"
+        ],
+        "human_title": [
+          "clinical"
+        ],
+        "method": [
+          "antibiotic resistance",
+          "antimicrobial resistance"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "food"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "933dd72344fcf680",
+      "classified_at": "2026-12-21",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.05.16.725171": {
+      "category": "bioinformatics_method",
+      "confidence": 0.9,
+      "reason": "提出成分数据组间特征排序的归一化不变方法学",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "3f44ebbfe3517134",
+      "classified_at": "2026-12-21",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.02.24.707692": {
+      "category": "bioinformatics_method",
+      "confidence": 0.85,
+      "reason": "评估Unipept数据库版本与分类限制对宏蛋白组分析流程的影响，属工具/流程评估",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "human"
+        ],
+        "human_title": [],
+        "method": [
+          "database"
+        ],
+        "method_title": [
+          "database"
+        ],
+        "strong_title": [],
+        "strong_body": [
+          "marine"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "1cf7248ca0246527",
+      "classified_at": "2026-12-21",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.12.773594": {
+      "category": "bioinformatics_method",
+      "confidence": 0.95,
+      "reason": "提出NBSR贝叶斯差异丰度分析模型，属新统计方法",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "90c84e46bbc8e11b",
+      "classified_at": "2026-12-21",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.14.774011": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: rice",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "rice"
+        ],
+        "strong_body": [
+          "plant",
+          "rice"
+        ],
+        "weak_body": []
+      },
+      "title_hash": "c4e3a224762f5cc1",
+      "classified_at": "2026-12-21",
+      "prompt_version": "scope-v1",
+      "model": "rule"
     }
   },
-  "updated": "2026-12-20"
+  "updated": "2026-12-21"
 }

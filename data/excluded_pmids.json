@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": {
     "pmid:24926861": {
       "uid": "pmid:24926861",
@@ -19698,6 +19698,20 @@
       "reason": "马铃薯晚疫病菌群体与抗性育种研究，属农业植物病理",
       "method": "llm",
       "date": "2026-12-20",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.14.774011": {
+      "uid": "doi:10.64898/2026.12.14.774011",
+      "pmid": "",
+      "doi": "10.64898/2026.12.14.774011",
+      "title": "Ultra-fine recombination landscape of rice",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-20",
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: rice",
+      "method": "rule",
+      "date": "2026-12-21",
       "source": "biorxiv"
     }
   }

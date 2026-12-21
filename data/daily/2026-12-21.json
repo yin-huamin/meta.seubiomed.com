@@ -1,0 +1,210 @@
+[
+  {
+    "uid": "pmid:43219270",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43219270/",
+    "pmid": "43219270",
+    "title": "Nutrition and immunity: Individual variation in response.",
+    "doi": "10.1111/joim.70199",
+    "journal": "Journal of internal medicine",
+    "issn": "1365-2796",
+    "journal_issn": "1365-2796",
+    "pub_date": "2026-12-21",
+    "authors": "Stover Patrick J; Beaudin Anna E; Calder Philip C; Chassaing Benoit; Goldberg Emily L et al.",
+    "abstract": "Nutrition shapes immune defense, yet immune responses to nutritional exposures and interventions differ widely among individuals. We address two complementary questions: Why individuals differ in these responses, and when a nutrition-immunity relationship is sufficiently causal and modifiable to justify intervention. We classify each relationship as direct, indirect, confounded, or absent in a specified context and distinguish susceptibility to infection from severity after infection. Established evidence supports correcting protein-energy malnutrition and micronutrient deficiencies, whereas supplementation beyond adequacy has not consistently improved immune function or prevented infection. Evolutionary history and genetic variation contribute to immune diversity, but variation in most human immune parameters is dominated by nonheritable influences, including developmental programming, aging and chronic infection, the gut microbiome, metabolic disease, and environmental exposures. Evidence that each of these factors modifies a specific nutritional treatment effect is less complete. Mechanistic understanding can explain variation in response but does not by itself establish clinical benefit, and indirect pathways acting through the microbiota or adiposity may nevertheless be actionable. Apparent heterogeneity in response must also be distinguished from nonadherence, measurement error, regression to the mean, and confounding, including by medication. Nutritional interventions that target immunity should correct established deficiencies first; use small randomized mechanistic studies with repeated nutritional and immune measurements to identify targets and candidate response markers; and confirm benefit and harm in larger trials with prespecified interaction analyses and clinical endpoints. Precision nutritional immunology should complement, rather than displace, established population-based measures to prevent and treat malnutrition.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "综述",
+    "mesh_terms": [],
+    "keywords": [
+      "immunometabolism",
+      "immunosenescence",
+      "individual variation",
+      "microbiota",
+      "nutritional immunology",
+      "precision nutrition"
+    ],
+    "summary_zh": "综述探讨营养-免疫反应个体差异的原因及干预条件，提出关系分类并建议精准营养免疫学补充群体措施。",
+    "innovation": "提出将营养-免疫关系按特定情境分类为直接、间接、混杂或不存在 | 区分感染易感性与感染后严重程度 | 提出精准营养免疫学应补充而非替代既定人群营养措施",
+    "limitation": "各因素是否改变特定营养干预效果的证据尚不完整 | 机制理解本身不能确立临床获益，且反应异质性可能受不依从、测量误差、回归均值和混杂影响",
+    "study_object": "未描述",
+    "disease": "蛋白质-能量营养不良、微量营养素缺乏、感染",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-21"
+  },
+  {
+    "uid": "doi:10.64898/2026.06.23.734071",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.06.23.734071",
+    "title": "A genetic toolkit to reduce known immunogenic celiac disease epitopes in wheat",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-20",
+    "authors": "Rottersman; M. G.; Laudencia-Chingcuanco; D.; Zhang; W.; Guzman-Lopez; M. H.; Lin et al.",
+    "abstract": "Celiac disease (CeD) is an immune-mediated condition triggered by wheat gluten in genetically predisposed individuals. The immune reaction in people with CeD is driven by particular gluten amino acid sequences, or immunogenic epitopes. Some of these epitopes elicit strong immune responses in the majority of CeD patients and are designated as immunodominant epitopes. Previous research has shown correlations between the amount of immunogenic wheat epitopes consumed and the onset of CeD, suggesting that reducing wheat immunogenic epitopes may reduce CeD incidence at the population level. Gluten consists of gliadins and glutenins, with gliadins having the majority of the immunodominant epitopes and glutenins playing a major role in dough strength and breadmaking quality (BMQ). This study used radiation-induced deletions, chemical mutagenesis, and natural variation in wheat (Triticum aestivum) to generate genetic stocks with reduced immunogenic epitope content. Most lines were developed in the wheat cultivar Summit, for which we produced a full genome assembly and annotation. We used exome capture to characterize these deletions and identify prolamins located within and outside the deletions. We combined different deletions and developed molecular markers to facilitate their deployment. By making these non-transgenic genetic stocks publicly available, we aim to accelerate the development of wheat varieties with reduced immunogenicity and, eventually, a fully CeD-safe wheat.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "资源型",
+    "keywords": [
+      "plant biology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "利用辐射缺失、化学诱变和自然变异创制低免疫原性表位小麦遗传材料，结合外显子捕获和分子标记加速安全小麦育种。",
+    "innovation": "利用辐射缺失、化学诱变和自然变异创制非转基因低免疫原性表位小麦遗传材料 | 完成Summit品种全基因组组装注释，并用外显子捕获鉴定缺失及醇溶蛋白 | 组合不同缺失并开发分子标记，公开遗传材料",
+    "limitation": "未描述",
+    "study_object": "小麦（Triticum aestivum）+ 遗传材料/品系 + 辐射缺失、化学诱变、自然变异、外显子捕获、基因组组装和分子标记",
+    "disease": "乳糜泻",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.06.23.734071",
+    "topic_hits": [
+      "genome assembly"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.09.27.754834",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.09.27.754834",
+    "title": "Bacteriophage and Antibiotic Cross-Resistance is Common in a Phylogenetically Diverse Set of Clinical Pseudomonas aeruginosa Isolates",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-20",
+    "authors": "Rodden; A. L.; Targ; R. W.; Flamholz; Z. N.; Bollyky; P. L.; Sacher et al.",
+    "abstract": "Co-administration of phages and antibiotics has been proposed as a therapeutic approach against antibiotic-resistant bacteria. The relationship, however, between antibiotic resistance and phage resistance in clinical isolates is unclear. Here, we examine associations between phage and antibiotic resistance profiles across a panel of Pseudomonas aeruginosa clinical isolates from the Centers for Disease Control (CDC) and Food and Drug Administration (FDA) Antimicrobial Resistance Isolate (ARI) Bank comprising 55 clinical strains with publicly available genomic data and antibiotic susceptibility testing (AST) data for 11 clinically relevant antibiotics. As phages in this study, we use three well-characterized, morphologically distinct phages, OMKO1, Luz19, and PAML31-1. We screen for phage resistance using a growth suppression assay, then conduct statistical analysis against antibiotic MIC (Minimum Inhibitory Concentration) data provided by the CDC to define association patterns across this dataset. We examined the extent to which these associations could be explained by genetic relatedness using both multilocus sequence typing (MLST) and core-genome sequence data. We find multiple significant susceptibility correlations between pairs of antibiotics and phages, and a positive overall association between average phage and antibiotic susceptibility across the 55 isolates (r=0.409, P=0.0019). This association remained significant even after adjustment for genetic relatedness using MLST (r=0.358, P=0.0106). Core-genome analyses likewise showed a positive association, although statistical significance depended on the isolates included. We conclude that phage-antibiotic cross-resistance is widespread in this sample set, suggesting potential links between phage resistance and antibiotic resistance in P. aeruginosa. These findings have implications for the development of phage-antibiotic cocktails.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "评估55株临床铜绿假单胞菌中噬菌体与抗生素耐药关联，发现两者交叉耐药普遍且不能完全由遗传亲缘解释。",
+    "innovation": "在临床铜绿假单胞菌分离株中系统评估噬菌体与抗生素耐药谱关联 | 结合MLST和核心基因组分析校正遗传亲缘关系",
+    "limitation": "核心基因组关联的统计显著性取决于纳入的分离株 | 仅分析55株分离株和3种噬菌体",
+    "study_object": "临床铜绿假单胞菌分离株 + 生长抑制实验/抗生素药敏检测/MLST与核心基因组分析",
+    "disease": "无",
+    "sample_size": "55株临床分离株",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.09.27.754834",
+    "topic_hits": [
+      "antibiotic resistance",
+      "antimicrobial resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.05.16.725171",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.05.16.725171",
+    "title": "Geometric averaging provides normalization-invariant group-level feature rankings in compositional sequencing data",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-20",
+    "authors": "Nunzi; E.; Romani; L.",
+    "abstract": "In compositional next-generation sequencing (NGS) analyses, including microbiome studies, RNA-seq and metagenomics, the arithmetic mean (AM) of relative proportions can be used to summarize feature abundances. Since these measurements are meaningful only relative to one another in each sample, different choices of within-sample scaling provide distinct representations of the same compositional information. Thus, when the objective is to compare observed group compositions, the used aggregation operator should ensure that rankings are invariant to the normalization choice. We show that AM may not satisfy this requirement. Across 102 prevalent genera in the DietSwap dataset (38 baseline samples from a dietary intervention study), 23 genera (22.5%), including members of Eubacterium and Bilophila, exhibited opposite directions of between-group abundance differences under AM and the geometric mean (GM). Our theoretical analysis establishes, independently of zero-handling procedures, that AM-based rankings may depend on the adopted normalization, whereas GM-based rankings are invariant. This distinction extends to between-group comparisons: when log fold-changes are computed from AM- or GM-based summaries, their numerical values may depend on the adopted normalization in both cases, whereas feature rankings by signed log fold-change are normalization-invariant only for GM-based summaries. The centered log-ratio (CLR) transformation addresses this remaining issue: arithmetic averaging of CLR-transformed abundances exactly preserves GM-based feature rankings and, for a fixed feature set, provides log fold-change values invariant to within-sample rescaling. Normalization-invariant rankings can thus be obtained using standard aggregation operators applied to appropriately transformed compositional data, and can complement existing differential-abundance pipelines, providing a consistent descriptive basis for biomarker discovery.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "比较算术均值与几何均值在成分测序数据组间特征排序中的归一化不变性，并说明CLR平均可保持几何均值排序。",
+    "innovation": "证明算术均值排序可能依赖归一化选择，而几何均值排序具有归一化不变性。 | 提出对CLR变换丰度取算术平均可精确保持几何均值特征排序，并提供对样本内缩放不变的log fold-change。",
+    "limitation": "未描述",
+    "study_object": "膳食干预研究人群 + 微生物组NGS数据（样本类型未描述）",
+    "disease": "无",
+    "sample_size": "38例基线样本",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.05.16.725171",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.02.24.707692",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.02.24.707692",
+    "title": "Effects of UniProtKB restructuring and taxonomic database restrictions on downstream Unipept peptide-centric profiling",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-21",
+    "authors": "Vande Moortele; T.; Van de Vyver; S.; Binke; B.-B.; Van Den Bossche; T.; Dawyndt et al.",
+    "abstract": "Metaproteomics shows which organisms are active in a microbial community. Tools such as Unipept assign each peptide to the lowest common ancestor of its matching UniProtKB proteins, so results depend on the release. In 2025-2026, UniProtKB shrank from about 254 to 150 million entries. We assessed how this affects taxonomic profiling and what restricting the database to rRNA-detected taxa gains and costs. Fixed peptide lists from a human-gut and a marine study, ten public datasets and two mock communities were reanalysed against three releases. Peptide coverage dropped in every dataset, and most of the decrease in root-level assignments came from peptides losing their match rather than becoming more specific. Family- and genus-level profiles changed less between releases than between samples, but gut species-level profiles shifted as much as between two samples from one person. The new release named mock-community taxa more precisely, but peptides of removed species can be assigned to a wrong taxon. Restricting the database to rRNA-detected families further reduced coverage and improved assignments only when the family list was complete. Unipept's taxon filter now changes results by under one percentage point. Results from different releases are not comparable: analyse all samples against one release and report it.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "Benchmark",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "评估UniProtKB缩减对Unipept肽段分类谱的影响，并分析限制数据库的收益与代价。",
+    "innovation": "首次系统评估UniProtKB 2025-2026年条目缩减对Unipept肽段分类谱的影响 | 量化了将数据库限制为rRNA检出类群的收益与代价 | 提出跨版本结果不可比及统一版本分析的建议",
+    "limitation": "限制数据库仅在科级清单完整时才能改善分类 | 未描述",
+    "study_object": "人类肠道与海洋环境样本 | 肽段质谱数据（宏蛋白质组） | 生物信息学数据库重分析",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.02.24.707692",
+    "topic_hits": [
+      "microbial community"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.12.773594",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.12.773594",
+    "title": "Bayesian Differential Abundance Analysis with Negative Binomial Softmax Regression",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-21",
+    "authors": "Jun; S.-H.; Chen; X.",
+    "abstract": "High-throughput sequencing assays generate count vectors that are inherently compositional: given the library size, only the relative abundances of the features are identified, which makes differential abundance analysis sensitive to normalisation choices and to global shifts in the measured system. We present negative binomial softmax regression (NBSR) as a Bayesian generative model for compositional sequencing counts that combines a negative binomial likelihood with a softmax link constraining the fitted proportions to the simplex. The softmax link is algebraically equivalent to the inverse centred log-ratio (CLR) map applied to the centred linear predictor, which establishes NBSR as a count-scale log-ratio model and identifies the CLR contrast as the estimand for inference. We fit under the additive log-ratio (ALR) constraint, the convenient parameterisation for optimisation and sampling, and transform the posterior draws to CLR coordinates. NBSR models the negative binomial dispersion as a function of the fitted relative abundance, allowing it to vary across features, experimental conditions, and samples. We show that this approach provides natural regularisation for low-abundance features with many zero counts. NBSR estimates the compositional shift within every joint posterior draw, propagating its uncertainty to absolute-abundance effects. We use an efficient Gaussian-draw Laplace approximation and derive test statistics for the shift-adjusted effects from posterior sign probabilities and Benjamini--Hochberg-adjusted posterior-z statistics. In miRNA-calibrated simulations NBSR achieved the highest power among methods whose realised FDR stayed near the nominal level, with the lowest log-fold-change root mean square error (RMSE) at every sample size. Against Hamiltonian Monte Carlo (HMC) as the reference, the Laplace approximation preserved feature rankings and point estimates at a small fraction of the runtime, with slightly narrower posteriors at the smallest sample size. In microbiome-calibrated simulations containing feature covariance absent from every fitted model, NBSR had the highest power at matched FDR and the lowest log-fold-change RMSE. In a selective-growth experiment, NBSR recovered most of the characterised variants and made no calls against the experimental mechanism, and its results remained stable under random subsampling.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "软件与算法",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "提出NBSR贝叶斯模型分析组成型测序计数差异丰度，模拟和选择性生长实验显示其功效高且误差低。",
+    "innovation": "将负二项似然与softmax链接结合，构建组成型测序计数的贝叶斯生成模型 | 使负二项离散度随拟合相对丰度变化，并对低丰度零计数特征提供正则化 | 在每次联合后验抽样中估计组成型偏移并将不确定性传播至绝对丰度效应",
+    "limitation": "在最小样本量下，Laplace近似得到的后验略窄",
+    "study_object": "miRNA和微生物组校准模拟数据、选择性生长实验；高通量测序计数",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.12.773594",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  }
+]
