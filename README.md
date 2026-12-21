@@ -2,7 +2,7 @@
 
 > 本地每日更新宏基因组、耐药与基因组拼装文献，AI 生成中文摘要；更新后推送 GitHub 并通过 scp 部署到服务器。
 
-[![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8+-blue.svg)]()
 
 ## 目录
@@ -506,7 +506,9 @@ python scripts/clean_unmatched_journals.py
 
 ## 许可证
 
-本项目采用 MIT 许可证 - 查看 [LICENSE](LICENSE) 文件了解详情。
+本项目采用 **MIT + NO CLAUDE License（MITNC-1.0）**，SPDX 标识为 `LicenseRef-MITNC-1.0`：对除 Anthropic, PBC 及其关联方以外的所有人提供 MIT 式许可。详情见 [LICENSE](LICENSE)，协议原文见 [the-shop/mitnc](https://github.com/the-shop/mitnc)。
+
+该协议属于 source-available，并非 OSI 认可的开源协议。
 
 ## 贡献
 
