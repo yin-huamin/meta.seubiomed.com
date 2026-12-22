@@ -1,0 +1,825 @@
+[
+  {
+    "uid": "pmid:43224151",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43224151/",
+    "pmid": "43224151",
+    "title": "Cardiometabolic disease: molecular networks, pathway-directed therapies, and precision care.",
+    "doi": "10.1186/s43556-026-00712-0",
+    "journal": "Molecular biomedicine",
+    "issn": "2662-8651",
+    "journal_issn": "2662-8651",
+    "pub_date": "2026-12-22",
+    "authors": "Wang Cui; Zhou Fangli; Sun Ting; Liu Lu; Meng Yang et al.",
+    "abstract": "Cardiometabolic disease (CMD) represents a multisystem continuum of interrelated metabolic abnormalities and associated organ disease. Within this continuum, obesity and type 2 diabetes mellitus may coexist and interact with atherosclerotic cardiovascular disease, heart failure, chronic kidney disease, and metabolic dysfunction-associated steatotic liver disease. Despite therapeutic advances, clinical management often remains organized around glucose-centric and organ-siloed models that may not adequately address shared pathophysiological mechanisms and competing organ risks. This review examines the molecular networks linking these conditions, with emphasis on insulin resistance, adipose tissue dysfunction, chronic low-grade inflammation, oxidative stress, mitochondrial dysfunction, atherogenic dyslipidemia, renin-angiotensin-aldosterone system (RAAS) overactivity, gut microbiome dysbiosis, and interorgan crosstalk. These pathways are discussed in relation to established and emerging interventions. Sodium-glucose cotransporter 2 inhibitors primarily address cardiorenal risk, whereas glucagon-like peptide-1 receptor agonists (GLP-1RAs) and dual glucose-dependent insulinotropic polypeptide/GLP-1 receptor agonists target incretin and adiposity pathways, with cardiovascular evidence varying by agent, population, and comparator. This review also evaluates lipid-lowering therapies targeting atherogenic lipoproteins, RAAS and mineralocorticoid receptor modulation, inflammation-targeted therapy, metabolic/bariatric surgery, physical activity, and dietary strategies. Treatment selection is discussed in relation to overlapping clinical profiles, organ risk, and outcomes demonstrated in specific populations, with attention to frailty and treatment burden. Clinical event evidence is distinguished from metabolic and histological responses, human mechanistic findings, and preclinical evidence. Emerging applications of microbiome research, multiomics, artificial intelligence, and precision nutrition are considered in relation to their current evidence, requirements for clinical use, and implementation barriers. This synthesis informs individualized cardiometabolic care and research priorities.",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "article_type": "综述",
+    "mesh_terms": [
+      "Humans",
+      "Precision Medicine",
+      "Cardiovascular Diseases",
+      "Animals",
+      "Metabolic Diseases"
+    ],
+    "keywords": [
+      "Cardiometabolic disease",
+      "Incretin-based therapy",
+      "Molecular networks",
+      "Organ crosstalk",
+      "Precision care",
+      "SGLT2 inhibitors"
+    ],
+    "summary_zh": "综述整合心血管代谢病多器官分子网络与治疗证据，强调个体化精准管理。",
+    "innovation": "系统整合心血管代谢病跨器官分子网络与治疗证据 | 强调共享病理机制与竞争性器官风险而非葡萄糖中心和器官分割模型 | 区分临床事件证据与代谢、组织学、机制及临床前证据",
+    "limitation": "未描述",
+    "study_object": "未描述",
+    "disease": "心血管代谢病、肥胖、2型糖尿病、动脉粥样硬化性心血管疾病、心力衰竭、慢性肾脏病、代谢功能障碍相关脂肪性肝病",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-22"
+  },
+  {
+    "uid": "pmid:42239166",
+    "source": "openalex",
+    "pmid": "42239166",
+    "doi": "10.1186/s13059-026-04391-6",
+    "title": "ZipStrain enables rapid and precise strain-resolved metagenomics",
+    "journal": "Genome biology",
+    "issn": "1465-6906",
+    "journal_issn": "1465-6906",
+    "pub_date": "2026-12-21",
+    "authors": "Parsa Ghadermazi; Joanne B. Emerson; Matthew R. Olm",
+    "abstract": "Strain-resolved metagenomics characterizes microbial communities at nucleotide-level resolution, enabling researchers to differentiate identical organisms from closely related ones and characterize population structure and gene-content variation. Here, we introduce ZipStrain, a program that performs highly accurate strain-resolved metagenomics up to three orders of magnitude faster than available methods while offering superior RAM management. Applied to a dataset of 2,754 samples spanning human populations, ZipStrain identifies a strain-sharing gradient across social relationships, reveals striking variation in clonal structure across bacteria and bacteriophages, and pinpoints genes whose nucleotide identity deviates from genome-wide expectations. ZipStrain is distributed as an open-source Python package and accompanying Nextflow pipeline.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "软件与算法",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "提出ZipStrain实现快速高精度菌株分辨宏基因组分析，并在2754份人类样本中揭示菌株共享与克隆结构变异。",
+    "innovation": "开发ZipStrain，实现比现有方法快达三个数量级且内存管理更优的高精度菌株分辨宏基因组分析 | 在2754份人类人群样本中识别社会关系间的菌株共享梯度，并揭示细菌和噬菌体克隆结构差异及偏离全基因组预期的基因",
+    "limitation": "未描述",
+    "study_object": "人类人群 + 样本类型未描述 + 宏基因组菌株分辨分析",
+    "disease": "无",
+    "sample_size": "2,754个样本",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42239166/",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbial communities",
+      "strain-resolved"
+    ]
+  },
+  {
+    "uid": "doi:10.1080/19490976.2026.2781017",
+    "source": "openalex",
+    "pmid": "",
+    "doi": "10.1080/19490976.2026.2781017",
+    "title": "The micronutrient queuine inhibits colorectal cancer with limosilactobacillus reuteri",
+    "journal": "Gut Microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-21",
+    "authors": "Anrui Liu; Jia Li; Nigar Kantarci-Carsibasi; Sisi Liu; Yifeng Yuan et al.",
+    "abstract": "Colorectal cancer (CRC) is a multifactorial disease that may be influenced by the gut microbiota and microbial metabolites; however, the molecular mechanisms by which the microbial metabolites regulate CRC remain unclear. In this study, we investigated the biological functions of the micronutrient queuine in the host and the underlying molecular mechanisms. Transcriptomic analysis of ten tissues from specific pathogen-free and germ-free mice revealed that queuine supplementation extensively reprogrammed host gene expression, particularly in the colon. We further investigated the potential role of queuine in CRC treatment, and found that queuine inhibited CRC in two cell lines (HCT116 and HT29), a CRC xenograft mouse model, and CRC-derived organoids. Interestingly, queuine supplementation altered gut microbiota composition in mice, with Limosilactobacillus reuteri (L. reuteri) exhibiting the most pronounced increase following treatment. Further experiments confirmed the effects of queuine on L. reuteri activity in vitro and in vivo. Moreover, L. reuteri enhanced the inhibitory effect of queuine on spontaneous colorectal cancer in mice. Mechanistically, both queuine and L. reuteri can suppress CRC through regulation of the Cdkn2a (p14ARF)-Ctnnb1 axis. Additionally, Cdkn2a (p14ARF) expression during cancer progression was associated with poorer survival outcomes. Complementary molecular docking and molecular dynamics analyses further propose tankyrase-2 (TNKS2), a regulator of Wnt/β-catenin signaling, as a computationally predicted candidate target of queuine. Our findings reveal a role for the micronutrient queuine in suppressing CRC, and highlight the therapeutic potential of queuine and L. reuteri in cancer therapy.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "实验型",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "研究微小营养素queuine对结直肠癌的抑制作用及机制，发现其经Cdkn2a-Ctnnb1轴抑癌并依赖L. reuteri增强疗效。",
+    "innovation": "首次揭示微小营养素queuine可抑制结直肠癌并重塑肠道菌群 | 发现Limosilactobacillus reuteri可增强queuine对自发性结直肠癌的抑制 | 提出queuine与L. reuteri通过Cdkn2a(p14ARF)-Ctnnb1轴抑癌，并计算预测TNKS2为其候选靶点",
+    "limitation": "TNKS2仅为分子对接与动力学计算预测的候选靶点，未经实验验证；研究基于细胞、小鼠与类器官，缺乏临床人群验证",
+    "study_object": "小鼠（SPF与无菌小鼠）+ 结肠等多组织、结直肠癌细胞系与类器官 + 转录组分析",
+    "disease": "结直肠癌",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.1080/19490976.2026.2781017",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.1038/s41467-026-80589-3",
+    "source": "openalex",
+    "pmid": "",
+    "doi": "10.1038/s41467-026-80589-3",
+    "title": "Versatile mammalian genome editing with an engineered TnpB system for in vivo therapeutic rescue and multiplex gene-edited pigs",
+    "journal": "Nature Communications",
+    "issn": "2041-1723",
+    "journal_issn": "2041-1723",
+    "pub_date": "2026-12-21",
+    "authors": "Zhiyong He; Jingyou Tan; Zhao Ma; Yongyue Wang; Pan Li et al.",
+    "abstract": "The delivery limitations of CRISPR-Cas systems, primarily due to their large size, call for compact genome editors with high efficiency and fidelity. Here, we combine an engineered TnpB with optimized reRNA to construct the HypaTnpB-reRNA* system, which exhibits substantially enhanced editing activity in mammalian cells. We further develop it into miniature base editors capable of precise adenine and cytosine conversion by fusing engineered TadA-derived deaminases. Leveraging its small size for single-AAV delivery, we rescue a lethal mouse model of hereditary tyrosinemia via Hpd disruption in the liver. Moreover, by coupling this system with somatic cell nuclear transfer, we efficiently generate pigs with homozygous knockout of three genes (CD163, GGTA1 , MSTN ), with whole-genome sequencing confirming high specificity. Collectively, the HypaTnpB-reRNA* system establishes a versatile, miniature platform that addresses critical delivery bottlenecks while preserving high on-target specificity, demonstrating immediate potential for in vivo gene therapy and the creation of multiplex gene-edited large animals.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "实验型",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "开发工程化TnpB微型编辑系统，实现AAV体内递送治疗小鼠遗传性酪氨酸血症并构建多基因编辑猪。",
+    "innovation": "工程化TnpB与优化reRNA构建HypaTnpB-reRNA*系统，显著提升哺乳动物细胞编辑活性 | 融合工程化TadA脱氨酶开发微型A/C碱基编辑器 | 利用小尺寸实现单AAV体内递送治疗小鼠遗传性酪氨酸血症，并结合体细胞核移植构建三基因敲除猪",
+    "limitation": "未描述",
+    "study_object": "哺乳动物细胞、小鼠肝脏、猪体细胞；HypaTnpB-reRNA*基因编辑与AAV递送",
+    "disease": "遗传性酪氨酸血症",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.1038/s41467-026-80589-3",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.1038/s41467-026-80381-3",
+    "source": "openalex",
+    "pmid": "",
+    "doi": "10.1038/s41467-026-80381-3",
+    "title": "Oral silk protein-adjuvanted nanovaccines activate mucosal immunity to coordinate systemic antitumour responses in colon cancer",
+    "journal": "Nature Communications",
+    "issn": "2041-1723",
+    "journal_issn": "2041-1723",
+    "pub_date": "2026-12-21",
+    "authors": "Haiting Xu; Menghang Zu; Yingui Cao; Ya Ma; Kun Yang et al.",
+    "abstract": "Colon cancer (CC) arises at the intestinal mucosa, yet current vaccines predominantly elicit systemic rather than mucosal immunity. Oral vaccines can harness the extensive gut-associated lymphoid tissues to elicit mucosal immunity. However, oral adjuvants that simultaneously orchestrate mucosal and systemic immune responses remain lacking. Here we develop a naturally derived particulate adjuvant, the silk fibroin/sericin (SF/SS) complex, which activates both mucosal and systemic immunity. When incorporated into dendritic cell (DC)-targeting mulberry lipid nanoparticles that facilitate intestinal lymphatic transport after oral administration, SF/SS complexes activate DC innate immunity through TLR2 via MAPK and NF-κB pathways, promoting antigen-specific immune responses. Co-administration with tumour antigens promotes IgA⁺ plasma-cell homing to the colon and secretory IgA (sIgA) production. sIgA further binds gut microbiota, modulates bacterial compositions and metabolites, and enhances systemic antitumour surveillance, suppressing primary tumours and distant metastases. This oral vaccine provides a strategy for coordinated mucosal and systemic immunity against CC.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "实验型",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "研究开发口服丝素/丝胶复合佐剂纳米疫苗，激活黏膜与系统免疫，抑制结肠癌原发瘤和转移。",
+    "innovation": "天然来源SF/SS复合佐剂可同时激活黏膜和系统免疫 | DC靶向桑叶脂质纳米粒促进口服后肠道淋巴转运，并经TLR2-MAPK/NF-κB激活DC | 通过sIgA调节肠道菌群及代谢，增强系统抗肿瘤监视",
+    "limitation": "未描述",
+    "study_object": "结肠癌 + 肠道黏膜 + 口服纳米疫苗",
+    "disease": "结肠癌",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.1038/s41467-026-80381-3",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "pmid:43221860",
+    "source": "openalex",
+    "pmid": "43221860",
+    "doi": "10.1080/19490976.2026.2779946",
+    "title": "Mediterranean diets shift gastrointestinal tryptophan metabolism toward the serotonin pathway with responses linked to gut microbiome composition; insights from the DIRECT-PLUS trial",
+    "journal": "Gut Microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-21",
+    "authors": "Omer Kamer; Ehud Rinott; Danyue Dong; Anat Yaskolka Meir; Gal Tsaban et al.",
+    "abstract": "Aromatic-amino-acids (AAAs) undergo diverse catabolism shaped by host and microbiome, influencing metabolic state. Tryptophan metabolism through the kynurenine, serotonin, and indole pathways generates metabolites with opposing metabolic effects. However, the long-term influence of dietary interventions on fecal AAAs and their derived metabolites and their interactions with the gut microbiome and cardiometabolic outcomes remains unclear. In the 18-month DIRECT-PLUS randomized controlled trial, 294 participants with abdominal obesity/dyslipidemia were randomized to healthy dietary guidelines, a Mediterranean diet (MED), or a green-Mediterranean diet (Green-MED). We analyzed the three AAAs and 50 derived metabolites using liquid chromatography-mass-spectrometry, characterized the gut microbiome by shotgun metagenomics, and assessed clinical outcomes with magnetic-resonance-imaging (MRI), serum biomarkers, and body adiposity at baseline, 6, and 18 months. At baseline, overall microbial composition was associated with 32 metabolites (cross-validated Spearman correlations > 0.3). The three AAAs correlated with intrahepatic fat, CRP, and triglycerides (q < 0.05). Within tryptophan metabolism, kynurenine was associated with less favorable metabolic profile, whereas catabolism towards the serotonin pathway related to a more favorable profile. Both MED interventions shifted tryptophan metabolism toward the serotonin pathway, and exploratory mediation analyses supported their potential mediating role in BMI improvement. These shifts were also reflected among participants reporting, for example, increased fiber and walnut intake or frequent Mankai consumption at 6 months. Multiple uncharacterized Bacillota species genome bins (SGBs) were negatively associated with AAAs and metabolites linked to a less favorable cardiometabolic profile. Microbial composition appeared to modify metabolomic responses to MED and Green-MED; Oscillospiraceae/Lachnospiraceae species enrichment (e.g., SGB4964, SGB15229) was linked to larger serotonin-pathway shifts that remained significant through 18 months. In summary, our findings suggest a microbiome-modified, serotonin-directed shift in gastrointestinal tryptophan metabolism following Mediterranean dietary interventions, linked to a more favorable metabolic profile and warranting mechanistic validation.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "临床试验",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "在DIRECT-PLUS试验中分析地中海饮食对粪便色氨酸代谢及肠道菌群的影响，发现其向血清素通路偏移并与代谢改善相关。",
+    "innovation": "在18个月随机对照试验中结合粪便芳香族氨基酸代谢组与鸟枪法宏基因组，揭示地中海饮食诱导色氨酸代谢向血清素通路偏移 | 发现肠道菌群组成可修饰代谢组响应，特定Oscillospiraceae/Lachnospiraceae物种富集与更大幅度的血清素通路偏移相关且持续18个月",
+    "limitation": "机制验证尚需开展；中介分析为探索性分析。",
+    "study_object": "人类（腹型肥胖/血脂异常） + 粪便 + 液相色谱-质谱代谢组与鸟枪法宏基因组测序",
+    "disease": "腹型肥胖/血脂异常",
+    "sample_size": "n=294",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43221860/",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.1038/s41467-026-80318-w",
+    "source": "openalex",
+    "pmid": "",
+    "doi": "10.1038/s41467-026-80318-w",
+    "title": "Environmental bacteria link green schoolyards to better child well-being and fewer allergy symptoms",
+    "journal": "Nature Communications",
+    "issn": "2041-1723",
+    "journal_issn": "2041-1723",
+    "pub_date": "2026-12-21",
+    "authors": "Wenke Smets; Hans Van Calster; Marie Legein; Wannes Van Beeck; Lize Delanghe et al.",
+    "abstract": "Understanding how biodiverse environments influence children’s health is critical for reducing allergies and related disorders. This cross-sectional study investigated how green schoolyards and associated bacteria relate to well-being and allergies in over 520 children across 37 Belgian schools. Using 16S rRNA gene amplicon sequencing of environmental and cheek skin microbiota, participatory environmental sampling, natural elements scoring, and questionnaires, we found context-dependent patterns in children from schools with green schoolyards: weak trends toward better well-being and clearer reductions in allergy symptoms, most evident in urban contexts. Rather than microbial diversity, these associations reflected specific schoolyard bacteria prevalent on children’s skin and negatively associated with allergy symptoms, including Bacillus, Microbacteriaceae, and Pseudomonas. These bacteria adhered to skin cells and showed immunomodulatory activity, including interleukin-10 induction. Their abundance correlated with schoolyard biodiversity and landscape type. Our work reveals how green schoolyards and associated bacteria may support children’s health and guide microbiome-informed greening interventions.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "实验型",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "本研究分析比利时37所学校520余名儿童的绿地校园环境与皮肤菌群，发现特定校园细菌与过敏症状减少相关并具免疫调节活性。",
+    "innovation": "揭示绿地校园相关特定细菌而非微生物多样性，与儿童过敏症状减少相关 | 发现校园细菌可附着皮肤细胞并具免疫调节活性，如诱导IL-10 | 结合参与式环境采样、自然元素评分与皮肤菌群分析",
+    "limitation": "横断面设计无法推断因果关系；部分关联为弱趋势且具情境依赖性",
+    "study_object": "儿童/学校绿地环境 + 环境样本与脸颊皮肤样本 + 16S rRNA基因扩增子测序",
+    "disease": "过敏症状",
+    "sample_size": "超过520名儿童（37所比利时学校）",
+    "ai_done": true,
+    "url": "https://doi.org/10.1038/s41467-026-80318-w",
+    "topic_hits": [
+      "16s rrna",
+      "amplicon sequencing",
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "pmid:43219279",
+    "source": "openalex",
+    "pmid": "43219279",
+    "doi": "10.1080/19490976.2026.2777104",
+    "title": "The role of diet- and nutrient-associated gut microbiome composition in colorectal cancer survival - the ColoCare Study",
+    "journal": "Gut Microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-20",
+    "authors": "Biljana Gigic; Tian Jin; María Fernanda Lorenzo Gómez; Sheetal S. Hardikar; Farzaneh Malekian et al.",
+    "abstract": "Diet plays a crucial role in shaping the gut microbiome, which in turn can influence colorectal cancer (CRC) prognosis. Understanding these interactions could provide valuable insights into personalized nutrition strategies to improve patient outcomes. In this study, we included 175 CRC patients from the ColoCare Study. 16S-rRNA gene sequencing was used to profile the intestinal microbiome communities. Alpha and beta diversity, constrained ordination analysis, differential abundance and adjusted Cox regression models were applied to investigate the joint associations of dietary and nutrient patterns (NPs), the gut microbiome and overall survival (OS). Principal component analysis revealed three NPs (NP1, characterized by high loadings of protein, B vitamins, iron, calcium, and phosphorus; NP2 with high loadings of fiber, vitamin C, beta-carotene, vitamin E, and other micronutrients; and NP3, characterized by high intake of monounsaturated and saturated fatty acids, cholesterol, retinol, and vitamin B12) and three food-based dietary patterns (\"Bread and butter\", \"Western\" and \"Fruit and vegetable\" diets). Diet was associated with alpha diversity and microbial composition variation (all p < 0.05). In exploratory survival analyzes, the diet-associated genera Bacteroides (HR = 0.67, 95% CI = 0.48-0.92, p = 0.014) and Dialister (HR = 2.00, 95% CI = 1.13-3.53, p = 0.017) were significantly associated with OS in stage I-III patients (n = 154). In conclusion, dietary and nutrient patterns contribute to gut microbiota variation. Dialister and Bacteroides were associated with poorer OS in CRC patients.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "实验型",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "分析175例结直肠癌患者膳食与肠道菌群及生存关联，发现Dialister和Bacteroides与总生存相关。",
+    "innovation": "在ColoCare队列中联合分析膳食与营养素模式、肠道菌群和结直肠癌总生存 | 发现膳食相关拟杆菌属（Bacteroides）和Dialister与I-III期患者总生存相关",
+    "limitation": "生存分析为探索性分析",
+    "study_object": "结直肠癌患者 + 肠道微生物组 + 16S rRNA基因测序",
+    "disease": "结直肠癌",
+    "sample_size": "175例结直肠癌患者（I-III期生存分析154例）",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43219279/",
+    "topic_hits": [
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.14.772978",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.14.772978",
+    "title": "ARShift: A Nonparametric Test for Taxon Co-clustering in Spatial Microbiome Data",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-21",
+    "authors": "Roy; A.; Liu; R.; Grodner; B.; Samorodnitsky; S.; Deng et al.",
+    "abstract": "Advances in spatial imaging technologies now allow the measurement of spatial locations of individual microbial cells within their native tissue microenvironment. Testing whether two taxa co-cluster is an important first step toward understanding microbial spatial organization, but appropriate statistical tools are lacking. Random labeling, widely used in spatial proteomics, permutes taxon labels among cell locations and thereby destroys the colonies that each taxon forms on its own, which can lead to misleading conclusions. Random shift tests, which keep one taxon locations fixed and shift the other to generate replicates, preserve this within-taxon clustering, but existing versions are either undefined or underpowered on the irregularly shaped windows typical of imaging data. We propose ARShift, an Area-corrected Random Shift test that standardizes bivariate K functions obtained from the original data and random shift replicates by the area of the window on which they are computed, and compares them across spatial scales using a global envelope test. In simulations, ARShift maintained type I error control and substantially improved power, particularly on irregular windows. Applied to HiPR-FISH images of peri-implant biofilms, ARShift detected more co-clustered genus pairs than existing methods. Post hoc tests revealed that Lautropia and Veillonella co-clustered more often in healthy biofilms compared to mucositis-associated biofilms.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "软件与算法",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "提出面积校正随机平移检验ARShift，用于空间微生物组中两分类单元共聚集检测，并在种植体周围生物膜HiPR-FISH图像中识别出更多共聚集菌属对。",
+    "innovation": "提出面积校正的随机平移检验，按窗口面积标准化双变量K函数 | 结合全局包络检验跨空间尺度比较 | 在不规则窗口模拟中保持I类错误控制并提高检验效能",
+    "limitation": "未描述",
+    "study_object": "种植体周围生物膜样本 + HiPR-FISH空间成像",
+    "disease": "黏膜炎（mucositis-associated biofilms）；健康生物膜",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.14.772978",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.18.775322",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.18.775322",
+    "title": "Closed-end gene prediction generates antisense shadow candidates in the human gut microbiome protein catalog",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-21",
+    "authors": "Wang; G.; Crook; N. C.",
+    "abstract": "Many proteins encoded by gut bacteria lack functional annotation. Among these, orphan genes, which lack detectable homologs outside their species, have attracted interest as a potential source of adaptation and new protein functions. However, some predicted orphan genes may result from gene prediction errors. In this study, we clustered the 631,104 predicted orphan proteins using sparse autoencoder (SAE) features derived from the protein language model ESMC-6B. Proteins in two of the four clusters were often found in highly fragmented metagenome-assembled genomes (MAGs) and were enriched for proteins matching the opposite-strand translations of protein-coding genes. These observations led us to examine Prodigal's closed-end option (-c), which excludes partial genes at contig ends. When we allowed partial genes during the reannotation of the 133,204 genome assemblies, 191,397 (30.33%) predicted orphan genes were replaced by partial coding sequences on the opposite strand. We termed these original predictions antisense shadow candidates (ASCs). Interestingly, 45.23% of orphan genes that are expressed are predicted to be ASCs. We further randomly selected 100 metagenome-assembled genomes (MAGs) from different samples for each of 229 human gut bacterial species, generating 22,900 MAGs. Across these 22,900 MAGs, ASCs represented 0.46% of all predicted proteins. However, removing them reduced the number of hypothetical protein families by 6.48% in those genomes. These findings suggest that ASCs may account for a substantial portion of predicted orphan genes and inform the annotation of MAG-based gene catalogs.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究利用蛋白质语言模型特征聚类人肠道孤儿蛋白，发现闭合端基因预测产生反义影子候选，并量化其对MAG注释的影响。",
+    "innovation": "利用蛋白质语言模型SAE特征聚类识别预测孤儿蛋白中的异常簇 | 提出并量化“反义影子候选（ASCs）”这一闭合端基因预测误差来源 | 评估ASCs对MAG基因目录中假定蛋白家族数量的影响",
+    "limitation": "未描述",
+    "study_object": "人肠道微生物组 + 宏基因组组装基因组（MAGs）及基因组组装 + 基因预测重注释与蛋白质语言模型聚类分析",
+    "disease": "无",
+    "sample_size": "631,104个预测孤儿蛋白；133,204个基因组组装；229种人肠道细菌各随机选取100个MAG，共22,900个MAG",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.18.775322",
+    "topic_hits": [
+      "mags?\\b",
+      "metagenom\\w*",
+      "metagenome-assembled",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.13.773527",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.13.773527",
+    "title": "Explainable and Confidence-Aware Reverse Vaccinology for Prioritizing a MultiEpitope Vaccine Candidate against Multidrug-Resistant Elizabethkingia miricola",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-21",
+    "authors": "Sharma; D.; Sharma; P.",
+    "abstract": "Antimicrobial resistance has increased the need for preventive strategies against emerging multidrug-resistant opportunistic pathogens, including Elizabethkingia miricola. Being an emerging opportunistic pathogen of poorly understood nature, E. miricola requires an urgent need to study possible preventive measures. However, vaccine development against E. miricola remains limited, particularly with respect to systematic antigen prioritization and explainable machine-learning-assisted epitope selection. This study aimed to identify and prioritize potential vaccine candidates against E. miricola using an integrated reverse-vaccinology, immunoinformatics, and machine-learning framework. The pipeline encompasses proteome filtering, immunoinformatics, physicochemical features, ESM-2 sequence representation, comparative-machine learning algorithms, SHAP interpretation, confidence level ranking, and construct-level structural assessment. From a reference proteome containing 4,023 proteins, sequential filtering retained 22 high-priority candidate antigens. For the cytotoxic T-lymphocyte (CTL) epitope classification, XGBoost achieved an accuracy of 0.91, a receiver operating characteristic area under the curve (ROC-AUC) of 0.95, and a Brier score of 0.08. The helper Tlymphocyte (HTL) and B-cell model summaries had ROC-AUC values of 0.90 and 0.83, respectively. High confidence epitopes were screened in silico for allergenicity and toxicity, while the HTL candidate epitopes were screened for IFN-{gamma} induction. The CTL and HTL epitopes were screened for population coverage and conservation. Structure-based modelling, docking, normal mode analysis, vaccine-only molecular dynamics, and immune simulations were the hypothesis-generating methods used to evaluate construct feasibility. The general findings from computation provide enough evidence to regard the construct as a candidate to be tested experimentally in future studies but do not prove the ability to estabilish recombinant expression, activation of receptors, immunogenicity, and protection. Limitations to this approach include using only one reference proteome, lack of independent validation of ML models, and unavailable raw structural data.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "软件与算法",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "整合反向疫苗学与机器学习框架从4023个蛋白中筛选22个候选抗原并构建多表位疫苗，计算评估可行但需实验验证。",
+    "innovation": "引入ESM-2序列表示与比较机器学习、SHAP解释及置信度排序用于表位筛选 | 将反向疫苗学、免疫信息学与可解释机器学习整合为抗原优先级排序流程 | 针对多重耐药湿地伊丽莎白菌构建多表位疫苗并进行结构建模、对接、分子动力学与免疫模拟评估",
+    "limitation": "仅使用单一参考蛋白质组 | 机器学习模型缺乏独立验证，且原始结构数据不可得",
+    "study_object": "多重耐药机会性病原体湿地伊丽莎白菌（Elizabethkingia miricola）参考蛋白质组（4023个蛋白）+ 计算机模拟反向疫苗学、免疫信息学与机器学习分析",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.13.773527",
+    "topic_hits": [
+      "antimicrobial resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.19.775473",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.19.775473",
+    "title": "Genetic code refactoring enables selective genetic communication in the gut microbiome",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-21",
+    "authors": "Rao; D. K.; Rodriguez-Rodriguez; N.; Robertson; W. E.",
+    "abstract": "The gut microbiome is composed of hundreds of species, with this dynamic community sharing genetic material across distinct taxa. Enabled by the universality of the genetic code, horizontal gene transfer is critical for long-term bacterial evolution but detrimental for in situ investigation of the microbiome, compromising the efficacy and biosecurity of biotherapeutics. Synthetic bacteria with reprogrammed genetic codes provide a route toward controlling gene transfer but were limited to plasmid-based systems in vitro. Here, we evolve a recoded E. coli strain, Syn61, to increase survival in competitive conditions. We refactor the genetic code throughout the genome, enabling the antibiotic-free maintenance of orthogonality within complex microbial communities. This reinforces biocontainment, preventing the leakage of synthetic genes into environmental organisms. In the mouse gut, we selectively transfer a refactored gene to a target synthetic strain, therefore demonstrating selective genetic communication as a new-to-nature property in a real-world environment.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "synthetic biology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "通过进化重编码大肠杆菌Syn61并重构全基因组遗传密码，在小鼠肠道实现无抗生素正交性维持与选择性基因通讯。",
+    "innovation": "全基因组范围重构遗传密码，在复杂微生物群落中实现无抗生素的正交性维持 | 在小鼠肠道中实现向目标合成菌株的选择性基因转移，展示自然界不存在的新特性 | 强化生物防护，防止合成基因泄漏至环境微生物",
+    "limitation": "验证仅基于大肠杆菌Syn61单一底盘菌株和小鼠肠道模型",
+    "study_object": "小鼠肠道 + 工程化大肠杆菌Syn61 + 遗传密码重编码与基因转移技术",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.19.775473",
+    "topic_hits": [
+      "microbial communities",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.20.775576",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.20.775576",
+    "title": "NAD(P)H quinone oxidoreductases: Novel regulators of biofilm formation and pathogenesis in Pseudomonas aeruginosa",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-21",
+    "authors": "Stylianou; C.; Ivanov; B.; Holland; S.; Crescente; V.; Cullen et al.",
+    "abstract": "Antimicrobial resistance is a growing global health threat, increasing the need for alternative therapeutic strategies, including approaches that target bacterial virulence rather than viability. Pseudomonas aeruginosa is an important opportunistic and nosocomial pathogen that is particularly difficult to treat because of its intrinsic and acquired antimicrobial resistance and its capacity to form persistent biofilms. NAD(P)H-dependent quinone oxidoreductases (NQOs) are ubiquitous bacterial redox enzymes that have primarily been associated with oxidative stress defence, but their contribution to virulence-associated phenotypes remains poorly understood. To investigate this, we generated eight single-gene deletion strains lacking representative members of major NQO families in P. aeruginosa, assessed their effects using a range of virulence-associated phenotypic assays, and assessed selected phenotypes using genetic complementation. Deletion of individual NQO genes affected several virulence-associated traits, including motility, biofilm formation, extracellular proteolytic activity and pyocyanin production. The magnitude and spectrum of these effects varied between mutants, with azoreductase deletions producing some of the broadest phenotypic changes, while deletion of MdaB reduced biofilm formation and pyocyanin production without a major growth phenotype. These findings show that individual bacterial NQOs make distinct contributions to virulence-associated physiology in P. aeruginosa and identify selected NQOs, including azoreductases and MdaB, as candidates for further evaluation as anti-virulence targets.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "构建铜绿假单胞菌8个NQO缺失株，经毒力表型及互补实验发现其毒力贡献各异，部分可作抗毒力靶点。",
+    "innovation": "系统构建8个NQO家族单基因缺失株并开展多毒力表型评估 | 发现偶氮还原酶缺失表型变化最广，MdaB缺失降低生物膜和绿脓菌素且无明显生长缺陷 | 提出部分NQO可作为抗毒力靶点候选",
+    "limitation": "仅基于体外毒力相关表型实验，未涉及体内感染或临床验证",
+    "study_object": "铜绿假单胞菌 + 单基因缺失突变株 + 毒力相关表型实验与遗传互补",
+    "disease": "无",
+    "sample_size": "8个单基因缺失菌株",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.20.775576",
+    "topic_hits": [
+      "antimicrobial resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.20.775541",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.20.775541",
+    "title": "A defined natural microbiota that protects against amyloid-β toxicity in C. elegans",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-21",
+    "authors": "Freeman; L.; Vazquez-Prada; M.; Dennis; N.; Langley; I.; Karamalegos et al.",
+    "abstract": "Amyloid-beta (Abeta) proteotoxicity is a central pathological feature of Alzheimer's disease. Recent evidence suggests that the composition of the microbiota is associated with alterations in Abeta pathology and cognitive decline, but the mechanisms by which commensal microbial communities influence proteotoxicity in vivo remain poorly understood. An improved understanding of how host-microbiota interactions shape proteotoxicity could inform microbiota-based strategies to prevent or cure protein aggregation disorders such as Alzheimer's disease. To address this, we utilised a host-microbiota model system combining a Caenorhabditis elegans model of Abeta proteotoxicity with a defined, naturally derived microbial community (DefNatMta) comprising 11 bacterial strains isolated from wild C. elegans. Using this system, we show that DefNatMta reduces Abeta-induced proteotoxicity and amyloid plaque burden. DefNatMta feeding alters host expression of genes associated with metabolism and immunity, and genetic analysis implicates HLH-30/TFEB, a conserved regulator of metabolic adaptation and lysosomal function, in DefNatMta-mediated protection against Abeta proteotoxicity. Our findings are consistent with microbial community state modulating Abeta proteotoxicity in vivo through host-mediated pathways.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "用11株野生线虫来源细菌组成定义群落DefNatMta，在线虫Aβ模型中证明其减轻蛋白毒性与斑块，并经宿主HLH-30/TFEB通路发挥作用。",
+    "innovation": "构建由11株野生秀丽隐杆线虫分离菌组成的天然定义菌群DefNatMta，与线虫Aβ蛋白毒性模型结合 | 证明该菌群经宿主HLH-30/TFEB（代谢适应与溶酶体功能调控因子）介导减轻Aβ蛋白毒性",
+    "limitation": "研究仅基于秀丽隐杆线虫模型，尚未在哺乳动物或人群中验证",
+    "study_object": "宿主秀丽隐杆线虫（C. elegans）+ 天然定义细菌群落（11株分离菌）样本 + 遗传学分析与宿主基因表达分析",
+    "disease": "阿尔茨海默病（Aβ蛋白毒性）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.20.775541",
+    "topic_hits": [
+      "microbial communities",
+      "microbial community",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.18.775336",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.18.775336",
+    "title": "Physiological plasticity underlies ecological stability of a recurrent gut microbiome",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-21",
+    "authors": "Scheffler; R. J.; Braeuer; J.; Kotaka; K. M.; Amor; D. R.; Letten et al.",
+    "abstract": "Recurrent microbial communities are assemblages of organisms that are found repeatedly across space and time and are important both for organismal health and industrial processes. However, the high species complexity of many recurrent communities and the stochastic variation in their assembly have precluded detailed studies of the mechanisms of their stability. Here we examined a recurrent gut microbiome composed of Lactiplantibacillus plantarum and Acetobacter pasteurianus, which co-persisted for over 20 years in a captive Drosophila melanogaster population. We examined the stability of the community both in ecological growth assays and physiological measurements of gene expression, comparing the performance of co-cultures to monocultures. Despite overlapping niches, the strains coexisted under nutrient limitation conditions where competition should be strongest, with co-culture producing up to {approx}4-fold greater biomass than the sum of the monocultures. Contrary to conventional assumptions in consumer-resource theory, in co-culture, each species shifted their growth response to nutrients, expanding their niche and increasing nutrient colimitation. Transcriptomic analysis indicated that co-culture induced a distinct physiological state not reproduced by varying supplied nutrient concentrations in monoculture, indicating that phyiological adaptation and not just cross feeding lead to stability. Together, these data show that the apparent ecological stability of members of recurrent communities is supported by active physiological adaptation.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "本研究通过生长实验、生理测量和转录组分析，比较果蝇肠道两菌共培养与单培养，发现生理可塑性支持群落生态稳定性。",
+    "innovation": "发现共培养下两菌改变营养生长响应、扩展生态位并增加营养共限制 | 转录组显示共培养诱导单培养改变营养浓度无法复现的独特生理状态，表明稳定性不仅来自交叉喂养 | 提出反复出现群落的生态稳定性由主动生理适应支持",
+    "limitation": "未描述",
+    "study_object": "果蝇肠道微生物组（植物乳植杆菌与巴氏醋杆菌） + 共培养/单培养样本 + 生长实验、基因表达测量与转录组分析",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.18.775336",
+    "topic_hits": [
+      "microbial communities",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.18.775394",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.18.775394",
+    "title": "The cloacal, oral and faecal microbiota of the Swedish sand lizard (Lacerta agilis)",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-21",
+    "authors": "Enkvist; C.; Videvall; E.; Olsson; M.; Hufton; J.; Hansson et al.",
+    "abstract": "Host-associated microbial communities contribute to animal physiology, immunity and fitness. Understanding how microbial communities vary in natural populations is therefore important for understanding host ecology and responses to environmental change. The sand lizard (Lacerta agilis) is a small insectivorous lizard with a broad distribution across Eurasia including parts of the Scandinavian peninsula, where it reaches its lowest thermal tolerance. In this study, we used 16S rRNA amplicon sequencing to characterise the cloacal, faecal and oral microbial communities of 102 individuals of L. agilis from an experimentally admixed Swedish population and test for the effect of sex, season and body condition. Distinct microbial communities were found across sample types, in terms of overall composition and specific differentially abundant taxa. Females had higher diversity and compositionally different cloacal microbiota than males. We also found a weak seasonal effect in microbiota richness but no significant associations with body condition. Our findings uncover a highly diverse, sex-specific cloacal microbiome in a cold-adapted lizard, indicating that microbial variation across sexes and environments will be critical to incorporate into future studies of thermal adaptation and conservation under climate change.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "利用16S rRNA测序分析102只瑞典沙蜥泄殖腔、口腔和粪便微生物组，发现群落具部位和性别差异，季节影响弱。",
+    "innovation": "同时刻画泄殖腔、口腔和粪便三类微生物群落并比较差异 | 发现雌性泄殖腔微生物多样性更高且组成不同 | 揭示冷适应蜥蜴中高度多样且具性别特异性的泄殖腔微生物组",
+    "limitation": "未描述",
+    "study_object": "瑞典沙蜥（Lacerta agilis）/ 泄殖腔、口腔和粪便 / 16S rRNA扩增子测序",
+    "disease": "无疾病；性别与体况表型",
+    "sample_size": "102只个体",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.18.775394",
+    "topic_hits": [
+      "16s rrna",
+      "amplicon sequencing",
+      "microbial communities",
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.18.775239",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.18.775239",
+    "title": "Microbial antagonism constrains the evolution of antibiotic resistance but amplifies the advantage of resistant mutants",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-21",
+    "authors": "Espinosa-Cantu; A.; Krause; A.; Petrungaro; G.; Wittenstein; T.; Grossbach et al.",
+    "abstract": "Antibiotic resistance typically emerges within microbial communities, yet the rules of its evolution come almost entirely from bacteria grown alone. Here we show that microbial antagonism acts on resistance in two opposing directions, limiting how far it evolves and amplifying the advantage of each mutant that arises. To separate them, we built an evolution platform that tracks a focal population by bioluminescence and tunes each culture's dose to hold that population at the same size while it coexists with a partner. We evolved an Escherichia coli strain alone and with each of 69 urinary tract infection isolates. Antagonistic partners constrained resistance evolution, almost completely under nitrofurantoin, partially under ciprofloxacin. Yet the more strongly a partner suppressed the ancestor, the greater the mutant's advantage. Most Pseudomonas isolates broke this pattern, giving mutants no advantage. Alongside Pseudomonas lurida, a hundred-fold more independent populations still failed to evolve resistance, whereas connecting them by migration succeeded, so the partner blocks spread, not emergence. Sequencing found the same canonical resistance genes in both contexts but different alleles, including a clinically common gyrA variant absent from monoculture. Whether resistance evolves, and which allele prevails, therefore depends as much on the neighborhood as on the drug.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "evolutionary biology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "通过生物发光追踪大肠杆菌与69株尿路感染分离株共进化，发现拮抗限制耐药进化却放大耐药突变优势。",
+    "innovation": "构建生物发光追踪并调节剂量维持种群大小的共进化平台 | 揭示微生物拮抗双向调控耐药进化：限制进化程度却放大突变优势 | 发现伙伴阻断耐药传播而非产生，且共存改变耐药等位基因",
+    "limitation": "未描述",
+    "study_object": "尿路感染相关样本 + 大肠杆菌与69株尿路感染分离株 + 共进化实验、生物发光追踪和测序",
+    "disease": "尿路感染",
+    "sample_size": "69株尿路感染分离株",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.18.775239",
+    "topic_hits": [
+      "antibiotic resistance",
+      "microbial communities"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.10.09.26365070",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.10.09.26365070",
+    "title": "Investigating the pathogenicity of missense spliceogenic variants using whole-genome sequencing, RNA-sequencing, and proteomics data from population and clinical research cohorts",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-21",
+    "authors": "Rintari; M. R.; Chundru; V. K.; Oquendo; C. J.; Leslie; J.; Pagnamenta et al.",
+    "abstract": "Missense variant pathogenicity is usually interpreted according to the predicted effect on the protein via polypeptide alterations. But missense variants can also cause disease by disrupting RNA splicing, here defined as missense spliceogenic variants (MSVs). Although splice prediction is increasingly incorporated into variant classification pipelines, it is not a standardised process, so the scale and clinical relevance of MSVs remains poorly defined. We integrated whole-genome sequencing and circulating proteomic data from ~50,000 UK Biobank participants to characterise MSVs using ~8.3 million missense variants. We found that 2.7% of missense variants are predicted to alter splicing (SpliceAI {Delta} [&ge;] 0.2), comparable with synonymous variants (2.8%). Notably, 57% had benign/neutral AlphaMissense and REVEL scores (<0.34 and <0.5 respectively), rising to 85.2% in intrinsically disordered regions, indicating that many MSVs would not be prioritised by protein-centric predictors. MSVs were associated with reduced circulating levels of the cognate protein, approaching the effects of predicted loss-of-function variants. Analysis of raw SpliceAI scores revealed that events where novel cryptic sites outscored canonical sites resulted in the largest protein depletion, particularly when a premature frameshift was introduced. Validation of 14 predicted MSVs of uncertain significance in a clinical cohort provided strong pathogenic/likely pathogenic evidence, and screening unsolved cases from the 100,000 Genomes Project identified two novel candidate diagnostic MSVs. These findings establish the scale and functional consequences of MSVs, and demonstrate that RNA-centric interpretation can reveal clinically-relevant loss-of-function mechanisms missed by protein-centric missense variant interpretation.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "genetic and genomic medicine"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "整合UK Biobank全基因组与循环蛋白组数据刻画错义剪接变异，发现其可致蛋白水平下降并具临床致病性。",
+    "innovation": "整合约5万人全基因组与循环蛋白组数据系统刻画错义剪接变异 | 利用原始SpliceAI评分揭示隐秘位点超过经典位点导致最大蛋白耗竭 | 临床队列验证并从未解病例中识别候选诊断性MSV",
+    "limitation": "未描述",
+    "study_object": "人类人群与临床队列 + 循环蛋白组样本及临床样本 + 全基因组测序、RNA测序、蛋白组学",
+    "disease": "无",
+    "sample_size": "约50,000名UK Biobank参与者",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.10.09.26365070",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.17.26370823",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.17.26370823",
+    "title": "Quantifying Confounder Influence and Residual Genotype-Phenotype Associations in AMR",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-21",
+    "authors": "Thakur; A.; Kulharia; M.",
+    "abstract": "Genotype-phenotype associations derived from bacterial surveillance can reflect ancestry, co-carried resistance determinants, sampling structure and mobile DNA. We built and used AMRsift to examine how adjustment for lineage, resistance-feature cis-carriage, sampling epidemiology and genome-level mobile genetic element burden changes statistical support for genotype-phenotype associations in bacterial surveillance. Across six bacterial groups, 8061 feature-pair tests over 294 determinants and 55 antibiotics were fitted in 142 organism-antibiotic pairs. In the 100 pairs meeting the four-layer feasibility criterion, 678 of 3350 baseline-significant tests (20.2%) remained significant in the original direction. Another 101 (3.0%) remained significant with reversed signs, 2519 (75.2%) became nonsignificant while remaining estimable and 52 (1.6%) became inestimable. Same-direction retention ranged from 5.5% in Enterobacter spp. to 37.2% in Staphylococcus aureus. The leading contribution to change in coefficient magnitude varied by organism. Of the 678 retained tests, 292 qualified for a region or era comparison with at least two estimable block fits. Of these, 222 (76.0%) had a significant estimate in the original direction in at least one block and 49 (16.8%) in at least two blocks of a qualifying split. These within-registry results describe how support for an association depends on model specification and sampling context.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "软件与算法",
+    "keywords": [
+      "epidemiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "构建AMRsift评估四层混杂校正对细菌AMR基因型-表型关联的影响，多数基线显著关联校正后不再显著。",
+    "innovation": "构建并使用AMRsift系统评估谱系、顺式携带、采样流行病学和移动遗传元件负荷四层校正对关联统计支持的影响 | 在六个细菌类群142个菌-抗生素对中量化关联保留、方向反转与不可估计比例",
+    "limitation": "结果基于登记数据内部评估，未描述外部验证",
+    "study_object": "六个细菌类群的监测数据（耐药决定因子与抗生素表型）+ AMRsift统计建模",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.17.26370823",
+    "topic_hits": [
+      "amr\\b"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.18.26370911",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.18.26370911",
+    "title": "Integrated genomic and epigenomic profiling of cerebrospinal fluid enables comprehensive liquid biopsy for central nervous system tumors",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-21",
+    "authors": "Deshpande; A.; Fang; C. S.; Hadi; K.; Oviedo; A.; Rafailov et al.",
+    "abstract": "Molecular characterization of central nervous system (CNS) tumors increasingly requires integrated assessment of mutations, copy-number alterations, structural variants, gene fusions, and DNA methylation, yet serial tissue sampling is often infeasible. Here, we developed NYU COMPASS, a cerebrospinal fluid (CSF) liquid-biopsy workflow that couples TET-assisted pyridine borane (TAPS+) whole-genome sequencing with integrated genomic and epigenomic analysis. The cohort comprised 134 CSF specimens from 113 patients with primary or metastatic CNS tumors. Pre-analytic factors strongly influenced assay informativeness: surgically collected CSF was more frequently blood-contaminated and had lower tumor fractions than lumbar puncture or ventricular-shunt specimens. In paired CSF and tissue specimens with tumor fraction [&ge;] 10%, CSF profiling reproduced tissue methylation-family assignments in 78.1% of primary tumors and MGMT promoter methylation status in 93.8%. NYU COMPASS detected diagnostically relevant single-nucleotide variants and indels, copy-number alterations, and gene fusions with recalls of 64.5%, 85.7%, and 69.2%, respectively. Whole-genome analysis additionally resolved complex amplification architectures and structural rearrangements from cfDNA, including chromothripsis, EGFRvIII - associated extrachromosomal DNA, ERBB2 tyfonas, as well as broad and local DNA methylation changes of regulatory elements. Longitudinal CSF profiling detected persistent and evolving tumor-associated alterations and, in individual cases, identified aggressive molecular subclones before their emergence in bulk tissue. Together, these findings establish integrated CSF whole-genome genomic and epigenomic profiling as a comprehensive liquid-biopsy framework for CNS tumor diagnosis, molecular stratification, and longitudinal disease monitoring.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "软件与算法",
+    "keywords": [
+      "oncology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发NYU COMPASS脑脊液基因组-表观基因组整合液体活检流程，用于中枢神经系统肿瘤诊断与监测。",
+    "innovation": "将TAPS+全基因组测序与基因组-表观基因组整合分析用于脑脊液液体活检 | 可从cfDNA解析复杂扩增架构、结构重排及调控元件甲基化改变 | 纵向脑脊液分析可在实体组织检出前识别侵袭性分子亚克隆",
+    "limitation": "前分析因素显著影响检测信息量，手术采集脑脊液更易血液污染且肿瘤分数较低 | 部分变异类型检测召回率有限（单核苷酸变异/插入缺失64.5%、基因融合69.2%）",
+    "study_object": "人类中枢神经系统肿瘤患者 + 脑脊液样本 + TAPS+全基因组测序及基因组-表观基因组整合分析",
+    "disease": "中枢神经系统肿瘤（原发性或转移性）",
+    "sample_size": "134份脑脊液样本（来自113例患者）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.18.26370911",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.17.26370802",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.17.26370802",
+    "title": "Intravenously delivered antibodies VRC01 and VRC01LS to humans partially protect rectal tissue after ex-vivo HIV-1 challenges (HVTN 116)",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-21",
+    "authors": "Lemos; M. P.; Huang; Y.; Astronomo; R. D.; Naidoo; A.; Czartoski et al.",
+    "abstract": "Effective concentrations of broadly neutralizing monoclonal antibodies (bn-Abs) are likely needed in the intestinal mucosa for HIV-1 immunoprophylaxis, as the intestine is a major site of exposure and viral replication. The bn-Abs VRC01 and VRC01LS recognize the HIV envelope CD4-binding site, and the LS modification in VRC01LS provides enhanced antibody recycling via the neonatal Fc Receptor (FcRn). In the HVTN 116 phase 1 trial, we evaluated the intestinal biodistribution and function of repeated doses of VRC01 and VRC01LS given intravenously, in both males and females without HIV from USA and South Africa (RSA) (n=53). Both bn-Abs were well-tolerated and did not modify the intestinal microbiome post-infusion. The bn-Abs primarily localized in the lamina propria of rectal tissue in both sexes. The bn-Ab levels in serum, rectal biopsies and semen increased with infusion dose and the presence of LS modification. Also, VRC01 levels varied by participants' geographic region and their variable number of tandem repeats (VNTR) in the FcRn promoter. VRC01 mediated protection against HIV-1Bal26 in ex-vivo rectal explant challenges at 2 weeks post-infusion, whereas VRC01LS protection lasted 24 weeks. However, neither was sufficient against more VRC01-resistant strains, such as HIV-11086. Longer-lived, more potent bn-Abs with greater neutralizing epitope coverage will be needed for effective HIV-1 immunoprophylaxis.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "临床试验",
+    "keywords": [
+      "hiv aids"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "1期试验评估VRC01/VRC01LS静脉给药肠道分布，53人耐受良好，VRC01保护2周、VRC01LS保护24周但不足以对抗耐药株。",
+    "innovation": "评估VRC01/VRC01LS静脉给药后肠道组织分布与离体直肠挑战保护 | 发现VRC01LS因LS修饰保护持续至24周 | 显示给药未改变肠道微生物组",
+    "limitation": "对更耐VRC01的毒株（如HIV-11086）保护不足 | 需更长寿命、更强效且覆盖更广中和表位的抗体",
+    "study_object": "无HIV人类（美国与南非男女）/ 血清、直肠活检、精液 / 1期临床试验与离体直肠外植体挑战",
+    "disease": "HIV-1感染预防",
+    "sample_size": "n=53",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.17.26370802",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.21.26370916",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.21.26370916",
+    "title": "A Multimodal Analysis of Endogenous Ethanol in Human Portal Venous Blood",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-21",
+    "authors": "Rice; B. A.; Benede-Ubieto; R.; Butler; E.; Reed; C.; Luther et al.",
+    "abstract": "Background & Aims: While certain microorganisms isolated from the human gut are capable of generating ethanol under appropriate culture conditions, the prevalence, magnitude, and pathophysiologic importance of microbiome-derived endogenous ethanol production (EEP) in humans remains controversial. Portal venous sampling provides the most direct assessment of EEP, which can be quantified using different methods. We sought to compare three different assays - a commercially available enzymatic assay kit, gold-standard gas chromatography mass spectrometry (HS-GC-MS), and gas chromatography flame ionization detection (GC-FID) - in an outpatient cohort undergoing endoscopic ultrasound (EUS)-guided portal venous blood sampling. Methods: We analyzed 67 portal venous blood samples collected during EUS. Ethanol was measured in parallel using a commercial ADH-based fluorometric enzymatic assay and HS-GC-MS, with GC-FID measurements performed in a subset of samples. Enzymatic assay stability was assessed through four freeze-thaw cycles over eight months. Results: Enzyme-based assays detected millimolar ethanol-equivalent signal in portal venous blood across all patients. The enzymatic assay signal remained stable across repeated freeze-thaw cycles. In contrast, ethanol was not detected above the limit of detection by HS-GC-MS, and only a single GC-FID sample generated a signal below the quantifiable range. Conclusions: We report a systematic discordance between ADH-based enzymatic and chromatographic measurements of portal venous ethanol, with ADH-based enzymatic assays reporting higher apparent ethanol concentrations that were not corroborated by more analytically specific chromatographic methods. We propose that this discordance may reflect cross-reactivity of non-ethanol ADH substrates in enzymatic assays. Accordingly, we suggest that future studies of EEP should report chromatographic ethanol quantification alongside enzymatic measurements. Our study does not exclude the possibility that endogenous ethanol exists below the detection limits of chromatographic methods, nor does it establish the prevalence or biological relevance of endogenous ethanol production.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "Benchmark",
+    "keywords": [
+      "gastroenterology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "比较三种方法检测67份门静脉血乙醇，发现酶法信号高而色谱法未检出，提示非乙醇底物交叉反应。",
+    "innovation": "系统比较ADH酶法与HS-GC-MS、GC-FID检测门静脉血乙醇 | 发现酶法与色谱法结果存在系统不一致并提示交叉反应 | 建议内源性乙醇研究同时报告色谱法与酶法结果",
+    "limitation": "未排除内源性乙醇低于色谱检测限的可能性 | 未确定内源性乙醇产生的流行率或生物学意义",
+    "study_object": "人类门静脉血样本 + ADH酶法、HS-GC-MS和GC-FID检测",
+    "disease": "无",
+    "sample_size": "67份门静脉血样本",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.21.26370916",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.20.26371051",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.20.26371051",
+    "title": "Frequent asymptomatic carriage and household transmission of non-typhoidal Salmonella in urban Malawi: a prospective longitudinal cohort and modelling study",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-21",
+    "authors": "Johnston; P. I.; Chizani; K.; Chirwa; E.; Dale; H.; Patel et al.",
+    "abstract": "Background Invasive non-typhoidal Salmonella (iNTS) disease causes high mortality in Africa, yet enteric transmission remains poorly described. We characterised enteric NTS (eNTS) acquisition, loss, and household dependence in urban Malawi. Methods In a prospective whole-household cohort in Blantyre, we collected alternate-day stool samples for [&ge;]28 days. We used culture, PCR, whole-genome sequencing, Cox models, and Bayesian hidden Markov models. Findings We enrolled 336 participants from 76 households and tested 4414 stools. PCR-defined eNTS affected 158 (47.0%) participants and 64 (84.2%) households. Three of 266 PCR-positive stools were diarrhoeal. Incidence was 14.76 episodes per 1000 person-days at risk (95% CI 11.49-18.15) and mean episode duration 3.0 days (95% CI 2.4-3.8). Each additional latently infected co-resident increased next-day acquisition odds 2.39-fold (95% CrI 1.72-3.21). Leaving the house was associated with higher acquisition hazards, and piped utensil-washing water and hand hygiene with lower hazards. We found no evidence of higher incidence in children younger than 5 years. Seven invasive-associated S. Typhimurium ST313 genomes came from six participants in four households. Interpretation iNTS disease is likely to be sustained not by long-term carriage among a restricted population, but by high-incidence, rapid-turnover, largely asymptomatic enteric exposure. Alternate-day sampling revealed brief, household-dependent events consistent with community seeding and household amplification. The disconnect between childhood eNTS exposure and iNTS disease could reflect differential exposure to invasive lineages, susceptibility to invasion, or both. The associations with water and hygiene suggest considerable scope for community prevention to complement vaccination against invasive disease. Funding Wellcome and NIHR.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "infectious diseases"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "在马拉维城市家庭前瞻性队列中隔日采便，结合PCR和模型揭示非伤寒沙门菌高发无症状携带及家庭传播。",
+    "innovation": "采用≥28天隔日粪便采样的全家庭前瞻性队列 | 结合培养、PCR、全基因组测序、Cox模型和贝叶斯隐马尔可夫模型刻画eNTS获得与丢失 | 揭示高发病率、快速更替且多无症状的肠道暴露及家庭依赖性传播",
+    "limitation": "未描述",
+    "study_object": "马拉维城市家庭人群/粪便样本/培养、PCR、全基因组测序及贝叶斯隐马尔可夫模型",
+    "disease": "侵袭性非伤寒沙门菌病",
+    "sample_size": "336名参与者（76户），4414份粪便样本",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.20.26371051",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.20.26370851",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.20.26370851",
+    "title": "Predicting Deterioration from Routine Vital Signs in the Emergency Department: Development and External Validation of Deep Learning Models",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-21",
+    "authors": "Chui; H.-C.; Huang; T.-Y.; Cheng; H.-K.; Liu; J. T.-Y.",
+    "abstract": "Clinical deterioration in the emergency department (ED) often develops after triage, yet the vital signs available to detect it are charted sparsely and at irregular intervals. Most prediction models either look at the patient once or resample these measurements onto fixed time grids, which requires imputation and discards when each measurement was taken. We instead represent every charted vital-sign measurement as an event, defined by its type, value, and elapsed times, and model the resulting sequences with long short-term memory (LSTM) networks, without imputation or binning. We train on 393,836 visits from MIMIC-IV-ED to forecast ED-to-ICU transfer, tachycardia, and hypotension 1 to 5 hours ahead, and test transportability without retraining on two external EDs in the United States (MC-MED, 117,223 visits) and Taiwan (6,246 visits). The models reach an AUROC of 0.90 to 0.96 internally and 0.78 to 0.97 externally, and outperform a Modified Early Warning Score (MEWS) baseline for ED-to-ICU transfer at every site and forecasting horizon. Transportability depends on how the outcome is defined: physiologic outcomes defined by fixed thresholds carry over across health systems, whereas ICU transfer, a label set by local care decisions, degrades at both external sites; at MC-MED, fine-tuning on 20% of local stays brings it within about 0.01 AUROC of a site-native model. Feature attribution further shows that the models learn local charting practice: a missing temperature measurement signals risk where vital signs are charted by hand, but not where monitoring is continuous.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "软件与算法",
+    "keywords": [
+      "emergency medicine"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "构建LSTM事件序列模型预测急诊恶化，并在美台外部验证，生理结局可迁移而ICU转归外推下降。",
+    "innovation": "将稀疏不规则生命体征作为事件序列直接建模，无需插补或分箱 | 在美国和台湾两个外部急诊验证跨系统可迁移性 | 揭示模型学习本地记录习惯及结局定义影响迁移",
+    "limitation": "外部迁移受结局定义影响，ICU转归标签依赖本地诊疗决策而性能下降；模型会学习本地记录习惯。",
+    "study_object": "急诊科患者 + 常规生命体征测量序列 + LSTM深度学习模型",
+    "disease": "临床恶化（含心动过速、低血压）",
+    "sample_size": "训练393,836次急诊就诊；外部验证MC-MED 117,223次、台湾6,246次",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.20.26370851",
+    "topic_hits": [
+      "binning"
+    ]
+  }
+]
