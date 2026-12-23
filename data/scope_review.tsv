@@ -4422,3 +4422,6 @@ doi:10.64898/2026.12.18.775322		keep	bioinformatics_method	0.75	weak_method	Clos
 doi:10.64898/2026.12.18.775336		keep	medical	0.80	human_anchor_override	Physiological plasticity underlies ecological stability of a recurrent gut microbiome	bioRxiv	果蝇肠道微生物群落生态稳定性研究，非人类医学且无方法学贡献 | rule: human title anchor
 doi:10.64898/2026.12.18.775359		exclude	non_medical	0.90		Microbial fermentation sets the pace of sedimentary organic matter degradation	bioRxiv	沉积物有机质降解的微生物发酵研究，属环境生态
 doi:10.64898/2026.12.18.775394		keep	medical	0.90	human_anchor_override	The cloacal, oral and faecal microbiota of the Swedish sand lizard (Lacerta agilis)	bioRxiv	沙蜥蜴微生物组16S研究，属野生动物生态 | rule: human title anchor
+doi:10.1038/s41467-026-81227-8		exclude	non_medical	0.95		Genomic and biochemical analyses identify BAHD acyltransferases involved in alkylamide biosynthesis in Echinacea purpurea	Nature Communications	药用植物紫锥菊次生代谢基因研究，非人类医学或宏基因组方法
+doi:10.1038/s41467-026-81255-4		exclude	non_medical	0.95		Rewilded cattle adapt to a browser-grazer lifestyle through microbiome plasticity	Nature Communications	牛群再野化与瘤胃微生物可塑性，属畜牧/生态研究
+pmid:43224067	43224067	exclude	non_medical	0.90		A fungal lipase contributes to antifungal drug tolerance via lipid remodelling in a plant pathogen	Nature microbiology	标题命中非医学主题: plant, plant pathogen

@@ -168358,7 +168358,363 @@
       "classified_at": "2026-12-22",
       "prompt_version": "scope-v1",
       "model": "rule"
+    },
+    "doi:10.64898/2026.09.03.26362147": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "人类队列全基因组测序研究二尖瓣脱垂与心律失常相关基因，属人类疾病遗传学研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cohort",
+          "patients"
+        ],
+        "human_title": [],
+        "method": [
+          "methods",
+          "toolkit"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "76215d3e3819aa04",
+      "classified_at": "2026-12-23",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43226585": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "结直肠癌动物模型与肠道菌群干预研究，属人类疾病相关",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "clinical",
+          "colitis",
+          "colorectal",
+          "fecal",
+          "fmt",
+          "gut microb\\w*",
+          "tumou?r"
+        ],
+        "human_title": [
+          "cancer",
+          "colitis",
+          "colorectal"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "1e264024864f691b",
+      "classified_at": "2026-12-23",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1038/s41467-026-81255-4": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "牛群再野化与瘤胃微生物可塑性，属畜牧/生态研究",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "fecal"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "cattle"
+        ],
+        "strong_body": [
+          "cattle",
+          "forest",
+          "livestock",
+          "plant",
+          "plants"
+        ],
+        "weak_body": [
+          "animals"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "c33e87e2ddb52bc8",
+      "classified_at": "2026-12-23",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1038/s41467-026-81227-8": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "药用植物紫锥菊次生代谢基因研究，非人类医学或宏基因组方法",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "framework",
+          "genome assembly"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "plant",
+          "plants"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "76532b128cd9c53f",
+      "classified_at": "2026-12-23",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1038/s41467-026-80066-x": {
+      "category": "medical",
+      "confidence": 0.8,
+      "reason": "金黄色葡萄球菌抗生素耐药演化与临床用药策略相关",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical"
+        ],
+        "human_title": [],
+        "method": [
+          "antibiotic resistance"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "6355d393958d6a51",
+      "classified_at": "2026-12-23",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1038/s41467-026-80848-3": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "益生菌缓解结肠炎及溃疡性结肠炎患者血清验证，属人体微生态与疾病",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "colitis",
+          "fecal",
+          "fmt",
+          "gut microb\\w*",
+          "humanized",
+          "mice",
+          "patients",
+          "serum",
+          "ulcerative colitis"
+        ],
+        "human_title": [
+          "colitis"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "b62c2da59a26fb28",
+      "classified_at": "2026-12-23",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.19.26370971": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "坦桑尼亚HIV患者耐药监测队列研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adults",
+          "blood",
+          "hiv"
+        ],
+        "human_title": [
+          "adults",
+          "hiv"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "0897e6572bae23c8",
+      "classified_at": "2026-12-23",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.20.26371067": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "疟原虫感染动态与免疫的出生队列及基因组流行病学，属人类传染病",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "cohort"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "214ce1752bf97991",
+      "classified_at": "2026-12-23",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.21.26371099": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "人群肠道耐药菌定植与饮水卫生的全球流行病学分析，属人类健康",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "participants"
+        ],
+        "human_title": [],
+        "method": [
+          "amr\\b",
+          "antimicrobial resistance",
+          "benchmark",
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "drinking water"
+        ],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "f15fc7690f68100c",
+      "classified_at": "2026-12-23",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.21.26370848": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "人体金黄色葡萄球菌皮肤感染对照模型临床试验方案",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adults",
+          "clinical",
+          "human",
+          "mrsa",
+          "participant",
+          "participants"
+        ],
+        "human_title": [
+          "human"
+        ],
+        "method": [
+          "antimicrobial resistance",
+          "methods",
+          "platform",
+          "protocol"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "6642bb54867e5992",
+      "classified_at": "2026-12-23",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.21.26371151": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "术后并发症与死亡风险预测的临床机器学习平台",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "patients"
+        ],
+        "human_title": [],
+        "method": [
+          "binning",
+          "machine learning",
+          "methods",
+          "platform"
+        ],
+        "method_title": [
+          "platform"
+        ],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "6ddfadc42ed71472",
+      "classified_at": "2026-12-23",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43224067": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: plant, plant pathogen",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "plant",
+          "plant pathogen"
+        ],
+        "strong_body": [
+          "agricultur\\w*",
+          "plant",
+          "plant pathogen"
+        ],
+        "weak_body": []
+      },
+      "title_hash": "52f84d8d8d25b22b",
+      "classified_at": "2026-12-23",
+      "prompt_version": "scope-v1",
+      "model": "rule"
     }
   },
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 }

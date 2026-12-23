@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": {
     "pmid:24926861": {
       "uid": "pmid:24926861",
@@ -19853,6 +19853,48 @@
       "method": "llm",
       "date": "2026-12-22",
       "source": "biorxiv"
+    },
+    "doi:10.1038/s41467-026-81227-8": {
+      "uid": "doi:10.1038/s41467-026-81227-8",
+      "pmid": "",
+      "doi": "10.1038/s41467-026-81227-8",
+      "title": "Genomic and biochemical analyses identify BAHD acyltransferases involved in alkylamide biosynthesis in Echinacea purpurea",
+      "journal": "Nature Communications",
+      "pub_date": "2026-12-22",
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "药用植物紫锥菊次生代谢基因研究，非人类医学或宏基因组方法",
+      "method": "llm",
+      "date": "2026-12-23",
+      "source": "openalex"
+    },
+    "doi:10.1038/s41467-026-81255-4": {
+      "uid": "doi:10.1038/s41467-026-81255-4",
+      "pmid": "",
+      "doi": "10.1038/s41467-026-81255-4",
+      "title": "Rewilded cattle adapt to a browser-grazer lifestyle through microbiome plasticity",
+      "journal": "Nature Communications",
+      "pub_date": "2026-12-22",
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "牛群再野化与瘤胃微生物可塑性，属畜牧/生态研究",
+      "method": "llm",
+      "date": "2026-12-23",
+      "source": "openalex"
+    },
+    "pmid:43224067": {
+      "uid": "pmid:43224067",
+      "pmid": "43224067",
+      "doi": "10.1038/s41564-026-02556-4",
+      "title": "A fungal lipase contributes to antifungal drug tolerance via lipid remodelling in a plant pathogen",
+      "journal": "Nature microbiology",
+      "pub_date": "2026-12-21",
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: plant, plant pathogen",
+      "method": "rule",
+      "date": "2026-12-23",
+      "source": "europepmc"
     }
   }
 }

@@ -1,0 +1,308 @@
+[
+  {
+    "uid": "pmid:43226585",
+    "source": "europepmc",
+    "pmid": "43226585",
+    "doi": "10.1080/19490976.2026.2776999",
+    "title": "Clofazimine suppresses colitis-associated colorectal cancer by reprogramming the inflammatory microenvironment and improving microbiota restoration",
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-22",
+    "authors": "Wang S; Xu S; Zhu M; Sun J; Cao Y et al.",
+    "abstract": "Colorectal cancer (CRC) progression is driven by the interplay of chronic inflammation, barrier injury, and microbial dysbiosis. However, translating this insight into clinical practice has proven challenging, in particular, strategies such as the co-administration of probiotics or fecal microbiota transplantation (FMT) alongside standard therapies are often hindered by inconsistent trial outcomes. Here, we show that clofazimine (CFZ) suppresses colitis-associated colorectal tumorigenesis by reprogramming the inflammatory microenvironment, with subsequent restoration of the gut microbiota. In the AOM/DSS model, CFZ reduced tumor burden, increased peripheral CD3⁺CD8⁺PD-1⁺ T cells, and induced a tumor-associated CD86⁺CD206⁺ macrophage state spatially associated with CD8⁺ T-cell infiltration. Transcriptomic and functional analyses showed that CFZ selectively restrained NF-κB-driven inflammatory output, including IL-6 and MMP-9, while enhancing JAK-STAT signaling and antigen-presentation programs, and cellular target-engagement and chromatin-level analyses linked this effect to the p65/NF-κB axis. Notably, CFZ selectively enhanced probiotics and stabilized gut microbiota structure in colitis-associated CRC, but not in genetic APC<sup>min/+</sup> model, by indirectly fostering probiotic growth through macrophage modulation and microenvironment repair instead of direct stimulation. Consistent with this, sequential CFZ pretreatment followed by microbiota transfer outperformed concurrent administration. Together, these findings identify CFZ as an immune-microenvironment modulator and support a drug-first, bacteria-later strategy for microbiota-based therapy in inflammation-associated colorectal cancer.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "Immune",
+      "Inflammation",
+      "Colorectal Cancer",
+      "Gut Microbiota",
+      "Clofazimine",
+      "Fecal Microbiota Transplantation"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "本研究揭示氯法齐明通过重编程炎症微环境并恢复肠道菌群抑制结肠炎相关结直肠癌，提出先药后菌策略。",
+    "innovation": "发现氯法齐明可重编程炎症微环境并抑制结肠炎相关结直肠肿瘤发生 | 揭示其通过巨噬细胞调控间接促进益生菌生长而非直接刺激 | 提出“先用药、后补菌”的菌群治疗策略",
+    "limitation": "未描述",
+    "study_object": "小鼠（AOM/DSS及APCmin/+模型）+ 结直肠肿瘤组织与肠道菌群 + 转录组、功能及染色质水平分析",
+    "disease": "结肠炎相关结直肠癌",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43226585/",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.1038/s41467-026-80066-x",
+    "source": "openalex",
+    "pmid": "",
+    "doi": "10.1038/s41467-026-80066-x",
+    "title": "Large population sizes reduce growth and collateral sensitivity trade-offs during antibiotic resistance development in an antibiotic-specific manner",
+    "journal": "Nature Communications",
+    "issn": "2041-1723",
+    "journal_issn": "2041-1723",
+    "pub_date": "2026-12-22",
+    "authors": "Sander K. Casier; Charles Wolfram Blaton; Pieter van den Berg; Bram Lories; Hans P. L. Steenackers",
+    "abstract": "With antibiotic resistance on the rise, treatments exploiting collateral sensitivity offer a promising strategy to prolong the life-time of existing antibiotics. However, clinical application requires collateral sensitivity to evolve robustly across genetic backgrounds and environments. As the size of a bacterial population influences the supply of mutations and the balance between drift and selection, we investigated the influence of population size on the evolution of growth and collateral sensitivity trade-offs in Staphylococcus aureus Newman. We showed that a 100-fold difference in population size produces distinct resistance trajectories, with large populations selecting for mutations with lower cost and higher resistance. In silico simulations showed that these divergent trajectories are consistent with differences in mutational supply and stochastic loss of resistance mutations across population sizes. Extending this analysis across a range of population sizes revealed systematic effects on resistance levels and associated growth costs. Susceptibility testing further revealed that large populations exhibit weaker collateral sensitivity in specific antibiotic pairs, which was associated with distinct mutational profiles in each population size, rather than enrichment of low-frequency variants with weak collateral sensitivity in large populations. These results underscore that large populations can diminish growth and collateral sensitivity trade-offs, albeit in an antibiotic-specific manner.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "实验型",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "研究种群大小如何影响金黄色葡萄球菌耐药进化中的生长与附带敏感性权衡，发现大种群降低权衡且具抗生素特异性。",
+    "innovation": "揭示100倍种群大小差异导致不同耐药轨迹，大种群选择低生长成本、高耐药突变 | 结合计算机模拟说明突变供给与随机丢失可解释种群大小间的轨迹差异 | 发现大种群在特定抗生素对中附带敏感性更弱，并与各种群大小的突变谱相关",
+    "limitation": "仅基于金黄色葡萄球菌Newman单一菌株，外推至其他遗传背景受限 | 附带敏感性减弱具有抗生素特异性，普适性仍需验证",
+    "study_object": "金黄色葡萄球菌Newman + 实验进化群体 + 抗生素敏感性测试与计算机模拟",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.1038/s41467-026-80066-x",
+    "topic_hits": [
+      "antibiotic resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.1038/s41467-026-80848-3",
+    "source": "openalex",
+    "pmid": "",
+    "doi": "10.1038/s41467-026-80848-3",
+    "title": "Probiotic Lactobacillus xujianguonis alleviates experimental colitis via restoration of vitamin B6 and γ-linolenic acid metabolism",
+    "journal": "Nature Communications",
+    "issn": "2041-1723",
+    "journal_issn": "2041-1723",
+    "pub_date": "2026-12-22",
+    "authors": "Xiaoying Lin; Mingchao Xu; Na Wang; Zheyu Yuan; Xiaohui Zhou et al.",
+    "abstract": "Higher abundance of gut Lactobacillus correlates with milder ulcerative colitis (UC) symptoms, yet the mediating metabolites and mechanisms remain poorly defined. Here we show that administration of Lactobacillus xujianguonis strains HT111-2 or 06-2 alleviates disease severity and restores inflammatory cytokine balance in dextran sulfate sodium (DSS)-induced colitis and humanized fecal microbiota transplantation (FMT) mice, with improved intestinal barrier integrity in the DSS model, accompanied by modulation of inflammation-related transcriptional pathways and partial restoration of gut microbiota composition. Cecal metabolomics shows that L. xujianguonis restores vitamin B6 (VB6) metabolism. Integrated colonic transcriptomics and serum metabolomics further reveals that the intervention also restores colonic FADS2-driven n-6 PUFA metabolism and is accompanied by higher circulating γ-linolenic acid (GLA). Supplementation with VB6 or GLA, or pharmacological ERK inhibition, independently recapitulates key protective effects, associated with increased pyridoxal kinase (PDXK) expression, reduced ERK phosphorylation and IL-33. Serum profiling of UC patients shows significantly reduced 4-pyridoxic acid (4-PA) and PDXK levels, along with elevated IL-33, whereas GLA levels show a stepwise decline across healthy controls, non-severe UC and severe UC. Together, these findings support metabolite-associated modulation of PDXK-ERK-IL-33 signaling and identify L. xujianguonis as a candidate microbiota-targeted probiotic for UC.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "实验型",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "本研究揭示L. xujianguonis通过恢复维生素B6和γ-亚麻酸代谢及调控PDXK-ERK-IL-33信号缓解结肠炎。",
+    "innovation": "发现L. xujianguonis菌株HT111-2或06-2可缓解DSS诱导及人源化FMT小鼠结肠炎 | 揭示其通过恢复维生素B6代谢、FADS2驱动的n-6 PUFA代谢及PDXK-ERK-IL-33信号发挥作用 | 在UC患者血清中观察到4-PA、PDXK、IL-33及GLA的关联变化",
+    "limitation": "未描述",
+    "study_object": "小鼠和UC患者 + 结肠组织、盲肠内容物及血清 + 代谢组学与转录组学",
+    "disease": "溃疡性结肠炎（UC）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.1038/s41467-026-80848-3",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.19.26370971",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.19.26370971",
+    "title": "Divergent trends in HIV drug resistance after the national transition to dolutegravir in Tanzania: two population-based surveys of virologically unsuppressed adults, 2016-2017 and 2022-2023",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-22",
+    "authors": "Njau; P. F.; Mbise; F.; Kamori; D.; Torokaa; P. R.; Mapunda et al.",
+    "abstract": "Tanzania replaced efavirenz- and nevirapine-based first-line antiretroviral therapy with tenofovir, lamivudine and dolutegravir in 2019, and viral load suppression among adults on treatment subsequently rose from 87.0% to 94.3%. Whether this gain changed population-level HIV drug resistance has not been reported. We compared the two nationally representative Tanzania HIV Impact Surveys, conducted in 2016-2017 and 2022-2023, analysing 254 and 277 adults aged 15 years and older who had HIV RNA of at least 1,000 copies/mL and a successful genotype. Prevalence was weighted to the national population with variance from jackknife replicate weights, and change was estimated by survey-weighted logistic regression adjusted for sex and age within three strata: recent infection, long-term infection on treatment, and long-term infection not on treatment. Resistance moved in opposite directions in the two strata that matter most for programmes. Among adults on treatment, resistance to non-nucleoside reverse transcriptase inhibitors fell from 72.7% to 31.1% (aOR 0.20, 95%CI 0.07 to 0.53) and resistance to nucleoside analogues from 51.3% to 11.2% (0.10, 0.03 to 0.34). Among adults not on treatment it rose, from 12.7% to 22.0% (2.44, 1.24 to 4.77). These opposing changes cancelled, leaving resistance unchanged overall (22.5% against 23.2%), an apparent stability that conceals the shift beneath it. Resistance to the anchor drug detected in blood fell from 86.7% to 5.1%, and resistance-associated viremia from 9.4 to 1.8 per 100 adults on treatment, a reduction of 81%. Integrase inhibitor resistance, measured in 2022-2023 only, was 9.9% for any mutation and 4.8% for non-polymorphic mutations. Viral suppression improved without the accumulation of resistance seen under the older regimens. Resistance is now concentrated among people who are not on treatment, so closing the diagnosis and treatment gap, and adding integrase genotyping to routine resistance surveillance, are the priorities.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "hiv aids"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "基于坦桑尼亚两次全国调查，比较多替拉韦转换前后未抑制成人HIV耐药，发现治疗者耐药下降而未治疗者上升、总体不变。",
+    "innovation": "首次比较坦桑尼亚多替拉韦转换前后全国代表性调查的HIV耐药趋势 | 揭示治疗者耐药下降而未治疗者耐药上升、总体不变的分化趋势 | 在2022-2023年纳入整合酶抑制剂耐药监测",
+    "limitation": "整合酶抑制剂耐药仅在2022-2023年检测，无法比较转换前后变化；分析仅纳入病毒载量≥1000 copies/mL且基因分型成功的成人",
+    "study_object": "坦桑尼亚成年HIV感染者（病毒学未抑制） + 血液 + HIV RNA载量检测与基因型耐药检测（全国代表性调查）",
+    "disease": "HIV感染（病毒学未抑制）",
+    "sample_size": "254例（2016-2017）和277例（2022-2023）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.19.26370971",
+    "topic_hits": [
+      "drug resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.20.26371067",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.20.26371067",
+    "title": "Frequent, asymptomatic sampling and sensitive sequencing assays required to infer infection dynamics from P. falciparum genetic data",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-22",
+    "authors": "Wagner; C.; Honeycutt; J.; Maxfield; S. H.; Takahashi; S.; Nankabirwa et al.",
+    "abstract": "falciparum infections inferred from pathogen sequence data are used to measure transmission dynamics, assess therapeutic and vaccine efficacy, and characterize the development of naturally acquired immunity to malaria, which provides near complete protection from symptomatic disease. However, best practices for reconstructing accurate infection histories from amplicon sequencing remain unclear. Here, we report results of longitudinal DNA sequencing of a highly polymorphic region of the apical membrane antigen 1 (AMA1) gene in 1065 P. falciparum infected blood samples from 83 individuals in a birth cohort in Uganda, followed for 4 years on average and spanning a range of transmission intensities. Using these data to infer infection histories and antigen-specific exposure, we found little evidence of immunity accumulating with infection number or antigen-specific exposures, contrary to what epidemiological patterns would predict. To understand whether study design could account for this null result, we built a multi-locus, multi-allele, longitudinal model of blood-stage P. falciparum infections. Simulations demonstrated that incident infections can only be accurately inferred with frequent, active, asymptomatic case detection, and/or using sequencing assays which have low limits of detection. Evidence of anti-parasite immunity increasing with infection number can be recovered when either of these criteria are present. These results highlight key constraints on the use of pathogen sequencing to study malaria immunity and provide guidance for designing genomic epidemiology studies capable of resolving infection histories.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "infectious diseases"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "基于乌干达出生队列纵向AMA1测序与模拟，发现准确推断恶性疟感染史需频繁无症状采样或高灵敏测序。",
+    "innovation": "对乌干达出生队列83人1065份血样开展平均4年纵向AMA1高多态区测序，推断感染史与抗原暴露 | 构建多位点、多等位基因纵向血期感染模型，模拟评估采样频率与检测限对感染史推断的影响 | 提出频繁主动无症状检测或低检测限测序是准确推断感染动态的关键条件",
+    "limitation": "未描述",
+    "study_object": "人类（乌干达出生队列）/ 血液样本 / AMA1基因扩增子测序",
+    "disease": "疟疾（恶性疟原虫感染）",
+    "sample_size": "1065份感染血样，来自83名个体",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.20.26371067",
+    "topic_hits": [
+      "amplicon sequencing",
+      "genomic epidemiology"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.21.26371099",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.21.26371099",
+    "title": "Access to safe water or sanitation and gut colonisation with extended-spectrum cephalosporin-resistant Enterobacterales: a global ecological analysis",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-22",
+    "authors": "Ingelbeen; B.; de Korne-Elenbaas; J.; Kreppel; K.; Riems; B.",
+    "abstract": "Background Gut colonisation with third-generation cephalosporin-resistant Enterobacterales (3GCR-E) may precede infection and reflects community transmission of antimicrobial resistance (AMR). Inadequate water and sanitation have been associated with AMR, but the service level needed to limit transmission is unknown. We investigated which drinking water and sanitation service levels are associated with lower 3GCR-E colonisation, to inform AMR control interventions. Methods and findings We linked 125 observations of 3GCR-E colonisation in healthy populations (67,843 participants; 62 countries; 1999-2023) by country, year and setting to WHO/UNICEF Joint Monitoring Programme coverage of five drinking water and sanitation service levels (from surface water or open defecation to safely managed), and to national antibiotic consumption. Bayesian beta-binomial mixed models, adjusted for study year, setting and antibiotic consumption, with random intercepts for country and subregion, estimated adjusted odds ratios (aOR) with 95% credible intervals (CrI) for the population-weighted mean service level and each adjacent-level transition. Median 3GCR-E prevalence rose from 6.7% (interquartile range 2.5-12.1) before 2010 to 22.0% (7.3-50.0) in the 2010s and 34.4% (17.1-43.3) in 2020-2023. Overall, higher population-weighted mean service levels were weakly associated with colonisation (sanitation aOR 0.82 [95%CrI 0.56-1.25], drinking water 0.90 [0.54-1.51]), but shifting 10% of a population from basic to safely managed services was associated with lower colonisation (sanitation 0.79 [0.70-0.90], drinking water 0.86 [0.74-0.99]), or 5.5 and 3.6 percentage-points lower prevalence at a 40% baseline. Transitions between lower service levels, and antibiotic consumption, were not clearly associated. Limitations include the ecological design, imputed safely managed water coverage for some observations, and limited data from Southern Asia. Conclusions Safely managed sanitation and drinking water, but not improvements between lower service levels, were associated with lower community 3GCR-E carriage. These findings support prioritising safely managed services, the Sustainable Development Goal 6 benchmark, within AMR containment strategies.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "infectious diseases"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "全球生态分析显示，安全管理饮水和卫生设施与较低三代头孢耐药肠杆菌定植相关，低层级改善无明确关联。",
+    "innovation": "全球生态分析链接125项三代头孢菌素耐药肠杆菌目定植观察与国家饮水卫生服务及抗生素消费数据 | 量化从基本服务转向安全管理服务的关联",
+    "limitation": "生态学研究设计；部分安全管理饮水覆盖率数据为插补且南亚数据有限",
+    "study_object": "健康人群 + 肠道三代头孢菌素耐药肠杆菌目定植观察 + 贝叶斯贝塔-二项混合模型生态分析",
+    "disease": "健康人群",
+    "sample_size": "125项观察，67,843名参与者（62个国家）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.21.26371099",
+    "topic_hits": [
+      "amr\\b",
+      "antimicrobial resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.21.26370848",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.21.26370848",
+    "title": "Dose--/time-- escalation and safety of an outpatient controlled human Staphylococcus aureus skin infection model in the United Kingdom: The STARS study protocol",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-22",
+    "authors": "Beaumont; M.; Willan; O. C.; Chisala; W.; Ni; Y.; Hope et al.",
+    "abstract": "Introduction Staphylococcus aureus is a leading opportunistic human pathogen and the predominant cause of bacterial skin and soft tissue infections (SSTI) worldwide. Rates of S. aureus SSTI (SaSSTI) are increasing and with the advancing threat of antimicrobial resistance and consistently poor clinical outcomes after invasive infection, new prevention and treatment approaches are urgently needed. The STARS study aims to establish a controlled human infection model for S. aureus to characterise the earliest human responses to localised skin infection, providing a novel platform to develop and evaluate new interventions for SaSSTI. Methods and analysis Up to 60 healthy participants aged 18--55 years will be enrolled into this dose--/time--escalation and safety study. After nasal and skin decolonisation, participants will receive microneedle epidermal abrasion of the anterior forearm and challenge with a well-characterised methicillin--sensitive S. aureus strain, herein termed SAUCHAL16. SAUCHAL16, belonging to sequence type (ST) 45, is a widely circulating strain in UK adults associated with colonisation and infection. S. aureus ST45 is encountered worldwide and contains globally relevant methicillin--resistant S. aureus (MRSA) lineages including USA600, ST45--MRSA--IV and --V. The study primary objective is to determine the dose of SAUCHAL16 (colony-forming units) and duration of exposure required to produce local infection in 60--75% of participants. The co--primary objective is to assess the safety and tolerability of this model. Continual Reassessment Methodology will be utilised to conduct the dose/time finding and escalation plan and to minimise the exposure and risk to participants. Secondary objectives include characterisation of the microbiological, clinical and immunological responses to S. aureus challenge. Exploratory objectives will assess infection related changes in the skin architecture and the experience and motivations of participants. Ethics and dissemination Ethical approval has been granted by NHS HRA (North East -- Tyne and Wear South Research Ethics Committee, 26/NE/0175). Dissemination will include participant and public engagement, conference presentations and peer-reviewed publications and open--access repository. Trial registration number: ISRCTN38860497",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "临床试验",
+    "keywords": [
+      "infectious diseases"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "建立金黄色葡萄球菌受控人体皮肤感染模型，采用剂量/时间递增评估安全性与免疫反应。",
+    "innovation": "建立金黄色葡萄球菌受控人体皮肤感染模型 | 采用微针表皮磨损联合SAUCHAL16菌株挑战 | 使用持续重评估方法进行剂量/时间递增以降低参与者风险",
+    "limitation": "未描述",
+    "study_object": "健康成人/前臂皮肤 + 金黄色葡萄球菌SAUCHAL16皮肤挑战 + 剂量/时间递增安全性试验",
+    "disease": "金黄色葡萄球菌皮肤和软组织感染（SSTI）",
+    "sample_size": "最多60名健康参与者（18–55岁）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.21.26370848",
+    "topic_hits": [
+      "antimicrobial resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.21.26371151",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.21.26371151",
+    "title": "A national platform for postoperative morbidity and mortality risk estimation",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-22",
+    "authors": "Roesler; M. W.; Wells; C.; Boyle; L.; Connor; M.; Bissett et al.",
+    "abstract": "Background Preoperative risk stratification is an integral component of perioperative care. We introduce Aotearoa's Smart SUrgical Risk Estimator (ASSURE) to provide a machine-learning-based national postoperative risk-estimation platform. Methods Patients undergoing surgery were identified in the New Zealand National Minimum Dataset (January 2010 to December 2024). Eleven routinely available preoperative predictors were used to train histogram-gradient-boosted and ordinal-binning gradient-boosted models. Discrimination and calibration were assessed using area under the receiver operating characteristic curve (AUROC), integrated calibration index (ICI), mean absolute error (MAE), continuous ranked probability scores (CRPS), area under the marginal calibration curve (MCA), and probability integral transform (PIT) histogram alpha scores. Results The training, calibration, and test cohorts comprised 2,239,441, 177,395, and 168,750 patients, respectively. At geographic cross-validation, models demonstrated excellent discrimination (AUROC 0.70-0.95) and calibration (ICI less than 1.40%) across all outcomes. In temporal external validation, strong discrimination was maintained for mortality (AUROC 0.92-0.95), specific complications (AUROC 0.74-0.94), with moderate performance for readmission (AUROC 0.68-0.69). Calibration was excellent across the clinically relevant probability range (ICI less than 0.40%). Discrete outcomes showed good accuracy (MAE of 3.9 days and CRPS of 2.95 days) and calibration (MCA of 0.89 and PIT alpha of 0.06). Fairness analyses demonstrated minimal performance bias across ethnicity, sex, surgical acuity, and age groups. Conclusions ASSURE is a nationally validated machine learning platform that predicts 24 postoperative outcomes from 11 preoperative inputs. The model is freely accessible at app.assure.cloud.edu.au and supports individualised perioperative risk stratification.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "软件与算法",
+    "keywords": [
+      "health informatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "构建并验证ASSURE机器学习平台，用11项术前指标预测24种术后结局，判别与校准良好。",
+    "innovation": "基于机器学习构建全国性术后风险估计平台ASSURE | 仅用11项常规术前预测因子预测24种术后结局 | 开展地理交叉验证、时间外部验证及公平性分析",
+    "limitation": "未描述",
+    "study_object": "新西兰手术患者/新西兰国家最小数据集/机器学习",
+    "disease": "术后并发症、死亡、再入院",
+    "sample_size": "训练队列2,239,441例，校准队列177,395例，测试队列168,750例",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.21.26371151",
+    "topic_hits": [
+      "binning"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.09.03.26362147",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.09.03.26362147",
+    "title": "Whole-genome sequencing in mitral valve prolapse: an exploratory study on genes associated with mitral valve prolapse and cardiac arrhythmias",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-22",
+    "authors": "Arora; N.; Bergh; J.; Rootwelt-Norberg; C.; Five; C.; Asvold et al.",
+    "abstract": "Background Mitral valve prolapse (MVP) is a leading cause of mitral regurgitation in high-income countries. Although the course of MVP is often benign, a subset of patients progresses to significant valvular insufficiency, and a smaller subset develops ventricular arrhythmias or sudden cardiac death. This study aimed to identify genetic variants associated with MVP and/or mitral annulus disjunction (MAD) using whole genome sequencing (WGS) in a Norwegian cohort. Methods WGS was performed in 93 individuals diagnosed with MVP and/or MAD, of whom 92 passed genomic quality control criteria. Variants were called using Genome Analysis ToolKit (GATK) Best Practices and compared with non Finnish European reference data from gnomAD (n = 34 029). Analyses were restricted to curated gene panels comprising: (i) non syndromic MVP and cardiomyopathy genes, (ii) syndromic/connective tissue disorder genes, and (iii) arrhythmia related genes. Enriched or underrepresented variants were identified using Fisher's exact test with Bonferroni correction for multiple testing. Independent variants were derived through linkage disequilibrium pruning. Results Across predefined gene panels, several coding and regulatory variants were significantly associated with MVP and/or MAD. A missense variant in FLNA and regulatory variants in TBX5 and SMAD4 were enriched in these patients. Additional significant associations involved regulatory variants in XYLT1, HS3ST4, SH3PXD2B, and a synonymous variant in COL1A2. Furthermore, several regulatory variants in arrhythmia related genes (KCNK3, CACNA1D, NR2F1, KCNJ4 and others) were identified. Sensitivity analyses revealed population level differences, underscoring the need of cautious interpretation of these findings. Conclusion This targeted WGS study expands the genetic landscape of MVP and/or MAD, identifying several coding and regulatory variants across extracellular matrix, developmental, and electrophysiological pathways. These results support a multifactorial genetic architecture of MVP.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "genetic and genomic medicine"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "对92例挪威MVP和/或MAD患者行全基因组测序并针对基因面板分析，发现FLNA、TBX5、SMAD4等多处编码及调控变异，支持MVP多因子遗传结构。",
+    "innovation": "采用全基因组测序结合三类预设基因面板（非综合征型MVP/心肌病、综合征/结缔组织、心律失常）靶向筛查MVP与MAD相关变异 | 发现FLNA错义变异及TBX5、SMAD4、XYLT1、HS3ST4、SH3PXD2B、COL1A2等新的编码与调控变异关联 | 首次同时覆盖细胞外基质、发育与电生理通路的MVP/MAD遗传景观分析",
+    "limitation": "探索性研究样本量小（92例通过质控），统计效能有限 | 敏感性分析显示存在人群水平差异，作者提示结果需谨慎解读",
+    "study_object": "人类（挪威MVP/MAD患者） + 患者样本 + 全基因组测序（WGS）",
+    "disease": "二尖瓣脱垂（MVP）、二尖瓣环分离（MAD）、二尖瓣反流、室性心律失常、心源性猝死",
+    "sample_size": "93例（其中92例通过基因组质量控制）；gnomAD非芬兰欧洲参考数据n=34029",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.09.03.26362147",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  }
+]
