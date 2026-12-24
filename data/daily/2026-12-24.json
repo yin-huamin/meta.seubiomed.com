@@ -1,0 +1,43 @@
+[
+  {
+    "uid": "pmid:43231142",
+    "source": "europepmc",
+    "pmid": "43231142",
+    "doi": "10.1080/19490976.2026.2776991",
+    "title": "Next-generation probiotics from association to translation: mechanisms, challenges and precision strategies",
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-23",
+    "authors": "Ding M; Ross RP; Dempsey E; Li B; Stanton C.",
+    "abstract": "The development of probiotics is undergoing a transition from conventional, broadly applicable strains toward next-generation probiotics (NGPs) with defined ecological functions and host-interactive mechanisms. While traditional probiotics are dominated by members of the genera <i>Bifidobacterium</i>, <i>Lactobacillus, Escherichia coli</i> and probiotic yeasts such as <i>Saccharomyces boulardii</i>, accumulating evidence has identified a broader repertoire of gut commensals, including <i>Akkermansia</i>, <i>Faecalibacterium</i>, <i>Blautia</i>, <i>Roseburia</i>, <i>Bacteroides</i>, and other functionally specialized microorganisms, as promising candidates for microbiome-based therapeutics. However, the transition of NGPs from laboratories to clinical use remains at an early stage despite the fact that many of these species dominate the human gut. This review summarizes the composition of NGPs and their functional roles in maintaining human health. Nevertheless, the implementation of NGPs faces multiple challenges, including preservation, safety, and insufficient clinical evidence. We further discuss emerging strategies, including dietary regulation, strain-level precision, microbial interaction, encapsulation technologies, postbiotic development, and genetic engineering. These perspectives provide a framework for advancing the development of NGPs for future clinical applications.",
+    "pub_types": [
+      "Review",
+      "Journal Article"
+    ],
+    "article_type": "综述",
+    "keywords": [
+      "Challenges",
+      "Perspective",
+      "Gut Microbiome",
+      "Clinical Translation",
+      "Host–microbe Interactions",
+      "Next-generation Probiotics",
+      "Precision Probiotics"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "综述梳理下一代益生菌的菌群组成与健康功能，指出其临床转化受保存、安全性和证据不足制约，并提出精准策略框架。",
+    "innovation": "系统梳理下一代益生菌的候选菌群谱系及其维持宿主健康的功能角色 | 提出涵盖膳食调控、菌株水平精准、微生物互作、包埋技术、后生元与基因工程的整合策略框架",
+    "limitation": "下一代益生菌从实验室向临床应用转化仍处早期阶段 | 临床证据不足，且保存与安全性问题尚未解决",
+    "study_object": "人类肠道 + 肠道共生微生物（下一代益生菌候选菌） + 文献综述",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43231142/",
+    "topic_hits": [
+      "microbiom\\w*",
+      "strain-level"
+    ]
+  }
+]

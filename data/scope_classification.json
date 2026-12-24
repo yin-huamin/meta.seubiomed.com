@@ -168714,7 +168714,35 @@
       "classified_at": "2026-12-23",
       "prompt_version": "scope-v1",
       "model": "rule"
+    },
+    "pmid:43231142": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "综述下一代益生菌在人体肠道微生态与临床转化中的作用，属人体微生态与医学应用范畴",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "human"
+        ],
+        "human_title": [],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "afd171f87f3c3cea",
+      "classified_at": "2026-12-24",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
     }
   },
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
 }
