@@ -168742,7 +168742,752 @@
       "classified_at": "2026-12-24",
       "prompt_version": "scope-v1",
       "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.22.26371252": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "癌症患者活检样本的微卫星不稳定性检测，属临床肿瘤诊断研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "biopsy",
+          "blood",
+          "cancer",
+          "patients",
+          "tumou?r"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "4ef5277e583e16d3",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.22.26371286": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "人类遗传变异与罕见代谢病、肠道菌群代谢及临床表型关联研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "gut microb\\w*",
+          "infants",
+          "newborn"
+        ],
+        "human_title": [
+          "clinical",
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "cca2fa25eed8d8a8",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.22.26371172": {
+      "category": "non_medical",
+      "confidence": 0.6,
+      "reason": "污水病毒监测流程优化，属环境监测应用，未提出通用新工具或算法",
+      "flags": [
+        "method_subject_conflict",
+        "low_confidence"
+      ],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "sars-cov-2"
+        ],
+        "human_title": [],
+        "method": [
+          "workflow"
+        ],
+        "method_title": [
+          "workflow"
+        ],
+        "strong_title": [
+          "wastewater"
+        ],
+        "strong_body": [
+          "plants",
+          "wastewater"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "72de8d3c353531b0",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.22.26371161": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "疟疾临床样本的抗药性与抗原多样性分子监测，属人类传染病研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "clinical"
+        ],
+        "human_title": [],
+        "method": [
+          "methods",
+          "pipeline",
+          "platform",
+          "tool",
+          "workflow"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "e4db867b50ad2636",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.22.26371284": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "IBD患者队列的肠道微生物组与代谢组纵向研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "cohort",
+          "fecal",
+          "gut microb\\w*",
+          "ibd",
+          "patient",
+          "patients",
+          "stool"
+        ],
+        "human_title": [
+          "ibd",
+          "patient"
+        ],
+        "method": [
+          "methods",
+          "pipeline"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "7736bb402c0249ea",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.22.26371194": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "阿联酋人群全基因组测序与慢性肾病遗传筛查，属人类临床遗传学",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adults",
+          "chronic kidney",
+          "clinical"
+        ],
+        "human_title": [],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "6eeb8fec327ba9a3",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.23.776137": {
+      "category": "medical",
+      "confidence": 0.72,
+      "reason": "开发黏蛋白水凝胶模型研究肠道菌与黏液界面互作，含粪便发酵，属人体微生态相关模型",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "faecal"
+        ],
+        "human_title": [],
+        "method": [
+          "platform"
+        ],
+        "method_title": [
+          "platform"
+        ],
+        "strong_title": [],
+        "strong_body": [
+          "porcine"
+        ],
+        "weak_body": [
+          "environment",
+          "ferment\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "de5030ed3fce6460",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.21.775964": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "禽类传染性支气管炎病毒反向遗传学研究，属兽医病毒学",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "platform"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "chicken",
+          "poultry"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "d9501ecffb0d0028",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.08.13.744473": {
+      "category": "medical",
+      "confidence": 0.6,
+      "reason": "哺乳动物细胞生理训练平台，涉及药物耐药与细胞适应，属生物医学方法但非宏基因组",
+      "flags": [
+        "low_confidence"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "pipeline",
+          "platform",
+          "software",
+          "tool"
+        ],
+        "method_title": [
+          "platform"
+        ],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "818e2b248727eca2",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.04.28.721069": {
+      "category": "bioinformatics_method",
+      "confidence": 0.9,
+      "reason": "提出物种特异性Transformer模型PanBART用于病原基因组监测，属新算法工具",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "annotation",
+          "antibiotic resistance",
+          "benchmarking"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "83c9f4ec54ac9e32",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.19.775439": {
+      "category": "bioinformatics_method",
+      "confidence": 0.88,
+      "reason": "AMRsift为耐药关联统计审计R包，属新工具/软件",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cohort"
+        ],
+        "human_title": [],
+        "method": [
+          "antimicrobial resistance",
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "leaves"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "ec01022b61f59466",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.22.773378": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "小鼠可卡因成瘾遗传学研究，属人类疾病动物模型",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "human",
+          "mice",
+          "mouse"
+        ],
+        "human_title": [
+          "mice"
+        ],
+        "method": [
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "food"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "2af97de29617142e",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.17.774737": {
+      "category": "non_medical",
+      "confidence": 0.8,
+      "reason": "昆虫内共生菌Wolbachia基因组回收，属昆虫/生态研究，未提出通用新工具",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "long-read assembly"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "2a93376bbb07ef24",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.15.774300": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "山羊寄生虫Haemonchus contortus苯并咪唑耐药选择，属兽医畜牧",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "2e8faef4fbdba673",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.21.26371146": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "早产儿肠道微生物组与益生菌临床结局研究，属人体临床微生态",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "faecal",
+          "gut microb\\w*",
+          "infant",
+          "infants",
+          "maternal",
+          "preterm"
+        ],
+        "human_title": [
+          "gut microb\\w*",
+          "infant",
+          "preterm"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "dc4d609913af307a",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.22.26371269": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "围绝经期女性随机对照试验及肠道阴道微生物组，属人体临床研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "participants",
+          "patient",
+          "stool",
+          "vaginal microb\\w*"
+        ],
+        "human_title": [
+          "clinical",
+          "vaginal microb\\w*"
+        ],
+        "method": [
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "37bdb6381daa300f",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42815826": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "工程益生菌治疗苯丙酮尿症，含小鼠体内实验，属人类疾病治疗研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "serum"
+        ],
+        "human_title": [],
+        "method": [
+          "platform"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "f6ef4212fe38a476",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43234961": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "抗生素作用机制与耐药研究，涉及人类病原体艰难梭菌",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clostridioides difficile",
+          "human"
+        ],
+        "human_title": [],
+        "method": [
+          "antimicrobial resistance"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "16d35ca3c731a6a4",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43234913": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "ALS患者肠道菌群移植与疾病进展，人体队列与疾病模型",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "faecal",
+          "faecal microbiota transplant",
+          "gut microb\\w*",
+          "mice",
+          "mouse",
+          "patients",
+          "serum"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "517df5897729e220",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43233964": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "MASLD机制研究，含轮班工人与志愿者人体数据",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*",
+          "masld",
+          "mice"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "de8084e2f25af143",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.21.760623": {
+      "category": "non_medical",
+      "confidence": 0.7,
+      "reason": "草甘膦敏感性体外与基因组关联分析，非人类医学或新方法贡献",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "human"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "plants"
+        ],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "f6ff098a14c1111c",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.21.775965": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "苹果蠹蛾滞育终止的基因组研究，属昆虫生态",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "66c906699897c607",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.09.07.749831": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "日本人群肠道菌群分型与宿主临床指标关联，人体队列研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adults",
+          "clinical",
+          "cohort",
+          "fecal",
+          "gut microb\\w*",
+          "participants"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "8d00eb7d034f6df9",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.10.09.758022": {
+      "category": "medical",
+      "confidence": 0.75,
+      "reason": "小鼠肠道菌群对萘暴露的代谢响应，属人体微生态相关动物模型",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*",
+          "mice"
+        ],
+        "human_title": [],
+        "method": [
+          "annotation"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "757674c25ec317d6",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.22.776276": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "抗铜绿假单胞菌毒力研究，含临床耐药分离株与感染模型",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical"
+        ],
+        "human_title": [],
+        "method": [
+          "antimicrobial resistance"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "3c417786a1b9b610",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.21.775865": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "呋喃妥因耐药进化研究，模拟尿液环境，临床耐药相关",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "urine"
+        ],
+        "human_title": [],
+        "method": [
+          "antibiotic resistance"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environment"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "60dfabc13f9fcd72",
+      "classified_at": "2026-12-25",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
     }
   },
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
 }

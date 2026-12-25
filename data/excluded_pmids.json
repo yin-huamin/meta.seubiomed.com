@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": {
     "pmid:24926861": {
       "uid": "pmid:24926861",
@@ -19895,6 +19895,90 @@
       "method": "rule",
       "date": "2026-12-23",
       "source": "europepmc"
+    },
+    "doi:10.64898/2026.12.15.774300": {
+      "uid": "doi:10.64898/2026.12.15.774300",
+      "pmid": "",
+      "doi": "10.64898/2026.12.15.774300",
+      "title": "Subtherapeutic fenbendazole treatment rapidly selects for the F200Y variant of the isotype-1 beta-tubulin gene in Haemonchus contortus",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-23",
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "山羊寄生虫Haemonchus contortus苯并咪唑耐药选择，属兽医畜牧",
+      "method": "llm",
+      "date": "2026-12-25",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.17.774737": {
+      "uid": "doi:10.64898/2026.12.17.774737",
+      "pmid": "",
+      "doi": "10.64898/2026.12.17.774737",
+      "title": "Complete Wolbachia genome recovery from whole insects by enrichment-mode adaptive sampling",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-23",
+      "category": "non_medical",
+      "confidence": 0.8,
+      "reason": "昆虫内共生菌Wolbachia基因组回收，属昆虫/生态研究，未提出通用新工具",
+      "method": "llm",
+      "date": "2026-12-25",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.21.760623": {
+      "uid": "doi:10.64898/2026.12.21.760623",
+      "pmid": "",
+      "doi": "10.64898/2026.12.21.760623",
+      "title": "Does the 5-enolpyruvylshikimate-3-phosphate synthase class correlate with bacterial sensitivity to glyphosate formulation in vitro, or are other mechanisms involved?",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-23",
+      "category": "non_medical",
+      "confidence": 0.7,
+      "reason": "草甘膦敏感性体外与基因组关联分析，非人类医学或新方法贡献",
+      "method": "llm",
+      "date": "2026-12-25",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.21.775964": {
+      "uid": "doi:10.64898/2026.12.21.775964",
+      "pmid": "",
+      "doi": "10.64898/2026.12.21.775964",
+      "title": "Rewiring transcription-regulatory sequence circuits constrains fitness recovery in a CPER-rescued infectious bronchitis virus",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-23",
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "禽类传染性支气管炎病毒反向遗传学研究，属兽医病毒学",
+      "method": "llm",
+      "date": "2026-12-25",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.21.775965": {
+      "uid": "doi:10.64898/2026.12.21.775965",
+      "pmid": "",
+      "doi": "10.64898/2026.12.21.775965",
+      "title": "Genomic regions associated with diapause termination timing are enriched on the Z chromosome in Cydia pomonella",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-23",
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "苹果蠹蛾滞育终止的基因组研究，属昆虫生态",
+      "method": "llm",
+      "date": "2026-12-25",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.22.26371172": {
+      "uid": "doi:10.64898/2026.12.22.26371172",
+      "pmid": "",
+      "doi": "10.64898/2026.12.22.26371172",
+      "title": "Maximizing viral abundance for enhanced sequencing performance: A hybridization capture-based sequencing workflow in wastewater",
+      "journal": "medRxiv",
+      "pub_date": "2026-12-23",
+      "category": "non_medical",
+      "confidence": 0.6,
+      "reason": "污水病毒监测流程优化，属环境监测应用，未提出通用新工具或算法",
+      "method": "llm",
+      "date": "2026-12-25",
+      "source": "medrxiv"
     }
   }
 }

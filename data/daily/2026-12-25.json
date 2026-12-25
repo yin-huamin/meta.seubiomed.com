@@ -1,0 +1,709 @@
+[
+  {
+    "uid": "pmid:42815826",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42815826/",
+    "pmid": "42815826",
+    "title": "Engineered Escherichia coli Nissle with an inducible phenylalanine degrading cassette and a multi-input kill switch.",
+    "doi": "10.1016/j.nbt.2026.09.007",
+    "journal": "New biotechnology",
+    "issn": "1876-4347",
+    "journal_issn": "1876-4347",
+    "pub_date": "2026-12-25",
+    "authors": "Evbuomwan Esse M; Khanna Sakshi; Xi Chenggang; Rottinghaus Austin G; Ferreiro Aura et al.",
+    "abstract": "Engineered probiotics provide new avenues for disease management through diagnostic sensing, delivery of bioactive molecules, and modulation of host-microbiome interactions. However, successful clinical translation requires rational safeguards preventing unintended environmental release. We report an integrated phenylalanine (Phe) sensor and CRISPR-based kill-switch biocontainment system for phenylketonuria (PKU) management. We engineered KSPAL, a strain of Escherichia coli Nissle (EcN) 1917, to sense gut Phe levels and responsively express phenylalanine ammonia lyase (PAL). The kill switch triggers bacterial death below 33°C or upon anhydrotetracycline (aTc) administration, ensuring post-excretion clearance. In vitro, KSPAL demonstrated dose-dependent degradation, achieving more than 60-fold Phe reduction following a 1000 µmol/L Phe spike, and bacterial death upon aTc or temperature induction. In vivo, KSPAL treatment reduced serum Phe by threefold 2-hours post Phe bolus, and KSPAL death 24-hours post aTc induction. This work presents a tunable therapeutic platform for PKU disease management via engineered probiotics.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "实验型",
+    "mesh_terms": [
+      "Phenylalanine",
+      "Escherichia coli",
+      "Phenylalanine Ammonia-Lyase",
+      "Probiotics",
+      "Genetic Engineering",
+      "Animals",
+      "Phenylketonurias"
+    ],
+    "keywords": [
+      "Biocontainment",
+      "Escherichia coli Nissle",
+      "Kill switch",
+      "Phenylalanine sensor",
+      "Phenylketonuria",
+      "Probiotic"
+    ],
+    "summary_zh": "构建大肠杆菌Nissle苯丙氨酸降解与杀灭开关系统，体外苯丙氨酸降解超60倍，体内血清苯丙氨酸降三倍并可清除。",
+    "innovation": "整合苯丙氨酸感应表达苯丙氨酸解氨酶与CRISPR杀灭开关于大肠杆菌Nissle 1917 | 杀灭开关可由低于33°C或脱水四环素诱导，保障排泄后清除 | 构建用于苯丙酮尿症管理的可调控工程益生菌治疗平台",
+    "limitation": "未描述",
+    "study_object": "宿主肠道 + 工程化大肠杆菌Nissle 1917菌株 + 体外及体内功能验证",
+    "disease": "苯丙酮尿症（PKU）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "fetch_date": "2026-12-25"
+  },
+  {
+    "uid": "pmid:43234961",
+    "source": "europepmc",
+    "pmid": "43234961",
+    "doi": "10.1038/s41586-026-11429-z",
+    "title": "Bottromycin inhibits translation by trapping EF-Tu-Gly-tRNA on the ribosome",
+    "journal": "Nature",
+    "issn": "0028-0836",
+    "journal_issn": "0028-0836",
+    "pub_date": "2026-12-23",
+    "authors": "Travin DY; Basu RS; Paranjpe MN; Kilgore PB; Neil BH et al.",
+    "abstract": "The development of antibiotics with new mechanisms of action is essential to combat the growing threat of antimicrobial resistance<sup>1</sup>. Bottromycins, ribosomally synthesized and post-translationally modified peptides<sup>2,3</sup>, are highly active against Gram-positive bacteria<sup>4-7</sup>, yet their mechanism of action has remained unclear. Here we reveal a fundamentally distinct mechanism of translation inhibition. Using biochemical, microbiological, genetic and structural approaches, we show that bottromycin A2 (BOT) selectively traps elongation factor Tu (EF-Tu) on the ribosome in a complex with Gly-tRNA. BOT binds at the interface between EF-Tu and the CCA end of Gly-tRNA, stabilizing the ternary complex with EF-Tu and GDP in a pre-accommodated A/T state and selectively arresting translation at glycine codons. This mode of action differs from that of other EF-Tu-targeting antibiotics, which act independently of tRNA identity. It also differs from previously characterized context-specific translation inhibitors, as BOT achieves sequence selectivity without directly interacting with the ribosome. Point mutations in EF-Tu confer resistance, confirming EF-Tu as the primary cellular target of BOT. We further identify the human pathogen Clostridioides difficile as a highly BOT-susceptible species, expanding the antibacterial spectrum of this mechanistically unique antibiotic.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "实验型",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "揭示bottromycin A2将EF-Tu-Gly-tRNA捕获于核糖体抑制翻译，确认EF-Tu靶点及艰难梭菌易感。",
+    "innovation": "揭示bottromycin A2选择性将EF-Tu与Gly-tRNA捕获在核糖体A/T状态并阻断甘氨酸密码子翻译 | 其序列选择性不依赖直接结合核糖体，区别于其他EF-Tu靶向抗生素 | 确认EF-Tu为靶点并发现艰难梭菌高度易感",
+    "limitation": "未描述",
+    "study_object": "革兰氏阳性菌与人类病原体艰难梭菌；生化、微生物学、遗传学及结构分析",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43234961/",
+    "topic_hits": [
+      "antimicrobial resistance"
+    ]
+  },
+  {
+    "uid": "pmid:43234913",
+    "source": "europepmc",
+    "pmid": "43234913",
+    "doi": "10.1038/s41564-026-02561-7",
+    "title": "The gut microbiome modulates the progression of amyotrophic lateral sclerosis",
+    "journal": "Nature microbiology",
+    "issn": "2058-5276",
+    "journal_issn": "2058-5276",
+    "pub_date": "2026-12-23",
+    "authors": "Panzetta ME; Mueller KD; Arnold JW; Perry R; Liu Y et al.",
+    "abstract": "Amyotrophic lateral sclerosis (ALS) is a devastating neurodegenerative disease that can progress at varying rates between and within patients. However, the factors that influence progression rates remain largely unknown. Here we report distinct microbiome and metabolomic signatures associated with ALS progression. Rapid progression rates were transferable to a genetic mouse model of ALS following a faecal microbiota transplant from patients with accelerated disease. Focusing on microbial and metabolic markers shared by faecal microbiota transplant donors and mouse recipients, we identified Phocaeicola vulgatus as a microbial biomarker of slow progression. We found strain-level differences in P. vulgatus among patients with ALS and isolated a strain that delayed the onset and reduced the severity of motor dysfunction in mice, partially recapitulating the serum metabolic profiles of slow progressors. These findings link the gut microbiota to ALS progression and provide a potential therapeutic route using P. vulgatus strains and associated metabolites.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "实验型",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "研究揭示肠道微生物组与ALS进展相关，粪菌移植可转移快速进展表型，并鉴定P. vulgatus菌株可延缓小鼠发病。",
+    "innovation": "揭示与ALS进展相关的微生物组和代谢组特征 | 通过粪菌移植将快速进展表型转移至遗传性ALS小鼠模型 | 鉴定Phocaeicola vulgatus为慢进展微生物标志物并分离出可延缓小鼠发病的菌株",
+    "limitation": "未描述",
+    "study_object": "人类ALS患者粪便样本及遗传性ALS小鼠模型；微生物组与代谢组分析、粪菌移植",
+    "disease": "肌萎缩侧索硬化（ALS）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43234913/",
+    "topic_hits": [
+      "microbiom\\w*",
+      "microbiota",
+      "strain-level"
+    ]
+  },
+  {
+    "uid": "pmid:43233964",
+    "source": "europepmc",
+    "pmid": "43233964",
+    "doi": "10.1016/j.chom.2026.11.015",
+    "title": "Circadian disruption drives metabolic dysfunction-associated steatotic liver disease through a gut microbiota-bile acid-incretin axis",
+    "journal": "Cell host & microbe",
+    "issn": "1931-3128",
+    "journal_issn": "1931-3128",
+    "pub_date": "2026-12-23",
+    "authors": "Zheng D; Fang Z; Gao X; Cheng C; Wang X et al.",
+    "abstract": "Circadian disruption is increasingly linked to metabolic dysfunction-associated steatotic liver disease (MASLD), yet the underlying mechanisms remain unclear. Here, we identify the gut microbiota as a causal mediator of circadian disruption-induced MASLD. Mechanistically, circadian disruption promotes Lepagella muris expansion, leading to bile salt hydrolase (BSH)-mediated depletion of the bile acid tauroursodeoxycholic acid (TUDCA). TUDCA competitively binds fatty acid-binding protein 5 (FABP5) in enteroendocrine cells. Its loss enables FABP5 to excessively sequester fatty acids, attenuating free fatty acid receptor-dependent secretion of the incretin hormones glucose-dependent insulinotropic polypeptide (GIP) and glucagon-like peptide-1 (GLP-1). This dampened secretion triggers excessive intestinal lipid absorption, thereby driving hepatic steatosis. These microbial and metabolic signatures are recapitulated in rotating-shift workers and acute jet-lagged volunteers. Targeting this axis via BSH inhibition, TUDCA supplementation, or enhancement of incretin signaling ameliorates circadian disruption-induced MASLD in mice. These findings unveil a microbiota-metabolite-hormone axis linking circadian disruption to MASLD and highlight microbiome-informed strategies for disease prevention and treatment.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "GIP",
+      "Incretin",
+      "Gut Microbiota",
+      "Glp-1",
+      "Circadian Disruption",
+      "Fabp5",
+      "Tudca",
+      "Bile Salt Hydrolase",
+      "Masld",
+      "Lepagella Muris"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "研究揭示昼夜节律紊乱经肠道菌群-胆汁酸-肠促胰岛素轴驱动MASLD，并在小鼠和人群中验证。",
+    "innovation": "明确肠道菌群是昼夜节律紊乱诱导MASLD的因果介导者 | 揭示Lepagella muris-BSH-TUDCA-FABP5-GIP/GLP-1轴驱动肝脂肪变性 | 提出抑制BSH、补充TUDCA或增强肠促胰岛素信号等干预策略",
+    "limitation": "治疗干预验证仅在小鼠中完成，人类仅复现微生物和代谢特征",
+    "study_object": "昼夜节律紊乱宿主 + 肠道菌群、胆汁酸及肠内分泌细胞样本 + 小鼠机制实验与轮班工作者/急性时差志愿者验证",
+    "disease": "代谢功能障碍相关脂肪性肝病（MASLD）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233964/",
+    "topic_hits": [
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.09.07.749831",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.09.07.749831",
+    "title": "Co-abundant microbial guilds define five gut microbiome types across two Japanese cohorts: associations with microbial metabolism and host physiology",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-24",
+    "authors": "NAKAYAMA; J.; Yoden; M.; Uchikawa; A.; Tanaka; M.; Tamura et al.",
+    "abstract": "Efforts have been made to characterize gut microbiome structure in relation to host health. However, gut microbiome functionality emerges not only from individual microbial taxa but also from their ecological organization into guilds sharing ecological niches. We developed a framework based on microbial co-abundance groups (CAGs) to define gut microbiome types (GMTs) shared between two independent cohorts of Japanese adults. Using paired fecal samples collected one month apart from 116 participants in a discovery cohort, we identified 23 CAGs based on co-abundance relationships among 16S rRNA amplicon sequence variants (ASVs). CAG abundance profiles of individual samples defined five GMTs (MT-1 to MT-5) with distinct alpha diversity, short-chain fatty acid (SCFA) and bile acid (BA) profiles. GMTs exhibited persistence and plasticity, with two-thirds of participants retaining the same GMT over one month. Application of the CAG framework to an independent validation cohort (n=404) reproduced the five GMTs with their major microbial compositional and metabolic features, revealing significant associations with host clinical status. Notably, MT-2 exhibited dysbiosis-like features, including reduced microbial diversity, lower Faecalibacterium abundance, reduced fecal butyrate concentrations, and enrichment of inflammation-associated taxa, and was associated with higher alcohol consumption and abnormal {gamma}-glutamyl transferase ({gamma}-GTP) elevations (OR = 2.57). In contrast, MT-1, dominated by CAG1 enriched in butyrate-producing genera, was negatively associated with abnormal {gamma}-GTP elevations (OR = 0.54; both nominal P < 0.05). Our CAG-based GMT approach provides a framework transferable across cohorts, capturing the ecological organization of the gut microbiome associated with microbial metabolic and host physiological signatures.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "基于共丰度组框架在两个日本成人队列中定义5种肠道菌群类型，并揭示其与菌群代谢及宿主γ-GTP等生理特征的关联。",
+    "innovation": "提出基于微生物共丰度组（CAG）定义肠道菌群类型（GMT）的框架，可在独立验证队列中重现 | 鉴定出5种具不同多样性、短链脂肪酸与胆汁酸谱的GMT，并揭示其与γ-GTP等宿主临床指标的关联 | 发现GMT在一个月内兼具稳定性与可塑性（约三分之二参与者维持同一GMT）",
+    "limitation": "仅纳入两个日本成人队列，向外群体外推需进一步验证 | 纵向样本间隔仅一个月",
+    "study_object": "日本成人宿主 / 粪便样本 / 16S rRNA扩增子测序（ASV）及短链脂肪酸与胆汁酸代谢谱",
+    "disease": "无（涉及γ-GTP异常升高、饮酒量较高等宿主临床表型）",
+    "sample_size": "发现队列116名参与者（间隔一个月配对粪便样本），验证队列n=404",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.09.07.749831",
+    "topic_hits": [
+      "16s rrna",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.10.09.758022",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.10.09.758022",
+    "title": "Naphthalene exposure mobilizes aromatic-hydrocarbon catabolic enzyme homologs in distal gut commensals",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-24",
+    "authors": "Nwike; C. P.; Shittu; O. P.; Andrews; M. E.; Roos; E. C.; Relangi et al.",
+    "abstract": "Polycyclic aromatic hydrocarbon (PAH) toxicology has focused largely on host bioactivation to reactive intermediates. Yet ingested PAHs and metabolites excreted in bile also encounter the gut microbiota. Although aromatic hydrocarbon catabolism is well characterized in environmental bacteria, we still know little about which gut commensals express related proteins in vivo or how this repertoire varies along the intestine. Here, we combined 16S rRNA gene profiling, global metaproteomics, hydrocarbon-focused protein annotation, and chemoproteomics to compare the small and large intestines of mice after oral naphthalene exposure. In the large intestine, exposure accounted for 48.4% of metaproteomic variation and 7.9% of variation in community composition. We identified 2,386 differentially abundant proteins in the large intestine and 994 in the small intestine. Among distal proteins matching hydrocarbon markers, 172 were more abundant after exposure and 36 were more abundant in controls, a 4.8-fold difference. These included homologs of NahE, a bacterial naphthalene pathway enzyme, and proteins associated with phenylacetate, {beta}-ketoadipate, and catechol metabolism. Small-intestinal aromatic marker counts doubled despite a decline in overall hydrocarbon marker counts. Many distal markers mapped to Lachnospiraceae, with an uncultured Acetatifactor lineage contributing the largest repertoire. A naphthalene-based probe enriched 171 small-intestinal and 67 large-intestinal proteins undetected by global metaproteomics. Together, these findings identify a metabolic machinery of aromatic enzyme homologs that responds most strongly to naphthalene in the large intestine. Its distribution across commensals was poorly reflected in their relative abundance, indicating that variation in microbial metabolic specialties influences the intestinal fate of ingested PAHs.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "结合多组学与化学蛋白质组学比较萘暴露小鼠小肠和大肠，发现大肠芳香烃降解酶同源蛋白响应最强且与菌群丰度不一致。",
+    "innovation": "整合16S rRNA基因分析、全局宏蛋白质组学、烃类蛋白注释与化学蛋白质组学比较小肠和大肠 | 鉴定出以NahE同源蛋白及苯乙酸、β-酮己二酸和儿茶酚代谢相关蛋白为主的萘响应酶谱 | 萘探针富集到全局宏蛋白质组未检出的蛋白，并发现未培养Acetatifactor谱系贡献最大同源酶库",
+    "limitation": "未描述",
+    "study_object": "小鼠小肠和大肠样本 + 16S rRNA基因测序、全局宏蛋白质组学与化学蛋白质组学",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.10.09.758022",
+    "topic_hits": [
+      "16s rrna",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.22.776276",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.22.776276",
+    "title": "Ascorbic Acid Attenuates Virulence and Improves Host Survival during Pseudomonas aeruginosa Infection: In Vitro, In Silico, and In Vivo Evidence",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-23",
+    "authors": "Rossano Bringas; V. M.; Ramirez Villalva; A.; Garcia-Contreras; R.; Palacios Rodriguez; A. P.; Hu Oxte et al.",
+    "abstract": "The rise of antimicrobial resistance in Pseudomonas aeruginosa highlights the critical need for novel therapeutic strategies targeting virulence rather than bacterial viability. This study evaluated the anti-quorum sensing (QS) activity, mechanism, and safety profile of ascorbic acid against six P. aeruginosa strains, including multidrug- and extensively drug-resistant clinical isolates. Broth microdilution assays revealed a minimum inhibitory concentration of 1000 ug/mL across all strains. Sub-inhibitory concentrations (250 to 750 ug/mL) demonstrated a concentration-dependent reduction in key QS-regulated virulence factors, inhibiting pyocyanin by up to 99.72%, elastase by 95.52%, and alginate production by 81.73%. Molecular docking simulations targeting LasR, PqsR, and RhlR transcriptional receptors supported these findings, predicting favorable binding affinities (-5.3 to -5.8 kcal/mol) through key hydrogen-bonding interactions with active site residues, such as Ser129, Gln194, and Ser135. In vitro toxicity assays established high host cell compatibility, maintaining cell viability above 94.95% and hemolysis below 3.99% across therapeutic ranges. Furthermore, in silico ADMET modeling confirmed an advantageous safety and pharmacokinetic profile without drug-drug interaction liabilities. In vivo efficacy evaluated in the Tenebrio molitor infection model demonstrated that ascorbic acid significantly enhanced host survival up to 70% against highly virulent (Pa14) and resistant (PaBro) strains without exhibiting systemic toxicity at 1000 ug/mL. Overall, these findings demonstrate that ascorbic acid acts as a potent, non-toxic anti-virulence agent capable of attenuating P. aeruginosa pathogenicity, supporting its potential as a promising adjunctive therapeutic against recalcitrant infections.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "评估抗坏血酸对铜绿假单胞菌群体感应及毒力的抑制作用与安全性，并在蜡螟感染模型中验证其提高宿主存活的效果。",
+    "innovation": "揭示抗坏血酸在亚抑菌浓度下可浓度依赖性降低铜绿假单胞菌群体感应调控的毒力因子 | 结合分子对接和ADMET预测提示其靶向LasR/PqsR/RhlR并具良好安全性 | 在蜡螟感染模型中证实其提高高毒力及耐药菌株感染后的宿主存活率",
+    "limitation": "体内证据仅来自蜡螟感染模型，未涉及哺乳动物或临床验证",
+    "study_object": "铜绿假单胞菌（6株，含多重和广泛耐药临床分离株）及宿主细胞/蜡螟感染模型 + 体外毒力与毒性实验、分子对接、ADMET及体内感染模型",
+    "disease": "铜绿假单胞菌感染",
+    "sample_size": "6株铜绿假单胞菌",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.22.776276",
+    "topic_hits": [
+      "antimicrobial resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.21.775865",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.21.775865",
+    "title": "Physiological Conditions Evolve Fitter Nitrofurantoin Resistance",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-23",
+    "authors": "Singh; P.; Boubia; M.; Findlay; B.",
+    "abstract": "Antibiotic resistance is an urgent, global health threat, yet our understanding of how resistance evolves is largely based on studies performed in standardized, nutrient-rich laboratory media that do not accurately represent the environments encountered by bacterial pathogens. To determine how physiologically-relevant genotype-environment interactions influence bacterial adaptation we investigated the evolution of nitrofurantoin resistance in both cation-adjusted Mueller-Hinton broth (CA-MHB) and artificial urine media (AUM). Over the course of 80 evolution experiments we found that the collateral sensitivity profile of nitrofurantoin-resistant strains varied markedly by evolution environment (n=16), with AUM leading to higher levels of cross-resistance to levofloxacin and trimethoprim and reduced fitness penalties. Representative populations (CA-MHB, n = 4; AUM, n = 7) underwent whole-genome sequencing, revealing recurrent mutations in the nitroreductase genes nfsA and nfsB across both media, consistent with reduced nitrofurantoin activation as a shared resistance mechanism, while mutations affecting the multidrug efflux regulator emrR were enriched in AUM-evolved populations. Together, these findings demonstrate that physiologically relevant environments fundamentally alter the phenotypic and genetic pathways of antibiotic resistance evolution. Incorporating host-relevant growth conditions into experimental evolution studies may improve predictions of clinically relevant resistance emergence and inform more effective antimicrobial treatment strategies.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "比较标准培养基与人工尿液中硝基呋喃妥因耐药进化，发现环境改变交叉耐药及突变路径。",
+    "innovation": "在人工尿液与标准培养基中平行开展80个硝基呋喃妥因耐药进化实验 | 揭示生理相关环境改变交叉耐药谱、适应度代价及耐药突变路径 | 发现emrR突变在人工尿液进化群体中富集",
+    "limitation": "未描述",
+    "study_object": "细菌；CA-MHB培养基与人工尿液培养基；实验进化与全基因组测序",
+    "disease": "无",
+    "sample_size": "80个进化实验； collateral sensitivity分析n=16；全基因组测序CA-MHB n=4、AUM n=7",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.21.775865",
+    "topic_hits": [
+      "antibiotic resistance",
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.23.776137",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.23.776137",
+    "title": "A mucin-only hydrogel platform with tuneable macroporosity to model microbial interactions with mucus",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-23",
+    "authors": "Sieders; M.; Popowski; J.; Pryshchepova; T. A.; Ehlers; A. W.; Jalaal et al.",
+    "abstract": "Mucus is a structurally heterogeneous interface between host tissues and the external environment, yet commonly used in vitro models often rely on synthetic polymers that introduce interactions absent from native mucus. Here, we develop a mucin-only hydrogel from methacrylated porcine gastric mucin (MucMA), photo-crosslinked into bulk gels and beads with tuneable mechanical properties. Polyethylene glycol induced aqueous two-phase separation during gelation yields macroporous beads, termed 4MBER, with interconnected voids and adjustable spacing between mucin-rich fibrils. Across a panel of gut-associated bacteria, interaction with MucMA are species-dependent, differing in surface association, spatial distribution and cell morphology, and 4MBER beads support deeper colonisation by Akkermansia muciniphila and higher recoverable bacterial counts than standard MucMA beads. Embedded fluorescent microspheres provide a quantitative readout of network compromise, allowing mucolytic activity to be assessed with cell-free extracts and live cultures. During anaerobic faecal fermentation, MucMA beads develop a microbial community distinct from that of the surrounding liquid, with the scaffold progressively fragmenting through extended fermentation. Together, these findings establish a tuneable mucin-only material for investigating microbial interactions with mucus-like interfaces, from monocultures to complex communities.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发可调大孔隙的纯黏蛋白水凝胶模型，用于研究肠道菌与黏液界面互作，并验证其定植与降解读出。",
+    "innovation": "仅用甲基丙烯酰化猪胃黏蛋白构建可调力学性能的光交联水凝胶及微珠 | 利用PEG诱导水相两相分离制备互通大孔4MBER微珠并调节黏蛋白纤维间距 | 嵌入荧光微球定量评估网络破坏，用于检测无细胞提取物和活菌的黏液降解活性",
+    "limitation": "未描述",
+    "study_object": "肠道菌与黏液界面 + 猪胃黏蛋白水凝胶及粪便发酵样本 + 光交联水凝胶/荧光微球/厌氧发酵",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.23.776137",
+    "topic_hits": [
+      "microbial community"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.08.13.744473",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.08.13.744473",
+    "title": "A platform for automated training of mammalian cell physiology",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-23",
+    "authors": "Erickson; P.; Hazel; D.; Martinez; R.; Shcherbina; K.; Marquez et al.",
+    "abstract": "Controlling cell physiology is difficult, not only because of cells' complexity, but also their capacity for real-time adaptation to interventions, leading to challenges such as drug resistance and transgene silencing. Accumulating evidence suggests that this adaptivity resembles classical forms of learning defined in behavioral science. However, a lack of appropriate platforms has led to gaps in our understanding of cells' capacity for adaptive problem-solving in physiological and transcriptional space. Here, we present a device, the Cell Trainer, capable of performing a wide variety of automated training experiments on non-neural mammalian cells, using timed drug pulses as the stimulus, and a mobile fluorescence microscope to capture images of responses, across replicate cultures. The Cell Trainer can operate in either an open-loop (feedforward) or closed-loop (feedback-controlled) mode, and our image analysis pipeline can report the behaviors of individual cells throughout each experiment and quantify population heterogeneity. We showcase the ability of the Cell Trainer to execute experimental protocols and perform single-cell analyses in both modes. We first demonstrate with a feedforward experiment in which myoblasts are repeatedly pulsed with dimethyl sulfoxide (DMSO) and their discrete calcium responses are analyzed, revealing sensitization-like dynamics. Next, we demonstrate a feedback control scheme wherein the fluorescence of a pH/voltage reporter in kidney cells is maintained below a threshold level with controlled pulses of acid. To accelerate research in the field of cell training, learning, and memory, we are openly sharing the Cell Trainer schematics and software with the research community. This platform provides a flexible tool for studying how cellular physiological states can be shaped by patterned stimulation and feedback control through approaches that work with the native adaptive competencies of cells.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "软件与算法",
+    "keywords": [
+      "bioengineering"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研发Cell Trainer自动化平台，以定时药物脉冲和闭环反馈训练哺乳动物细胞，并实现单细胞响应与群体异质性分析。",
+    "innovation": "可进行开环（前馈）或闭环（反馈控制）自动细胞训练 | 结合移动荧光显微镜与图像分析，报告单细胞行为并量化群体异质性 | 公开平台硬件示意图和软件以促进细胞训练、学习与记忆研究",
+    "limitation": "仅在非神经哺乳动物细胞及特定刺激与报告系统中演示，尚未验证更广泛细胞类型和训练范式",
+    "study_object": "体外非神经哺乳动物细胞（成肌细胞与肾细胞） + 细胞培养样本 + 自动化药物脉冲与荧光显微成像/图像分析",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.08.13.744473",
+    "topic_hits": [
+      "drug resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.04.28.721069",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.04.28.721069",
+    "title": "Species-specific transformer models of bacterial gene order and content for genomic surveillance tasks",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-24",
+    "authors": "Horsfield; S. T.; Masoni; A.; Wiatrak; M.; McInerney; J. O.; Galardini et al.",
+    "abstract": "Transformer models enable functionally meaningful representation of complex biological data, such as nucleotide or protein sequences. Existing foundation transformer models are trained on large multi-domain corpuses of unlabelled DNA or protein data, showing unmatched task generalisation. However, these foundation models are often outperformed on domain-specific tasks by models trained on taxonomically constrained data, such as prokaryote gene annotation. By extension, species-specific transformer models hold promise for targeted analyses, given sufficient training data are available. Epidemiological analysis of bacterial pathogens exemplifies the use case of species-specific transformers, due to the wealth of genome data available, coupled with pathogen-specific analyses carried out during routine and outbreak surveillance. Here, we trained a transformer model, PanBART, on the gene content and gene order of two important and biologically distinct bacterial pathogens, Escherichia coli and Streptococcus pneumoniae, benchmarking against state-of-the-art approaches for genomic epidemiology. We show PanBART learns representations of population structure in an unsupervised manner, and can be used to accurately assign genomes to biologically meaningful sequence clusters. PanBART is also able to identify emergent lineages, differentiating them from pre-existing lineages, and can accurately predict genomes likely to uptake genes involved in antibiotic resistance before a transfer event has occurred. Finally, PanBART can be used to conduct co-selection analysis to identify pairs of genes likely to be evolving together. Our work demonstrates that species-specific transformer models can be employed in many critical public health scenarios. We lay the groundwork for wider application of such models in epidemiological analysis, and provide scenarios where such models excel.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "软件与算法",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "训练物种特异性PanBART模型分析大肠杆菌和肺炎链球菌基因内容与顺序，实现种群结构、谱系和耐药基因获取预测。",
+    "innovation": "基于基因内容与基因顺序构建物种特异性PanBART模型 | 无监督学习种群结构并准确分配序列簇 | 识别新发谱系、预测抗生素耐药基因获取及共选择分析",
+    "limitation": "未描述",
+    "study_object": "细菌病原体（大肠杆菌、肺炎链球菌）基因组 + 基因内容与基因顺序 + Transformer模型",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.04.28.721069",
+    "topic_hits": [
+      "antibiotic resistance",
+      "genomic epidemiology"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.19.775439",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.19.775439",
+    "title": "AMRsift: which antimicrobial resistance associations survive adjustment, and which adjustments were never made",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-23",
+    "authors": "Thakur; A.; Kulharia; M.",
+    "abstract": "Background. An association between a genomic feature and antimicrobial susceptibility can lose statistical support after adjustment. A list of significant results cannot tell readers whether the estimate changed direction, became less precise, or could no longer be estimated, nor whether the covariates named in the methods actually entered the fitted model. AMRsift links each association to its model history so that these outcomes can be distinguished. Results. The R package compares successive logistic models and records, for every test at every step, the covariates used, effect estimates, standard errors, adjusted P values and fit diagnostics. We examined results from 11 Staphylococcus aureus cohorts comprising 314 feature-drug tests. Of 170 tests significant at baseline, 63 (37.1%) remained significant in the same direction, 104 (61.2%) had an estimable but nonsignificant final result and three (1.8%) lacked a usable final estimate; a further 23 tests met the final threshold without meeting the baseline threshold, so the ratio of endpoint totals (50.6%) overstated persistence by 13.5 percentage points. Every estimate carries a record of the model that produced it, including whether each requested adjustment domain contributed a column to the fitted model. Auditing a single organism-agnostic set of determinant patterns against six organisms showed two ways such a set fails: it matched no staphylococcal determinant at all, and elsewhere it counted chromosomal determinants as acquired, 16 of 21 matches in Acinetobacter baumannii and 16 of 19 in Pseudomonas aeruginosa. AMRsift therefore takes the determinant groups as an argument, with a curated catalogue of 69 patterns in 24 classes, organism presets, and a check that reports what each group would count before any model is fitted. On a synthetic cohort in which the association is generated entirely by lineage, modelling lineage removes the association (q = 1.00), whereas omitting the lineage term leaves it intact (q = 3.6 * 10e-9). Conclusions. AMRsift lets investigators trace changes in statistical support to individual model records and check which adjustments were actually applied. The worked example illustrates why the number of significant results at the final step cannot by itself measure persistence of baseline findings, and the determinant audit shows why an adjustment set should be verified against the organism's own determinants before it is reported.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "软件与算法",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发R包AMRsift追踪耐药关联模型调整过程，发现基线显著结果仅37.1%保持显著，并示范调整集需按菌种核对。",
+    "innovation": "逐检验、逐步骤记录模型历史（协变量、效应估计、标准误、校正P值与拟合诊断），区分方向改变、不显著或无法估计 | 将决定簇分组作为参数，提供69个模式、24个类别、菌种预设及建模前核对 | 用合成队列展示谱系调整可消除完全由谱系产生的关联",
+    "limitation": "未描述",
+    "study_object": "金黄色葡萄球菌11个队列的基因组特征-抗菌药物敏感性关联数据（314项特征-药物测试）；样本类型与技术类型未描述",
+    "disease": "无",
+    "sample_size": "11个队列（314项特征-药物测试）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.19.775439",
+    "topic_hits": [
+      "antimicrobial resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.22.773378",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.22.773378",
+    "title": "Genetic variation in response to changes in reward value of cocaine in mice",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-23",
+    "authors": "Wilcox; T. D.; Datta; U.; Fisher; H.; Gagnon; L. H.; Auth et al.",
+    "abstract": "Rationale: The progression from initial cocaine intake to cocaine use disorder in people involves multiple behavioral processes that vary among individuals in a heritable manner. Mouse genetic studies can reveal the relations among heritable traits and their genetic architecture as a means of evaluating the biological influences on substance use disorders. Here we examine the genetics of cost-related decision making in drug self-administration. Objectives: We characterized strain-level variation in cocaine-versus-food choice and persistence of cocaine seeking despite adverse consequences in a genetically diverse inbred mouse panel. We related these measures to previously characterized addiction-relevant traits. Methods: After operant training for food or intravenous cocaine, we tested males and females of 48 Collaborative Cross strains for choice of food or cocaine, including response to delay in receiving reward. We then tested resistance to adverse consequences by pairing cocaine infusions with a probability of foot-shock. Results: We found that cocaine choice and resistance to adverse consequences varied substantially across strains and were heritable. We found a significant interaction between strain and both delay and shock intensity, indicating genetic differences in how cost modulates reward value. Cocaine choice and punishment resistance correlated with one another and with cocaine self-administration acquisition, clustering as a shared dimension of cost-modulated reward value that was dissociable from locomotor activity, anxiety-like behavior, and cognition. Conclusions: Choice of drug over natural rewards and persistence of drug seeking despite adverse consequences are hallmarks of human cocaine use disorder, and our studies identify these as heritable, genetically tractable components of addiction vulnerability distinct from other behavioral traits, amenable to further genetics and preclinical studies.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "genetics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究利用48个Collaborative Cross小鼠品系，评估可卡因与食物选择及抗惩罚持续性，发现二者具遗传性且可与其他行为特征区分。",
+    "innovation": "在遗传多样性近交小鼠面板中系统刻画可卡因与食物选择及不良后果下寻药持续性的品系差异 | 揭示成本调节奖赏价值的遗传差异及与成瘾相关性状的关联 | 将药物选择与抗惩罚持续性识别为可遗传且可进一步遗传学解析的成瘾易感组分",
+    "limitation": "未描述",
+    "study_object": "小鼠 + 可卡因/食物操作条件反射自给药行为样本 + 遗传关联与行为学分析",
+    "disease": "可卡因使用障碍",
+    "sample_size": "48个Collaborative Cross品系（雌雄小鼠）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.22.773378",
+    "topic_hits": [
+      "strain-level"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.21.26371146",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.21.26371146",
+    "title": "Probiotics Influence Preterm Infant Gut Microbiome Composition and Functionality",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-23",
+    "authors": "Klerk; D.; Hulscher; J.; Lahr; B.; Brunsch; C.; van Varsseveld et al.",
+    "abstract": "Clinical and perinatal drivers of the preterm infant gut microbiome, and its links to health outcomes, remain poorly understood. We applied metagenomic sequencing to 577 faecal samples from 133 very preterm infants over the first eight weeks of life, alongside maternal faecal samples (n=82) and longitudinal faecal bile acid profiling (325 samples). Routine probiotic supplementation was introduced halfway through the study (n=84 received probiotics). Probiotics were the main factor associated with gut microbiome composition and a shift towards increased bile acid deconjugation. Probiotics were also associated with improved clinical outcomes, including a decreased incidence of necrotizing enterocolitis (NEC) and reduced time to reach full enteral feeding. Beyond probiotic species, E. coli presence was associated with microbiome composition, more abundant after vaginal birth, and transmitted from the maternal gut. NEC was associated with increased Klebsiella pneumoniae abundance. Concluding, probiotics substantially modified preterm gut microbiome composition and function, with associated clinical benefit.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "pediatrics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "对133名极早产儿纵向宏基因组与胆汁酸分析，发现益生菌是菌群组成与胆汁酸解结合的主要影响因素，并降低坏死性小肠结肠炎发生率。",
+    "innovation": "揭示益生菌是早产儿肠道菌群组成及功能改变的主要驱动因素 | 发现大肠杆菌经阴道分娩由母体肠道传播并影响菌群 | 发现坏死性小肠结肠炎与肺炎克雷伯菌丰度升高相关",
+    "limitation": "益生菌在研究中期作为常规补充引入，非随机对照设计",
+    "study_object": "极早产儿及母亲 + 粪便样本 + 宏基因组测序与胆汁酸谱分析",
+    "disease": "坏死性小肠结肠炎（NEC）",
+    "sample_size": "133名极早产儿，577份粪便样本；母亲粪便n=82；胆汁酸325份；84名接受益生菌",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.21.26371146",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.22.26371269",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.22.26371269",
+    "title": "Clinical and Gut-Vaginal Microbiome Responses to a Multi-Ingredient Postbiotic-Containing Supplement in Perimenopausal Women: A Randomized, Double-Blind, Placebo-Controlled Trial",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-23",
+    "authors": "Madhvacharyula; T.; Pala; O. S. K.; Nicola; T.; Siedman; K.; Ashok et al.",
+    "abstract": "Background: The menopausal transition is associated with changes in endocrine function, symptom burden, and quality of life. Emerging evidence also suggests relationships between reproductive aging and the intestinal and vaginal microbiomes. However, clinical studies evaluating perimenopausal symptoms alongside longitudinal changes in both microbial ecosystems remain limited. Methods: In this four-week, randomized, double-blind, placebo-controlled trial, 86 women aged 35-55 years were randomized to receive a multi-ingredient formulation containing heat-inactivated Lactiplantibacillus plantarum RSB11, botanical extracts, and micronutrients (resW; n = 43) or matching placebo (n = 43). Clinical analyses included 80 participants (40 per group). Changes in climacteric symptoms and menopause-related quality of life were assessed using modified Greene Climacteric Scale (GCS) and Cervantes questionnaire-derived operational scores. An exploratory substudy evaluated paired stool and vaginal microbiome profiles in 20 participants using shotgun metagenomic sequencing. Between-group changes were assessed using baseline-adjusted analysis of covariance. Results: Compared with placebo, resW was associated with greater reductions in Cervantes (adjusted difference, -8.43 points; 95% CI, -12.99 to -3.87; p = 0.000425) and GCS total scores (-4.52 points; 95% CI, -8.22 to -0.81; p = 0.0176). All four Cervantes domains showed significant differences after false-discovery-rate correction, whereas only the GCS sexual domain remained significant after adjustment. In the exploratory microbiome substudy, resW was associated with increased gut Shannon diversity (adjusted difference, +1.200; p = 0.00162), increased butyrate-associated functional capacity (p < 0.001), and reduced beta-glucuronidase-associated capacity (p < 0.001). Vaginal Shannon diversity decreased (adjusted difference, -0.611; p = 0.00418), accompanied by increased relative abundance of total Lactobacillus and L. crispatus (both p < 0.001). Exploratory clinical-microbiome correlations did not remain significant after correction for multiple comparisons. Conclusions: Four weeks of supplementation with the multi-ingredient formulation was associated with improvements in patient-reported perimenopausal outcomes and distinct changes in intestinal and vaginal microbial communities. These preliminary findings warrant confirmation in larger trials using standardized clinical measures and complementary physiological assessments.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "临床试验",
+    "keywords": [
+      "nutrition"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "随机双盲安慰剂对照试验评估含后生元复方对围绝经期女性症状及肠道阴道菌群的影响，4周补充改善症状并改变菌群。",
+    "innovation": "评估含热灭活植物乳杆菌、植物提取物和微量营养素复方对围绝经期症状的随机对照效果 | 同步探索肠道与阴道配对宏基因组菌群的纵向变化",
+    "limitation": "微生物组亚组仅20人且为探索性；临床-菌群相关性经多重校正后不显著",
+    "study_object": "围绝经期女性 + 粪便和阴道样本 + 鸟枪法宏基因组测序",
+    "disease": "围绝经期",
+    "sample_size": "86例随机（resW组43例、安慰剂组43例）；临床分析80例；微生物组亚组20例",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.22.26371269",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbial communities",
+      "microbiom\\w*",
+      "shotgun metagenomic"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.22.26371252",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.22.26371252",
+    "title": "Partial bisulfite conversion enables detection of microsatellite instability in cancers at single-repeat resolution",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-23",
+    "authors": "Moss; M. A.; Alexander; J.; Krasnitz; M.; Kendall; J.; Yu et al.",
+    "abstract": "Microsatellite instability is an important biomarker for DNA mismatch-repair deficiency that can be used to classify cancer and guide treatment. We previously described how partial bisulfite mutagenesis suppresses PCR slippage. Here we used this approach, which we call STORM, to compare molecular repeat lengths at 1,260 microsatellite loci (630 C and 630 AC repeats) in endometrial and ovarian biopsies from 97 patients with those in matched blood. The proportion of C loci with excess length changes separated the biopsies into two distinct nonoverlapping groups: 19 microsatellite instability-high (MSI-H) and 78 microsatellite stable (MSS) biopsies. At C repeats, MSS changes were mostly single-unit shifts at one allele, whereas MSI-H changes were larger and often involved both alleles. In simulated dilutions of biopsy DNA with matched blood DNA, median detection limits at the scale of the current assay were 0.50% tumor fraction for MSI-H and 8.3% for MSS. The share of the signal from multi-unit changes also supported classification as MSI-H or MSS. The MSI assignments agreed with mismatch-repair protein staining in 65 of 68 biopsies. On re-review, two of the three discordant staining calls were revised. In the remaining biopsy, whole-genome sequencing supported the STORM classification. Resolving changes as small as a single repeat unit reveals a measurable tumor signal even in cancers classified as microsatellite stable.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "oncology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "利用STORM在单重复分辨率分析97例子宫内膜/卵巢活检微卫星，可区分MSI-H与MSS并检出MSS肿瘤信号。",
+    "innovation": "部分亚硫酸氢盐转化（STORM）实现单重复单位分辨率检测微卫星长度变化 | 在MSS癌症中仍可检测到可测量的肿瘤信号",
+    "limitation": "当前检测规模下MSS的中位检测限为8.3%肿瘤分数（模拟稀释）",
+    "study_object": "子宫内膜和卵巢活检组织及匹配血液样本；部分亚硫酸氢盐转化（STORM）微卫星重复长度分析",
+    "disease": "子宫内膜癌和卵巢癌（DNA错配修复缺陷/微卫星不稳定性）",
+    "sample_size": "97例患者（活检及匹配血样）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.22.26371252",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.22.26371286",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.22.26371286",
+    "title": "Associations of the rs28934602 Genetic Variant with Severe Holocarboxylase Synthetase Deficiency, Gut Microbiota Metabolism, and Clinical Traits in the Pukapukan Community of Auckland",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-23",
+    "authors": "Dickeron; R.; Wilson; C.; Castel; S. E.; Moors; J.; Gray et al.",
+    "abstract": "Holocarboxylase synthetase (HLCS) deficiency is a rare autosomal recessive disorder of biotin metabolism that can be fatal in newborns without specialized care. Although generally treatable with biotin supplementation, certain forms respond less completely to biotin treatment. Following recent case reports in infants of Pukapukan ancestry from the Cook Islands, we assessed the minor allele frequency (MAF) of the rs28934602 G p.Leu363Arg minor allele, previously associated with severe HLCS deficiency, among 3,106 genomes in individuals with self-identified Pukapukan and or other M[a]ori and Pacific (Polynesian) ancestry living in Aotearoa New Zealand. The highest MAF was observed among individuals with Pukapukan ancestry (MAF = 0.038), considerably exceeding that of other tested M[a]ori and Pacific groups. Untargeted metabolomics profiling identified 55 metabolites that differed in abundance between rs28934602 carriers and non-carriers. These included p-cresol glucuronide (HMDB0011686), beta-hydroxyisovaleroylcarnitine (HMDB0061640), and phenylacetylcarnitine (HMDB0341372), all metabolites associated with gut microbial amino acid catabolism. Beta-hydroxyisovaleroylcarnitine is included in newborn screening for HLCS deficiency, though current screening does not distinguish between HLCS forms. Heterozygous carriers also exhibited higher triglyceride index, HbA1C, fasting glucose, and estimated glomerular filtration rate (eGFR) alongside a lower prevalence of gout. Associations with metabolic and renal traits may be mediated by several metabolites including beta-hydroxyisovalerate and phenylacetylglutamine. These findings demonstrate enrichment of the minor allele of rs28934602, a variant associated with severe HLCS deficiency, among individuals of Pukapukan ancestry and suggest potential links between the variant, gut microbiota-associated metabolism and clinical traits.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "genetic and genomic medicine"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "在Pukapukan等太平洋人群中评估rs28934602与严重HLCS缺乏、肠道菌群代谢及临床性状的关联。",
+    "innovation": "在Pukapukan血统人群中观察到rs28934602次要等位基因频率最高（MAF=0.038） | 发现携带者与非携带者间55种代谢物存在差异，涉及肠道菌群氨基酸分解代谢 | 提示该变异与代谢/肾功能性状及痛风患病率相关",
+    "limitation": "未描述",
+    "study_object": "人类（Pukapukan及毛利/太平洋血统个体） + 基因组与代谢组样本 + 基因组测序与非靶向代谢组学",
+    "disease": "严重全羧化酶合成酶缺乏症（HLCS缺乏症）、痛风",
+    "sample_size": "n=3,106个基因组",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.22.26371286",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.22.26371161",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.22.26371161",
+    "title": "An expanded amplicon-based (DRAG2) surveillance of Plasmodium falciparum drug resistance and antigen diversity in the Centre region of Cameroon",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-23",
+    "authors": "Fotabong Atabonglefac; B.; Awanakam Awanakam; H.; Takendong Keumo; J. L.; Harrott; A. J.; Tabue et al.",
+    "abstract": "Background: The drug resistance and antigen (DRAG) multiplex amplicon sequencing panel constitutes an integrated tool designed to support large-scale malaria molecular surveillance across endemic regions. We employed the DRAG2 multiplex amplicon-sequencing panel to track antimalarial drug resistance mechanisms and vaccine target diversity across rural and urban settings in the Centre region of Cameroon. Methods: A total of 1,288 clinical samples (DBS and whole-venous blood-VB) were screened for malaria diagnosis in urban Yaounde health districts (HD) and rural Mfou communities. 241 confirmed P. falciparum isolates were submitted to the DRAG2 multiplex amplicon sequencing workflow on the MinION platform, and the resulting sequence data were analyzed through the Nano-Rave pipeline to investigate integrated antimalarial drug-resistance mechanisms and vaccine-target genetic diversity. Results: Malaria prevalence varied between urban (18.95%, 145/765) and rural (34.61%, 181/523) settings in the Centre region. Submicroscopic cases were rare among the study populations in both study sites with infections caused by P. falciparum, P.malariae and P. ovale. The DRAG2 panel successfully detected all targeted P. falciparum molecular markers in all clinical parasitemia in VB samples and indicated a minimum parasitemia threshold of 40p/ul for DBS. Thirteen non-synonymous functional mutations were significantly found across targeted drug resistance markers including pfcrt (k76T), pfdhfr (C59R, N51I, S108N, and I164L), pfdhps (A437G, S436A, and S436F) and pfmdr1 (N86Y, Y184F, S1034C, N1942D and D1246Y), with no pfkelch-13 detected mutation. The prevalence of these mutations was higher in urban Yaounde HDs than in rural Mfou HD, with similar frequencies observed in both DBS and VB samples. The dominant pfdhfr and pfdhps haplotypes were respectively IRNI (47% in Yaounde and 31% in Mfou) and SGKAA (46% in Yaounde and 36% in Mfou). Inference of anti-malarial drug susceptibility and resistance profiles based upon SNP genotypes revealed a high prevalence of resistance to pyrimethamine and sulfadoxine (SP), and full susceptibility to chloroquine and artemisinin. The pfcsp vaccine target showed 1,928 variants (1,804 SNPs, 124 INDELs) in its C-terminal region. Key Th2R substitutions included S301N, N321K, K317E, K314Q, E318K, K322T, E318Q, N298K, and L327I, while Th3R displayed N352D, E357Q, D359N, and A361E missense mutations. Pfmsp2 diversity was also higher in urban Yaounde (3,073 SNPs, 87 INDELs) than in rural Mfou (625 SNPs, 113 INDELs). Conclusion: The findings support the use of the DRAG2 sequencing panel for simultaneous detection of drug-resistance markers and vaccine-antigen diversity in routine malaria surveillance in Cameroon. The results further support the adoption of Artemisinin-based combinations to overcome SP resistance in P. falciparum malaria endemic regions.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "epidemiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "利用DRAG2多重扩增子测序监测喀麦隆中部疟疾耐药与抗原多样性，发现多种耐药突变及疫苗抗原变异。",
+    "innovation": "采用DRAG2多重扩增子测序面板同步追踪抗疟药耐药机制与疫苗靶标遗传多样性 | 在城乡不同采样类型中评估DRAG2检测性能并确定DBS最低寄生虫血症阈值",
+    "limitation": "DRAG2对DBS样本存在最低寄生虫血症阈值40p/μL，低于该阈值检测受限",
+    "study_object": "人类疟疾患者/城乡社区 + 干血斑和全静脉血临床样本 + DRAG2多重扩增子测序（MinION平台）",
+    "disease": "疟疾（恶性疟原虫感染）",
+    "sample_size": "筛查1288例临床样本；241例确诊恶性疟原虫分离株用于测序",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.22.26371161",
+    "topic_hits": [
+      "amplicon sequencing",
+      "drug resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.22.26371284",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.22.26371284",
+    "title": "Longitudinal and spatial microbiome profiling reveals patient-specific bacterial and metabolite signatures in response to therapy across IBD cohorts",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-23",
+    "authors": "Metwaly; A.; Ahmed; M.; Hammoudi; N.; Desoki; H.; Meng et al.",
+    "abstract": "Background & Aims: Biologic therapies are widely used to treat inflammatory bowel disease (IBD), but their effects on gut microbial composition and metabolism remain incompletely understood. We investigated longitudinal changes in fecal and mucosa associated microbiota during biologic therapy, examined disease-associated fecal metabolomic profiles, and assessed the reproducibility of microbial signatures across cohorts Methods: A prospective cohort of 41 CD patients and 35 UC patients was followed over 12 months of biologic therapy. Fecal and mucosal microbiota were profiled by 16S rRNA gene sequencing, and untargeted fecal metabolomics was performed by LCMS. Multi-omics integration was conducted using MOFA and DIABLO. Findings were contextualized using two additional independent IBD cohorts and a large population-based healthy reference cohort, all processed through a harmonized bioinformatic pipeline (combined n = 1,377 stool samples). Results: Approximately 69% of patients achieved clinical remission 1 year after initiation of biologic therapy. Microbial communities showed substantial inter-individual variability, with greater similarity between samples collected from the same patients, while disease phenotype and localization remained associated with distinct microbial patterns. Fecal microbial diversity was lower in CD than in UC, with significant enrichment of Escherichia in CD and a tendency toward higher relative abundances of Faecalibacterium and Bifidobacterium in UC. Ileal CD showed the lowest microbial diversity and the most distinct taxonomic profiles, while colonic CD more closely resembled UC. Longitudinal mucosal analysis revealed stable alpha diversity but modest compositional shifts over time, with heterogeneous and patient-specific trajectories. Taxonomy-based oxygen-tolerance classification indicated an increasing relative abundance of obligate anaerobes during follow-up in CD; however, this shift was not significantly associated with concurrent mucosal inflammation. Metabolomic profiling identified phenotype-associated differences and activity-associated alterations in UC, including enrichment of inflammatory lipid metabolites in active disease. Supervised multi-omics integration identified metabolome-driven discrimination between CD and UC that was supported by permutation testing. Cross-cohort comparison identified a concordant signature comprising 22 genus-level taxonomic features, predominantly characterized by depletion of short-chain fatty acid-associated Clostridiales across IBD cohorts. Conclusions: Patient-specific mucosal microbiota profiles persisted during biologic therapy despite modest compositional changes. Fecal metabolomic profiles differed according to disease phenotype and UC activity, while cross-cohort analyses identified consistent IBD-associated taxonomic differences.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "gastroenterology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "纵向分析IBD生物制剂治疗中粪便与黏膜微生物及代谢组，发现患者特异性菌群持续，跨队列识别一致IBD分类特征。",
+    "innovation": "纵向联合粪便与黏膜16S测序及粪便代谢组分析 | 采用MOFA与DIABLO多组学整合区分克罗恩病和溃疡性结肠炎 | 跨队列获得22个属水平一致IBD相关分类特征",
+    "limitation": "未描述",
+    "study_object": "炎症性肠病患者 + 粪便和黏膜样本 + 16S rRNA基因测序与LC-MS非靶向代谢组学",
+    "disease": "炎症性肠病（克罗恩病、溃疡性结肠炎）",
+    "sample_size": "发现队列76例患者（41例克罗恩病、35例溃疡性结肠炎）；合并分析n=1,377份粪便样本",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.22.26371284",
+    "topic_hits": [
+      "16s rrna",
+      "microbial communities",
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.22.26371194",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.22.26371194",
+    "title": "Population-scale whole-genome sequencing of Emiratis enables a genomics-driven kidney genetic screening programme",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-23",
+    "authors": "Cremin; C.; Alghamdi; A. S.; Magalhaes; T. R.; Sanchez; D. M.; Wu et al.",
+    "abstract": "Chronic kidney disease (CKD) affects one in five adults across the Middle East, yet the rare variant architecture of CKD in Arab populations remains uncharacterised. Here, we link whole-genome sequencing of 198,862 Emiratis to longitudinal electronic health records, applying KDIGO phenotyping to define 11,642 cases and 187,220 controls. Association analysis across a 625-gene nephropathy panel identified 1,114 qualifying variants, 264 of them novel and absent from gnomAD and ClinVar. We identify 16 CKD-associated genes (FDR < 0.05; 10 Bonferroni-significant) across actionable pathways. Consanguinity amplifies homozygous burden 17-fold above Hardy-Weinberg expectations. Among cases, 403 (3.5%) carried enriched Tier A CKD-compatible genotypes informing gene-specific management. A further 1,038 individuals under 40 without CKD carry Tier A CKD-compatible genotypes, including 253 with pathogenic or loss-of-function variants, eligible for early preventive intervention. These findings provide the variant catalogue and clinical framework for the DOH Kidney Genetic Screening programme launched across SEHA in Abu Dhabi",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "genetic and genomic medicine"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "对198,862名阿联酋人全基因组测序并关联健康记录，鉴定CKD相关基因变异，支撑肾脏遗传筛查。",
+    "innovation": "刻画阿联酋人群CKD罕见变异架构 | 发现264个gnomAD和ClinVar未收录的新变异 | 提供变异目录与临床框架并支撑DOH肾脏遗传筛查项目",
+    "limitation": "未描述",
+    "study_object": "阿联酋人群 + 未描述样本类型 + 全基因组测序",
+    "disease": "慢性肾脏病（CKD）",
+    "sample_size": "198,862名阿联酋人（11,642例CKD病例、187,220例对照）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.22.26371194",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  }
+]
