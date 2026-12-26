@@ -169487,7 +169487,403 @@
       "classified_at": "2026-12-25",
       "prompt_version": "scope-v1",
       "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.24.26371050": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "研究埃塞俄比亚疟疾患者感染样本的寄生虫基因组与抗疟药耐药标记，属人类临床传染病研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "ibd"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "e9b549fc31ef946c",
+      "classified_at": "2026-12-26",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.23.26371375": {
+      "category": "medical",
+      "confidence": 0.88,
+      "reason": "建立孕妇队列并采集人体生物样本研究早期生命微生态，属人体微生态与临床队列研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "cohort",
+          "participant",
+          "participants",
+          "pregnan\\w*",
+          "stool",
+          "urine"
+        ],
+        "human_title": [
+          "cohort",
+          "pregnan\\w*"
+        ],
+        "method": [
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "81ea6d7303404a8c",
+      "classified_at": "2026-12-26",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43241502": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "X-ALD患者粪便宏基因组与血浆代谢组研究，属人体微生态与疾病相关",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "fecal",
+          "gut microb\\w*",
+          "patients",
+          "plasma",
+          "serum"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "9672d32ed4a4cee9",
+      "classified_at": "2026-12-26",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1136/gutjnl-2026-340191": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "结直肠癌患者队列、类器官与小鼠模型，研究肠道菌与肿瘤免疫",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "colorectal",
+          "gut microb\\w*",
+          "human",
+          "immunotherapy",
+          "mouse",
+          "murine",
+          "patient",
+          "patient-derived",
+          "tumou?r"
+        ],
+        "human_title": [
+          "cancer",
+          "colorectal",
+          "tumou?r"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "234411c6d269496d",
+      "classified_at": "2026-12-26",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.11.10.765159": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "癫痫患者手术脑切片与小鼠模型，临床神经疾病研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "human",
+          "human tissue",
+          "mice",
+          "murine",
+          "patients"
+        ],
+        "human_title": [
+          "human",
+          "murine"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "912a83654ced72b0",
+      "classified_at": "2026-12-26",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.17.775040": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "马拉维儿童发育迟缓与肠道菌群关联，属人体健康队列研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "children",
+          "clinical",
+          "faecal",
+          "gut microb\\w*"
+        ],
+        "human_title": [
+          "children",
+          "gut microb\\w*"
+        ],
+        "method": [
+          "pipeline"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "a4e604ea39e72d4d",
+      "classified_at": "2026-12-26",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.23.776308": {
+      "category": "bioinformatics_method",
+      "confidence": 0.9,
+      "reason": "构建女性生殖道与肠道微生物组参考图谱及在线分析工具，属数据库/工具贡献",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "cohort",
+          "gut microb\\w*",
+          "human"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [
+          "pipeline",
+          "tool"
+        ],
+        "method_title": [
+          "tool"
+        ],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "99cca227ca04d814",
+      "classified_at": "2026-12-26",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.23.776195": {
+      "category": "medical",
+      "confidence": 0.8,
+      "reason": "针对孟加拉国营养不良儿童的益生元与肠道菌研究，属人体营养健康相关",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "children",
+          "clinical",
+          "gut microb\\w*"
+        ],
+        "human_title": [
+          "children",
+          "gut microb\\w*"
+        ],
+        "method": [
+          "mags?\\b",
+          "metagenome-assembled"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "food"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "2ee3a16ac4c4c678",
+      "classified_at": "2026-12-26",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.23.776547": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "墨西哥岩溶含水层地下水微生物群落生态研究，无医学或方法贡献",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "platform"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "groundwater"
+        ],
+        "strong_body": [
+          "cyanobacteria",
+          "groundwater",
+          "lake",
+          "wetland"
+        ],
+        "weak_body": [
+          "aquatic"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "4e0e53fa3da26ea4",
+      "classified_at": "2026-12-26",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.22.776099": {
+      "category": "non_medical",
+      "confidence": 0.8,
+      "reason": "蚊媒杀虫剂抗性监测，属媒介昆虫研究；虽涉及疟疾但非人类临床样本",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "mosquito"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "74201e0cc41c356b",
+      "classified_at": "2026-12-26",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.23.776514": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "猫口腔分离细菌新种鉴定，属兽医/动物微生物分类",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "oral microb\\w*",
+          "saliva"
+        ],
+        "human_title": [],
+        "method": [
+          "algorithm",
+          "plasmid"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "sheep",
+          "trees"
+        ],
+        "weak_body": [
+          "ferment\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "02f04638cb5c1247",
+      "classified_at": "2026-12-26",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.24.26371404": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "孟加拉国医院登革热患者血清基因组与血清型动态，属临床病原研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "hospital",
+          "serum"
+        ],
+        "human_title": [],
+        "method": [
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "2e5110f5395f153c",
+      "classified_at": "2026-12-26",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.10.09.757649": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: soil, tree",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "soil",
+          "tree"
+        ],
+        "strong_body": [
+          "ecosystem",
+          "forest",
+          "soil",
+          "soil microb\\w*",
+          "soils",
+          "tree"
+        ],
+        "weak_body": []
+      },
+      "title_hash": "3763b33b3c5c7dbf",
+      "classified_at": "2026-12-26",
+      "prompt_version": "scope-v1",
+      "model": "rule"
     }
   },
-  "updated": "2026-12-25"
+  "updated": "2026-12-26"
 }

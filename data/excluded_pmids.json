@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": {
     "pmid:24926861": {
       "uid": "pmid:24926861",
@@ -19979,6 +19979,62 @@
       "method": "llm",
       "date": "2026-12-25",
       "source": "medrxiv"
+    },
+    "doi:10.64898/2026.10.09.757649": {
+      "uid": "doi:10.64898/2026.10.09.757649",
+      "pmid": "",
+      "doi": "10.64898/2026.10.09.757649",
+      "title": "Soil properties and Tree-Specific Deadwood Shape Soil Bacterial and Fungal Communities in Old-Growth and Windthrow-Affected Broad-Leaved Forests",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-25",
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: soil, tree",
+      "method": "rule",
+      "date": "2026-12-26",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.22.776099": {
+      "uid": "doi:10.64898/2026.12.22.776099",
+      "pmid": "",
+      "doi": "10.64898/2026.12.22.776099",
+      "title": "Molecular signatures of insecticide resistance in  Anopheles albimanus  populations across Central America, a target for malaria elimination",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-25",
+      "category": "non_medical",
+      "confidence": 0.8,
+      "reason": "蚊媒杀虫剂抗性监测，属媒介昆虫研究；虽涉及疟疾但非人类临床样本",
+      "method": "llm",
+      "date": "2026-12-26",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.23.776514": {
+      "uid": "doi:10.64898/2026.12.23.776514",
+      "pmid": "",
+      "doi": "10.64898/2026.12.23.776514",
+      "title": "Cryptokoinomonas orifelis gen. nov., sp. nov., a pigment-forming bacterium isolated from the oral cavity of a domestic cat",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-26",
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "猫口腔分离细菌新种鉴定，属兽医/动物微生物分类",
+      "method": "llm",
+      "date": "2026-12-26",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.23.776547": {
+      "uid": "doi:10.64898/2026.12.23.776547",
+      "pmid": "",
+      "doi": "10.64898/2026.12.23.776547",
+      "title": "Assessing Groundwater microbiomes from the northeast karst aquifer in the Yucatan Peninsula, Mexico",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-25",
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "墨西哥岩溶含水层地下水微生物群落生态研究，无医学或方法贡献",
+      "method": "llm",
+      "date": "2026-12-26",
+      "source": "biorxiv"
     }
   }
 }

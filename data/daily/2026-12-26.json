@@ -1,0 +1,316 @@
+[
+  {
+    "uid": "pmid:43241502",
+    "source": "europepmc",
+    "pmid": "43241502",
+    "doi": "10.1080/19490976.2026.2777051",
+    "title": "Gut microbiota dysbiosis in adrenoleukodystrophy: a new piece in the puzzle?",
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-25",
+    "authors": "Torreni L; Schlüter A; Marti S; Ruiz M; Vélez-Santamaria V et al.",
+    "abstract": "X-linked adrenoleukodystrophy (X-ALD) is the most common monogenic disorder affecting brain white matter, presenting a broad clinical spectrum from slowly progressive adrenomyeloneuropathy (AMN) to rapidly advancing cerebral demyelination. Factors influencing the variable disease expressivity remain poorly understood. We conducted shotgun metagenomic profiling of fecal samples from X-ALD patients and integrated these data with targeted plasma metabolomic analyses of amino acids and key metabolic intermediates. We identified distinct microbiome-associated metabolic signatures across X-ALD phenotypes. Notably, <i>Bacteroides cellulosilyticus</i> and <i>Helicobacter apodemus</i> abundance were significantly altered in AMN compared with childhood CALD patients. In parallel, X-ALD patients exhibited evidence of microbial metabolic remodeling characterized by altered amino acid metabolism, reduced folate biosynthetic potential, and enrichment of stress-adaptive pathways, including redox-associated functions, glyoxylate shunt activity, lipid A modification, lipopolysaccharide assembly, biofilm adhesin biosynthesis, and curli fiber production. Consistent with these microbial changes, plasma levels of branched-chain amino acids and methionine, as well as serum folate concentrations, were significantly reduced. Importantly, methionine levels showed an inverse correlation with neurofilament light chain (NfL) concentrations in patients with cerebral disease. Our findings reveal associations between gut microbial functional potential and systemic metabolic alterations in X-ALD. Our results reinforce previous evidence implicating methionine metabolism in disease severity. Collectively, these data support a modulatory role of the microbiota-gut-brain axis in neuroinflammatory and mitochondrial-related processes underlying X-ALD progression and highlight new opportunities for biomarker development and microbiome-informed therapeutic interventions.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "adrenoleukodystrophy",
+      "methionine",
+      "Branched-chain Amino Acids",
+      "Microbiota Dysbiosis"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "对X-ALD患者粪便开展宏基因组并整合血浆代谢组，揭示菌群相关代谢特征及甲硫氨酸与NfL负相关。",
+    "innovation": "整合粪便宏基因组与血浆靶向代谢组分析X-ALD不同表型 | 发现AMN与儿童CALD患者间特定菌种丰度显著改变 | 揭示甲硫氨酸水平与脑型患者NfL浓度负相关",
+    "limitation": "摘要仅报告关联，未验证因果关系",
+    "study_object": "X-ALD患者粪便样本（鸟枪法宏基因组）及血浆/血清样本（靶向代谢组）",
+    "disease": "X连锁肾上腺脑白质营养不良（X-ALD），包括肾上腺脊髓神经病（AMN）和儿童脑型（CALD）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241502/",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbiom\\w*",
+      "microbiota",
+      "shotgun metagenomic"
+    ]
+  },
+  {
+    "uid": "doi:10.1136/gutjnl-2026-340191",
+    "source": "openalex",
+    "pmid": "",
+    "doi": "10.1136/gutjnl-2026-340191",
+    "title": "Prevotella intermedia rewires tumour proteostasis through STIP1 succinylation to drive immune exclusion in colorectal cancer",
+    "journal": "Gut",
+    "issn": "0017-5749",
+    "journal_issn": "0017-5749",
+    "pub_date": "2026-12-25",
+    "authors": "Caihong Wang; Changjiang Yang; Xunye Xu; Shidong Zhao; Mingxuan Zhu et al.",
+    "abstract": "Background The gut microbiota influences colorectal cancer (CRC) progression and therapeutic response but how microbial metabolites reshape tumour-cell protein modifications and antitumour immunity remains unclear. Objective To determine whether gut microbiota-associated metabolites regulate tumour-cell protein modifications and shape CRC progression and antitumour immunity. Design We integrated microbial profiling, transcriptomics, metabolomics, lysine succinyl-proteomics and single-cell transcriptomic analyses with functional studies using CRC models, patient-derived organoids, murine tumour models and human CRC cohorts. We also evaluated antimicrobial intervention in combination with immune checkpoint blockade. Results Multi-omics analyses identified Prevotella intermedia as a CRC-associated bacterium with tumour-promoting and immunomodulatory effects. Succinate associated with P. intermedia exposure promoted stress-induced phosphoprotein 1 (STIP1) K277 succinylation. This modification enhanced STIP1 interaction with the molecular chaperone HSP90α, remodelling chaperone-mediated proteostasis by limiting ubiquitin-dependent YAP1 degradation and increasing YAP1 stability. Enhanced YAP1 activity was associated with increased COX2 expression and an immunosuppressive tumour microenvironment. Metronidazole treatment reduced intratumoural P. intermedia abundance and attenuated tumour growth while enhancing the antitumour effect of PD-1 blockade in mouse models. Exogenous succinate partially restored the tumour-promoting phenotype following metronidazole treatment, supporting a functional contribution of succinate to this pathway. Spatial multiplex immunofluorescence analyses of human CRC tissues further demonstrated a spatial association among STIP1 K277 succinylation, COX2 expression and immune-excluded tumour regions. Conclusions This study identifies a microbiota-associated succinate–STIP1 succinylation axis linking a CRC-associated bacterium to tumour-cell protein homeostasis and immune suppression, providing a rationale for investigating microbiota-directed interventions in combination with immunotherapy.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "实验型",
+    "keywords": [],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "研究揭示中间普雷沃菌经琥珀酸-STIP1琥珀酰化轴促进结直肠癌免疫排斥，甲硝唑可增强PD-1阻断疗效。",
+    "innovation": "揭示中间普雷沃菌相关琥珀酸–STIP1 K277琥珀酰化轴调控肿瘤蛋白稳态与免疫排斥 | 整合多组学与功能实验验证该轴 | 甲硝唑干预可增强PD-1阻断抗肿瘤效果",
+    "limitation": "未描述",
+    "study_object": "宿主：结直肠癌患者及小鼠；样本：肿瘤组织、患者来源类器官、小鼠肿瘤模型；技术：微生物组、转录组、代谢组、琥珀酰化蛋白质组、单细胞转录组及空间多重免疫荧光",
+    "disease": "结直肠癌",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.1136/gutjnl-2026-340191",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.11.10.765159",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.11.10.765159",
+    "title": "Differential effects of AMPA receptor inhibition on seizure-like events in murine and human brain slices",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-25",
+    "authors": "Arnold; F.; Podesta; A.; Xu; R.; Onken; J.; Thomale et al.",
+    "abstract": "Epilepsy is a frequent neurological condition with a worldwide prevalence of 0.5-1%. Current therapies are limited by adverse effects as well as drug resistance. This highlights the need for novel, target-specific antiseizure medications with improved efficacy and fewer side effects.\n\nAMPA (-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid) receptors represent a therapeutic target as demonstrated by perampanel, an AMPA receptor antagonist used clinically as antiseizure medication. AMPA receptors typically mediate fast excitatory neurotransmission. Their properties are modulated by auxiliary proteins that can alter receptor activation, deactivation and desensitization, including converting them into slow AMPA receptors.\n\nIn this study, we tested different AMPA receptor inhibitors, including perampanel, for their ability to suppress seizure-like events (SLE). SLE were recorded with extracellular electrodes in cortical brain slices from healthy mice and from epilepsy patients who underwent resective surgery. SLE were induced with 4-aminopyridine (4-AP) or a combination of 4-AP and high-potassium. We found that seizure-like events in murine tissue appeared more frequently, with higher amplitude and spike frequency, but were briefer than in human tissue. GYKI53655, NBQX and perampanel were equally effective in inhibiting SLE in murine und human brain slices. In contrast, the antagonist LY3130481, specific for the AMPA receptor auxiliary protein {gamma}-8, showed only weak efficacy in murine tissue, but blocked of SLE in human tissue almost completely.\n\nThe species-specific differences we found for LY3130481 highlight the benefit of using human tissue in preclinical research and underline that auxiliary subunits remain a promising therapeutic target for the development of new antiseizure medications.\n\nHighlightsO_LISLE in murine tissue display higher amplitude and frequency\nC_LIO_LISLE in human tissue have longer duration\nC_LIO_LIThe AMPA antagonists GYKI53655, NBQX and perampanel inhibit SLE in both species\nC_LIO_LIThe TARP {gamma}-8 inhibitor LY3130481 has low efficacy to inhibit SLE in murine tissue\nC_LIO_LIThe TARP {gamma}-8 inhibitor LY3130481 nearly abolishes SLE in human tissue\nC_LI",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "neuroscience"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "比较AMPA受体抑制剂在小鼠与人脑切片中抑制癫痫样事件的效果，发现LY3130481存在种属差异。",
+    "innovation": "在健康小鼠与癫痫患者皮层脑切片中比较多种AMPA受体抑制剂对癫痫样事件的抑制作用 | 发现靶向AMPA受体辅助蛋白γ-8的LY3130481在小鼠中弱效、在人脑组织中几乎完全阻断癫痫样事件",
+    "limitation": "未描述",
+    "study_object": "健康小鼠与癫痫患者 / 皮层脑切片 / 细胞外电极记录",
+    "disease": "癫痫",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.11.10.765159",
+    "topic_hits": [
+      "drug resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.17.775040",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.17.775040",
+    "title": "Associations between predicted metabolic pathways of gut microbiota and stunting in rural Malawian young children",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-25",
+    "authors": "Mangani; P.; Chaima; D.; Kumwenda; B.; Ashorn; U.; Fan et al.",
+    "abstract": "Stunting affects 22% of children under the age of five globally. In Malawi, this problem is particularly pronounced, impacting a staggering 37% of children in the same age group. The consequences of stunting are far-reaching, affecting health, cognition, education, and socioeconomic prospects. While previous research has established a link between the gut microbiota and stunting, the precise underlying mechanisms remain elusive. We conducted a retrospective cross-sectional study in rural Malawian young children aged at 30 months using previously generated 16S rRNA sequence data from 536 faecal samples to identify metabolic pathways encoded by the gut bacterial genes that might be differentially abundant in stunted versus non-stunted young children. Using the previously generated FastQ files, we employed the QIIME2 pipeline to generate amplicon sequence variants (ASVs). PICRUSt2 was then used to predict metabolic pathways from the ASVs, and statistical comparisons of relative pathway abundances were performed using R. We identified 377 metabolic pathways, which were further grouped into 10 overarching super pathways using a lasso model. In Wilcoxon rank-sum tests, predicted superpathway of polyamine biosynthesis I had lower abundance in stunted than non-stunted young children after Benjamini-Hochberg adjustment, while creatinine degradation II showed a nominal reduction and was retained for exploratory evaluation due to its potential clinical relevance. These findings suggest an inverse association between stunting and predicted microbial polyamine biosynthesis I, although the direction of this association is unclear, warranting further investigation.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "基于536份马拉维农村30月龄幼儿粪便16S数据预测代谢通路，发现生长迟缓者多胺生物合成I丰度较低。",
+    "innovation": "利用已有16S数据以PICRUSt2预测肠道菌群代谢通路并关联儿童生长迟缓 | 通过lasso模型将377条通路归纳为10个超级通路开展比较",
+    "limitation": "回顾性横断面设计无法确定关联方向，需进一步研究 | 代谢通路为PICRUSt2预测，非直接测定",
+    "study_object": "儿童宿主 + 粪便样本 + 16S rRNA测序及PICRUSt2预测",
+    "disease": "生长迟缓",
+    "sample_size": "n=536（粪便样本）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.17.775040",
+    "topic_hits": [
+      "16s rrna",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.23.776308",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.23.776308",
+    "title": "ReproMB Atlas: a web-based tool for mining the female reproductive tract and the gut microbiomes",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-25",
+    "authors": "Garach Velez; I.; Leones Banos; I.; A. Folch; B.; Jalon; B.; Abad et al.",
+    "abstract": "Background: Microbes play an important role in host homeostasis, metabolism and immune regulation, and alterations in their compositions have been associated with different gynaecological and reproductive disorders. However, individual studies are constrained by small sample sizes, cross-study heterogeneity and technical batch effects, and there is limited consensus on what constitutes a core microbiome at each reproductive site in health and disease. We aimed to build a harmonised microbiome reference atlas and an online, interactive analysis tool that integrates the raw sequencing data across all studies, anatomical sites and clinical conditions related to female reproductive and gynaecological health. Results: Through a living systematic review of original human studies indexed in PubMed between 2007 and 4 July 2026, raw 16S rRNA gene sequencing data and sample-level metadata from 113 datasets of 85 studies were integrated. All datasets were uniformly reprocessed with a single Nextflow pipeline built on QIIME 2, and Lactobacillus was resolved into four common species groups. The current release (2026.11) comprises of 13,243 samples from six anatomical sites (vagina, cervix, cervicovaginal niche, endometrium, rectum and gut), covering healthy controls and 21 gynaecological and reproductive conditions, with a catalogue of 927 taxa. The ReproMB Atlas (https://repromb.ugr.es) is an open-access, online and interactive analysis tool: without bioinformatic expertise, users can define a cohort, inspect its composition, compare clinical groups for relative abundance, alpha and beta diversity, screen for candidate differentially abundant genera and check individual taxa across conditions and studies, with an optional contaminant watchlist for low microbial biomass sites. Conclusions: The ReproMB Atlas provides a dynamic reference infrastructure that bridges fundamental microbial ecology with clinical translation potential in female gynaecological and reproductive medicine. By pooling uniformly reprocessed data to increase statistical power, it is a step towards defining the core microbiome of each reproductive site and identifying novel candidate biomarkers in health and disease.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "软件与算法",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "构建整合女性生殖道与肠道微生物组原始16S数据的参考图谱和在线交互分析工具，统一重处理85项研究并支持跨研究比较。",
+    "innovation": "整合85项研究113个数据集的原始16S数据并统一重处理，构建跨解剖部位和临床状态的参考图谱 | 提供无需生物信息学背景的在线交互分析工具，可自定义队列并比较临床组 | 将Lactobacillus解析为4个常见物种群并设置低生物量位点污染物观察列表",
+    "limitation": "未描述",
+    "study_object": "人类女性生殖道与肠道 + 多部位微生物样本 + 16S rRNA基因测序",
+    "disease": "妇科和生殖系统疾病（含健康对照及21种疾病/状况）",
+    "sample_size": "13,243份样本（113个数据集，85项研究）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.23.776308",
+    "topic_hits": [
+      "16s rrna",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.23.776195",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.23.776195",
+    "title": "Prebiotic substrate prioritization in Segatella copri, a therapeutic target for gut microbiome repair in undernourished Bangladeshi children",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-25",
+    "authors": "Kiehn; E.; Hibberd; M. C.; Henrissat; S.; Chen; Y.; Holck et al.",
+    "abstract": "Segatella copri is a target of a recently developed microbiota-directed complementary food formulation (MDCF-2) that, in randomized controlled clinical trials of 12-18-month-old Bangladeshi children with moderate acute malnutrition, produced significantly better ponderal and linear growth than a calorically less dense, commonly employed ready-to-use supplementary food. S. copri strains harbor polysaccharide utilization loci (PULs) encoding carbohydrate-active enzymes (CAZymes) that enable the breakdown of complex carbohydrates. S. copri BgF5_2 is an isolate with high genomic similarity to S. copri strains (metagenome-assembled genomes, MAGs) whose abundances correlate positively with ponderal growth responses to MDCF-2 and whose PUL responses were used to identify bioactive glycan structures in MDCF-2. These findings provided a rationale for examining the effects of different glycans on the growth and expression of CAZymes in this strain. Here, we examine the effects of various MDCF-2-related pectic poly- and oligosaccharides and hemicellulosic structural elements, on growth and transcriptional responses of S. copri BgF5_2 PULs and their associated CAZymes. Comparative analyses of PUL gene composition and expression plus transcription factor (TF) regulons support a model where CAZymes from different PULs plus non-PUL associated CAZymes, carbohydrate transporters and intracellular catabolic enzymes coordinate degradation of various pectin structures (including methylated homogalacturonan and xylogalacturonan) in S. copri. These findings enhance our understanding of carbohydrate structures that selectively activate PULs in S. copri and provide insights that should help guide design of pectin-containing prebiotics targeting the microbiomes of children with undernutrition.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究MDCF-2相关果胶糖类对S. copri BgF5_2生长和PUL/CAZyme转录的影响，提出果胶协同降解模型并指导益生元设计。",
+    "innovation": "系统分析MDCF-2相关果胶多糖、寡糖及半纤维素结构元件对S. copri BgF5_2生长和PUL/CAZyme转录的影响 | 提出不同PUL来源CAZyme与非PUL CAZyme、碳水化合物转运体及胞内分解酶协同降解多种果胶结构的模型 | 为设计靶向营养不良儿童肠道微生物组的含果胶益生元提供依据",
+    "limitation": "研究聚焦单一分离株BgF5_2，且未包含儿童体内验证",
+    "study_object": "孟加拉国营养不良儿童肠道微生物组靶标菌Segatella copri BgF5_2分离株 + 果胶多糖/寡糖及半纤维素结构元件刺激 + 生长与转录响应、PUL及TF调控子比较分析",
+    "disease": "中度急性营养不良（undernutrition）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.23.776195",
+    "topic_hits": [
+      "mags?\\b",
+      "metagenom\\w*",
+      "metagenome-assembled",
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.24.26371404",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.24.26371404",
+    "title": "Dengue serotype shifts and lineage dynamics at two hospitals in Bangladesh, 2019-2025: a retrospective genomic study",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-25",
+    "authors": "Nath; S. D.; Reaz; S.; Tanmoy; A. M.; Hafsa; J. M.; Rahman et al.",
+    "abstract": "Background Bangladesh has become hyperendemic for dengue, with increasingly large outbreaks accompanied by shifts in the predominant serotype. Whether viral lineages persist across outbreaks or change when a serotype re-emerges remains poorly understood. Methods We retrospectively analysed routine dengue -diagnostic results and stored serum samples from an urban paediatric hospital and a rural general hospital in Bangladesh during 2019-25. Selected NS1-positive samples underwent RT-qPCR-based serotyping, whole-genome sequencing, and phylogenetic analyses. We evaluated a direct-serum serotyping approach, developed a DENV3-specific sequencing primer scheme using locally generated genomes and examined envelope protein diversity relative to dengue vaccine reference strains. Results Of 84,674 samples tested, 7782 (9.2%) were positive for NS1 and/or IgM. We successfully serotyped 1619 of 1961 selected samples and analysed 122 genomes. Direct-serum serotyping was successful in 1071 of 1384 (77.4%) samples, compared with 548 of 577 (95.0%) following RNA extraction. DENV3 accounted for 503 of 505 (99.6%) serotyped samples during 2020-22, whereas DENV2 predominated in 2023 (306/415, 73.7%). All four serotypes were detected annually from 2023 onwards, and the proportion of DENV3 increased from 25.1% in 2023 to 44.3% in 2025. DENV3 lineage 3I_A.2 was detected every year, accounting for 67 of 69 DENV3 genomes. Eleven of 12 DENV2 genomes collected before 2023 were assigned to 2II_F.1.1.2, whereas all 28 collected from 2023 onwards were assigned to 2II_F.1.1. Both predominant lineage groups exhibited limited envelope protein diversity but contained conserved differences from vaccine reference strains. Newly developed sequencing scheme improved genome coverage above 90% in all eight re-sequenced DENV3 samples. Conclusion The renewed increase in DENV3 coincided with continued detection of the same lineage, whereas DENV2 exhibited temporal changes in lineage assignments. Genomic characterisation across successive dengue seasons reveals evolutionary dynamics that serotyping alone cannot resolve, with implications for understanding recurrent dengue outbreaks in Bangladesh and the wider region.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "infectious diseases"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "回顾分析孟加拉国两家医院2019-2025年登革热样本，结合血清分型与测序，揭示DENV3重现及DENV2谱系变化。",
+    "innovation": "评估直接血清血清分型方法 | 开发基于本地基因组的DENV3特异性测序引物方案 | 跨多个登革热季节开展基因组谱系动态分析",
+    "limitation": "回顾性研究且仅来自两家医院；直接血清分型成功率（77.4%）低于RNA提取后（95.0%）",
+    "study_object": "人类（孟加拉国城乡两家医院） + 血清样本 + RT-qPCR血清分型、全基因组测序及系统发育分析",
+    "disease": "登革热",
+    "sample_size": "84,674份样本检测；1,619份成功血清分型；122个基因组",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.24.26371404",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.24.26371050",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.24.26371050",
+    "title": "Comparative Genetic Epidemiology of Co-Endemic Plasmodium falciparum and Plasmodium vivax Across Heterogeneous Transmission Settings in Ethiopia",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-25",
+    "authors": "Gorman; C. C.; Sime; H.; Sadler; J. M.; Geberetsadik; A.; Tesfaye et al.",
+    "abstract": "Genomic metrics such as infection complexity and parasite relatedness are increasingly used to infer malaria transmission dynamics, yet their interpretation across co-endemic Plasmodium parasite species remains poorly understood. We analyzed 276 Plasmodium falciparum and 270 Plasmodium vivax infections collected from four geographically distinct sites in Ethiopia between 2015 and 2021 using multiplex amplicon sequencing. Across species, we integrated measures of complexity of infection (COI), genetic diversity, population structure, identity-by-descent (IBD) relatedness, and antimalarial resistance markers. Although P. vivax generally exhibited greater within-host complexity than sympatric P. falciparum, COI varied substantially across locations and did not consistently correspond with expected transmission intensity. Analyses of parasite relatedness revealed species-specific patterns. P. falciparum populations remained genetically connected across geographically separated sites, despite evidence of localized differentiation in Pawe, western Ethiopia, where genetic diversity was highest (HE = 0.59 versus 0.35-0.38 elsewhere). In contrast, highly related P. vivax parasites formed increasingly geographically restricted clusters, with no apparent between-site connectivity at IBD[&ge;]0.50. Temporal analyses further identified marked changes in parasite population structure, including a decline in near-identical P. falciparum infections in Metehara site from 40.7% in 2015 to 4.4% in 2020/2021 (IBD[&ge;]0.90). Resistance-associated variants also displayed substantial spatial heterogeneity, including the pfk13 R622I mutation in 47.5% of infections in Hamusit, northern Ethiopia, but not at other sites, while pvmdr1 F1076L was fixed across sites and other pvmdr1 and pvdhps variants varied geographically. Together, these findings show that co-endemic malaria species generate fundamentally different genomic signatures of transmission and connectivity, suggesting that species-specific traits may shape parasite diversity, relatedness, and population structure estimates.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "infectious diseases"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "比较埃塞俄比亚共流行恶性疟原虫与间日疟原虫基因组特征，发现两物种传播连接和群体结构存在物种特异性。",
+    "innovation": "整合感染复杂度、遗传多样性、群体结构、IBD亲缘关系及抗疟耐药标记进行比较分析 | 揭示共流行恶性疟原虫与间日疟原虫产生不同的传播与连接基因组信号 | 发现耐药相关变异具有显著空间异质性",
+    "limitation": "未描述",
+    "study_object": "人类/疟疾流行区 + 疟原虫感染样本 + 多重扩增子测序",
+    "disease": "疟疾（恶性疟原虫和间日疟原虫感染）",
+    "sample_size": "276例恶性疟原虫感染和270例间日疟原虫感染（共546例）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.24.26371050",
+    "topic_hits": [
+      "amplicon sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.23.26371375",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.23.26371375",
+    "title": "Formation of a U.S. state-wide observational pregnancy cohort using remote methodologies",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-25",
+    "authors": "Barrett; E. S.; Weidner; M.; Chen; H.; Legard; A.; Mazzaferro et al.",
+    "abstract": "Background: Spurred by technological advances, remote research offers numerous benefits including the ability to quickly reach more participants, cost savings, and participant convenience. Yet there are currently few fully remote pregnancy cohorts and important questions remain around how to most effectively reach diverse populations and collect remote biospecimens feasibly. Objective: Within the context of a new, state-wide remote pregnancy cohort focused on the early life microbiome, we compared different recruitment modalities in terms of: (1) success in recruitment and remote data/biospecimen collection from pregnant participants; and (2) participant demographics. Methods: The New Jersey Kids Study (NJKS) remotely recruited pregnant participants from 2025-2026 through social media, electronic health records [EHR], and community-based organizations [CBOs]. Participants who completed an online baseline questionnaire (including items on sociodemographics, pregnancy, health, and lifestyle) were sent a kit with materials for collection of urine, blood, and stool as well as oral, nasal, skin and vaginal swabs. We compared recruitment modalities in terms of recruitment, enrollment, and participant characteristics. We evaluated the association between recruitment modality and full completion of the baseline visit (defined as questionnaire completion and return of the baseline biospecimen kit) using adjusted logistic regression. Results: Over a 12-month period, 1571 eligible women completed an online screener and 843 (53.7%) consented to participate. On average, 42, 24, and 5 new participants per month were consented through social media, EHRs, and CBOs, respectively. Ultimately, 691 women provided baseline questionnaire data, approximating the diversity of NJ (45.9% non-Hispanic White, 23.7% Hispanic, 13.3% non-Hispanic Black, 9.0% non-Hispanic Asian, and 3.6% multiracial) and representing all 21 NJ counties. Participant demographics (e.g., age, race/ethnicity, partnership status, income, primary language, natality, and education) significantly differed by recruitment modality (all p<0.01), with participants recruited through social media tending to be more affluent and those recruited through EHR, more marginalized. Of those consented, 41.5% completed all baseline activities with similar rates for the three recruitment sources. Biospecimen collection rates were high (urine and swabs: >98%; stool: 77.8%; blood: 67.6%). Compared to participants recruited through social media, full completion of the baseline visit did not significantly differ among the CBO-recruited (OR: 1.23; 95%CI: 0.66, 2.32) and EHR-recruited (OR: 1.32, 95%CI: 0.89, 1.95) participants. Conclusions: Establishing a fully remote cohort with extensive biospecimen self-collection was feasible. Both social media and EHRs were effective recruitment modalities. Social media offered the most rapid recruitment and greatest geographic reach, whereas EHRs offered lower cost and greater participant diversity. Attrition was greater than expected for clinic-based studies, but did not differ by recruitment source. Strategies to optimize retention will be particularly important in this and similar remote cohorts.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "资源型",
+    "keywords": [
+      "health systems and quality improvement"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "建立全州远程孕妇队列，比较社交媒体、电子健康记录和社区组织招募，评估远程生物样本采集可行性及参与者多样性。",
+    "innovation": "建立完全远程的全州孕妇队列并开展多部位生物样本自采集 | 比较社交媒体、电子健康记录和社区组织三种招募方式的招募效率与参与者多样性 | 评估不同招募来源与基线访视完成率及样本采集率的关联",
+    "limitation": "失访率高于预期，需优化远程队列的保留策略",
+    "study_object": "孕妇/新泽西州远程队列 + 尿液、血液、粪便及口腔、鼻腔、皮肤、阴道拭子 + 在线问卷与远程自采样",
+    "disease": "无",
+    "sample_size": "1571名合格女性完成在线筛查；843名同意参与；691名提供基线问卷",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.23.26371375",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  }
+]

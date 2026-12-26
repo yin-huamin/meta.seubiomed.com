@@ -1,16 +1,16 @@
 {
-  "total": 4887,
+  "total": 4896,
   "by_type": {
-    "实验型": 2921,
+    "实验型": 2928,
     "综述": 784,
-    "软件与算法": 605,
-    "资源型": 226,
+    "软件与算法": 606,
+    "资源型": 227,
     "临床试验": 147,
     "其他": 113,
     "Benchmark": 91
   },
   "by_year": {
-    "2026": 1766,
+    "2026": 1775,
     "2025": 623,
     "2024": 528,
     "2023": 444,
@@ -25,27 +25,27 @@
   },
   "by_source": {
     "pubmed": 4224,
-    "biorxiv": 373,
-    "europepmc": 118,
-    "medrxiv": 95,
-    "openalex": 77
+    "biorxiv": 377,
+    "europepmc": 119,
+    "medrxiv": 98,
+    "openalex": 78
   },
-  "preprint_total": 468,
+  "preprint_total": 475,
   "top_journals": {
-    "bioRxiv": 373,
-    "Gut microbes": 322,
+    "bioRxiv": 377,
+    "Gut microbes": 323,
     "Nature communications": 208,
     "Microbiome": 191,
     "Nucleic acids research": 127,
+    "medRxiv": 98,
     "Frontiers in immunology": 97,
-    "medRxiv": 95,
     "Nature microbiology": 89,
     "Genome biology": 88,
     "NPJ biofilms and microbiomes": 88,
     "Nutrients": 88,
     "Briefings in bioinformatics": 81,
     "Cell host & microbe": 76,
-    "Gut": 66,
+    "Gut": 67,
     "Journal of translational medicine": 65,
     "Proceedings of the National Academy of Sciences of the United States of America": 58,
     "The ISME journal": 50,
@@ -54,7 +54,7 @@
     "The Journal of infection": 43
   },
   "top_diseases": {
-    "结直肠癌": 104,
+    "结直肠癌": 105,
     "肥胖": 49,
     "溃疡性结肠炎": 41,
     "克罗恩病": 38,
