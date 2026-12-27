@@ -169883,7 +169883,109 @@
       "classified_at": "2026-12-26",
       "prompt_version": "scope-v1",
       "model": "rule"
+    },
+    "doi:10.64898/2026.12.17.774775": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "研究EML4::ALK非小细胞肺癌的耐药机制与抑制剂组合预测，属人类疾病相关。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "0eb1008646b32d11",
+      "classified_at": "2026-12-27",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.25.776141": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "研究莴苣霜霉病菌的毒力与基因组进化，属植物病原与农业研究。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "b190f9a724397c19",
+      "classified_at": "2026-12-27",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.25.776502": {
+      "category": "medical",
+      "confidence": 0.6,
+      "reason": "以实验室小鼠为模型研究皮肤微生物组，属人体微生态相关动物模型研究。",
+      "flags": [
+        "low_confidence"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cohort",
+          "mice",
+          "mouse",
+          "skin microb\\w*"
+        ],
+        "human_title": [
+          "mice",
+          "skin microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environment",
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "0f9e0bdc01720c67",
+      "classified_at": "2026-12-27",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.17.774302": {
+      "category": "bioinformatics_method",
+      "confidence": 0.85,
+      "reason": "提出酶工程AI平台EnzymeOS，含宏基因组挖掘与设计流程，属生物信息学工具。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "benchmark",
+          "platform"
+        ],
+        "method_title": [
+          "platform"
+        ],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "b4cf67decf8210af",
+      "classified_at": "2026-12-27",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
     }
   },
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
 }

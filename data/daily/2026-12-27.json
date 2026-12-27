@@ -1,0 +1,104 @@
+[
+  {
+    "uid": "doi:10.64898/2026.12.17.774775",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.17.774775",
+    "title": "A mechanistic model of EML4::ALK and ErbB signalling crosstalk predicts variant-specific sensitivity to inhibitor combinations",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-26",
+    "authors": "Muramatsu; Y.; Sampson; J.; Ruscone; M.; Bayliss; R.; Okada et al.",
+    "abstract": "The EML4::ALK oncogenic fusion is a key driver in 5-7% of non-small cell lung cancers (NSCLC), with variants 1 (V1) and 3 (V3) together accounting for around 80% of cases. Clinically, V3 is associated with more aggressive disease and poorer responses to ALK tyrosine kinase inhibitors (TKIs). Drug resistance in EML4::ALK NSCLC arises either through mutations in the ALK kinase domain or through rewiring of signalling cascades by reactivation of receptor tyrosine kinases (RTKs), notably ErbB family receptors. These variants assemble into cytoplasmic condensates acting as signalling platforms, locally concentrating signalling adaptors to increase signalling efficiency. Critically, the biophysical properties of these condensates are variant-dependent, and V1 and V3 differ in their downstream pathway dependencies. To examine how these variants differ in signal pathway adaptation under ALK inhibition, we constructed a mathematical model incorporating ALK-ErbB signalling crosstalk and condensate-mediated adaptor sequestration via interactions of Shc and PI3K. Despite substantial parameter uncertainty arising from modelling based on limited viability data, the model robustly reproduced the stronger dependency on PI3K/AKT signalling in V3 and on RAS/ERK signalling in V1. The two variants accordingly differed in which inhibitor combinations were predicted to be most effective, with RAS/ERK-directed combinations favoured in V1 and combinations spanning both RAS/ERK and PI3K/AKT pathways in V3. Both variants, however, showed high predicted drug sensitivity to combinations involving Shc, supporting its role as a central adaptor shared by ALK and ErbB. Notably, removing condensate-mediated adaptor sequestration from the model did not affect the downstream pathway dependencies of V1 and V3, although the ranking of individual combinations changed. Overall, our findings highlight the value of variant-specific combination strategies for overcoming drug resistance in EML4::ALK NSCLC.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "软件与算法",
+    "keywords": [
+      "systems biology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "构建EML4::ALK与ErbB信号串扰及凝聚体隔离适配体的数学模型，预测V1/V3对抑制剂组合的差异敏感性。",
+    "innovation": "构建整合ALK-ErbB信号串扰与凝聚体介导Shc/PI3K适配体隔离的数学模型 | 预测V1和V3变异特异的抑制剂组合敏感性，并提示Shc组合具有共同高敏感性",
+    "limitation": "模型基于有限的活性数据，存在较大参数不确定性",
+    "study_object": "非小细胞肺癌/EML4::ALK融合变异（V1/V3）/数学建模（信号通路模型）",
+    "disease": "非小细胞肺癌（NSCLC）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.17.774775",
+    "topic_hits": [
+      "drug resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.25.776502",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.25.776502",
+    "title": "Environmental exposure and colony history jointly shape the skin microbiome of rewilded laboratory mice",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-26",
+    "authors": "Chang; S.; Lee; M. J.; Conlan; S.; Deming; C.; Chen et al.",
+    "abstract": "The skin is the body surface in most direct contact with the environment and is continuously shaped by its variation. Yet laboratory mice are housed in conditions that eliminate this exposure, and their skin microbiome is implicitly assumed to be stable and uniform and is rarely treated as an experimental variable. We asked how the skin bacterial and fungal communities of isogenic mice respond when environmental exposure is restored, and whether that response reproduces across independent cohorts. We released three cohorts of C57BL/6J mice into outdoor enclosures across two summers, with cagemates held indoors under outdoor-matched climate and light as controls. We then swabbed ear skin pre-release and four weeks post-release. Rewilding reshaped bacterial composition, with consistent gains of Actinomycetota and Pseudomonadota across all cohorts. Rewilding also shaped fungal colonization, which is often scarce in conventional laboratory mice but increased after release, dominated by the xerotolerant genus Wallemia. However, cohort also explained the variation in bacteria and fungi, and many taxa acquired outdoors were specific to a single cohort. These results indicate that the skin microbiome of inbred laboratory mice is affected by both colony history and subsequent environmental exposures: rewilding supplies more microbes, but the communities that assembled differed among cohorts. The mouse skin microbiome should therefore be treated as a dynamic experimental variable, shaped by colony source, cohort, and housing environment.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究户外放归实验室小鼠皮肤细菌和真菌群落响应，发现放归增加微生物且受队列历史共同影响。",
+    "innovation": "将实验室小鼠户外放归以恢复环境暴露，并在三个独立队列中检验皮肤微生物组响应 | 同时分析皮肤细菌和真菌群落，发现放归后真菌定植增加且以耐旱的瓦勒霉属为主 | 揭示菌群队列历史与后续环境暴露共同塑造皮肤微生物组",
+    "limitation": "未描述",
+    "study_object": "实验室近交系小鼠/户外放归环境 + 耳部皮肤拭子 + 细菌与真菌群落分析",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.25.776502",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.17.774302",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.17.774302",
+    "title": "Accelerating Enzyme Engineering with EnzymeOS: A Unified AI-Native Platform",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-26",
+    "authors": "Osman; W.; Kolcak; O. F.; Gümüstop; I.; Kurt; I. C.; Kocyigit et al.",
+    "abstract": "Computational protein engineering and metagenomic mining are changing how biocatalysts are found, but the work surrounding the generative step remains fragmented. Retrieving a family-specific corpus at metagenomic scale, screening candidates for family membership and for novelty at the same time, and reducing the survivors to the number of wells an experiment actually has are still assembled by hand, per laboratory and per project. We present EnzymeOS, an end-to-end computational platform that places high-throughput metagenomic discovery, family-specific generative design, and machine-learning-guided directed evolution (MLDE) behind one interface. It is built on the CureCraft Atlas, a repository of ~26 billion deduplicated natural sequences searched by profile and single-sequence homology, with structure-based search run against public structure databases. EnzymeOS is an in silico filter. In the design campaign reported here it reduces 5,000 generated sequences to a 96-member plate, reporting the yield of every stage, the predicted structural confidence of the survivors and their catalytic-site composition. We further report a scoring module that reproduces published ProteinGym zero-shot values to the resolution at which those values are published, and an MLDE benchmark showing that the better surrogate model depends on library design rather than holding universally. All results are computational; no sequence reported here has been assayed.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "软件与算法",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "提出EnzymeOS平台，整合宏基因组挖掘、家族生成设计与MLDE，并报告计算筛选及基准结果。",
+    "innovation": "将高通量宏基因组发现、家族特异性生成设计和机器学习引导定向进化整合于单一界面 | 作为计算过滤器将5,000条生成序列缩减至96孔板，并报告各阶段产率、幸存序列结构置信度及催化位点组成 | 评分模块可复现已发表ProteinGym零样本值，MLDE基准表明更优代理模型取决于文库设计而非普遍固定",
+    "limitation": "所有结果均为计算性结果，摘要明确未对任何序列进行实验测定 | 平台被描述为计算机模拟过滤器",
+    "study_object": "环境宏基因组 + 自然序列与公共结构数据库 + 计算平台/机器学习",
+    "disease": "无",
+    "sample_size": "约260亿条去重自然序列；5,000条生成序列筛选至96孔板",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.17.774302",
+    "topic_hits": [
+      "metagenom\\w*"
+    ]
+  }
+]

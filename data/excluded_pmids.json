@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "items": {
     "pmid:24926861": {
       "uid": "pmid:24926861",
@@ -20034,6 +20034,20 @@
       "reason": "墨西哥岩溶含水层地下水微生物群落生态研究，无医学或方法贡献",
       "method": "llm",
       "date": "2026-12-26",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.25.776141": {
+      "uid": "doi:10.64898/2026.12.25.776141",
+      "pmid": "",
+      "doi": "10.64898/2026.12.25.776141",
+      "title": "Four decades of virulence phenotypes and genomes reveal the evolutionary processes that shape resistance-breaking variants of the lettuce downy mildew pathogen Bremia lactucae",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-26",
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "研究莴苣霜霉病菌的毒力与基因组进化，属植物病原与农业研究。",
+      "method": "llm",
+      "date": "2026-12-27",
       "source": "biorxiv"
     }
   }
