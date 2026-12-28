@@ -1,0 +1,70 @@
+[
+  {
+    "uid": "doi:10.64898/2026.08.01.742250",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.08.01.742250",
+    "title": "PGViS: Personal Genome Variant interpretation Score for lung cancer genomes",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-27",
+    "authors": "Surana; P.; Dutta; P.; Boffetta; P.; Davuluri; R. V.",
+    "abstract": "Inherited lung cancer risk involves both coding and non-coding germline variation, but the functional non-coding component remains poorly characterized. Genome-wide association studies and polygenic risk scores identify associated tag variants, not the regulatory elements they perturb. DNA foundation models such as DNABERT predict non-coding variant effects directly from sequence, but no framework links these predictions to population-level variant prevalence at the level of individual patients. We present PGViS (Personal Genome Variant interpretation Score), a framework that summarizes non-coding germline regulatory burden per patient in non-small cell lung cancer (NSCLC). PGViS combines two variant-level signals, the DNABERT-predicted disruption of transcription factor binding and splice sites and the change in regulatory interaction strength (\\(\\Delta W_{iINT}\\)). Allele frequency shift selects the variants and is kept out of the score. Variants are converted to percentiles within their dataset and aggregated into a single reference-normalized score per patient. We applied PGViS to germline whole-genome sequencing data from 1,102 TCGA and CPTAC patients, using the 1000 Genomes Project (n = 3,202) as a cancer-free reference. PGViS was moderately higher in adenocarcinoma and squamous cell carcinoma patients than in ancestry-matched 1000 Genomes controls (European AUC 0.65-0.78; East Asian CPTAC adenocarcinoma, n = 106, AUC 0.69, Cohen's d = 0.73). Scoring smokers and non-smokers on separate smoking-dependent variant sets did not increase pooled separation. Prioritized loci mapped to genes in PI3K-Akt, Wnt, DNA damage response and epithelial-mesenchymal transition programs, whereas smoking-stratified analysis shifted this signal toward canonical NSCLC driver pathways. PGViS is a modular prioritization layer that can be extended to other ancestries and solid tumors, offering a cost-effective route to personal-genome risk assessment from inherited variants alone.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "软件与算法",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发PGViS框架整合DNABERT预测与调控互作变化，评估NSCLC患者非编码胚系调控负荷，可区分病例与对照。",
+    "innovation": "将DNABERT预测的转录因子结合/剪接位点破坏与调控互作强度变化整合为患者水平非编码胚系调控负荷评分 | 等位基因频率偏移仅用于变异筛选并排除在评分之外 | 以1000 Genomes无癌参考实现参考标准化评分",
+    "limitation": "仅纳入TCGA/CPTAC的NSCLC患者及1000 Genomes对照，外推至其他祖先和实体瘤尚需验证 | 病例对照区分度中等（AUC约0.65–0.78）",
+    "study_object": "人类NSCLC患者与无癌对照 + 胚系全基因组测序样本 + DNABERT与调控互作评分框架",
+    "disease": "非小细胞肺癌（NSCLC）",
+    "sample_size": "1,102例TCGA/CPTAC患者；1000 Genomes对照n=3,202；东亚CPTAC腺癌n=106",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.08.01.742250",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.22.776189",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.22.776189",
+    "title": "Elevated taurine reprograms glucose metabolism in ovarian cancer precursor cells",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-28",
+    "authors": "Hyde; E.; Polotaye; R. T.; Centeno; D.; Rubio; M. E. D.; Su et al.",
+    "abstract": "Taurine, an abundant non-proteogenic amino sulfonic acid, is a broad regulator of cellular metabolism and has been implicated in tumor progression and multidrug resistance. Ovarian tumors accumulate taurine, and modeling these concentrations in fallopian tube epithelial cells expressing mutant p53R175H (FNE-mp53) protects against cisplatin-induced DNA damage. Here, we show that cytoprotective taurine concentrations confer a distinct metabolic phenotype, altering pool sizes and flux through key drug resistance-promoting pathways. Stable isotope tracing revealed an absence of de novo taurine synthesis from cysteine, indicating that intracellular taurine pools are controlled by uptake from extracellular supply. This elevation in taurine reversed the increased flux of glutathione synthesis associated with cisplatin treatment, consistent with lowering cisplatin-induced oxidative stress and DNA damage. The increased taurine supply reduced glycolytic flux and redirected glucose carbons toward nucleotide synthesis, increasing capacity that could support DNA damage repair. Yet taurine did not alter sensitivity to the ferroptosis inducer RSL3, identifying ferroptosis induction as a potential means of overcoming taurine-driven resistance. These results define the metabolic consequences of a taurine-rich microenvironment in ovarian cancer and point to metabolic vulnerabilities of taurine-associated drug resistance.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "biochemistry"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "本研究通过稳定同位素示踪发现，牛磺酸重编程卵巢癌前体细胞葡萄糖代谢，减少糖酵解并促进核苷酸合成，提示耐药代谢弱点。",
+    "innovation": "揭示保护性牛磺酸浓度赋予卵巢癌前体细胞独特代谢表型 | 稳定同位素示踪证明细胞内牛磺酸池依赖胞外摄取而非半胱氨酸从头合成 | 发现牛磺酸降低糖酵解通量并将葡萄糖碳重定向至核苷酸合成",
+    "limitation": "未描述",
+    "study_object": "卵巢癌前体细胞（输卵管上皮FNE-mp53细胞）样本；稳定同位素示踪与代谢通量分析",
+    "disease": "卵巢癌",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.22.776189",
+    "topic_hits": [
+      "drug resistance"
+    ]
+  }
+]

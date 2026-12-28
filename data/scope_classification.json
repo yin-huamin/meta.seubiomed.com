@@ -169985,7 +169985,65 @@
       "classified_at": "2026-12-27",
       "prompt_version": "scope-v1",
       "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.08.01.742250": {
+      "category": "bioinformatics_method",
+      "confidence": 0.85,
+      "reason": "提出PGViS评分框架，属基因组变异解读工具/方法，虽用肺癌患者数据但主要贡献为算法框架",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "carcinoma",
+          "patient",
+          "patients"
+        ],
+        "human_title": [
+          "cancer"
+        ],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "c7a101032b1d7c5d",
+      "classified_at": "2026-12-28",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.22.776189": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "研究卵巢癌前体细胞代谢与顺铂耐药，属人类肿瘤疾病机制研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "tumou?r"
+        ],
+        "human_title": [
+          "cancer"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "f20da08438191642",
+      "classified_at": "2026-12-28",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
     }
   },
-  "updated": "2026-12-27"
+  "updated": "2026-12-28"
 }
