@@ -170043,7 +170043,637 @@
       "classified_at": "2026-12-28",
       "prompt_version": "scope-v1",
       "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.27.26371543": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "基于血浆游离DNA的循环肿瘤DNA检测方法，用于癌症患者队列与健康供体，属人类临床研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "cohort",
+          "patient",
+          "patients",
+          "plasma",
+          "tumou?r"
+        ],
+        "human_title": [
+          "tumou?r"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "0e4fff7f3711186b",
+      "classified_at": "2026-12-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.22.774968": {
+      "category": "medical",
+      "confidence": 0.78,
+      "reason": "研究农药暴露农民分离的克雷伯菌及临床耐药基因共选择，涉及人源样本与临床耐药",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical"
+        ],
+        "human_title": [],
+        "method": [
+          "amr\\b",
+          "antibiotic resistance",
+          "antimicrobial resistance",
+          "plasmid",
+          "resistome"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "agricultur\\w*"
+        ],
+        "weak_body": [
+          "environmental",
+          "food"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "719f31cd8074524d",
+      "classified_at": "2026-12-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.22.776004": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "克罗恩病患者肠道菌群分离株及抗菌蛋白，属人体微生态与疾病研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*",
+          "ibd",
+          "patients"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "fca3a3738fb898b6",
+      "classified_at": "2026-12-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1101/2025.07.24.666492": {
+      "category": "non_medical",
+      "confidence": 0.6,
+      "reason": "质粒宏观生态与多样性分析，未提出新工具，也无直接人类医学证据",
+      "flags": [
+        "low_confidence"
+      ],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "antimicrobial resistance",
+          "plasmid"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "f84ab4c0879f8991",
+      "classified_at": "2026-12-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1101/2025.11.21.689767": {
+      "category": "bioinformatics_method",
+      "confidence": 0.72,
+      "reason": "提出强化学习框架用于细菌群体自适应控制，属计算方法学贡献",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "antimicrobial resistance",
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "560df88b42b3b309",
+      "classified_at": "2026-12-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1101/2025.08.14.670368": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "森林火灾对菌根真菌与道格拉斯冷杉幼苗影响，纯生态研究",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "forest"
+        ],
+        "strong_body": [
+          "forest",
+          "greenhouse",
+          "plants",
+          "soil",
+          "soils",
+          "tree"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "f6a0fe01ab9287f1",
+      "classified_at": "2026-12-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.23.776508": {
+      "category": "medical",
+      "confidence": 0.7,
+      "reason": "大鼠肠道菌群饮食干预可重复性研究，属人类疾病动物模型相关微生态",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "river"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "7546b124e1d61550",
+      "classified_at": "2026-12-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.23.776395": {
+      "category": "non_medical",
+      "confidence": 0.55,
+      "reason": "质粒防御系统分布的大规模生物信息分析，未提出新工具，也无人类医学证据",
+      "flags": [
+        "low_confidence"
+      ],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "antimicrobial resistance",
+          "plasmid"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "5f802b842a6417cd",
+      "classified_at": "2026-12-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.23.776343": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "蛾类基因组组装，属昆虫与害虫管理研究",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "benchmarking",
+          "genome assembly",
+          "resource"
+        ],
+        "method_title": [
+          "genome assembly"
+        ],
+        "strong_title": [],
+        "strong_body": [
+          "insect",
+          "plants"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "ec445d57773c53aa",
+      "classified_at": "2026-12-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.24.26371417": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "随机双盲安慰剂对照人体试验，评估益生菌对粪便微塑料与肠道生态影响",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adults",
+          "blood",
+          "fecal",
+          "gut microb\\w*",
+          "human",
+          "humans"
+        ],
+        "human_title": [
+          "fecal"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "fermented food"
+        ],
+        "weak_body": [
+          "animal",
+          "ecolog\\w*",
+          "environmental",
+          "ferment\\w*",
+          "food"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "acf1a768a931cbc5",
+      "classified_at": "2026-12-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.23.26371033": {
+      "category": "medical",
+      "confidence": 0.92,
+      "reason": "儿童血流感染铜绿假单胞菌临床分离株及新型tailocin抗菌研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "children",
+          "clinical"
+        ],
+        "human_title": [],
+        "method": [
+          "antimicrobial resistance"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "08382a80a5dc9288",
+      "classified_at": "2026-12-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43231545": {
+      "category": "medical",
+      "confidence": 0.72,
+      "reason": "One Health 研究涉及农民职业暴露、人-动物-环境界面及 ESKAPE 病原体（如肺炎克雷伯菌）在人群中的分布，含人类健康证据。",
+      "flags": [
+        "human_subject_conflict"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "human"
+        ],
+        "human_title": [],
+        "method": [
+          "antibiotic resistance",
+          "resistome",
+          "strain-resolved"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "ecosystem"
+        ],
+        "strong_body": [
+          "ecosystem"
+        ],
+        "weak_body": [
+          "animal",
+          "animals",
+          "ecolog\\w*",
+          "environment",
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "96d25c49b0e2aa7a",
+      "classified_at": "2026-12-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.23.776433": {
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "研究对象为北美豪猪的致死性弓形虫病，属野生动物兽医病理，未涉及人类医学或新方法。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "human"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "animal",
+          "animals"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "38aceba9cb35f403",
+      "classified_at": "2026-12-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.23.776368": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "多发性骨髓瘤患者单细胞全基因组测序研究，属人类肿瘤临床研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "patients"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "35ad5ef53eb9af64",
+      "classified_at": "2026-12-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.27.776959": {
+      "category": "bioinformatics_method",
+      "confidence": 0.95,
+      "reason": "栎树参考基因组组装，属植物基因组学，无医学或方法学贡献。 | rule: method title anchor",
+      "flags": [
+        "method_anchor_override"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "annotation",
+          "genome assembly",
+          "resource"
+        ],
+        "method_title": [
+          "genome assembly"
+        ],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "d847895f19f2bf8c",
+      "classified_at": "2026-12-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.28.777058": {
+      "category": "bioinformatics_method",
+      "confidence": 0.8,
+      "reason": "提出公共 16S 数据元数据整理、序列取证与多宇宙分析基准流程，属可复用生物信息学方法学贡献。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "autism",
+          "clinical",
+          "cohort",
+          "human"
+        ],
+        "human_title": [],
+        "method": [
+          "benchmark",
+          "method",
+          "protocol"
+        ],
+        "method_title": [
+          "benchmark"
+        ],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "a9f5baaf890d868e",
+      "classified_at": "2026-12-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.22.775907": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "城市儿童队列肠道微生物磷脂与气道特应性疾病及抗病毒免疫关联，含人原代支气管上皮细胞实验。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "asthma",
+          "children",
+          "cohort",
+          "fecal",
+          "gut microb\\w*",
+          "human",
+          "infant"
+        ],
+        "human_title": [
+          "children",
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "a3bb1db017393f08",
+      "classified_at": "2026-12-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.23.776286": {
+      "category": "non_medical",
+      "confidence": 0.7,
+      "reason": "PFAS 生物转化机器学习预测，聚焦环境污染物与土壤条件，非人类医学；虽用机器学习但非宏基因组/微生物组工具。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "classifier",
+          "database",
+          "framework",
+          "machine learning"
+        ],
+        "method_title": [
+          "machine learning"
+        ],
+        "strong_title": [],
+        "strong_body": [
+          "soil"
+        ],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "0d782893b4190933",
+      "classified_at": "2026-12-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.22.775932": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "Tara Oceans 海洋真核宏转录组中发现古菌新类群，属环境微生物生态研究。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "386e0b1fb36cc31c",
+      "classified_at": "2026-12-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.23.776553": {
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "SNARE 蛋白膜融合机制的比较基因组与分子模拟研究，属基础细胞生物学，非人类疾病或微生物组方法。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "plasma"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "ad075cb092b6d433",
+      "classified_at": "2026-12-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.23.776335": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "红雪藻 Sanguina nivaloides 宏基因组与宏转录组研究，属极地/高山环境生态。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "metagenome-assembled"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "algae"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "82154d1450685b80",
+      "classified_at": "2026-12-29",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.23.776376": {
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "多个非医学主题信号: plant, plant pathogen",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "plant",
+          "plant pathogen"
+        ],
+        "weak_body": []
+      },
+      "title_hash": "668e1e2df7eafe27",
+      "classified_at": "2026-12-29",
+      "prompt_version": "scope-v1",
+      "model": "rule"
     }
   },
-  "updated": "2026-12-28"
+  "updated": "2026-12-29"
 }

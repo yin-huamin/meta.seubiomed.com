@@ -1,0 +1,432 @@
+[
+  {
+    "uid": "pmid:43231545",
+    "source": "pubmed",
+    "is_preprint": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43231545/",
+    "pmid": "43231545",
+    "title": "Time-resolved metagenomics reveals microbiome-resistome crosstalk and population-genomic turnover in a One Health ecosystem.",
+    "doi": "10.1073/pnas.2619915123",
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issn": "1091-6490",
+    "journal_issn": "1091-6490",
+    "pub_date": "2026-12-29",
+    "authors": "Xing Jiabao; Xu Zhiying; Zhang Yichao; Zhang Hang; Zhang Yuying et al.",
+    "abstract": "How microbiomes and antibiotic resistance genes (ARGs) are distributed and shared across human-animal-environment interfaces remain a central One Health challenge, largely because of complex ecological interactions and multiple confounding factors. Though occupational exposure has been associated with differences in the microbiomes and resistomes of farmers, the contribution of environmental compartments to these sharing networks remains unclear. We conducted a 1-y longitudinal study combining strain-resolved metagenomics of 500 samples with isolate-based whole-genome sequencing of 28 isolates in an ecologically managed, antibiotic-free farming ecosystem spanning animals, farmers, environmental compartments, and nonexposed individuals. Assembling 6,075 species-level genomes, we show that animal-associated environments formed a prominent interface for strain sharing and ARG-associated horizontal gene transfer, while occupationally exposed farmers were more closely connected to this network than nonfarming residents. Tracking a frequently shared lineage further revealed changes in strain composition and genome-wide diversity consistent with population-genomic turnover, together with nonrandomly distributed gene-level evolutionary signals. Finally, Klebsiella pneumoniae was the most broadly distributed ESKAPE (Enterococcus faecium, Staphylococcus aureus, Klebsiella pneumoniae, Acinetobacter baumannii, Pseudomonas aeruginosa, and Entobacter species) pathogen detected, occurring repeatedly across human, animal, and environmental compartments. Together, these findings provide a longitudinal One Health perspective on the ecological connectivity of microbiomes, resistance determinants, and opportunistic pathogens within a farming ecosystem, even in the absence of routine antibiotic use.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "实验型",
+    "mesh_terms": [
+      "Humans",
+      "Metagenomics",
+      "Microbiota",
+      "Animals",
+      "Ecosystem",
+      "Gene Transfer, Horizontal",
+      "Drug Resistance, Bacterial",
+      "Longitudinal Studies",
+      "Genome, Bacterial",
+      "Bacteria",
+      "Metagenome",
+      "Drug Resistance, Microbial",
+      "Klebsiella pneumoniae"
+    ],
+    "keywords": [
+      "ARG transmission",
+      "microbiome",
+      "population-genomic turnover",
+      "strain sharing",
+      "strain-resolved metagenomics"
+    ],
+    "summary_zh": "对无抗生素农场生态系统开展一年纵向宏基因组研究，揭示动物相关环境是菌株共享与耐药基因水平转移的关键界面，并发现菌株群体基因组更替。",
+    "innovation": "将菌株分辨宏基因组与分离株全基因组测序结合，在One Health框架下开展一年纵向跨宿主—环境追踪 | 明确动物相关环境是菌株共享和ARG相关水平基因转移的突出界面，且职业暴露农民与未务农居民的连接程度不同 | 追踪高频共享谱系发现菌株组成与全基因组多样性变化，提示群体基因组更替及非随机分布的基因水平进化信号",
+    "limitation": "未描述",
+    "study_object": "农场生态系统（动物、农民、环境区室及未暴露居民）；500份样本（具体样本类型未描述）及28株分离株；菌株分辨宏基因组测序与分离株全基因组测序",
+    "disease": "无",
+    "sample_size": "500份样本；28株分离株",
+    "ai_done": true,
+    "fetch_date": "2026-12-29"
+  },
+  {
+    "uid": "doi:10.64898/2026.12.23.776368",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.23.776368",
+    "title": "Multiclonal evolution and ongoing genomic instability in multiple myeloma",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-28",
+    "authors": "McPherson; A.; Myers; M. A.; Sereewattanawoot; S.; Havasov; E.; Maclachlan et al.",
+    "abstract": "Multiple myeloma (MM) develops over decades, yet its evolution remains poorly understood because bulk sequencing obscures clonal dynamics and ongoing genomic instability. We performed single-cell whole-genome sequencing (scWGS) DLP+ on 22 patients and validated in 66 additional patients with single cell copy number data. Phylogenetic reconstruction revealed distinct clones descending from a common post-germinal-center ancestor that, in several patients, diverged early and coexisted for years before diagnosis (multiclonal evolution). Hyperdiploidy and 1q gain can arise as ancestral, subclonal and single-cell events, with convergent acquisition on different parental alleles. A subset of patients showed ongoing genomic instability, defined by three hallmarks: complex structural variants that continued to diversify, with clustered APOBEC mutagenesis; compound copy-number events on already-altered chromosomes; and outlier cells diverging from the ancestral clone. Ongoing genomic instability was associated with early progression. Overall, scWGS DLP+ reveals MM as coexisting lineages shaped by multiclonal competition and ongoing chromosomal instability.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "cancer biology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究对多发性骨髓瘤行单细胞全基因组测序，揭示多克隆演化与持续基因组不稳定，并关联早期进展。",
+    "innovation": "采用DLP+单细胞全基因组测序解析骨髓瘤克隆动态 | 揭示多克隆演化及持续基因组不稳定三特征 | 发现持续基因组不稳定与早期进展相关",
+    "limitation": "样本量有限（22例scWGS及66例验证）",
+    "study_object": "多发性骨髓瘤患者（样本类型未描述）+ 单细胞全基因组测序（DLP+）及单细胞拷贝数数据",
+    "disease": "多发性骨髓瘤",
+    "sample_size": "22例（scWGS）及66例（单细胞拷贝数验证）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.23.776368",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.27.776959",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.27.776959",
+    "title": "A reference genome assembly for Quercus pyrenaica Willd",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-28",
+    "authors": "Couturier; F.; Cravero; C.; Lesur; I.; Confais; J.; Belmonte et al.",
+    "abstract": "We present a chromosome-scale reference genome of Quercus pyrenaica (Fagaceae; Fagales; Magnoliopsida), assembled from 39x PacBio HiFi reads and reference-guided scaffolding. Each haplotype comprised 12 chromosomal pseudomolecules, spanning 816.0 Mb in haplotype 1 and 804.8 Mb in haplotype 2 with an additional 29.4 Mb and 11.1 Mb of further unplaced sequences, respectively. BUSCO completeness reached 98.3% and 98.2% for haplotypes 1 and 2, respectively. Structural annotation of the complete assemblies yielded 51,882 predicted proteins in haplotype 1 and 46,482 in haplotype 2. Transposable element annotations covered 54.35% of the chromosomal sequence of haplotype 1. We also assembled and annotated a 161,177-bp circular chloroplast genome. This assembly provides a resource for genomic and evolutionary studies of Q. pyrenaica, an understudied member of the hybridizing white oak species complex.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "资源型",
+    "keywords": [
+      "genomics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "该研究组装了金叶栎染色体级别参考基因组并完成注释，为这一未充分研究的白栎复合种提供基因组资源。",
+    "innovation": "构建金叶栎染色体级别双单倍型参考基因组并完成结构注释 | 组装并注释其环状叶绿体基因组",
+    "limitation": "未描述",
+    "study_object": "栎属植物金叶栎（Quercus pyrenaica） + 未描述样本类型 + PacBio HiFi测序与参考引导支架",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.27.776959",
+    "topic_hits": [
+      "genome assembly"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.28.777058",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.28.777058",
+    "title": "Hidden Sequence-Level Batches and Analytical Multiverse Variability Jointly Govern Reproducibility in Public 16S rRNA Microbiome Studies: A Repository Audit and 1,440-Specification Benchmark",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-28",
+    "authors": "Kato; S.; Nishimura; S.",
+    "abstract": "Background: Reusing public 16S rRNA datasets underpins microbiome biomarker discovery, yet generic calls for metadata harmonization and multi-method testing lack an end-to-end priority ranking. Results: Auditing 8,783 unique public 16S BioSamples (407 BioProjects) and 400 native BioSample XMLs revealed 56.77% sample-level (57.91% BioProject-weighted) Minimum Information about any (x) Sequence compliance; among human XMLs, 1.0% used canonical host_disease(2.17% study-weighted), 27.0% buried labels in custom keys or titles, and 72.0% omitted clinical status. Propagating three harmonized metadata states (categorical collection year) across 48 pipelines, 288 multivariate variance models with dispersion checks, and 1,440 multivariable differential abundance specifications across two mechanistic boundary gut cohorts exposed a two-layer batch in autism cohort PRJNA642975despite complete demographics and uniform published wet-lab protocols: an undocumented read-length split (82.2% of cases at 184-190 bp versus 100.0% of controls at 250 bp) plus a 2018-versus-2019 wave. Full adjustment and 250 bp restriction (n = 49; homogeneous dispersion) both abolished Bacteroides depletion (96.7% to 0.0%) and reversed Akkermansia to depletion; year-matched 2019-only contrasts (n = 16) confirmed 24.08%-37.39% variance from read length alone. Descriptive orthogonal decomposition across three balanced blocks established context-dependent regime inversion: estimator choice led uniform PRJEB34168(33.99%; 34.86% rank) whereas metadata curation dominated PRJNA642975(43.72%; 43.41% rank), with QIIME 2 versioning at 0.00%. Conclusions: Our actionable four-stage curation, sequence-forensics, and 8-16-specification minimal multiverse protocol translates these thresholds into reproducible clinical practice.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "Benchmark",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "审计公共16S数据并开展1440规格多宇宙基准，揭示隐藏序列批次与分析变异共同影响可重复性。",
+    "innovation": "整合公共16S元数据审计、序列取证与1440种分析规格的多宇宙基准 | 揭示自闭症队列中未记录的读长分层与年份批次混合 | 提出四阶段策展、序列取证及8-16规格最小多宇宙流程",
+    "limitation": "未描述",
+    "study_object": "公共数据库人类肠道样本 + 16S rRNA扩增子测序",
+    "disease": "自闭症",
+    "sample_size": "8,783个BioSamples（407个BioProjects）和400份XML；n=49、n=16",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.28.777058",
+    "topic_hits": [
+      "16s rrna",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.22.775907",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.22.775907",
+    "title": "Gut Microbial Phospholipids Associate with Protection from Airway Atopic Disease and Induce Antiviral Immunity in Urban Children",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-28",
+    "authors": "Ozcam; M.; Lin; D. L.; McCauley; K. E.; Tolson; D.; Schachtschneider et al.",
+    "abstract": "Emerging evidence links infant gut microbiome perturbations and lipid dysfunction with childhood atopy and asthma development, yet gut microbiome features associated with airway protection in older children remain poorly characterized. To assess these relationships, we performed a cross-sectional gut microbiome and paired nasal epithelial transcriptomic study of 9-10 year-old children in an urban, predominantly low socioeconomic multicenter cohort (N=345) with previously defined respiratory endotypes. Fecal microbial phospholipids associated with low-atopy-associated respiratory endotypes with both phosphatidylcholines and lysophospholipids positively correlated with lung function and negatively associated with mucus secretion. Fecal phosphatidylethanolamines were positively correlated with nasal epithelial antiviral immunity. Ex vivo exposure of primary human bronchial epithelial cells to 1-palmitoyl-2-oleoyl-sn-glycero-3-phosphoethanolamine upregulated a program of type-I interferon-stimulated antiviral effector pathways and suppressed type 2 inflammatory genes, even upon rhinovirus C15 infection. These findings indicate that microbial cell wall phospholipids may promote airway antiviral immunity while suppressing allergic inflammation.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "分析345名城市儿童肠道微生物组与鼻上皮转录组，发现微生物磷脂关联呼吸道保护及抗病毒免疫，体外验证其抑制2型炎症。",
+    "innovation": "在9-10岁城市儿童中关联肠道微生物磷脂与呼吸道内型、肺功能和黏液分泌 | 发现粪便磷脂酰乙醇胺与鼻上皮抗病毒免疫正相关 | 体外证实POPE上调I型干扰素抗病毒通路并抑制2型炎症",
+    "limitation": "横断面设计，无法确立因果关系 | 机制验证主要为体外实验，缺乏体内验证",
+    "study_object": "城市儿童 + 粪便肠道微生物组与配对鼻上皮 + 微生物组和转录组分析",
+    "disease": "特应性疾病、哮喘",
+    "sample_size": "N=345",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.22.775907",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.22.774968",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.22.774968",
+    "title": "paq-1, a novel mobilizable Paraquat resistance gene, drives herbicide-mediated co-selection of Antimicrobial Resistance",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-28",
+    "authors": "Makoudi; H.; Hamieh; A.; Zerrouki; H.; Hadjadj; L.; Pinault et al.",
+    "abstract": "Antimicrobial resistance (AMR) is increasingly recognized as a One Health challenge, yet the contribution of agricultural pesticides to the co-selection of antibiotic resistance remains poorly understood. Investigating pesticide resistance among Klebsiella spp. isolated from pesticide-exposed farmers in Thailand, we identified paq-1, a novel plasmid-borne major facilitator superfamily efflux gene conferring high-level, paraquat-specific resistance. paq-1 is embedded within mobilizable composite transposons and frequently co-localizes with a mer operon, the sulfonamide-resistance gene sul1, and a class II 5-enolpyruvylshikimate-3-phosphate synthase (EPSPS) gene (aroAII). AroAII is a functional, glyphosate-insensitive EPSPS conferring a growth advantage under glyphosate, illustrating how a single mobile element couples two distinct routes of resistome evolution. Phylogenomic analyses indicate a recent environmental origin for both genes, followed by rapid horizontal dissemination across diverse Proteobacteria from clinical, agricultural and food-associated sources. Experimental conjugation demonstrated that paraquat exposure alone increased plasmid transfer nearly 40-fold and co-selected sulfonamide resistance in the absence of any antibiotic. In public genomes, paq-1 co-occurred with clinically important resistance genes, including carbapenemases. The detection of both genes in food products imported into France underscores their dissemination through the global food chain. Together, these findings provide direct experimental evidence that agricultural herbicides can accelerate the spread of clinical antibiotic resistance.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究泰国农药暴露农民来源克雷伯菌中百草枯耐药基因paq-1，发现其可移动并介导除草剂与抗生素耐药共选择。",
+    "innovation": "鉴定新型质粒携带MFS外排基因paq-1，赋予高水平百草枯特异性耐药 | 揭示paq-1位于可移动复合转座子并与mer、sul1、aroAII共定位，偶联两种抗性组演化路径 | 实验接合证明百草枯暴露使质粒转移增加近40倍，并在无抗生素下共选择磺胺耐药",
+    "limitation": "未描述",
+    "study_object": "泰国农药暴露农民 + 克雷伯菌分离株 + 系统发育基因组学与接合实验",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.22.774968",
+    "topic_hits": [
+      "amr\\b",
+      "antibiotic resistance",
+      "antimicrobial resistance",
+      "resistome"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.22.776004",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.22.776004",
+    "title": "Discovery of gnavocin, a narrow-spectrum antibiotic protein, produced by Crohns disease-associated Mediterraneibacter gnavus",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-28",
+    "authors": "Henke; M.; Pham; N. T. T.; Sugimoto; Y.; Walker; A. S.; Bonitatibus et al.",
+    "abstract": "Disturbance to gut microbiome structure can alter host immune responses, such as exacerbating inflammation in inflammatory bowel disease (IBD). Direct antagonism between bacteria via antimicrobial molecules at least partly shapes community structure. In Crohns disease, a subtype of IBD, Mediterraneibacter gnavus not only increases in abundance, but Crohns-associated isolates also form a distinct clade. As part of a larger effort to understand how these two M. gnavus clades contribute to Crohns, we investigated whether isolates from healthy donors and Crohns patients produce antimicrobial molecules that mediate interbacterial antagonism. We identified and purified an antibacterial protein that we have named gnavocin. This 109-amino acid bacteriocin is made by IBD-associated M. gnavus, and exhibits narrow-spectrum activity, inhibiting only closely related M. gnavus strains. Mutants with gene disruption confirm that gnavocin provides a competitive advantage to producing strains in co-culture. The biosynthetic gene cluster (BGC) of gnavocin contains genes putatively associated with cell-wall biosynthesis and quorum-sensing, and this BGC is unique to M. gnavus and is significantly enriched in metagenomics data from multiple Crohns cohorts. These findings provide insight into intraspecific antagonism within M. gnavus strains.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究克罗恩病相关M. gnavus是否产生抗菌分子，鉴定出窄谱细菌素gnavocin并证明其竞争优势及基因簇在患者队列中富集。",
+    "innovation": "发现并纯化109个氨基酸的窄谱抗菌蛋白gnavocin，仅抑制近缘M. gnavus菌株 | 基因敲除突变体证实gnavocin在共培养中为产生菌提供竞争优势 | gnavocin生物合成基因簇为M. gnavus独有，且在多个克罗恩病队列宏基因组数据中显著富集",
+    "limitation": "功能验证主要依赖体外抗菌实验与共培养，摘要未提供体内定植或疾病模型的直接证据",
+    "study_object": "人类肠道（健康供者与克罗恩病患者）分离的Mediterraneibacter gnavus菌株 + 抗菌蛋白纯化、基因敲除与宏基因组分析",
+    "disease": "克罗恩病（炎症性肠病）",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.22.776004",
+    "topic_hits": [
+      "metagenom\\w*",
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.1101/2025.11.21.689767",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.1101/2025.11.21.689767",
+    "title": "Reinforcement learning for adaptive control of phenotypically heterogeneous bacterial populations",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-28",
+    "authors": "Kratz; J.; Wen; Z.; Banerjee; S.; Carja; O.",
+    "abstract": "Bacterial populations display extraordinary resilience to antibiotic stress, driven by diverse physiological states that allow some cells to persist and later repopulate. This phenotypic heterogeneity, amplified by environmental fluctuations, undermines the effectiveness of conventional fixed-dose treatment regimens. To address this challenge, we introduce a reinforcement learning (RL) framework that discovers adaptive control strategies using only experimentally accessible, population-level measurements. The RL agent learns to infer the hidden physiological state of the population from population growth dynamics and leverages this information to adapt treatment decisions across tested environmental conditions not encountered during training. When nutrient availability is included as a computational control variable, the agent identifies coordinated nutrient-antibiotic strategies that consistently drive population extinction in the model. When nutrient dynamics are instead unobserved and uncontrolled, the agent learns to account for their effects on physiological susceptibility and adapt antibiotic timing accordingly. Together, these results establish a computational proof of principle for feedback-guided physiological control of heterogeneous bacterial populations and provide a framework for generating adaptive control strategies to counter the growing threat of antimicrobial resistance.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "软件与算法",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "提出强化学习框架，仅用群体水平测量推断细菌生理状态并自适应调整抗生素策略，模型验证可驱动种群灭绝。",
+    "innovation": "仅利用实验可获取的群体水平生长动态推断隐藏生理状态 | 在未训练环境条件下自适应调整治疗决策 | 识别营养-抗生素协同策略或调整抗生素时机以应对表型异质性",
+    "limitation": "仅为计算模型中的原理验证，未描述实验验证",
+    "study_object": "细菌种群（表型异质性） + 模型内群体水平生长动态测量 + 强化学习计算框架",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.1101/2025.11.21.689767",
+    "topic_hits": [
+      "antimicrobial resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.23.776508",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.23.776508",
+    "title": "Poor reproducibility of rodent gut microbiota response to dietary interventions across experiments in the same lab: a challenge for the field",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-29",
+    "authors": "Shallangwa; S.; Walker; A. W.; Ross; A.; Morgan; P.",
+    "abstract": "Lack of reproducibility has often been identified as a major drawback in gut microbiome research, including in rodent models. These inconsistencies can undermine confidence in the utility of these models in microbiome research. Therefore, a better understanding of the nature and causes of the variability in the gut microbiota across different rodent-based experiments is crucial to interpret results and mitigate inconsistencies. Here, we conducted a retrospective combinatorial analysis of nutritional interventions in Sprague-Dawley rats supplied by Charles River for four separate studies, which were designed to be as similar and comparable as possible, to determine similarities or differences in their gut microbiota composition. In these studies, rats were fed either 10% w/w pectin or control diets of cellulose (5% w/w or 10% w/w). Our studies revealed significant differences in the response of the gut microbiota of rats across the separate experiments, with some bacteria (e.g., Allobaculum fili, Bacteroides ovatus, Bacteroides caecimuris, and Bacteroides intestinalis) being abundant responders in some studies but undetected in others. The observed divergence in microbial responses highlights the need for caution when generalising findings from individual microbiome experiments. We also examine potentially confounding factors that can cause rodents to be inconsistent and potentially misleading models to study microbiome-based responses to diet and other challenges.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "回顾分析同一实验室四项相似大鼠膳食干预研究，发现肠道菌群响应重复性差，提示需谨慎外推。",
+    "innovation": "对同一实验室四项设计尽可能相似的大鼠营养干预研究进行回顾性组合分析 | 发现不同实验间肠道菌群响应存在显著差异，部分响应菌在部分研究中未检出",
+    "limitation": "仅纳入同一实验室的四项研究，结论外推性有限",
+    "study_object": "大鼠（Sprague-Dawley，Charles River） + 肠道菌群（具体样本类型未描述） + 未描述技术类型",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.23.776508",
+    "topic_hits": [
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.24.26371417",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.24.26371417",
+    "title": "Effects of Lactiplantibacillus plantarum DT88 on fecal microplastics and gut ecology: a 60-day randomized, double-blind, placebo-controlled trial",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-28",
+    "authors": "Li; H.; Zhao; Q.; Rao; C.; Lei; X.; Ma et al.",
+    "abstract": "Microplastics (MPs) are persistent environmental contaminants and a ubiquitous source of human exposure, yet strategies to reduce the body burden remain scarce. We assessed whether Lactiplantibacillus plantarum DT88, a strain isolated from the traditional fermented food \"Yucha\", reduces gut MPs and remodels gut ecology in adults. In this randomized, double-blind, placebo-controlled trial, 68 adults aged 18-45 years were randomly assigned to DT88 or placebo for 60 days. Fecal MPs were quantified by Raman micro-spectroscopy and blood MPs by pyrolysis gas chromatography-mass spectrometry. And gut microbiota, fecal metabolome and blood biochemistry were also tested. Fecal total MPs decreased from 33.15 to 6.02 items/g dry weight in the DT88 group. Relative to placebo, the DT88-attributable reduction was 19.11 items/g, and 8.85 items/g for polyethylene. Blood MPs showed no significant change. Thirteen bacterial and 26 fungal genera shifted, and 269 fecal metabolites changed. The prolactin and fasting blood glucose increased mildly within the normal range. Overall, the DT88 supplementation increased fecal clearance of MPs, particularly polyethylene, drawing down the gut MPs load so that the day-60 fecal concentration fell; this was achieved without dietary or behavioral restriction. To our knowledge, this is the first probiotic intervention to complete translation from animal models to humans and offers a scalable strategy for reducing the gut burden of MPs and their associated pollutants (Registration: ChiCTR2300078354).",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "临床试验",
+    "keywords": [
+      "public and global health"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "评估植物乳杆菌DT88降低成人肠道微塑料并重塑肠道生态的随机双盲安慰剂对照试验，显示粪便总微塑料下降。",
+    "innovation": "首次完成益生菌干预从动物模型到人体的转化 | 在不限制饮食和行为条件下降低肠道微塑料负荷 | 提供可扩展的微塑料相关污染物减负策略",
+    "limitation": "血液微塑料未见显著变化；仅纳入68名成人并干预60天",
+    "study_object": "成人 + 粪便和血液样本 + 拉曼显微光谱、热裂解气相色谱-质谱及肠道菌群/代谢组检测",
+    "disease": "无",
+    "sample_size": "n=68（成人，18–45岁）",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.24.26371417",
+    "topic_hits": [
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.23.26371033",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.23.26371033",
+    "title": "Novel F-type tailocin in pediatric bloodstream isolates of Pseudomonas aeruginosa selectively kills a globally disseminated high-risk clone",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-28",
+    "authors": "Sarkar; H.; Tabassum; N.; Das; D. C.; Karim; M. D.; Tanmoy et al.",
+    "abstract": "Pseudomonas aeruginosa is a major cause of difficult-to-treat infection because of intrinsic and acquired antimicrobial resistance and the global spread of high-risk clones, such as ST235. As treatment options narrow, alternative strategies such as phages and phage-tail-like bacteriocins, also known as tailocins, are being explored. Tailocins are phage-derived protein complexes that kill bacteria with high specificity but, unlike phages, do not replicate in the target cell. In P. aeruginosa, tailocins occur as contractile R-types and noncontractile F-types and are encoded in almost every genome sequenced to date. However, their diversity and activity against invasive clinical isolates remain poorly understood, particularly in low- and middle-income settings. Here, we analyzed 48 bloodstream isolates of P. aeruginosa collected from children treated at four hospitals in Bangladesh between 2010 and 2021. Whole-genome sequencing revealed a diverse population structure with 35 sequence types, including six high-risk clones and nine multidrug-resistant isolates, and showed that all isolates encoded at least one tailocin, including three previously undescribed F-type tailocins designated F13, F14, and F15 here. These were mosaic variants, with divergence concentrated in predicted specificity regions. Functional testing of induced lysates against all 35 circulating sequence types revealed distinct killing spectra, and a cocktail of three tailocins (R1, F2, and F10) was predicted to kill 31 of the 35 STs. Notably, F2 and F13 killed all six ST235 isolates, the predominant multidrug-resistant clone in this collection. These findings expand current understanding of tailocin diversity in clinical P. aeruginosa and identify a novel F-type tailocin with strong activity against ST235.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "infectious diseases"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "分析孟加拉国儿童48株铜绿假单胞菌血流分离株的tailocin多样性，发现F13-F15并显示F2/F13杀灭ST235。",
+    "innovation": "发现3种此前未描述的F型tailocin（F13、F14、F15） | 对35个循环序列型进行诱导裂解液功能测试并揭示不同杀伤谱 | 发现F2和F13可杀灭全部6株ST235多重耐药高风险克隆",
+    "limitation": "仅纳入孟加拉国4家医院48株儿童血流分离株，地理和样本范围有限 | 功能验证基于诱导裂解液体外测试",
+    "study_object": "儿童宿主 + 血流分离铜绿假单胞菌 + 全基因组测序与诱导裂解液功能测试",
+    "disease": "铜绿假单胞菌血流感染",
+    "sample_size": "n=48",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.23.26371033",
+    "topic_hits": [
+      "antimicrobial resistance",
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.27.26371543",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.27.26371543",
+    "title": "Self-calibrating whole-genome analysis of circulating tumor DNA",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-28",
+    "authors": "Lim; J. H.; Kim; L.; Gu; D.-E.; An; H. Y.; Byun et al.",
+    "abstract": "Circulating tumor DNA marks residual cancer after treatment. We describe an analysis that measures it from standard whole-genome sequencing of plasma cell-free DNA, using markers taken from the patient's own tumor and normal genomes. Three kinds of tumor evidence are counted in the plasma reads: single-nucleotide variants confirmed by both mates of a read pair, phased variant pairs and structural-variant junctions. The background rate is measured in the same plasma sample, at reference-homozygous positions of a shared panel counted with the same rule as the markers, and gives a decision threshold and a 95 % limit of detection (LoD95) for every sample. Of 902 blank measurements in 41 plasma samples of healthy donors, 4 were positive (0.44 %; 95 % upper bound 1.0 %). In a dilution series of one patient plasma sample the LoD95 fell from 29.7 parts per million (ppm) at 30x molecular depth to 8.1 ppm at 300x ; in patient plasma samples its median was 79.1 ppm. Of 79 plasma samples from 48 patients with three cancer types, 41 were positive; of 74 evaluable for single-nucleotide variants, 33 were positive by these and by phased pairs or junctions, and 33 by neither. Allele fractions followed published tumor fractions in a prostate cancer cohort (r = 0.93; 13 plasma samples). The same analysis was applied to libraries from two sequencing platforms. The analysis needs no patient-specific assay and states a detection limit for each sample.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "软件与算法",
+    "keywords": [
+      "oncology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发自校准全基因组ctDNA分析法，利用患者肿瘤与正常基因组标记检测血浆cfDNA变异，并为每样本给出检测限。",
+    "innovation": "无需患者特异性检测，基于患者自身肿瘤和正常基因组标记进行全基因组ctDNA分析 | 在同一血浆样本中测量背景率，为每个样本给出决策阈值和LoD95 | 同时计数配对确认SNV、定相变异对和结构变异连接三类证据",
+    "limitation": "需要患者自身肿瘤与正常基因组信息以选取标记",
+    "study_object": "人类患者及健康供者血浆cfDNA + 全基因组测序",
+    "disease": "癌症（三种癌症类型，含前列腺癌）",
+    "sample_size": "41份健康供者血浆样本（902次空白测量）；48例患者的79份血浆样本；前列腺癌队列13份血浆样本；1例患者血浆稀释系列",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.27.26371543",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  }
+]
