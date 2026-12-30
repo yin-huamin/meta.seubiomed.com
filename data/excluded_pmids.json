@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": {
     "pmid:24926861": {
       "uid": "pmid:24926861",
@@ -20189,6 +20189,62 @@
       "method": "llm",
       "date": "2026-12-29",
       "source": "biorxiv"
+    },
+    "doi:10.64898/2026.04.29.721552": {
+      "uid": "doi:10.64898/2026.04.29.721552",
+      "pmid": "",
+      "doi": "10.64898/2026.04.29.721552",
+      "title": "Seed Microbiota Diversity and Culture Collection of Four Major Crops Covering Different Genotypes and Production Modes",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-29",
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "作物种子微生物组多样性与菌种保藏，属农业植物研究。",
+      "method": "llm",
+      "date": "2026-12-30",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.23.776196": {
+      "uid": "doi:10.64898/2026.12.23.776196",
+      "pmid": "",
+      "doi": "10.64898/2026.12.23.776196",
+      "title": "Transcript-informed traits to inform diverse phytoplankton ecological responses",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-29",
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "海洋浮游植物营养限制与生态模型参数化，属纯生态研究，无人类医学或新工具贡献。",
+      "method": "llm",
+      "date": "2026-12-30",
+      "source": "biorxiv"
+    },
+    "doi:10.64898/2026.12.28.777222": {
+      "uid": "doi:10.64898/2026.12.28.777222",
+      "pmid": "",
+      "doi": "10.64898/2026.12.28.777222",
+      "title": "Treponema pedicariei sp. nov., a spirochete isolated from bovine digital dermatitis",
+      "journal": "bioRxiv",
+      "pub_date": "2026-12-29",
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "牛数字皮炎分离的新螺旋体菌种描述，属兽医微生物学。",
+      "method": "llm",
+      "date": "2026-12-30",
+      "source": "biorxiv"
+    },
+    "pmid:43250673": {
+      "uid": "pmid:43250673",
+      "pmid": "43250673",
+      "doi": "10.1016/j.chom.2026.11.016",
+      "title": "Ecological principles of colonization shape probiotic-pathogen dynamics in plant-soil systems",
+      "journal": "Cell host & microbe",
+      "pub_date": "2026-12-28",
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: plant, soil",
+      "method": "rule",
+      "date": "2026-12-30",
+      "source": "europepmc"
     }
   }
 }

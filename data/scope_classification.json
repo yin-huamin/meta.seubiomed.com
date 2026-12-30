@@ -170673,7 +170673,338 @@
       "classified_at": "2026-12-29",
       "prompt_version": "scope-v1",
       "model": "rule"
+    },
+    "pmid:43252617": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "研究人类粪便微生物组与小鼠模型中的肠道菌群代谢，属人体微生态与疾病模型范畴；虽提出MetaBridge框架，但核心为肠道代谢机制发现。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adolescen\\w*",
+          "fecal",
+          "gut microb\\w*",
+          "human",
+          "mice"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [
+          "classifier",
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "7ee493ce2c4af878",
+      "classified_at": "2026-12-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.23.776196": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "海洋浮游植物营养限制与生态模型参数化，属纯生态研究，无人类医学或新工具贡献。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "resource"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "phytoplankton"
+        ],
+        "strong_body": [
+          "ecosystem",
+          "marine",
+          "phytoplankton"
+        ],
+        "weak_body": [
+          "ecolog\\w*",
+          "environment"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "3f22acc0b9feb984",
+      "classified_at": "2026-12-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.23.776358": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "炎症性肠病（克罗恩病）小鼠模型与肠道菌群丁酸代谢研究，属人类疾病动物模型。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "colitis",
+          "crohn",
+          "ibd",
+          "mice",
+          "mouse",
+          "patients",
+          "ulcerative colitis"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "5975a943bc835892",
+      "classified_at": "2026-12-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.23.776439": {
+      "category": "bioinformatics_method",
+      "confidence": 0.8,
+      "reason": "改编并基准测试soibean用于古环境DNA种内系统发育定位，主要贡献为生物信息学方法评估。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "graph-based",
+          "software"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "marine"
+        ],
+        "strong_body": [
+          "biodiversity",
+          "marine",
+          "sediment"
+        ],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "1a3fa1738d3bcff4",
+      "classified_at": "2026-12-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.28.777212": {
+      "category": "bioinformatics_method",
+      "confidence": 0.9,
+      "reason": "提出EagleC2框架用于染色质互作数据检测结构变异，属新工具/算法；虽应用于胶质母细胞瘤，但核心为方法学。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "framework",
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "86819aaa046a5813",
+      "classified_at": "2026-12-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.28.777222": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "牛数字皮炎分离的新螺旋体菌种描述，属兽医微生物学。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "cattle"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "166f6abf32b3a3ef",
+      "classified_at": "2026-12-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.06.25.734547": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "圈养伊比利亚猞猁肠道菌群与行为性格关联，属野生动物保护研究。 | rule: human title anchor",
+      "flags": [
+        "human_anchor_override"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "fecal",
+          "gut microb\\w*"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "animal",
+          "environment",
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "3e9443114a1f826b",
+      "classified_at": "2026-12-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.04.29.721552": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "作物种子微生物组多样性与菌种保藏，属农业植物研究。",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "crops",
+          "seed"
+        ],
+        "strong_body": [
+          "agricultur\\w*",
+          "crops",
+          "plant",
+          "seed",
+          "seeds",
+          "wheat"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "6bcda4bbbce1def1",
+      "classified_at": "2026-12-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.06.15.732377": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "针对耐药相关蛋白PhoQ开发结合与活性抑制检测方法，面向抗耐药感染治疗，属临床耐药相关。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "amr\\b",
+          "antibiotic resistance"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "99ed4d7d0b41e457",
+      "classified_at": "2026-12-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.28.26371636": {
+      "category": "bioinformatics_method",
+      "confidence": 0.9,
+      "reason": "提出UFA-EpiTree框架用于超大规模基因组流行病学树构建与更新，属新算法/工具。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "sars-cov-2"
+        ],
+        "human_title": [],
+        "method": [
+          "framework",
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "trees"
+        ],
+        "strong_body": [
+          "tree",
+          "trees"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "5d2bdb1df7eeda28",
+      "classified_at": "2026-12-30",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43250673": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: plant, soil",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "plant",
+          "soil"
+        ],
+        "strong_body": [
+          "crop",
+          "plant",
+          "rhizosphere",
+          "soil",
+          "soil-borne",
+          "wheat"
+        ],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "title_hash": "9c16edf3a275756d",
+      "classified_at": "2026-12-30",
+      "prompt_version": "scope-v1",
+      "model": "rule"
     }
   },
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }

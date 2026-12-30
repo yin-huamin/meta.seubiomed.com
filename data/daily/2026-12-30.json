@@ -1,0 +1,249 @@
+[
+  {
+    "uid": "pmid:43252617",
+    "source": "europepmc",
+    "pmid": "43252617",
+    "doi": "10.1080/19490976.2026.2784577",
+    "title": "Stable isotope tracing and MetaBridge AI agent prediction reveal strain-specific gut microbial conversion of inulin to pentadecanoic acid",
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "journal_issn": "1949-0976",
+    "pub_date": "2026-12-29",
+    "authors": "Wu B; Bu Y; Meng H; Jin Z; Fan C et al.",
+    "abstract": "Dietary fructans are major substrates for gut microbial metabolism, yet metabolic pathway and bacterial contributors that convert polymeric fructans into bioactive odd-chain fatty acids remain incompletely understood. Here, we combined stable isotope resolved metabolomics with MetaBridge, an AI agent-guided framework integrating protein-level prediction and literature-constrained inference of metabolite exchange, to investigate gut microbial conversion of inulin, a representative polymeric fructan, into pentadecanoic acid (C15:0). Anaerobic incubations with human fecal microbiome showed that [U-<sup>13</sup>C]-inulin produced substantially greater <sup>13</sup>C labeled C15:0 than [U-<sup>13</sup>C]-fructose. Oral administration of [U-<sup>13</sup>C]-inulin to mice further confirmed <i>in vivo</i> incorporation of inulin-derived carbon into cecum content C15:0, and supported the involvement of both propionyl-CoA and acetyl-CoA-related pathways. To move from community-level carbon tracing to candidate microbial mechanisms, we developed MetaBridge, which used a ProtTeX-based classifier to analyze bacterial protein sequences and structural features, identified taxa carrying proteins potentially associated with C15:0 biosynthesis, and employed literature-guided AI to propose testable cross-feeding interactions. Among the 969 MetaBridge-predicted bacterial candidates, 11 species represented by 18 gut bacterial strains were selected for experimental validation. Monoculture screening revealed marked strain-level heterogeneity in C15:0 production from inulin. Defined co-culture experiments further supported a MetaBridge-predicted interaction in which <i>Bifidobacterium adolescentis</i> enhanced C15:0 production by <i>Parabacteroides distasonis</i> in a strain-pair-specific manner. Taken together, this study combines stable isotope-resolved metabolomics and MetaBridge prediction, and identifies strain-specific metabolism of inulin into C15:0 as a previously underappreciated outcome of fructan metabolism, highlighting the importance of AI agent-guided strategy in accelerating fundamental discovery of microbe metabolism and interspecies interactions.",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "article_type": "软件与算法",
+    "keywords": [
+      "Stable isotope",
+      "inulin",
+      "Pentadecanoic Acid",
+      "Gut Microbiome",
+      "Odd-chain Fatty Acid",
+      "Protein Language Model"
+    ],
+    "is_preprint": false,
+    "trusted_source": true,
+    "summary_zh": "结合稳定同位素示踪与MetaBridge AI预测，揭示肠道菌群将菊粉转化为C15:0的菌株特异性。",
+    "innovation": "整合稳定同位素分辨代谢组学与MetaBridge AI代理框架，结合蛋白水平预测和文献约束推断代谢物交换 | 发现菊粉转化为C15:0存在明显菌株水平异质性 | 预测并验证青春双歧杆菌以菌株配对特异方式增强狄氏副拟杆菌产C15:0",
+    "limitation": "未描述",
+    "study_object": "人类肠道菌群及小鼠 + 粪便/盲肠内容物 + 稳定同位素示踪代谢组学、MetaBridge AI预测与培养验证",
+    "disease": "无",
+    "sample_size": "18株肠道细菌（11种）；969个MetaBridge预测候选",
+    "ai_done": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43252617/",
+    "topic_hits": [
+      "microbiom\\w*",
+      "strain-level"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.23.776358",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.23.776358",
+    "title": "XIAP deficiency and a sulfidogenic ecotype limit butyrate availability in the ileum",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-29",
+    "authors": "Joshipura; A.; Sahoo; J.; Zheng; T.; Grigorev; D.; Co et al.",
+    "abstract": "Inflammatory bowel disease (IBD) has been hypothesised to be a condition driven by a starved gut and is an energy-deficiency disease. This hypothesis is based on groundbreaking studies of impaired uptake of short-chain fatty acids (SCFAs) by colonocytes from patients with ulcerative colitis (UC). Thus, SCFA supplementation is currently being pursued as a therapeutic intervention to alleviate disease symptoms. However, less is known about Crohn's disease (CD) and the role of the microbiome in modulating these metabolic processes. In this study, we thus set out to test the supplementation of butyrate in a CD mouse model known to be deficient in this SCFA, the X-linked inhibitor of apoptosis protein (XIAP)-deficient model. In this model, inflammation is restricted to the terminal ileum and is associated with microbial dysbiosis. Unlike their wild-type counterparts, Xiap-/- mice failed to accumulate butyrate despite successful delivery. The Xiap-/- host response to butyrate was therefore muted and limited to a modest reduction in interferon, IL-6 and TNF signalling. We attribute this to the persistence of a bloom of the sulfidogenic Desulfovibrio sp009773975, a strain with unique adaptations for an inflamed host. We propose that both host- and microbiome-derived factors can impede butyrate uptake and should be taken into consideration in future SCFA interventions of IBD patients.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "在XIAP缺陷克罗恩病小鼠中测试丁酸补充，发现宿主缺陷及硫化物生成菌群限制丁酸积累，提示干预需兼顾宿主与微生物因素。",
+    "innovation": "在XIAP缺陷克罗恩病小鼠模型中测试丁酸补充 | 发现硫化物生成菌Desulfovibrio sp009773975持续增殖与丁酸积累失败相关 | 提出宿主和微生物来源因素均可阻碍丁酸摄取",
+    "limitation": "未描述",
+    "study_object": "XIAP缺陷型克罗恩病小鼠模型 + 回肠末端及肠道菌群 + 丁酸补充实验与微生物组分析",
+    "disease": "克罗恩病；炎症性肠病",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.23.776358",
+    "topic_hits": [
+      "microbiom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.23.776439",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.23.776439",
+    "title": "Intraspecific phylogeographic inference of ancient environmental DNA from marine mammals",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-29",
+    "authors": "Schreiber; L.; Vogel; N. A.; Renaud; G.; Pedersen; M. W.; Ribeiro et al.",
+    "abstract": "Ancient environmental DNA is an important source of information on past biodiversity, with the potential to also reveal changes in population diversity and structure through time. Phylogenetic placement of mitochondrial DNA obtained from ancient environmental metagenomes within the known diversity of a species could provide important insights into these spatiotemporal patterns. However, available bioinformatic tools typically require sufficient coverage to reconstruct a consensus sequence and assume a single source, which is rarely the case for ancient environmental DNA. Here, we adapted and benchmarked the pangenome graph-based software soibean to place reads in an intraspecific context, and thus move beyond species-level assignments of ancient environmental DNA. We used both simulated and empirical ancient environmental DNA data of several marine mammal species retrieved from marine sediment cores and archaeofaunal middens from Greenland, to evaluate how fragment number, fragment length distribution, and DNA damage affect phylogeographic placement. Our simulations revealed that placement specificity is driven primarily by fragment number, whereas DNA damage and fragment length distribution have only minor effects. The analyses of our empirical samples showed that placement specificity depends strongly on the phylogeographic structure and genetic diversity represented in the reference data. Our findings demonstrate the potential of soibean for intraspecific phylogenetic inference from environmental samples, especially for species with extensive and phylogeographically structured reference data.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "软件与算法",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "将soibean用于古环境DNA海洋哺乳动物读段的种内系统发育定位，并以模拟及实测数据评估影响因素。",
+    "innovation": "将泛基因组图软件soibean适配并基准测试，用于古环境DNA读段的种内系统发育定位，超越物种级注释 | 基于格陵兰海洋沉积物岩芯和考古动物群贝丘的多种海洋哺乳动物模拟与实测数据，评估片段数、片段长度分布和DNA损伤对定位的影响",
+    "limitation": "定位特异性高度依赖参考数据所代表的系统地理结构和遗传多样性，尤其适用于具广泛且系统地理结构化参考数据的物种",
+    "study_object": "海洋哺乳动物/海洋环境 + 海洋沉积物岩芯与考古动物群贝丘 + 古环境DNA宏基因组/线粒体DNA系统发育定位",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.23.776439",
+    "topic_hits": [
+      "metagenom\\w*"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.28.777212",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.28.777212",
+    "title": "EagleC2 enables genome-wide detection of subkilobase structural variations from chromatin interaction data",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-29",
+    "authors": "Xue; F.; Shi; D.; Liu; Y.; Jiang; L.; Lai et al.",
+    "abstract": "Chromatin interaction assays are promising approaches for detecting structural variations (SVs), but comprehensive identification of SVs from these data remains challenging. Here, we present EagleC2, a framework combining a lightweight fully convolutional network and ensemble learning for efficient genome-wide SV detection at bin sizes as small as 10 bp. Using EagleC2, we assess how assay choice and sequencing depth affect SV detection across resolutions. We show that EagleC2 recognizes complex SVs and achieves substantially higher precision and recall than existing Hi-C-based methods. Using intact Hi-C data from karyotypically normal cells, EagleC2 detects germline SVs involving fragments as short as approximately 100 bp. EagleC2 also identifies additional SVs missed by whole-genome sequencing callers, particularly in repetitive regions. Applied to glioblastoma single-cell Hi-C, EagleC2 reveals SV-defined subpopulations and treatment-associated changes in cell composition and extrachromosomal DNA (ecDNA) profiles. Together, EagleC2 provides a general and scalable framework for comprehensive SV detection and extends the SV detection capabilities of chromatin interaction assays to subkilobase scales.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "软件与算法",
+    "keywords": [
+      "bioinformatics"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "开发EagleC2以高效检测全基因组亚千碱基SV，结合轻量全卷积网络与集成学习，精度和召回率优于现有Hi-C方法。",
+    "innovation": "构建EagleC2框架，结合轻量全卷积网络与集成学习，可在低至10 bp的bin规模进行全基因组SV检测 | 可识别复杂SV及约100 bp短片段生殖系SV，精度和召回率显著高于现有Hi-C方法 | 可检出全基因组测序遗漏的重复区域SV，并在胶质母细胞瘤单细胞Hi-C中揭示SV定义的亚群及ecDNA变化",
+    "limitation": "未描述",
+    "study_object": "人源细胞（核型正常细胞、胶质母细胞瘤细胞） + Hi-C/单细胞Hi-C数据 + 染色质互作检测",
+    "disease": "胶质母细胞瘤",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.28.777212",
+    "topic_hits": [
+      "whole-genome sequencing"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.06.25.734547",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.06.25.734547",
+    "title": "Unveiling correlational nexus among environment, gut microbiota, and personality traits in the Iberian Lynx (Lynx pardinus)",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-29",
+    "authors": "Carbajo Usano; A.",
+    "abstract": "The gut microbiome is increasingly recognized as a pivotal modulator of animal behaviour, yet understanding its influence on wild fauna is still challenging. We investigated the correlational relationships between gut microbiota composition, behavioural classification, and management practices in a set of 26 captive individuals of the endangered species Lynx pardinus from the ex-situ Iberian breeding program. Behaviour was intensively recorded over two years in two geographically distant breeding facilities in SW Spain, and the studied individuals were allocated within three personality profiles after the analysis of c. 500,000 events of observation, i.e., (i) anomalous (with the highest frequencies of stereotypies), and (ii) sedentary and (iii) locomotion and surveillance (with the highest frequencies of resting or active behaviors, respectively). Additionally, three individuals experimentally translocated between breeding stations were further analyzed. Fecal samples were collected and analyzed for biweekly periods by 16S rRNA gene amplicon sequencing to profile bacterial gut microbiota (c. 650 composite samples), and we found significant associations between behavioural phenotypes and gut microbiota composition. Breeding station husbandry and local environment influenced both gut microbiota and personality profiles, underscoring their effects on the microbiome-behaviour nexus. Specific bacterial taxa were consistently associated with behavioural phenotypes, highlighting the potential of microbial fecal signatures as non invasive proxies for individual personality classification. This investigation constitutes the first comprehensive, multi layered examination of the interplay among behaviour, gut microbiota, and environmental factors in a large, wild carnivore. These results may help conservation strategies to optimize management practices and to improve reintroduction success.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "microbiology"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "研究圈养伊比利亚猞猁肠道菌群与性格行为表型及环境管理的关系，发现菌群与行为表型显著相关。",
+    "innovation": "首次在大型野生食肉动物中综合考察行为、肠道菌群与环境因素的互作 | 发现特定肠道菌群分类群与行为表型稳定关联，提示粪便微生物特征可作为无创性格分类代理",
+    "limitation": "研究为相关性分析，无法确立因果关系；样本为26只圈养个体，外推至野生种群需谨慎。",
+    "study_object": "西班牙两个繁育站圈养伊比利亚猞猁（Lynx pardinus）+ 粪便样本 + 16S rRNA基因扩增子测序",
+    "disease": "性格行为表型（异常型、久坐型、运动与巡视型）",
+    "sample_size": "26只圈养个体；约650份复合粪便样本；3只跨站转移个体",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.06.25.734547",
+    "topic_hits": [
+      "16s rrna",
+      "amplicon sequencing",
+      "microbiom\\w*",
+      "microbiota"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.06.15.732377",
+    "source": "biorxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.06.15.732377",
+    "title": "Development of binding and activity inhibition assays for the antibiotic resistance-associated protein PhoQ",
+    "journal": "bioRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-29",
+    "authors": "Addis; H.; Blankenship; D.; Syed; M. U.; Carlson; E. E.",
+    "abstract": "Antimicrobial resistant (AMR) infections present a growing threat to public health, accounting for 4.95 million deaths globally in 2019 and highlighting the need for novel strategies to address these infections. Interfering with the regulation of resistance mechanisms could provide an alternative approach to treat drug-resistant infections. PhoQ, a sensor histidine kinase ubiquitous in gram-negative bacteria, regulates virulence, as well resistance to outer membrane-targeting antibiotics, making it attractive for adjuvant therapy development. However, the identification of potent inhibitors is limited by the assays available for in vitro assessment of PhoQ binding and activity inhibition. Thus, we sought to implement a fluorescence-based assay for enzymatic activity and a thermal shift assay to assess inhibitor-PhoQ binding. Together, these protocols are valuable contributors to the toolbox available for the development of PhoQ-targeted inhibitors.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "实验型",
+    "keywords": [
+      "biochemistry"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "旨在建立PhoQ抑制剂结合与活性抑制的荧光酶活及热位移检测方法，为靶向PhoQ抑制剂开发提供工具。",
+    "innovation": "建立基于荧光的PhoQ酶活性抑制检测方法 | 建立热位移实验评估抑制剂与PhoQ结合 | 两类方法共同构成PhoQ靶向抑制剂开发工具",
+    "limitation": "未描述",
+    "study_object": "体外 + PhoQ蛋白 + 荧光酶活测定与热位移结合测定",
+    "disease": "抗生素耐药感染",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.06.15.732377",
+    "topic_hits": [
+      "amr\\b",
+      "antibiotic resistance"
+    ]
+  },
+  {
+    "uid": "doi:10.64898/2026.12.28.26371636",
+    "source": "medrxiv",
+    "pmid": "",
+    "doi": "10.64898/2026.12.28.26371636",
+    "title": "UFA-EpiTree: Ultra-fast, accurate construction and updating of total-variant genomic epidemiology trees",
+    "journal": "medRxiv",
+    "issn": "",
+    "journal_issn": "",
+    "pub_date": "2026-12-29",
+    "authors": "Yang; J.; Zhang; J.; Zhu; J.; Yu; D.; Li et al.",
+    "abstract": "The unprecedented accumulation of SARS-CoV-2 genomic sequences is fundamental for epidemiologic studies that rely on the viral evolutionary tree. However, constructing the accurate evolutionary tree at this pandemic scale remains challenging. Here, we present the UFA-EpiTree framework, an ultra-fast and accurate approach for constructing and continuously updating mutation-annotated time trees containing millions to billions of strains. Central to this framework is an efficient marker and parsing system that quantifies mutational differences (including single-nucleotide variations, insertions, and deletions) between sequences or between a sequence and an existing tree node. We demonstrated that the integration of total-variants improves the accuracy of phylogenetic trees. Across simulated datasets with varying indel intensities, UFA-EpiTree consistently reconstructed phylogenies closer to the ground truth than existing methods, with its advantage being most pronounced when indels were present. Spatiotemporal metadata is also helpful in resolving phylogenetic uncertainty. Moreover, the UFA-EpiTree required fewer mutations to explain the evolution of SARS-CoV-2 and yielded higher temporal likelihoods than the UShER tree, one of the standard methods for constructing global SARS-CoV-2 phylogeny. We also found that SARS-CoV-2 is increasing its evolutionary space by expanding insertions. Overall, the UFA-EpiTree framework provides a scalable and biologically informed foundation for genomic surveillance of rapidly evolving pathogens and future outbreaks.",
+    "pub_types": [
+      "Preprint"
+    ],
+    "article_type": "软件与算法",
+    "keywords": [
+      "genetic and genomic medicine"
+    ],
+    "is_preprint": true,
+    "trusted_source": true,
+    "published_doi": null,
+    "summary_zh": "提出UFA-EpiTree框架，超快速准确构建并持续更新含总变异的SARS-CoV-2时间进化树，较现有方法更准确。",
+    "innovation": "提出可构建并持续更新百万至十亿级毒株突变注释时间树的超快速框架 | 设计标记与解析系统，量化序列间或序列与树节点间的SNV及插入缺失差异 | 整合总变异提升系统发育树准确性，尤其在存在插入缺失时优势明显",
+    "limitation": "未描述",
+    "study_object": "病毒（SARS-CoV-2）基因组序列 + 系统发育树构建与更新方法",
+    "disease": "无",
+    "sample_size": "未描述",
+    "ai_done": true,
+    "url": "https://doi.org/10.64898/2026.12.28.26371636",
+    "topic_hits": [
+      "genomic epidemiology"
+    ]
+  }
+]
