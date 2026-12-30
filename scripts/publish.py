@@ -220,8 +220,10 @@ def deploy():
     items = [
         "web/data",
         "web/fonts",
+        "web/static",
         "web/png",
         "web/assets",
+        "web/classic.html",
         "web/index.html",
         "web/data.json",
         "web/stats.json",

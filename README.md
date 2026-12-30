@@ -43,7 +43,8 @@ Meta-SeuBiomed 是一个面向人类医学研究的宏基因组文献索引。�
 - **AI 摘要**：中文摘要、创新点、局限、研究对象、疾病、样本量
 - **期刊指标**：IF、JCR 分区、中科院分区；预印本与重点期刊豁免质量过滤
 - **本地发布**：`metaweb.py publish` 一条命令完成更新、Git 推送与服务器部署
-- **静态前端**：响应式表格/卡片、来源筛选、年份覆盖轨道、深色模式
+- **文献浏览**：精简表格、完整 12 列表格和手机卡片，均可展开研究详情
+- **筛选与收藏**：年份分布、类型与来源多选、影响因子下限、本地收藏和深浅色切换
 - **交互地图**：7/30/90/全部访客窗口、城市 tooltip、国家排名筛选、每日趋势
 - **搜索高亮**：搜索关键词在结果中高亮显示
 
@@ -68,13 +69,19 @@ meta-seubiomed/
 │   └── common.py               # uid / DOI / 排除清单共享工具
 ├── data/                       # daily 原始数据、分类状态、排除清单、DOI 映射
 ├── web/
-│   ├── index.html              # 前端页面
+│   ├── index.html              # 文献索引入口
+│   ├── static/
+│   │   ├── css/                # 全站样式、文献检索和访客地图
+│   │   ├── js/                 # 原生 ES 模块，无须打包
+│   │   └── *.svg               # 标志、图标和地图底图
+│   ├── classic.html            # 保留的原版界面
 │   ├── data/                   # 按年份拆分的数据
 │   ├── fonts/                  # 自托管 STIX / IBM Plex 字体
 │   ├── png/                    # 微信收款码
 │   ├── logs/                   # 发布后的爬取日志
 │   └── visitors.json           # 访客地图数据
 ├── .github/workflows/          # 已停用（.yml.disabled，仅作参考）
+├── tests/                      # 前端数据和渲染回归测试
 ├── serve.py                    # 本地预览服务器
 ├── journal_info.tsv            # 期刊信息表（IF/JCR/中科院分区）
 ├── config.env.example          # 配置模板（含部署配置）
@@ -354,6 +361,22 @@ python serve.py
 # http://localhost:8089
 ```
 
+首页使用原生 ES 模块和相对路径，需通过 HTTP 打开。点击「关于本站」可查看收录范围、数据来源和原版入口。
+
+- 按 `/` 聚焦搜索框。标题、中文摘要、疾病、期刊、作者、PMID 和 DOI 都可检索。点击文献标题打开原文，点击行或展开按钮查看完整研究信息。
+- 点击年份柱筛选，再点一次取消。类型和来源均支持多选，组内选项取并集，不同条件之间取交集。影响因子下限包含输入值。
+- 筛选、页码、排序和视图保存在网址中。收藏标识与主题偏好只保存在当前浏览器的本地存储中。
+
+### 前端维护
+
+日常数据更新无需修改界面。`web/static/js/catalog.js` 负责年份加载、去重、筛选、排序与网址参数，`app.js` 连接页面控件，`results.js` 生成三种视图和分页。`shell.js` 负责导航、主题、对话框和日志，`visitors.js` 与 `helix.js` 分别绘制访客地图和页头图案。
+
+首次打开优先显示指定年份或最新年份，再合并其他分片。分片不可用时尝试读取 `web/data.json`。可选的开发测试使用 Node.js 22.18+ 内置测试工具，日常抓取、预览和部署均无需安装 Node.js。
+
+```bash
+node --test tests/web.test.mjs
+```
+
 ## 本地每日更新并发布（推荐）
 
 服务器 IP 无法访问 PubMed 时，改为在本地完成抓取/摘要/构建，然后同时推送 GitHub 并用 `scp` 更新服务器。
@@ -396,7 +419,7 @@ python metaweb.py publish
 2. `metaweb.py build`：发布 `web/logs/daily.log` 并重建前端数据
 3. `metaweb.py scope-audit --verify`：确认排除项无残留
 4. `git add --force` 每日数据 → commit → `fetch` → `rebase origin/main` → `push`
-5. `scp -r web/. seubiomed:<DEPLOY_PATH>/`：更新服务器静态文件
+5. 通过 `scp` 按清单上传首页、原版入口、`web/static/`、字体、图片和数据，单独上传日志以保留服务器软链接
 6. 推送成功后才部署，避免 GitHub 与服务器版本不一致
 
 可选参数：
