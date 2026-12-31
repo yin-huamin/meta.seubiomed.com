@@ -1,157 +1,535 @@
-2026-12-30 20:00:02 [INFO] ▶ 开始每日更新...
-2026-12-30 20:00:02 [INFO] ===== 开始每日更新 2026-12-30 =====
-2026-12-30 20:00:02 [INFO] 需要补全 PubMed 数据: ['2026-12-30']
-2026-12-30 20:00:02 [INFO] 
+2026-12-31 20:00:03 [INFO] ▶ 开始每日更新...
+2026-12-31 20:00:03 [INFO] ===== 开始每日更新 2026-12-31 =====
+2026-12-31 20:00:03 [INFO] 需要补全 PubMed 数据: ['2026-12-31']
+2026-12-31 20:00:03 [INFO] 
 ==================================================
-抓取 PubMed 2026-12-30
+抓取 PubMed 2026-12-31
 ==================================================
-2026-12-30 20:00:04 [INFO] 已加载期刊过滤表: 1016 个期刊（IF>=5 + JCR Q1/Q2 + 中科院1/2区，来自 journal_info.tsv）
-2026-12-30 20:00:04 [INFO] 已有 5521 篇文献记录，不再重复检索
-2026-12-30 20:00:04 [INFO] 正在搜索 2026/12/30 的新论文...
-2026-12-30 20:00:06 [INFO] 搜索到 12 篇 PMID
-2026-12-30 20:00:06 [INFO]   其中新增 12 篇（过滤已有 0 篇）
-2026-12-30 20:00:10 [INFO]   内容过滤: 排除 1 篇，保留 11 篇
-2026-12-30 20:00:10 [INFO]   期刊过滤: 排除 11 篇，保留 0 篇
-2026-12-30 20:00:10 [INFO] 
-2026-12-30 20:00:10 [INFO] ================================================================================
-2026-12-30 20:00:10 [INFO]   📋 本次搜索论文汇总（共 12 篇）
-2026-12-30 20:00:10 [INFO] ================================================================================
-2026-12-30 20:00:10 [INFO]   🚫 内容过滤排除 (1 篇):
-2026-12-30 20:00:10 [INFO]     [1] PMID 43149227 | Marine genomics
-2026-12-30 20:00:10 [INFO]         Metagenomic analysis of viromes in surface seawater of Haizhou Bay, Lianyungang, China.
-2026-12-30 20:00:10 [INFO]         原因: 标题命中非医学主题: seawater
-2026-12-30 20:00:10 [INFO]   📵 期刊过滤排除 (11 篇):
-2026-12-30 20:00:10 [INFO]     [1] PMID 42702994 | Journal of the International Society of Sports Nutrition
-2026-12-30 20:00:10 [INFO]         Probiotic supplementation improves body composition, lipid profiles, and fatty acid metabolism in combat sports athletes during the weight reduction phase.
-2026-12-30 20:00:10 [INFO]         原因: 期刊不在 journal_info.tsv 中: Journal of the International Society of Sports Nutrition
-2026-12-30 20:00:10 [INFO]     [2] PMID 43252882 | Current opinion in HIV and AIDS
-2026-12-30 20:00:10 [INFO]         The gut microbiome in HIV control.
-2026-12-30 20:00:10 [INFO]         原因: 期刊不在 journal_info.tsv 中: Current opinion in HIV and AIDS
-2026-12-30 20:00:10 [INFO]     [3] PMID 43033707 | Food chemistry
-2026-12-30 20:00:10 [INFO]         Comparative properties of antimicrobial peptides from human (host), bacterial, and milk (food) origins selectively active against bacteria.
-2026-12-30 20:00:10 [INFO]         原因: 期刊不在 journal_info.tsv 中: Food chemistry
-2026-12-30 20:00:10 [INFO]     [4] PMID 42981895 | Marine genomics
-2026-12-30 20:00:10 [INFO]         Metagenome-based analysis of metal resistance potential in microbial communities from Southern Mid-Atlantic Ridge surface sediments.
-2026-12-30 20:00:10 [INFO]         原因: 期刊不在 journal_info.tsv 中: Marine genomics
-2026-12-30 20:00:10 [INFO]     [5] PMID 43067037 | Food chemistry
-2026-12-30 20:00:10 [INFO]         Identification and verification of precursor metabolites for methoxy-phenolic compounds associated with the stale aroma of ripened Pu-erh tea.
-2026-12-30 20:00:10 [INFO]         原因: 期刊不在 journal_info.tsv 中: Food chemistry
-2026-12-30 20:00:10 [INFO]     [6] PMID 42895709 | Journal of the International Society of Sports Nutrition
-2026-12-30 20:00:10 [INFO]         Prebiotics in sport and exercise: current evidence, practical applications, and methodological considerations.
-2026-12-30 20:00:10 [INFO]         原因: 期刊不在 journal_info.tsv 中: Journal of the International Society of Sports Nutrition
-2026-12-30 20:00:10 [INFO]     [7] PMID 42711823 | Journal of the International Society of Sports Nutrition
-2026-12-30 20:00:10 [INFO]         Exploratory case comparison of gut microbiome functional potential in ultramarathoners differing in adiposity and finish time.
-2026-12-30 20:00:10 [INFO]         原因: 期刊不在 journal_info.tsv 中: Journal of the International Society of Sports Nutrition
-2026-12-30 20:00:10 [INFO]     [8] PMID 42679097 | Journal of the International Society of Sports Nutrition
-2026-12-30 20:00:10 [INFO]         Mechanism-based nutritional strategies for performance and recovery in soccer players: a qualitative research synthesis.
-2026-12-30 20:00:10 [INFO]         原因: 期刊不在 journal_info.tsv 中: Journal of the International Society of Sports Nutrition
-2026-12-30 20:00:10 [INFO]     [9] PMID 43068498 | Food chemistry
-2026-12-30 20:00:10 [INFO]         Integration of vibrational spectroscopies and synthetic samples in the chemometric prediction of Ciprofloxacin in lyophilized milk powder.
-2026-12-30 20:00:10 [INFO]         原因: 期刊不在 journal_info.tsv 中: Food chemistry
-2026-12-30 20:00:10 [INFO]     [10] PMID 43056814 | Food chemistry
-2026-12-30 20:00:10 [INFO]         Chemical composition analysis of instant oil tea and its effect on metabolic disorders in high-fat /high-sucrose diet-fed mice.
-2026-12-30 20:00:10 [INFO]         原因: 期刊不在 journal_info.tsv 中: Food chemistry
-2026-12-30 20:00:10 [INFO]     [11] PMID 43254961 | Current opinion in infectious diseases
-2026-12-30 20:00:10 [INFO]         Long-acting antibiotics 10 years later: how much have they really changed clinical practice of acute bacterial skin and skin structure infections?
-2026-12-30 20:00:10 [INFO]         原因: 期刊不在 journal_info.tsv 中: Current opinion in infectious diseases
-2026-12-30 20:00:10 [INFO] ================================================================================
-2026-12-30 20:00:10 [INFO] 
-2026-12-30 20:00:11 [INFO] 今日无新增论文
-2026-12-30 20:00:11 [INFO] 
+2026-12-31 20:00:04 [INFO] 已加载期刊过滤表: 1016 个期刊（IF>=5 + JCR Q1/Q2 + 中科院1/2区，来自 journal_info.tsv）
+2026-12-31 20:00:04 [INFO] 已有 5523 篇文献记录，不再重复检索
+2026-12-31 20:00:04 [INFO] 正在搜索 2026/12/31 的新论文...
+2026-12-31 20:00:06 [INFO] 搜索到 200 篇 PMID
+2026-12-31 20:00:06 [INFO]   其中新增 129 篇（过滤已有 71 篇）
+2026-12-31 20:00:18 [INFO]   内容过滤: 排除 1 篇，保留 128 篇
+2026-12-31 20:00:18 [INFO]   期刊过滤: 排除 9 篇，保留 119 篇
+2026-12-31 20:00:18 [INFO] 
+2026-12-31 20:00:18 [INFO] ================================================================================
+2026-12-31 20:00:18 [INFO]   📋 本次搜索论文汇总（共 129 篇）
+2026-12-31 20:00:18 [INFO] ================================================================================
+2026-12-31 20:00:18 [INFO]   ✅ 已收录 (119 篇):
+2026-12-31 20:00:18 [INFO]     [1] PMID 42015346 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Gut microbiome and metabolic health: mechanisms and precision interventions.
+2026-12-31 20:00:18 [INFO]     [2] PMID 41431379 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Microbes and medicines: interrelationships between pharmaceuticals and the gut microbiome.
+2026-12-31 20:00:18 [INFO]     [3] PMID 42286837 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Recent advances and clinical relevance of microbiome dynamics in health and disease.
+2026-12-31 20:00:18 [INFO]     [4] PMID 42296178 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Cardiovascular-kidney-metabolic syndrome through the lens of gut‑derived uremic toxins.
+2026-12-31 20:00:18 [INFO]     [5] PMID 41504275 | Gut microbes
+2026-12-31 20:00:18 [INFO]         The maternal microbiome influence on pregnancy success: breeding comparison of germ-free and conventionalized mice.
+2026-12-31 20:00:18 [INFO]     [6] PMID 41536244 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Diet, gut microbiome, and type 1 diabetes: from risk to translational opportunity.
+2026-12-31 20:00:18 [INFO]     [7] PMID 41521420 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Probiotic extracellular vesicles reprogram macrophage immunometabolism: From gut crosstalk to host health.
+2026-12-31 20:00:18 [INFO]     [8] PMID 41975274 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Compositional and functional differences of gut microbiome and metabolome inform pathogenesis of cholestatic liver disease.
+2026-12-31 20:00:18 [INFO]     [9] PMID 41872068 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Intra-species competition combats vancomycin-resistant enterococci.
+2026-12-31 20:00:18 [INFO]     [10] PMID 42622381 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Human gut microbiome as a composite health biomarker.
+2026-12-31 20:00:18 [INFO]     [11] PMID 41437842 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Antigen-specific activation of gut immune cells drives autoimmune neuroinflammation.
+2026-12-31 20:00:18 [INFO]     [12] PMID 41552974 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Gut microbiome remodeling induced by microplastic exposure in humans.
+2026-12-31 20:00:18 [INFO]     [13] PMID 42343158 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Gut microbiome drives glycodeoxycholic acid-mediated attenuation of hypertension.
+2026-12-31 20:00:18 [INFO]     [14] PMID 41503825 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Gut-lung axis and microbiome alterations in mycobacterial infections: from pathogenesis to therapeutic potential.
+2026-12-31 20:00:18 [INFO]     [15] PMID 42171633 | Gut microbes
+2026-12-31 20:00:18 [INFO]         The gut-bone axis: microbial metabolism and nutritional interventions for bone health.
+2026-12-31 20:00:18 [INFO]     [16] PMID 41723574 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Alcohol consumption in metabolic dysfunction-associated steatotic liver disease (MASLD): understanding the gut-liver crosstalk for clinical translation.
+2026-12-31 20:00:18 [INFO]     [17] PMID 41986915 | Gut microbes
+2026-12-31 20:00:18 [INFO]         When probiotics guidelines differ: a practical guide for clinicians and researchers.
+2026-12-31 20:00:18 [INFO]     [18] PMID 42397708 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Genome-scale metabolic models predict diet- and lifestyle-driven shifts of ecological interactions in the gut microbiome.
+2026-12-31 20:00:18 [INFO]     [19] PMID 42262337 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Maternal diet shapes neonatal microbiome ontogenesis and neurometabolic resilience.
+2026-12-31 20:00:18 [INFO]     [20] PMID 41467904 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Gut microbiome-derived propionate reprograms alveolar macrophages metabolically and regulates lung injury responses in mice.
+2026-12-31 20:00:18 [INFO]     [21] PMID 41593042 | Gut microbes
+2026-12-31 20:00:18 [INFO]         The enteric DNA virome differs in infants at risk for atopic disease.
+2026-12-31 20:00:18 [INFO]     [22] PMID 41896724 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Circulatory dietary and gut-derived metabolites predict early cognitive decline.
+2026-12-31 20:00:18 [INFO]     [23] PMID 41782409 | Gut microbes
+2026-12-31 20:00:18 [INFO]         A 4-guanidinobutanoic acid-SLC36A1 axis drives a microbiota‒host feedback loop to regulate intestinal homeostasis.
+2026-12-31 20:00:18 [INFO]     [24] PMID 41989380 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Microbiome signatures correlate with diet-mediated ADHD symptom reduction.
+2026-12-31 20:00:18 [INFO]     [25] PMID 41454664 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Targeting the microbiome in pediatric migraine: gastrointestinal manifestations and the therapeutic role of Bifidobacterium longum.
+2026-12-31 20:00:18 [INFO]     [26] PMID 41481156 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Bile salt hydrolase activity as a rational target for MASLD therapy.
+2026-12-31 20:00:18 [INFO]     [27] PMID 42424228 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Human gut flagellome profiling using FlaPro reveals TLR5-related phenotype-specific alterations in IBD.
+2026-12-31 20:00:18 [INFO]     [28] PMID 41586772 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Gut bacteria presence in the brain is increased after ischemic stroke in mice.
+2026-12-31 20:00:18 [INFO]     [29] PMID 42421214 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Non-absorbable antibiotics worsen alcohol-associated liver disease in gastric acid-suppressed mice.
+2026-12-31 20:00:18 [INFO]     [30] PMID 41454672 | Gut microbes
+2026-12-31 20:00:18 [INFO]         The role of gut microbiome in aging-associated diseases: where do we stand now and how technology will transform the future.
+2026-12-31 20:00:18 [INFO]     [31] PMID 42068034 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Saccharomyces boulardii CNCM I-745 synergizes with the small intestinal microbiota to boost AhR signaling in celiac disease.
+2026-12-31 20:00:18 [INFO]     [32] PMID 41620634 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Dynamic involvement of the core gut microbiome XNP_Guild1 in the evolution of gestational diabetes mellitus.
+2026-12-31 20:00:18 [INFO]     [33] PMID 42665998 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Agathobacter rectalis suppresses colorectal tumorigenesis via an epigallocatechin-SREBF2 axis controlling cholesterol metabolism.
+2026-12-31 20:00:18 [INFO]     [34] PMID 42035474 | Virulence
+2026-12-31 20:00:18 [INFO]         Linking oxidative stress defense to biofilm architecture: Ohr mediates strain-dependent persistence in Acinetobacter baumannii.
+2026-12-31 20:00:18 [INFO]     [35] PMID 41947036 | Gut microbes
+2026-12-31 20:00:18 [INFO]         The distinct roles of Negativicoccus and Fusobacterium in proximal- and late-onset colorectal cancer.
+2026-12-31 20:00:18 [INFO]     [36] PMID 42804599 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Personalized whole-body modeling links gut microbiota to metabolic perturbations in Alzheimer's disease.
+2026-12-31 20:00:18 [INFO]     [37] PMID 42246374 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Deconfounded, quantitative microbiome profiling identifies robust multiple sclerosis markers and clinical covariate associations.
+2026-12-31 20:00:18 [INFO]     [38] PMID 42424147 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Gut microbiomes of tribal communities in India vary with dairy and grain consumption.
+2026-12-31 20:00:18 [INFO]     [39] PMID 42768312 | Gut microbes
+2026-12-31 20:00:18 [INFO]         The cervicovaginal gut microbiota axis as a key determinant of systemic physiology.
+2026-12-31 20:00:18 [INFO]     [40] PMID 41698880 | Gut microbes
+2026-12-31 20:00:18 [INFO]         HLA-B27-associated gut microbiota and amino acid perturbations promote ankylosing spondylitis through M1 macrophage activation.
+2026-12-31 20:00:18 [INFO]     [41] PMID 42286866 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Muribaculum as a microbial contributor of rifaximin-induced mucosal protection during chemotherapy.
+2026-12-31 20:00:18 [INFO]     [42] PMID 42374626 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Microbiome and metabolites impact enteric and central nervous systems in ALS.
+2026-12-31 20:00:18 [INFO]     [43] PMID 42878177 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Modulation of the gut microbiome and resistome by antibiotic use, but not by subsequent 2'-fucosyllactose intake, in adults with overweight or obesity.
+2026-12-31 20:00:18 [INFO]     [44] PMID 41904606 | Gut microbes
+2026-12-31 20:00:18 [INFO]         A naturalized gut microbiome interacts with dietary fibers to protect against colonic inflammation.
+2026-12-31 20:00:18 [INFO]     [45] PMID 43007835 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Rhodotorula mucilaginosa DM2025 ameliorates obesity through cholesterol binding and the gut mycobiome-BAT PPARγ/UCP1 axis.
+2026-12-31 20:00:18 [INFO]     [46] PMID 41520283 | Gut microbes
+2026-12-31 20:00:18 [INFO]         MBRA 3.0: integrating the mucus environment for advanced high-throughput in vitro intestinal microbiome modeling.
+2026-12-31 20:00:18 [INFO]     [47] PMID 42002835 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Longitudinal gut microbiome dynamics are associated with clinical outcome and toxicity during ibrutinib therapy.
+2026-12-31 20:00:18 [INFO]     [48] PMID 42026776 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Gut microbiome and pregnancy complications: emerging evidence and mechanistic insights.
+2026-12-31 20:00:18 [INFO]     [49] PMID 42343233 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Effect of pasteurized Akkermansia muciniphila MucT on insulin sensitivity, body composition, and GLP-1 production in subjects with metabolic syndrome: impact of low baseline gut Akkermansia levels.
+2026-12-31 20:00:18 [INFO]     [50] PMID 41964107 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Gut microbiota signatures in primary aldosteronism and functional identification of an aldosterone-degrading gut bacterium.
+2026-12-31 20:00:18 [INFO]     [51] PMID 42374604 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Perinatal ampicillin exposure alters murine maternal fecal bile acid and acylcarnitine profiles.
+2026-12-31 20:00:18 [INFO]     [52] PMID 42434935 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Christensenella massiliensis reduces kynurenine levels and alleviates obesity and related metabolic disorders in model mice.
+2026-12-31 20:00:18 [INFO]     [53] PMID 41963777 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Full-length 16S rRNA nanopore sequencing enables species resolution of Fusobacterium associated with colorectal cancer.
+2026-12-31 20:00:18 [INFO]     [54] PMID 42281243 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Contrasting dietary patterns remodel gut microbial function and generate multi-omic signatures associated with cardiometabolic markers.
+2026-12-31 20:00:18 [INFO]     [55] PMID 42343156 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Microbiome-driven alterations in tryptophan metabolism contribute to behavioral comorbidities in the Muc2 knockout mouse model of chronic colitis.
+2026-12-31 20:00:18 [INFO]     [56] PMID 42286862 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Diet and microbiome shape small-molecule cytokinin pools in mammals.
+2026-12-31 20:00:18 [INFO]     [57] PMID 41622997 | Gut microbes
+2026-12-31 20:00:18 [INFO]         A novel exopolysaccharide from Lactiplantibacillus plantarum H6 improves cholesterol metabolism via Muribaculum-mediated activation of the enterohepatic FXR-FGF15 axis.
+2026-12-31 20:00:18 [INFO]     [58] PMID 42677827 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Bacteroides cellulosilyticus-derived 2-hydroxyphenylacetic acid rectifies hepatic lipid homeostasis in MASLD by targeting the PPARγ-CD36 axis.
+2026-12-31 20:00:18 [INFO]     [59] PMID 41481427 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Clostridium butyricum alleviates multiple myeloma by remodeling the bone marrow microenvironment and inhibiting PI3K/AKT pathway through the gut‒bone axis.
+2026-12-31 20:00:18 [INFO]     [60] PMID 42758655 | Gut microbes
+2026-12-31 20:00:18 [INFO]         IgA deficiency reveals a microbiota-dependent pathway to gluten sensitivity.
+2026-12-31 20:00:18 [INFO]     [61] PMID 42400260 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Vitamin B6 produced by gut microbiome regulates host behavioral phenotypes through dopaminergic metabolism.
+2026-12-31 20:00:18 [INFO]     [62] PMID 42026803 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Gene-level gut microbiome signatures as predictive biomarkers for response to immune checkpoint inhibitors across multiple cancer types.
+2026-12-31 20:00:18 [INFO]     [63] PMID 42157481 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Minimally invasive capsule-string device enables spatially resolved microbiome profiling across the upper gastrointestinal tract.
+2026-12-31 20:00:18 [INFO]     [64] PMID 42324599 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Biofilm overproduction enhances gastrointestinal stress tolerance and intestinal fitness in Bacillus subtilis.
+2026-12-31 20:00:18 [INFO]     [65] PMID 42622547 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Amino acid-based formula feeding is associated with increased risk of Clostridioides difficile-associated disease in children younger than two years.
+2026-12-31 20:00:18 [INFO]     [66] PMID 42021054 | Gut microbes
+2026-12-31 20:00:18 [INFO]         From gut dysbiosis to eubiosis: understanding microbiome recovery as an ecological process.
+2026-12-31 20:00:18 [INFO]     [67] PMID 41689364 | Drug delivery
+2026-12-31 20:00:18 [INFO]         ROS-triggerable dual nanocoated probiotics for inflammatory bowel disease treatment.
+2026-12-31 20:00:18 [INFO]     [68] PMID 42627212 | Gut microbes
+2026-12-31 20:00:18 [INFO]         From gut to brain: data-driven evidence suggests causal contribution of gut-microbiota to major depressive disorder in humans.
+2026-12-31 20:00:18 [INFO]     [69] PMID 41427586 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Miniature bioreactor arrays for modeling functional and structural dysbiosis in inflammatory bowel disease.
+2026-12-31 20:00:18 [INFO]     [70] PMID 42307633 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Phase variation-mediated bacterial functional plasticity as a lens for understanding microbe‒host interactions.
+2026-12-31 20:00:18 [INFO]     [71] PMID 41718551 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Extracellular vesicles and their RNA cargo facilitate bidirectional cross-kingdom communication between human and bacterial cells.
+2026-12-31 20:00:18 [INFO]     [72] PMID 41947046 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Fecal tryptophan metabolism predicts the development of infant eczema: a prospective longitudinal study.
+2026-12-31 20:00:18 [INFO]     [73] PMID 43179192 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Multi-site maternal microbiome patterns in preeclampsia and associations with postpartum blood pressure and early infant microbiome features.
+2026-12-31 20:00:18 [INFO]     [74] PMID 42249636 | Gut microbes
+2026-12-31 20:00:18 [INFO]         High-throughput identification of bacterial β-glucuronidase inhibitors using machine learning.
+2026-12-31 20:00:18 [INFO]     [75] PMID 42623122 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Long-term microbiome and clinical effects of a microbiome-guided personalized diet versus low-FODMAP diet in irritable bowel syndrome: A 12-month follow-up randomized controlled trial.
+2026-12-31 20:00:18 [INFO]     [76] PMID 41741392 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Spatial mapping of human colonic niches reveals rapid, mucus-specific microbiota disruption after bowel cleansing.
+2026-12-31 20:00:18 [INFO]     [77] PMID 42464572 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Eukaryotic and bacterial gut communities vary along a lifestyle-associated urbanization gradient: comparative analysis of Germany and Madagascar.
+2026-12-31 20:00:18 [INFO]     [78] PMID 41503704 | Gut microbes
+2026-12-31 20:00:18 [INFO]         The role of gut microbiota in chronic intestinal pseudo-obstruction: exploring fecal microbiota transplantation as a treatment option.
+2026-12-31 20:00:18 [INFO]     [79] PMID 41845563 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Parasutterella excrementihominis is associated with attenuated metabolic improvements during obesity therapy in humans.
+2026-12-31 20:00:18 [INFO]     [80] PMID 41933291 | Gut microbes
+2026-12-31 20:00:18 [INFO]         The functional and catalytic landscape of urease reveals a conserved target against Helicobacter pylori.
+2026-12-31 20:00:18 [INFO]     [81] PMID 42879303 | Gut microbes
+2026-12-31 20:00:18 [INFO]         The impact of prophylactic azithromycin on the developing preterm gut microbiome and resistome.
+2026-12-31 20:00:18 [INFO]     [82] PMID 41482665 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Formate as electron carrier in the gut acetogen Blautia luti: a model for electron transfer in the gut microbiome.
+2026-12-31 20:00:18 [INFO]     [83] PMID 41536238 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Maternal obesity alters human milk oligosaccharides content and correlates with early acquisition of late colonizers in the neonatal gut microbiome.
+2026-12-31 20:00:18 [INFO]     [84] PMID 42689867 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Gut microbiota and metabolic alterations in participants with flatulence identify Faecalibacterium prausnitzii as a key microbial target for clinical intervention.
+2026-12-31 20:00:18 [INFO]     [85] PMID 42760849 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Effects of Lactobacillus acidophilus on hepatic and microbial dysregulation in MASLD and diabetes.
+2026-12-31 20:00:18 [INFO]     [86] PMID 42400257 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Microbial metabolite Urolithin A protects against inorganic arsenic-induced gut barrier dysfunction in humanized AS3MT mice.
+2026-12-31 20:00:18 [INFO]     [87] PMID 41605865 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Self-aggregating Lactiplantibacillus plantarum enhances type-I interferon responses via the cytosolic sensors NOD2 and cGAS.
+2026-12-31 20:00:18 [INFO]     [88] PMID 42520140 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Effect of probiotics on humoral responses to COVID-19 vaccination in older adults: a randomized, placebo-controlled trial (PIRATES-COV study).
+2026-12-31 20:00:18 [INFO]     [89] PMID 41999240 | Gut microbes
+2026-12-31 20:00:18 [INFO]         The duodenal microbiota is compartmentalized and clinically stable yet rapidly responsive to nutrient exposure.
+2026-12-31 20:00:18 [INFO]     [90] PMID 42878219 | Oncoimmunology
+2026-12-31 20:00:18 [INFO]         Biomarkers of subclinical cholestasis predict cancer immunotherapy outcomes.
+2026-12-31 20:00:18 [INFO]     [91] PMID 42044680 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Sex modulates the long-term effects of delivery mode on microbiota-gut barrier crosstalk and colitis susceptibility in mice.
+2026-12-31 20:00:18 [INFO]     [92] PMID 41851067 | Gut microbes
+2026-12-31 20:00:18 [INFO]         A bile acid-GPBAR1 network supports anti-inflammatory and anti-fibrotic benefits of probiotics in colitis.
+2026-12-31 20:00:18 [INFO]     [93] PMID 41856961 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Discovery of a secreted Bacteroides fragilis mucinase that cleaves mucins with bis-T O-glycans through a carbohydrate binding module-dependent mechanism.
+2026-12-31 20:00:18 [INFO]     [94] PMID 41807298 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Bacteroides-associated NAD⁺ depletion correlates with exacerbated radiation-induced colorectal injury and impaired mucosal proliferative capacity.
+2026-12-31 20:00:18 [INFO]     [95] PMID 42363866 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Early antibiotic exposure and vaccine immune responses in preterm infants: potential sex-specific differences.
+2026-12-31 20:00:18 [INFO]     [96] PMID 42421295 | Gut microbes
+2026-12-31 20:00:18 [INFO]         The gut microbiome and mitochondrial function in metabolism, immunity, and disease.
+2026-12-31 20:00:18 [INFO]     [97] PMID 42421310 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Salmonella exploits a quorum-sensing family signal of the gut commensal Stenotrophomonas maltophilia to facilitate its colonization.
+2026-12-31 20:00:18 [INFO]     [98] PMID 41482938 | Drug delivery
+2026-12-31 20:00:18 [INFO]         Long-term management of psoriasis recurrence via modulation of cutaneous microbiome: synergistic topical therapy with blue light and aptamer-functionalized curcumin formulation.
+2026-12-31 20:00:18 [INFO]     [99] PMID 42393826 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Early risk stratification of late-onset sepsis in very preterm infants by intestinal microbiota profiling: a multicenter case-control validation study.
+2026-12-31 20:00:18 [INFO]     [100] PMID 42640624 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Gut microbial diversity at baseline conditions the clinical, microbiome, and metabolic response to paraprobiotic Lactiplantibacillus plantarum LRCC5282 in overweight adults.
+2026-12-31 20:00:18 [INFO]     [101] PMID 42841652 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Synbiotic supplementation leads to gut microbiome communities with functional capacity linked to better brain white matter development in preterm infants.
+2026-12-31 20:00:18 [INFO]     [102] PMID 41957950 | Oncoimmunology
+2026-12-31 20:00:18 [INFO]         Alistipes and Eggerthella shape the response to oncolytic adenovirus therapy in mice and humans through short-chain fatty acid metabolism.
+2026-12-31 20:00:18 [INFO]     [103] PMID 41645037 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Induction of DNA-mediated immune responses by bacterial extracellular vesicles results in control of murine norovirus infection.
+2026-12-31 20:00:18 [INFO]     [104] PMID 42438056 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Lactiplantibacillus plantarum WJL ameliorates chronic kidney disease by inhibiting fibroblast growth factor 21 adaptive stress response via low protein diet.
+2026-12-31 20:00:18 [INFO]     [105] PMID 41910214 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Limosilactobacillus reuteri normalizes gut microbiota dysfunction and social deficits of rat offspring associated with prenatal exposure to stress.
+2026-12-31 20:00:18 [INFO]     [106] PMID 41969207 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Underlying MASLD-induced gut microbiome dysbiosis and intestinal inflammation are key to poor outcomes in vibriosis infections in a preclinical model.
+2026-12-31 20:00:18 [INFO]     [107] PMID 42026801 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Calorie-restricted oat diet is associated with zonulin and short-chain fatty acid response in metabolic syndrome: a randomized controlled trial.
+2026-12-31 20:00:18 [INFO]     [108] PMID 41949064 | Gut microbes
+2026-12-31 20:00:18 [INFO]         The JNK2-microbiome axis modulates gut barrier integrity through microbial acetate.
+2026-12-31 20:00:18 [INFO]     [109] PMID 41503894 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Do Akkermansia mutants underlie the global metabolic disease epidemic?
+2026-12-31 20:00:18 [INFO]     [110] PMID 42520137 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Assessing the proinflammatory potential of sterile fecal microbiome filtrate from ulcerative colitis patients using an intestine-on-chip platform and automated image analysis.
+2026-12-31 20:00:18 [INFO]     [111] PMID 42206586 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Dereplication-assisted culturomics enables strain-level ecological analysis of the human gut microbiome.
+2026-12-31 20:00:18 [INFO]     [112] PMID 42610803 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Amino acid metabolic reprogramming by gut microbiota: a novel metabolic checkpoint in the tumor microenvironment.
+2026-12-31 20:00:18 [INFO]     [113] PMID 41520282 | Gut microbes
+2026-12-31 20:00:18 [INFO]         The human gut microbiome in enteric infections: from association to translation.
+2026-12-31 20:00:18 [INFO]     [114] PMID 43051807 | Food research international (Ottawa, Ont.)
+2026-12-31 20:00:18 [INFO]         Lactoferrin-phosphatidylcholine composite emulsions enhance gastrointestinal, thermal, and storage stability of Lactobacillus rhamnosus GG.
+2026-12-31 20:00:18 [INFO]     [115] PMID 41459804 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Effects of a slowly fermentable fiber mixture against the background of a high-protein diet on insulin sensitivity and metabolic health in individuals with overweight: a randomized, placebo-controlled trial.
+2026-12-31 20:00:18 [INFO]     [116] PMID 41527932 | Gut microbes
+2026-12-31 20:00:18 [INFO]         A novel Mediterranean diet-inspired supplement reduces hippocampal amyloid deposits and microglial activation through the modulation of the microbiota gut-brain axis in 5xFAD mice.
+2026-12-31 20:00:18 [INFO]     [117] PMID 42265922 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Colonic nutritional and physicochemical parameters drive gut microbiota dysbiosis in obesity: what we learned from the Ob-M-ARCOL model development.
+2026-12-31 20:00:18 [INFO]     [118] PMID 42381184 | Virulence
+2026-12-31 20:00:18 [INFO]         Piperine reverses colistin resistance in multidrug resistant Gram-negative pathogens by membrane disruption and ROS damage.
+2026-12-31 20:00:18 [INFO]     [119] PMID 41617669 | Gut microbes
+2026-12-31 20:00:18 [INFO]         Precise probiotic therapy: Advances, bottlenecks, and the road to microbiome-informed nutrition.
+2026-12-31 20:00:18 [INFO]   🚫 内容过滤排除 (1 篇):
+2026-12-31 20:00:18 [INFO]     [1] PMID 41981758 | Plant signaling & behavior
+2026-12-31 20:00:18 [INFO]         Microbiome-metabolite signaling drives aluminum stress alleviation in soybean under intercropping and selenium nanoparticle application.
+2026-12-31 20:00:18 [INFO]         原因: 标题命中非医学主题: soybean
+2026-12-31 20:00:18 [INFO]   📵 期刊过滤排除 (9 篇):
+2026-12-31 20:00:18 [INFO]     [1] PMID 42825545 | Global public health
+2026-12-31 20:00:18 [INFO]         Antimicrobial resistance and social inequity: Why the one health approach must centre poverty.
+2026-12-31 20:00:18 [INFO]         原因: 期刊不在 journal_info.tsv 中: Global public health
+2026-12-31 20:00:18 [INFO]     [2] PMID 41685663 | Journal of the International Society of Sports Nutrition
+2026-12-31 20:00:18 [INFO]         A comprehensive review of the physiology and evidence base to guide the use of ergogenic and medical supplements for enhanced cycling performance.
+2026-12-31 20:00:18 [INFO]         原因: 期刊不在 journal_info.tsv 中: Journal of the International Society of Sports Nutrition
+2026-12-31 20:00:18 [INFO]     [3] PMID 41508594 | Gynecological endocrinology : the official journal of the International Society of Gynecological Endocrinology
+2026-12-31 20:00:18 [INFO]         Characterization of the follicular fluid microbiome in endometriosis patients undergoing in vitro fertilization.
+2026-12-31 20:00:18 [INFO]         原因: 期刊不在 journal_info.tsv 中: Gynecological endocrinology : the official journal of the International Society of Gynecological Endocrinology
+2026-12-31 20:00:18 [INFO]     [4] PMID 41981959 | Journal of the International Society of Sports Nutrition
+2026-12-31 20:00:18 [INFO]         Effects of race distance and probiotics intervention on kidney, muscle, and gut injury and inflammation biomarker responses during running.
+2026-12-31 20:00:18 [INFO]         原因: 期刊不在 journal_info.tsv 中: Journal of the International Society of Sports Nutrition
+2026-12-31 20:00:18 [INFO]     [5] PMID 42298774 | Plant signaling & behavior
+2026-12-31 20:00:18 [INFO]         Monochromatic light reprograms transcription, metabolism, and rhizosphere microbial communities in Salvia miltiorrhiza.
+2026-12-31 20:00:18 [INFO]         原因: 期刊不在 journal_info.tsv 中: Plant signaling & behavior
+2026-12-31 20:00:18 [INFO]     [6] PMID 42538321 | Plant signaling & behavior
+2026-12-31 20:00:18 [INFO]         Foliar serotonin and allantoin mitigate tellurium toxicity in Quinoa (Chenopodium quinoa Willd.) through antioxidant activation and nutrient homeostasis to enhance yield and grain quality.
+2026-12-31 20:00:18 [INFO]         原因: 期刊不在 journal_info.tsv 中: Plant signaling & behavior
+2026-12-31 20:00:18 [INFO]     [7] PMID 42822003 | Health systems and reform
+2026-12-31 20:00:18 [INFO]         Antimicrobial Resistance in Somalia: Policy Without Implementation in a Fragile Health System.
+2026-12-31 20:00:18 [INFO]         原因: 期刊不在 journal_info.tsv 中: Health systems and reform
+2026-12-31 20:00:18 [INFO]     [8] PMID 43180485 | Plant signaling & behavior
+2026-12-31 20:00:18 [INFO]         Systemic ROS, Ca 2+ , and hormonal signaling networks for climate-resilient cropping systems: a review.
+2026-12-31 20:00:18 [INFO]         原因: 期刊不在 journal_info.tsv 中: Plant signaling & behavior
+2026-12-31 20:00:18 [INFO]     [9] PMID 42573429 | The Libyan journal of medicine
+2026-12-31 20:00:18 [INFO]         Non-prescription antibiotic dispensing in community pharmacies in jordan: a simulated patient study.
+2026-12-31 20:00:18 [INFO]         原因: 期刊不在 journal_info.tsv 中: The Libyan journal of medicine
+2026-12-31 20:00:18 [INFO] ================================================================================
+2026-12-31 20:00:18 [INFO] 
+2026-12-31 20:00:19 [INFO] 已保存 119 篇新论文 → D:\project\meta-seubiomed\data\daily\2026-12-31.json
+2026-12-31 20:00:19 [INFO] 
 ==================================================
 期刊与预印本抓取
 ==================================================
-2026-12-30 20:00:11 [INFO] 期刊 13 本 / ISSN 23 个，窗口 2026-12-28 ~ 2026-12-30
-2026-12-30 20:00:11 [INFO] Europe PMC ISSN 批次 1: 0017-5749 ... 2058-5276
-2026-12-30 20:00:50 [ERROR] OpenAlex 批次失败: 请求失败 https://api.openalex.org/works?filter=primary_location.source.issn%3A0017-5749%7C0028-0836%7C0036-8075%7C0092-8674%7C1061-4036%7C1087-0156%7C1095-9203%7C1097-4172%7C1465-6906%7C1468-3288%7C1474-760X%7C1476-4687%7C1546-1696%7C1546-1718%7C1548-7091%7C1548-7105%7C1931-3128%7C1934-6069%7C1949-0976%7C1949-0984%7C2041-1723%7C2049-2618%7C2058-5276%2Cfrom_publication_date%3A2026-12-28%2Cto_publication_date%3A2026-12-30%2Ctype%3Aarticle%7Creview&sort=publication_date%3Adesc&per-page=200&cursor=%2A&select=id%2Cdoi%2Cids%2Ctitle%2Cpublication_date%2Ctype%2Cprimary_location%2Cabstract_inverted_index%2Cauthorships&mailto=yinhm17%40126.com: HTTP Error 429: Too Many Requests
-2026-12-30 20:00:50 [INFO] 统计: {'epmc': 3, 'openalex': 0, 'topic_skip': 1, 'excluded': 0, 'existing': 0, 'wrong_journal': 0} | 主题命中待入库 2 篇
-2026-12-30 20:00:50 [INFO] 写入 2026-12-30.json: 新增 2 篇（本地去重后）
-2026-12-30 20:00:50 [INFO] 预印本窗口 2026-12-28 ~ 2026-12-30，servers=['biorxiv', 'medrxiv']，categories=[]
-2026-12-30 20:00:50 [INFO]   biorxiv
-2026-12-30 20:06:15 [INFO]   medrxiv
-2026-12-30 20:06:43 [INFO] 统计: {'seen': 650, 'topic_skip': 618, 'existing': 13, 'excluded': 10, 'published_dup': 0} | 主题命中 9 篇
-2026-12-30 20:06:43 [INFO] 写入 2026-12-30.json: 新增 9 篇（本地去重后）
-2026-12-30 20:06:43 [INFO] 
+2026-12-31 20:00:19 [INFO] 期刊 13 本 / ISSN 23 个，窗口 2026-12-29 ~ 2026-12-31
+2026-12-31 20:00:19 [INFO] Europe PMC ISSN 批次 1: 0017-5749 ... 2058-5276
+2026-12-31 20:00:27 [ERROR] OpenAlex 批次失败: 请求失败 https://api.openalex.org/works?filter=primary_location.source.issn%3A0017-5749%7C0028-0836%7C0036-8075%7C0092-8674%7C1061-4036%7C1087-0156%7C1095-9203%7C1097-4172%7C1465-6906%7C1468-3288%7C1474-760X%7C1476-4687%7C1546-1696%7C1546-1718%7C1548-7091%7C1548-7105%7C1931-3128%7C1934-6069%7C1949-0976%7C1949-0984%7C2041-1723%7C2049-2618%7C2058-5276%2Cfrom_publication_date%3A2026-12-29%2Cto_publication_date%3A2026-12-31%2Ctype%3Aarticle%7Creview&sort=publication_date%3Adesc&per-page=200&cursor=IlsxNzk4NTg4ODAwMDAwLCA5NC4wLCAxLCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzcxMzE4NTAxNTgnXSAgIyBsZWFuIGZvbGRlZCI%3D&select=id%2Cdoi%2Cids%2Ctitle%2Cpublication_date%2Ctype%2Cprimary_location%2Cabstract_inverted_index%2Cauthorships&mailto=yinhm17%40126.com: HTTP Error 401: Unauthorized
+2026-12-31 20:00:27 [INFO] 统计: {'epmc': 8, 'openalex': 200, 'topic_skip': 179, 'excluded': 5, 'existing': 15, 'wrong_journal': 0} | 主题命中待入库 9 篇
+2026-12-31 20:00:27 [INFO] 写入 2026-12-31.json: 新增 9 篇（本地去重后）
+2026-12-31 20:00:28 [INFO] 预印本窗口 2026-12-29 ~ 2026-12-31，servers=['biorxiv', 'medrxiv']，categories=[]
+2026-12-31 20:00:28 [INFO]   biorxiv
+2026-12-31 20:06:32 [INFO]   medrxiv
+2026-12-31 20:07:34 [INFO] 统计: {'seen': 814, 'topic_skip': 775, 'existing': 7, 'excluded': 5, 'published_dup': 0} | 主题命中 27 篇
+2026-12-31 20:07:34 [INFO] 写入 2026-12-31.json: 新增 27 篇（本地去重后）
+2026-12-31 20:07:34 [INFO] 
 ==================================================
-处理 2026-12-30：主题分类 + AI 摘要
+处理 2026-12-31：主题分类 + AI 摘要
 ==================================================
-2026-12-30 20:06:43 [INFO] 待处理记录 11 篇（source=daily, date=2026-12-30)
-2026-12-30 20:06:43 [INFO] 共 11 篇：复用 0 篇，规则排除 1 篇，待 LLM 10 篇
-2026-12-30 20:06:43 [INFO] LLM 批次数 1，并发 4，模型 deepseek-chat
-2026-12-30 20:06:46 [INFO] 进度 1/1 批，已完成 11 篇
-2026-12-30 20:06:46 [INFO] 分类分布: {'non_medical': 4, 'medical': 4, 'bioinformatics_method': 3}
-2026-12-30 20:06:46 [INFO] 决策: {'exclude': 4, 'keep': 7} | 低置信度 0 | LLM失败 0 | 人工覆盖 0
-2026-12-30 20:06:46 [INFO] 排除样例（前 4 条）:
-2026-12-30 20:06:46 [INFO]   pmid:43250673 | non_medical 0.90 | 标题命中非医学主题: plant, soil
-2026-12-30 20:06:46 [INFO]   doi:10.64898/2026.12.23.776196 | non_medical 0.90 | 海洋浮游植物营养限制与生态模型参数化，属纯生态研究，无人类医学或新工具贡献。
-2026-12-30 20:06:46 [INFO]   doi:10.64898/2026.12.28.777222 | non_medical 0.95 | 牛数字皮炎分离的新螺旋体菌种描述，属兽医微生物学。
-2026-12-30 20:06:46 [INFO]   doi:10.64898/2026.04.29.721552 | non_medical 0.95 | 作物种子微生物组多样性与菌种保藏，属农业植物研究。
-2026-12-30 20:06:46 [INFO] 排除清单 1446 篇 -> D:\project\meta-seubiomed\data\excluded_pmids.json
-2026-12-30 20:06:46 [INFO] 复核队列 8 行 -> D:\project\meta-seubiomed\data\scope_review.tsv
-2026-12-30 20:06:46 [INFO] 已从 daily 移除 4 篇排除项
-2026-12-30 20:06:46 [INFO] 共需处理 1 个文件
-2026-12-30 20:06:46 [INFO] 处理: 2026-12-30.json
-2026-12-30 20:06:46 [INFO]   [1/7] PMID 43252617 | Stable isotope tracing and MetaBridge AI agent prediction re
-2026-12-30 20:06:55 [INFO]   [2/7] PMID  | XIAP deficiency and a sulfidogenic ecotype limit butyrate av
-2026-12-30 20:07:00 [INFO]   [3/7] PMID  | Intraspecific phylogeographic inference of ancient environme
-2026-12-30 20:07:05 [INFO]   [4/7] PMID  | EagleC2 enables genome-wide detection of subkilobase structu
-2026-12-30 20:07:11 [INFO]   [5/7] PMID  | Unveiling correlational nexus among environment, gut microbi
-2026-12-30 20:07:19 [INFO]   [6/7] PMID  | Development of binding and activity inhibition assays for th
-2026-12-30 20:07:25 [INFO]   [7/7] PMID  | UFA-EpiTree: Ultra-fast, accurate construction and updating 
-2026-12-30 20:07:30 [INFO]   ✓ 已更新 2026-12-30.json（共 7 篇，本次处理 7 篇）
-2026-12-30 20:07:30 [INFO] 
+2026-12-31 20:07:34 [INFO] 待处理记录 155 篇（source=daily, date=2026-12-31)
+2026-12-31 20:07:35 [INFO] 共 155 篇：复用 0 篇，规则排除 7 篇，待 LLM 148 篇
+2026-12-31 20:07:35 [INFO] LLM 批次数 15，并发 4，模型 deepseek-chat
+2026-12-31 20:07:41 [INFO] 进度 10/15 批，已完成 107 篇
+2026-12-31 20:07:43 [INFO] 进度 15/15 批，已完成 155 篇
+2026-12-31 20:07:43 [INFO] 分类分布: {'non_medical': 18, 'medical': 126, 'bioinformatics_method': 11}
+2026-12-31 20:07:43 [INFO] 决策: {'exclude': 18, 'keep': 137} | 低置信度 2 | LLM失败 0 | 人工覆盖 0
+2026-12-31 20:07:43 [INFO] 排除样例（前 18 条）:
+2026-12-31 20:07:43 [INFO]   doi:10.1038/s41467-026-79440-6 | non_medical 0.90 | 标题命中非医学主题: seawater
+2026-12-31 20:07:43 [INFO]   doi:10.64898/2026.12.26.776237 | non_medical 0.90 | 标题命中非医学主题: wheat
+2026-12-31 20:07:43 [INFO]   doi:10.64898/2026.12.26.776825 | non_medical 0.85 | 多个非医学主题信号: biogeochem\w*, environment
+2026-12-31 20:07:43 [INFO]   doi:10.64898/2026.12.30.777552 | non_medical 0.90 | 标题命中非医学主题: bee
+2026-12-31 20:07:43 [INFO]   doi:10.64898/2026.12.30.777486 | non_medical 0.85 | 多个非医学主题信号: algae, biodiversity, ecolog\w*, glacier
+2026-12-31 20:07:43 [INFO]   doi:10.64898/2026.12.29.777348 | non_medical 0.85 | 多个非医学主题信号: environmental, leaves
+2026-12-31 20:07:43 [INFO]   doi:10.64898/2026.12.29.777310 | non_medical 0.85 | 多个非医学主题信号: agricultur\w*, crops, ecolog\w*, environmental
+2026-12-31 20:07:43 [INFO]   pmid:42324599 | non_medical 0.60 | 以枯草芽孢杆菌生物膜提升益生菌耐受与递送，属益生菌制剂/应用研究，非人类疾病证据
+2026-12-31 20:07:43 [INFO]   pmid:43051807 | non_medical 0.80 | 食品乳液包埋益生菌的稳定性研究，属食品科学应用
+2026-12-31 20:07:43 [INFO]   doi:10.64898/2026.10.11.758280 | non_medical 0.90 | 高山湖泊原生生物与巨型病毒生态研究，无人类医学或新方法贡献
+2026-12-31 20:07:43 [INFO]   doi:10.64898/2026.12.26.776853 | non_medical 0.85 | 猪二倍体基因组组装与农艺性状GWAS，属畜牧研究；HiCorr为辅助工具但主体非方法学论文
+2026-12-31 20:07:43 [INFO]   doi:10.64898/2026.12.28.775916 | non_medical 0.85 | 土壤微生物群落中基因水平转移防控策略研究，属环境应用，无人类医学证据或新工具贡献
+2026-12-31 20:07:43 [INFO]   doi:10.64898/2026.12.26.776840 | non_medical 0.95 | 伊朗橄榄品种全基因组多样性研究，属植物农业
+2026-12-31 20:07:43 [INFO]   doi:10.64898/2026.12.26.776824 | non_medical 0.80 | 作物RNA-seq数据中微生物组分类流程比较，属植物相关应用，未提出新工具
+2026-12-31 20:07:43 [INFO]   doi:10.64898/2026.12.19.775400 | non_medical 0.95 | 秋葵基因组结构注释资源，属植物基因组学
+2026-12-31 20:07:43 [INFO]   doi:10.64898/2026.12.21.775755 | non_medical 0.75 | 微生物群落可预测性的生态学理论研究，无人类医学或新工具贡献
+2026-12-31 20:07:43 [INFO]   doi:10.64898/2026.12.30.777554 | non_medical 0.80 | 猪群流感病毒监测与跨种传播，属兽医/畜牧研究
+2026-12-31 20:07:43 [INFO]   doi:10.64898/2026.12.29.26371659 | non_medical 0.70 | 河口水中肠道病毒稳定性环境研究，属环境病毒学，非临床或新方法
+2026-12-31 20:07:43 [INFO] 排除清单 1464 篇 -> D:\project\meta-seubiomed\data\excluded_pmids.json
+2026-12-31 20:07:43 [INFO] 复核队列 32 行 -> D:\project\meta-seubiomed\data\scope_review.tsv
+2026-12-31 20:07:43 [INFO] 已从 daily 移除 18 篇排除项
+2026-12-31 20:07:43 [INFO] 共需处理 1 个文件
+2026-12-31 20:07:43 [INFO] 处理: 2026-12-31.json
+2026-12-31 20:07:43 [INFO]   [1/137] PMID 42015346 | Gut microbiome and metabolic health: mechanisms and precisio
+2026-12-31 20:07:48 [INFO]   [2/137] PMID 41431379 | Microbes and medicines: interrelationships between pharmaceu
+2026-12-31 20:07:52 [INFO]   [3/137] PMID 42286837 | Recent advances and clinical relevance of microbiome dynamic
+2026-12-31 20:07:56 [INFO]   [4/137] PMID 42296178 | Cardiovascular-kidney-metabolic syndrome through the lens of
+2026-12-31 20:07:59 [INFO]   [5/137] PMID 41504275 | The maternal microbiome influence on pregnancy success: bree
+2026-12-31 20:08:05 [INFO]   [6/137] PMID 41536244 | Diet, gut microbiome, and type 1 diabetes: from risk to tran
+2026-12-31 20:08:10 [INFO]   [7/137] PMID 41521420 | Probiotic extracellular vesicles reprogram macrophage immuno
+2026-12-31 20:08:14 [INFO]   [8/137] PMID 41975274 | Compositional and functional differences of gut microbiome a
+2026-12-31 20:08:20 [INFO]   [9/137] PMID 41872068 | Intra-species competition combats vancomycin-resistant enter
+2026-12-31 20:08:26 [INFO]   [10/137] PMID 42622381 | Human gut microbiome as a composite health biomarker.
+2026-12-31 20:08:31 [INFO]   [11/137] PMID 41437842 | Antigen-specific activation of gut immune cells drives autoi
+2026-12-31 20:08:36 [INFO]   [12/137] PMID 41552974 | Gut microbiome remodeling induced by microplastic exposure i
+2026-12-31 20:08:42 [INFO]   [13/137] PMID 42343158 | Gut microbiome drives glycodeoxycholic acid-mediated attenua
+2026-12-31 20:08:47 [INFO]   [14/137] PMID 41503825 | Gut-lung axis and microbiome alterations in mycobacterial in
+2026-12-31 20:08:51 [INFO]   [15/137] PMID 42171633 | The gut-bone axis: microbial metabolism and nutritional inte
+2026-12-31 20:08:55 [INFO]   [16/137] PMID 41723574 | Alcohol consumption in metabolic dysfunction-associated stea
+2026-12-31 20:09:02 [INFO]   [17/137] PMID 41986915 | When probiotics guidelines differ: a practical guide for cli
+2026-12-31 20:09:06 [INFO]   [18/137] PMID 42397708 | Genome-scale metabolic models predict diet- and lifestyle-dr
+2026-12-31 20:09:11 [INFO]   [19/137] PMID 42262337 | Maternal diet shapes neonatal microbiome ontogenesis and neu
+2026-12-31 20:09:18 [INFO]   [20/137] PMID 41467904 | Gut microbiome-derived propionate reprograms alveolar macrop
+2026-12-31 20:09:22 [INFO]   [21/137] PMID 41593042 | The enteric DNA virome differs in infants at risk for atopic
+2026-12-31 20:09:28 [INFO]   [22/137] PMID 41896724 | Circulatory dietary and gut-derived metabolites predict earl
+2026-12-31 20:09:34 [INFO]   [23/137] PMID 41782409 | A 4-guanidinobutanoic acid-SLC36A1 axis drives a microbiota‒
+2026-12-31 20:09:40 [INFO]   [24/137] PMID 41989380 | Microbiome signatures correlate with diet-mediated ADHD symp
+2026-12-31 20:09:48 [INFO]   [25/137] PMID 41454664 | Targeting the microbiome in pediatric migraine: gastrointest
+2026-12-31 20:09:57 [INFO]   [26/137] PMID 41481156 | Bile salt hydrolase activity as a rational target for MASLD 
+2026-12-31 20:10:01 [INFO]   [27/137] PMID 42424228 | Human gut flagellome profiling using FlaPro reveals TLR5-rel
+2026-12-31 20:10:05 [INFO]   [28/137] PMID 41586772 | Gut bacteria presence in the brain is increased after ischem
+2026-12-31 20:10:11 [INFO]   [29/137] PMID 42421214 | Non-absorbable antibiotics worsen alcohol-associated liver d
+2026-12-31 20:10:18 [INFO]   [30/137] PMID 41454672 | The role of gut microbiome in aging-associated diseases: whe
+2026-12-31 20:10:23 [INFO]   [31/137] PMID 42068034 | Saccharomyces boulardii CNCM I-745 synergizes with the small
+2026-12-31 20:10:29 [INFO]   [32/137] PMID 41620634 | Dynamic involvement of the core gut microbiome XNP_Guild1 in
+2026-12-31 20:10:33 [INFO]   [33/137] PMID 42665998 | Agathobacter rectalis suppresses colorectal tumorigenesis vi
+2026-12-31 20:10:38 [INFO]   [34/137] PMID 42035474 | Linking oxidative stress defense to biofilm architecture: Oh
+2026-12-31 20:10:42 [INFO]   [35/137] PMID 41947036 | The distinct roles of Negativicoccus and Fusobacterium in pr
+2026-12-31 20:10:51 [INFO]   [36/137] PMID 42804599 | Personalized whole-body modeling links gut microbiota to met
+2026-12-31 20:11:03 [INFO]   [37/137] PMID 42246374 | Deconfounded, quantitative microbiome profiling identifies r
+2026-12-31 20:11:09 [INFO]   [38/137] PMID 42424147 | Gut microbiomes of tribal communities in India vary with dai
+2026-12-31 20:11:15 [INFO]   [39/137] PMID 42768312 | The cervicovaginal gut microbiota axis as a key determinant 
+2026-12-31 20:11:19 [INFO]   [40/137] PMID 41698880 | HLA-B27-associated gut microbiota and amino acid perturbatio
+2026-12-31 20:11:24 [INFO]   [41/137] PMID 42286866 | Muribaculum as a microbial contributor of rifaximin-induced 
+2026-12-31 20:11:28 [INFO]   [42/137] PMID 42374626 | Microbiome and metabolites impact enteric and central nervou
+2026-12-31 20:11:32 [INFO]   [43/137] PMID 42878177 | Modulation of the gut microbiome and resistome by antibiotic
+2026-12-31 20:11:41 [INFO]   [44/137] PMID 41904606 | A naturalized gut microbiome interacts with dietary fibers t
+2026-12-31 20:11:46 [INFO]   [45/137] PMID 43007835 | Rhodotorula mucilaginosa DM2025 ameliorates obesity through 
+2026-12-31 20:11:52 [INFO]   [46/137] PMID 41520283 | MBRA 3.0: integrating the mucus environment for advanced hig
+2026-12-31 20:11:58 [INFO]   [47/137] PMID 42002835 | Longitudinal gut microbiome dynamics are associated with cli
+2026-12-31 20:12:02 [INFO]   [48/137] PMID 42026776 | Gut microbiome and pregnancy complications: emerging evidenc
+2026-12-31 20:12:07 [INFO]   [49/137] PMID 42343233 | Effect of pasteurized Akkermansia muciniphila MucT on insuli
+2026-12-31 20:12:17 [INFO]   [50/137] PMID 41964107 | Gut microbiota signatures in primary aldosteronism and funct
+2026-12-31 20:12:23 [INFO]   [51/137] PMID 42374604 | Perinatal ampicillin exposure alters murine maternal fecal b
+2026-12-31 20:12:30 [INFO]   [52/137] PMID 42434935 | Christensenella massiliensis reduces kynurenine levels and a
+2026-12-31 20:12:36 [INFO]   [53/137] PMID 41963777 | Full-length 16S rRNA nanopore sequencing enables species res
+2026-12-31 20:12:40 [INFO]   [54/137] PMID 42281243 | Contrasting dietary patterns remodel gut microbial function 
+2026-12-31 20:12:45 [INFO]   [55/137] PMID 42343156 | Microbiome-driven alterations in tryptophan metabolism contr
+2026-12-31 20:12:52 [INFO]   [56/137] PMID 42286862 | Diet and microbiome shape small-molecule cytokinin pools in 
+2026-12-31 20:12:58 [INFO]   [57/137] PMID 41622997 | A novel exopolysaccharide from Lactiplantibacillus plantarum
+2026-12-31 20:13:03 [INFO]   [58/137] PMID 42677827 | Bacteroides cellulosilyticus-derived 2-hydroxyphenylacetic a
+2026-12-31 20:13:10 [INFO]   [59/137] PMID 41481427 | Clostridium butyricum alleviates multiple myeloma by remodel
+2026-12-31 20:13:18 [INFO]   [60/137] PMID 42758655 | IgA deficiency reveals a microbiota-dependent pathway to glu
+2026-12-31 20:13:24 [INFO]   [61/137] PMID 42400260 | Vitamin B6 produced by gut microbiome regulates host behavio
+2026-12-31 20:13:28 [INFO]   [62/137] PMID 42026803 | Gene-level gut microbiome signatures as predictive biomarker
+2026-12-31 20:13:34 [INFO]   [63/137] PMID 42157481 | Minimally invasive capsule-string device enables spatially r
+2026-12-31 20:13:38 [INFO]   [64/137] PMID 42622547 | Amino acid-based formula feeding is associated with increase
+2026-12-31 20:13:43 [INFO]   [65/137] PMID 42021054 | From gut dysbiosis to eubiosis: understanding microbiome rec
+2026-12-31 20:13:47 [INFO]   [66/137] PMID 41689364 | ROS-triggerable dual nanocoated probiotics for inflammatory 
+2026-12-31 20:13:51 [INFO]   [67/137] PMID 42627212 | From gut to brain: data-driven evidence suggests causal cont
+2026-12-31 20:13:56 [INFO]   [68/137] PMID 41427586 | Miniature bioreactor arrays for modeling functional and stru
+2026-12-31 20:14:02 [INFO]   [69/137] PMID 42307633 | Phase variation-mediated bacterial functional plasticity as 
+2026-12-31 20:14:06 [INFO]   [70/137] PMID 41718551 | Extracellular vesicles and their RNA cargo facilitate bidire
+2026-12-31 20:14:12 [INFO]   [71/137] PMID 41947046 | Fecal tryptophan metabolism predicts the development of infa
+2026-12-31 20:14:17 [INFO]   [72/137] PMID 43179192 | Multi-site maternal microbiome patterns in preeclampsia and 
+2026-12-31 20:14:23 [INFO]   [73/137] PMID 42249636 | High-throughput identification of bacterial β-glucuronidase 
+2026-12-31 20:14:28 [INFO]   [74/137] PMID 42623122 | Long-term microbiome and clinical effects of a microbiome-gu
+2026-12-31 20:14:34 [INFO]   [75/137] PMID 41741392 | Spatial mapping of human colonic niches reveals rapid, mucus
+2026-12-31 20:14:41 [INFO]   [76/137] PMID 42464572 | Eukaryotic and bacterial gut communities vary along a lifest
+2026-12-31 20:14:47 [INFO]   [77/137] PMID 41503704 | The role of gut microbiota in chronic intestinal pseudo-obst
+2026-12-31 20:14:54 [INFO]   [78/137] PMID 41845563 | Parasutterella excrementihominis is associated with attenuat
+2026-12-31 20:14:59 [INFO]   [79/137] PMID 41933291 | The functional and catalytic landscape of urease reveals a c
+2026-12-31 20:15:05 [INFO]   [80/137] PMID 42879303 | The impact of prophylactic azithromycin on the developing pr
+2026-12-31 20:15:12 [INFO]   [81/137] PMID 41482665 | Formate as electron carrier in the gut acetogen Blautia luti
+2026-12-31 20:15:16 [INFO]   [82/137] PMID 41536238 | Maternal obesity alters human milk oligosaccharides content 
+2026-12-31 20:15:20 [INFO]   [83/137] PMID 42689867 | Gut microbiota and metabolic alterations in participants wit
+2026-12-31 20:15:26 [INFO]   [84/137] PMID 42760849 | Effects of Lactobacillus acidophilus on hepatic and microbia
+2026-12-31 20:15:31 [INFO]   [85/137] PMID 42400257 | Microbial metabolite Urolithin A protects against inorganic 
+2026-12-31 20:15:37 [INFO]   [86/137] PMID 41605865 | Self-aggregating Lactiplantibacillus plantarum enhances type
+2026-12-31 20:15:42 [INFO]   [87/137] PMID 42520140 | Effect of probiotics on humoral responses to COVID-19 vaccin
+2026-12-31 20:15:48 [INFO]   [88/137] PMID 41999240 | The duodenal microbiota is compartmentalized and clinically 
+2026-12-31 20:15:55 [INFO]   [89/137] PMID 42878219 | Biomarkers of subclinical cholestasis predict cancer immunot
+2026-12-31 20:15:59 [INFO]   [90/137] PMID 42044680 | Sex modulates the long-term effects of delivery mode on micr
+2026-12-31 20:16:05 [INFO]   [91/137] PMID 41851067 | A bile acid-GPBAR1 network supports anti-inflammatory and an
+2026-12-31 20:16:11 [INFO]   [92/137] PMID 41856961 | Discovery of a secreted Bacteroides fragilis mucinase that c
+2026-12-31 20:16:16 [INFO]   [93/137] PMID 41807298 | Bacteroides-associated NAD⁺ depletion correlates with exacer
+2026-12-31 20:16:22 [INFO]   [94/137] PMID 42363866 | Early antibiotic exposure and vaccine immune responses in pr
+2026-12-31 20:16:26 [INFO]   [95/137] PMID 42421295 | The gut microbiome and mitochondrial function in metabolism,
+2026-12-31 20:16:31 [INFO]   [96/137] PMID 42421310 | Salmonella exploits a quorum-sensing family signal of the gu
+2026-12-31 20:16:38 [INFO]   [97/137] PMID 41482938 | Long-term management of psoriasis recurrence via modulation 
+2026-12-31 20:16:43 [INFO]   [98/137] PMID 42393826 | Early risk stratification of late-onset sepsis in very prete
+2026-12-31 20:16:50 [INFO]   [99/137] PMID 42640624 | Gut microbial diversity at baseline conditions the clinical,
+2026-12-31 20:16:57 [INFO]   [100/137] PMID 42841652 | Synbiotic supplementation leads to gut microbiome communitie
+2026-12-31 20:17:05 [INFO]   [101/137] PMID 41957950 | Alistipes and Eggerthella shape the response to oncolytic ad
+2026-12-31 20:17:09 [INFO]   [102/137] PMID 41645037 | Induction of DNA-mediated immune responses by bacterial extr
+2026-12-31 20:17:15 [INFO]   [103/137] PMID 42438056 | Lactiplantibacillus plantarum WJL ameliorates chronic kidney
+2026-12-31 20:17:26 [INFO]   [104/137] PMID 41910214 | Limosilactobacillus reuteri normalizes gut microbiota dysfun
+2026-12-31 20:17:29 [INFO]   [105/137] PMID 41969207 | Underlying MASLD-induced gut microbiome dysbiosis and intest
+2026-12-31 20:17:38 [INFO]   [106/137] PMID 42026801 | Calorie-restricted oat diet is associated with zonulin and s
+2026-12-31 20:17:45 [INFO]   [107/137] PMID 41949064 | The JNK2-microbiome axis modulates gut barrier integrity thr
+2026-12-31 20:17:50 [INFO]   [108/137] PMID 41503894 | Do Akkermansia mutants underlie the global metabolic disease
+2026-12-31 20:17:58 [INFO]   [109/137] PMID 42520137 | Assessing the proinflammatory potential of sterile fecal mic
+2026-12-31 20:18:05 [INFO]   [110/137] PMID 42206586 | Dereplication-assisted culturomics enables strain-level ecol
+2026-12-31 20:18:10 [INFO]   [111/137] PMID 42610803 | Amino acid metabolic reprogramming by gut microbiota: a nove
+2026-12-31 20:18:14 [INFO]   [112/137] PMID 41520282 | The human gut microbiome in enteric infections: from associa
+2026-12-31 20:18:18 [INFO]   [113/137] PMID 41459804 | Effects of a slowly fermentable fiber mixture against the ba
+2026-12-31 20:18:23 [INFO]   [114/137] PMID 41527932 | A novel Mediterranean diet-inspired supplement reduces hippo
+2026-12-31 20:18:31 [INFO]   [115/137] PMID 42265922 | Colonic nutritional and physicochemical parameters drive gut
+2026-12-31 20:18:35 [INFO]   [116/137] PMID 42381184 | Piperine reverses colistin resistance in multidrug resistant
+2026-12-31 20:18:41 [INFO]   [117/137] PMID 41617669 | Precise probiotic therapy: Advances, bottlenecks, and the ro
+2026-12-31 20:18:45 [INFO]   [118/137] PMID 43254377 | Akkermansia muciniphila alleviates hyperlipidemia-induced os
+2026-12-31 20:18:50 [INFO]   [119/137] PMID 43254375 | Microbial epigenetic memory: how early-life microbiota shape
+2026-12-31 20:18:54 [INFO]   [120/137] PMID 43254024 | Slowed gut motility reshapes microbial carbohydrate use and 
+2026-12-31 20:18:58 [INFO]   [121/137] PMID 43254023 | Extracellular-to-intracellular signaling by Peptostreptococc
+2026-12-31 20:19:03 [INFO]   [122/137] PMID  | Comprehensive sequence analysis reveals the vast β-lactam re
+2026-12-31 20:19:13 [INFO]   [123/137] PMID  | Amira: detection of single and multi-copy antimicrobial resi
+2026-12-31 20:19:16 [INFO]   [124/137] PMID  | Longitudinal strain-level metagenomics reveals reciprocal La
+2026-12-31 20:19:24 [INFO]   [125/137] PMID  | STRUCT: a statistical approach to detect conserved RNA secon
+2026-12-31 20:19:29 [INFO]   [126/137] PMID  | Healing Periodontal Lesions Using Regeneration Drugs Deliver
+2026-12-31 20:19:35 [INFO]   [127/137] PMID  | Host de novo pyrimidine biosynthesis determines fluoropyrimi
+2026-12-31 20:19:41 [INFO]   [128/137] PMID  | Structure and ATP-dependent ribosome protection by OptrA
+2026-12-31 20:19:46 [INFO]   [129/137] PMID  | LLM-mined gut microbiome signatures reveal opposing species-
+2026-12-31 20:19:55 [INFO]   [130/137] PMID  | Agathobacter rectalis consumes H2S produced by Fusobacterium
+2026-12-31 20:19:59 [INFO]   [131/137] PMID  | Overlooked Phytobacter populations (Enterobacteriaceae)in ho
+2026-12-31 20:20:05 [INFO]   [132/137] PMID  | Multi-cohort analysis of gut microbiota in patients with isc
+2026-12-31 20:20:10 [INFO]   [133/137] PMID  | dar provides reusable, design-aware workflows for differenti
+2026-12-31 20:20:16 [INFO]   [134/137] PMID  | Graph transformer for ancient ancestry inference
+2026-12-31 20:20:20 [INFO]   [135/137] PMID  | Draft genome assembly of Rhinosporidium seeberi provides ins
+2026-12-31 20:20:24 [INFO]   [136/137] PMID  | CISH Deficiency Alters Immunometabolic Homeostasis and Micro
+2026-12-31 20:20:29 [INFO]   [137/137] PMID  | Toward single-assay genomic profiling for combined breast ca
+2026-12-31 20:20:35 [INFO]   ✓ 已更新 2026-12-31.json（共 137 篇，本次处理 137 篇）
+2026-12-31 20:20:35 [INFO] 
 Step: 整合数据
-2026-12-30 20:07:30 [INFO] 预印本去重: 丢弃 1 篇已有正式版的预印本
-2026-12-30 20:07:30 [INFO] 累积基础 4913 篇 + daily 新增 28 篇 = 共 4940 篇（排除清单跳过 0 篇）
-2026-12-30 20:07:30 [INFO] Journal lookup loaded: 2154 names, 3083 ISSNs
-2026-12-30 20:07:30 [INFO] 分区过滤: 排除 20 篇（IF<5 或 JCR Q3/Q4 或 CAS 3/4区），豁免 695 篇（预印本/可信来源），保留 4920 篇
-2026-12-30 20:07:30 [INFO] 已写入 D:\project\meta-seubiomed\web\data.json (5333 KB)
-2026-12-30 20:07:30 [INFO]   2015: 61 篇 -> 2015.json
-2026-12-30 20:07:30 [INFO]   2016: 69 篇 -> 2016.json
-2026-12-30 20:07:30 [INFO]   2017: 58 篇 -> 2017.json
-2026-12-30 20:07:30 [INFO]   2018: 77 篇 -> 2018.json
-2026-12-30 20:07:30 [INFO]   2019: 139 篇 -> 2019.json
-2026-12-30 20:07:30 [INFO]   2020: 307 篇 -> 2020.json
-2026-12-30 20:07:30 [INFO]   2021: 360 篇 -> 2021.json
-2026-12-30 20:07:30 [INFO]   2022: 455 篇 -> 2022.json
-2026-12-30 20:07:30 [INFO]   2023: 444 篇 -> 2023.json
-2026-12-30 20:07:30 [INFO]   2024: 528 篇 -> 2024.json
-2026-12-30 20:07:30 [INFO]   2025: 623 篇 -> 2025.json
-2026-12-30 20:07:30 [INFO]   2026: 1799 篇 -> 2026.json
-2026-12-30 20:07:30 [INFO] 已写入 D:\project\meta-seubiomed\web\data\index.json（12 个年份）
-2026-12-30 20:07:30 [INFO] 已写入 D:\project\meta-seubiomed\web\stats.json
-2026-12-30 20:07:30 [INFO] 已写入 D:\project\meta-seubiomed\web\memory.json
-2026-12-30 20:07:30 [INFO] 已发布日志 D:\project\meta-seubiomed\web\logs\daily.log
-2026-12-30 20:07:31 [INFO] 审计: web=4920 分片合计=4920 stats=4920
-2026-12-30 20:07:31 [INFO] ✅ 未发现排除项残留
-2026-12-30 20:07:31 [INFO] 
+2026-12-31 20:20:35 [INFO] 预印本去重: 丢弃 1 篇已有正式版的预印本
+2026-12-31 20:20:35 [INFO] 累积基础 4920 篇 + daily 新增 157 篇 = 共 5076 篇（排除清单跳过 0 篇）
+2026-12-31 20:20:35 [INFO] Journal lookup loaded: 2154 names, 3083 ISSNs
+2026-12-31 20:20:35 [INFO] 分区过滤: 排除 20 篇（IF<5 或 JCR Q3/Q4 或 CAS 3/4区），豁免 714 篇（预印本/可信来源），保留 5056 篇
+2026-12-31 20:20:35 [INFO] 已写入 D:\project\meta-seubiomed\web\data.json (5495 KB)
+2026-12-31 20:20:35 [INFO]   2015: 61 篇 -> 2015.json
+2026-12-31 20:20:35 [INFO]   2016: 69 篇 -> 2016.json
+2026-12-31 20:20:35 [INFO]   2017: 58 篇 -> 2017.json
+2026-12-31 20:20:35 [INFO]   2018: 77 篇 -> 2018.json
+2026-12-31 20:20:35 [INFO]   2019: 139 篇 -> 2019.json
+2026-12-31 20:20:35 [INFO]   2020: 307 篇 -> 2020.json
+2026-12-31 20:20:35 [INFO]   2021: 360 篇 -> 2021.json
+2026-12-31 20:20:35 [INFO]   2022: 455 篇 -> 2022.json
+2026-12-31 20:20:35 [INFO]   2023: 444 篇 -> 2023.json
+2026-12-31 20:20:35 [INFO]   2024: 528 篇 -> 2024.json
+2026-12-31 20:20:35 [INFO]   2025: 623 篇 -> 2025.json
+2026-12-31 20:20:35 [INFO]   2026: 1935 篇 -> 2026.json
+2026-12-31 20:20:35 [INFO] 已写入 D:\project\meta-seubiomed\web\data\index.json（12 个年份）
+2026-12-31 20:20:35 [INFO] 已写入 D:\project\meta-seubiomed\web\stats.json
+2026-12-31 20:20:35 [INFO] 已写入 D:\project\meta-seubiomed\web\memory.json
+2026-12-31 20:20:35 [INFO] 已发布日志 D:\project\meta-seubiomed\web\logs\daily.log
+2026-12-31 20:20:36 [INFO] 审计: web=5056 分片合计=5056 stats=5056
+2026-12-31 20:20:36 [INFO] ✅ 未发现排除项残留
+2026-12-31 20:20:36 [INFO] 
 ==================================================
-2026-12-30 20:07:31 [INFO] ===== 完成！共 4920 篇文献 =====
-2026-12-30 20:07:31 [INFO] 已补全 1 天的 PubMed 数据
-2026-12-30 20:07:31 [INFO] ==================================================
-2026-12-30 20:07:31 [INFO] ✓ 每日更新完成
-2026-12-30 20:07:31 [INFO] ▶ 开始整合数据...
-2026-12-30 20:07:31 [INFO] 预印本去重: 丢弃 1 篇已有正式版的预印本
-2026-12-30 20:07:31 [INFO] 累积基础 4920 篇 + daily 新增 21 篇 = 共 4940 篇（排除清单跳过 0 篇）
-2026-12-30 20:07:31 [INFO] Journal lookup loaded: 2154 names, 3083 ISSNs
-2026-12-30 20:07:31 [INFO] 分区过滤: 排除 20 篇（IF<5 或 JCR Q3/Q4 或 CAS 3/4区），豁免 695 篇（预印本/可信来源），保留 4920 篇
-2026-12-30 20:07:31 [INFO] 已写入 D:\project\meta-seubiomed\web\data.json (5333 KB)
-2026-12-30 20:07:31 [INFO]   2015: 61 篇 -> 2015.json
-2026-12-30 20:07:31 [INFO]   2016: 69 篇 -> 2016.json
-2026-12-30 20:07:31 [INFO]   2017: 58 篇 -> 2017.json
-2026-12-30 20:07:31 [INFO]   2018: 77 篇 -> 2018.json
-2026-12-30 20:07:31 [INFO]   2019: 139 篇 -> 2019.json
-2026-12-30 20:07:31 [INFO]   2020: 307 篇 -> 2020.json
-2026-12-30 20:07:31 [INFO]   2021: 360 篇 -> 2021.json
-2026-12-30 20:07:31 [INFO]   2022: 455 篇 -> 2022.json
-2026-12-30 20:07:31 [INFO]   2023: 444 篇 -> 2023.json
-2026-12-30 20:07:31 [INFO]   2024: 528 篇 -> 2024.json
-2026-12-30 20:07:31 [INFO]   2025: 623 篇 -> 2025.json
-2026-12-30 20:07:31 [INFO]   2026: 1799 篇 -> 2026.json
-2026-12-30 20:07:31 [INFO] 已写入 D:\project\meta-seubiomed\web\data\index.json（12 个年份）
-2026-12-30 20:07:31 [INFO] 已写入 D:\project\meta-seubiomed\web\stats.json
-2026-12-30 20:07:31 [INFO] 已写入 D:\project\meta-seubiomed\web\memory.json
-2026-12-30 20:07:31 [INFO] 已发布日志 D:\project\meta-seubiomed\web\logs\daily.log
-2026-12-30 20:07:31 [INFO] ✓ 整合完成！共 4920 篇文献
-2026-12-30 20:07:32 [INFO] 审计: web=4920 分片合计=4920 stats=4920
-2026-12-30 20:07:32 [INFO] ✅ 未发现排除项残留
+2026-12-31 20:20:36 [INFO] ===== 完成！共 5056 篇文献 =====
+2026-12-31 20:20:36 [INFO] 已补全 1 天的 PubMed 数据
+2026-12-31 20:20:36 [INFO] ==================================================
+2026-12-31 20:20:36 [INFO] ✓ 每日更新完成
+2026-12-31 20:20:36 [INFO] ▶ 开始整合数据...
+2026-12-31 20:20:36 [INFO] 预印本去重: 丢弃 1 篇已有正式版的预印本
+2026-12-31 20:20:36 [INFO] 累积基础 5056 篇 + daily 新增 21 篇 = 共 5076 篇（排除清单跳过 0 篇）
+2026-12-31 20:20:36 [INFO] Journal lookup loaded: 2154 names, 3083 ISSNs
+2026-12-31 20:20:36 [INFO] 分区过滤: 排除 20 篇（IF<5 或 JCR Q3/Q4 或 CAS 3/4区），豁免 714 篇（预印本/可信来源），保留 5056 篇
+2026-12-31 20:20:36 [INFO] 已写入 D:\project\meta-seubiomed\web\data.json (5495 KB)
+2026-12-31 20:20:36 [INFO]   2015: 61 篇 -> 2015.json
+2026-12-31 20:20:36 [INFO]   2016: 69 篇 -> 2016.json
+2026-12-31 20:20:36 [INFO]   2017: 58 篇 -> 2017.json
+2026-12-31 20:20:36 [INFO]   2018: 77 篇 -> 2018.json
+2026-12-31 20:20:36 [INFO]   2019: 139 篇 -> 2019.json
+2026-12-31 20:20:36 [INFO]   2020: 307 篇 -> 2020.json
+2026-12-31 20:20:36 [INFO]   2021: 360 篇 -> 2021.json
+2026-12-31 20:20:36 [INFO]   2022: 455 篇 -> 2022.json
+2026-12-31 20:20:36 [INFO]   2023: 444 篇 -> 2023.json
+2026-12-31 20:20:36 [INFO]   2024: 528 篇 -> 2024.json
+2026-12-31 20:20:36 [INFO]   2025: 623 篇 -> 2025.json
+2026-12-31 20:20:36 [INFO]   2026: 1935 篇 -> 2026.json
+2026-12-31 20:20:36 [INFO] 已写入 D:\project\meta-seubiomed\web\data\index.json（12 个年份）
+2026-12-31 20:20:36 [INFO] 已写入 D:\project\meta-seubiomed\web\stats.json
+2026-12-31 20:20:36 [INFO] 已写入 D:\project\meta-seubiomed\web\memory.json
+2026-12-31 20:20:36 [INFO] 已发布日志 D:\project\meta-seubiomed\web\logs\daily.log
+2026-12-31 20:20:36 [INFO] ✓ 整合完成！共 5056 篇文献
+2026-12-31 20:20:37 [INFO] 审计: web=5056 分片合计=5056 stats=5056
+2026-12-31 20:20:37 [INFO] ✅ 未发现排除项残留

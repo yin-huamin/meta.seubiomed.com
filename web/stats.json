@@ -1,16 +1,16 @@
 {
-  "total": 4920,
+  "total": 5056,
   "by_type": {
-    "实验型": 2940,
-    "综述": 784,
-    "软件与算法": 615,
-    "资源型": 228,
-    "临床试验": 148,
-    "其他": 113,
-    "Benchmark": 92
+    "实验型": 3025,
+    "综述": 806,
+    "软件与算法": 627,
+    "资源型": 229,
+    "临床试验": 161,
+    "其他": 115,
+    "Benchmark": 93
   },
   "by_year": {
-    "2026": 1799,
+    "2026": 1935,
     "2025": 623,
     "2024": 528,
     "2023": 444,
@@ -24,27 +24,27 @@
     "2015": 61
   },
   "by_source": {
-    "pubmed": 4225,
-    "biorxiv": 395,
-    "europepmc": 120,
-    "medrxiv": 102,
-    "openalex": 78
+    "pubmed": 4342,
+    "biorxiv": 406,
+    "europepmc": 124,
+    "medrxiv": 103,
+    "openalex": 81
   },
-  "preprint_total": 497,
+  "preprint_total": 509,
   "top_journals": {
-    "bioRxiv": 395,
-    "Gut microbes": 324,
+    "Gut microbes": 437,
+    "bioRxiv": 406,
     "Nature communications": 208,
-    "Microbiome": 191,
+    "Microbiome": 193,
     "Nucleic acids research": 127,
-    "medRxiv": 102,
+    "medRxiv": 103,
     "Frontiers in immunology": 97,
+    "Genome biology": 90,
     "Nature microbiology": 89,
-    "Genome biology": 88,
     "NPJ biofilms and microbiomes": 88,
     "Nutrients": 88,
     "Briefings in bioinformatics": 81,
-    "Cell host & microbe": 76,
+    "Cell host & microbe": 78,
     "Gut": 67,
     "Journal of translational medicine": 65,
     "Proceedings of the National Academy of Sciences of the United States of America": 59,
@@ -54,13 +54,13 @@
     "The Journal of infection": 43
   },
   "top_diseases": {
-    "结直肠癌": 105,
-    "肥胖": 49,
-    "溃疡性结肠炎": 41,
+    "结直肠癌": 108,
+    "肥胖": 51,
+    "溃疡性结肠炎": 43,
     "克罗恩病": 38,
-    "癌症": 36,
-    "COVID-19": 36,
-    "帕金森病": 34,
+    "COVID-19": 37,
+    "癌症": 37,
+    "帕金森病": 35,
     "炎症性肠病": 27,
     "2型糖尿病": 25,
     "特应性皮炎": 21,
@@ -70,9 +70,9 @@
     "炎症性肠病（IBD）": 18,
     "牙周炎": 18,
     "囊性纤维化": 17,
-    "阿尔茨海默病": 14,
-    "1型糖尿病": 14,
+    "1型糖尿病": 15,
+    "阿尔茨海默病": 15,
     "复发性艰难梭菌感染": 14,
-    "肺炎": 13
+    "乳腺癌": 13
   }
 }

@@ -171004,7 +171004,4643 @@
       "classified_at": "2026-12-30",
       "prompt_version": "scope-v1",
       "model": "rule"
+    },
+    "pmid:42068034": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "乳糜泻患者肠道菌群与HLA-DQ8小鼠疾病模型研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "mice",
+          "patients"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "88aa903599d5937e",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41620634": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "妊娠期糖尿病母婴队列肠道微生物组研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cohort",
+          "diabetes",
+          "gut microb\\w*",
+          "infant",
+          "infants",
+          "maternal",
+          "mothers",
+          "neonat\\w*",
+          "pregnan\\w*"
+        ],
+        "human_title": [
+          "diabetes",
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "b90332ef6dfe312e",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42665998": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "结直肠癌患者队列及Apc小鼠肿瘤模型研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "colorectal",
+          "fecal",
+          "mice",
+          "tumou?r"
+        ],
+        "human_title": [
+          "colorectal"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "8df79553cd58f5e9",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42035474": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "鲍曼不动杆菌临床耐药与生物膜感染机制研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "antimicrobial resistance"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "5377eb40cc248b37",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41947036": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "结直肠癌患者肛拭子/粪便微生物组及细胞机制研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "colorectal",
+          "gut microb\\w*",
+          "patient",
+          "stool"
+        ],
+        "human_title": [
+          "cancer",
+          "colorectal"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "b69832e5326eb0d8",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42804599": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "阿尔茨海默病患者队列肠道菌群-代谢建模研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "alzheimer",
+          "blood",
+          "cohort",
+          "gut microb\\w*",
+          "human",
+          "patients"
+        ],
+        "human_title": [
+          "alzheimer",
+          "gut microb\\w*"
+        ],
+        "method": [
+          "method"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "bf7b98c71ce27284",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42246374": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "多发性硬化患者队列定量微生物组标志物研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "fecal",
+          "gut microb\\w*",
+          "patients",
+          "serum"
+        ],
+        "human_title": [
+          "clinical"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "492a4248e8c8e83e",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42424147": {
+      "category": "medical",
+      "confidence": 0.75,
+      "reason": "印度部落人群饮食与肠道菌群生态调查，无疾病或方法学贡献 | rule: human title anchor",
+      "flags": [
+        "human_anchor_override"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adolescen\\w*",
+          "adults",
+          "fecal",
+          "gut microb\\w*"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "livestock",
+          "ruminant"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "a08fe16f200243ee",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42768312": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "宫颈阴道-肠道菌群轴与人类疾病及临床应用的综述",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "gut microb\\w*",
+          "human",
+          "vaginal microb\\w*"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [
+          "platform"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "24a0ba7ebf032a01",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41698880": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "强直性脊柱炎患者队列及粪菌移植小鼠模型研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "fecal",
+          "fmt",
+          "gut microb\\w*",
+          "human",
+          "mice",
+          "participants",
+          "patients"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "78485bf26269673c",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42015346": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "综述肠道菌群与代谢疾病（肥胖、2型糖尿病、脂肪肝）机制及精准干预，属人类医学。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "diabetes",
+          "fecal",
+          "gut microb\\w*",
+          "obesity"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [
+          "framework",
+          "machine learning",
+          "pipeline"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "7e19feb88decd993",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41431379": {
+      "category": "medical",
+      "confidence": 0.93,
+      "reason": "综述药物与人体肠道菌群相互作用及临床治疗意义，属人类医学。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "fecal",
+          "fmt",
+          "gut microb\\w*",
+          "human"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [
+          "antimicrobial resistance"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "animal"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "9130153654a79e91",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42286837": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "综述人体微生物组在健康与疾病中的作用及临床精准医学应用。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "fecal",
+          "gut microb\\w*",
+          "human"
+        ],
+        "human_title": [
+          "clinical"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "ecosystem"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "6c695a7820919b96",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42296178": {
+      "category": "medical",
+      "confidence": 0.94,
+      "reason": "综述心血管-肾脏-代谢综合征与肠道尿毒症毒素，属人类疾病机制。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "chronic kidney",
+          "diabetes",
+          "gut microb\\w*",
+          "obesity"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "meat"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "70121ba151eaccea",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41504275": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "无菌小鼠与常规化小鼠繁殖比较，研究母体菌群对妊娠和子代健康影响，属疾病模型研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "maternal",
+          "mice",
+          "mothers",
+          "pregnan\\w*"
+        ],
+        "human_title": [
+          "maternal",
+          "mice",
+          "pregnan\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "animals"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "1049bbd04f70b525",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41536244": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "综述饮食、肠道菌群与1型糖尿病风险及转化治疗，属人类医学。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "diabetes",
+          "fecal",
+          "gut microb\\w*",
+          "human"
+        ],
+        "human_title": [
+          "diabetes",
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "animal",
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "8fae2ca287c8d197",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41521420": {
+      "category": "medical",
+      "confidence": 0.88,
+      "reason": "综述益生菌胞外囊泡调控巨噬细胞免疫代谢及IBD、动脉粥样硬化等疾病，属人类医学。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*",
+          "ibd"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "9f31adb3e867647d",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41975274": {
+      "category": "medical",
+      "confidence": 0.97,
+      "reason": "分析PSC/PBC患者粪便宏基因组与代谢组，属人类临床队列研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*",
+          "patients",
+          "stool"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "686c8dbdc0c5b1a2",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41872068": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "针对住院患者耐万古霉素肠球菌感染的菌株竞争干预研究，属临床耐药与人体微生态。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "mouse",
+          "patients"
+        ],
+        "human_title": [],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "2cae001697574e01",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42622381": {
+      "category": "medical",
+      "confidence": 0.93,
+      "reason": "893名体检成人队列的肠道菌群健康指数与临床指标关联，属人类医学。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adults",
+          "clinical",
+          "cohort",
+          "gut microb\\w*",
+          "human"
+        ],
+        "human_title": [
+          "gut microb\\w*",
+          "human"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "314686eaf995d315",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41437842": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "多发性硬化小鼠模型，研究肠道菌群与自身免疫神经炎症，属人类疾病动物模型。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*",
+          "murine"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "4c8c92514f042058",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41552974": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "综述微塑料暴露对人类肠道菌群及人类疾病的影响，涉及人体队列。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adults",
+          "children",
+          "crohn",
+          "gut microb\\w*",
+          "human",
+          "humans",
+          "infants",
+          "obesity"
+        ],
+        "human_title": [
+          "gut microb\\w*",
+          "humans"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "microplastic"
+        ],
+        "strong_body": [
+          "microplastic"
+        ],
+        "weak_body": [
+          "animal"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "9329fe7359d8a0c2",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42343158": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "高血压大鼠模型与肠道菌群-胆汁酸机制，属人类疾病动物模型。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "gut microb\\w*"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "3f713f87e7798ac4",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41503825": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "结核与非结核分枝杆菌肺病患者肠道菌群及治疗干预综述。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "fecal",
+          "tuberculosis"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "d9205b67aa6cfce2",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42171633": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "骨质疏松与肠-骨轴及营养干预，属人类健康与疾病综述。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "f2a9164bfda8afef",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41723574": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "MASLD患者与小鼠模型研究肠-肝轴及菌群干预，含人类样本。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "fecal",
+          "fecal microbiota transplant",
+          "fmt",
+          "gut microb\\w*",
+          "human",
+          "masld",
+          "mice",
+          "mouse",
+          "patients",
+          "zebrafish"
+        ],
+        "human_title": [
+          "clinical",
+          "masld"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "52d2f28d7ba2e09c",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41986915": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "面向临床医生的益生菌临床实践指南差异解读，属临床医学。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "patients"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "ecosystem"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "f2838a8e3f8c11a5",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42397708": {
+      "category": "bioinformatics_method",
+      "confidence": 0.9,
+      "reason": "开发EcoGS代谢建模工具预测微生物生态互作，主要贡献为软件工具。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "diabetic",
+          "gut microb\\w*",
+          "human"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [
+          "tool"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*",
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "da3a22a608fab6f1",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42262337": {
+      "category": "medical",
+      "confidence": 0.8,
+      "reason": "小鼠母体饮食影响新生儿菌群与神经代谢，属人类健康相关疾病模型。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "gut microb\\w*",
+          "infant",
+          "maternal",
+          "mice",
+          "neonat\\w*"
+        ],
+        "human_title": [
+          "maternal",
+          "neonat\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "corn"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "f2798ef2908ad7ef",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41467904": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "小鼠肺损伤与感染模型，研究肠道菌群丙酸调控肺泡巨噬细胞。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "fecal",
+          "fmt",
+          "gut microb\\w*",
+          "mice",
+          "murine"
+        ],
+        "human_title": [
+          "gut microb\\w*",
+          "mice"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ferment\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "dd0964b3cc66257f",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41593042": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "婴儿队列研究肠道病毒组与特应性疾病风险，属人体微生态与疾病相关",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "asthma",
+          "atopic dermatitis",
+          "infant",
+          "infants"
+        ],
+        "human_title": [
+          "infants"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "food"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "1f7670d223164806",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41896724": {
+      "category": "medical",
+      "confidence": 0.92,
+      "reason": "认知障碍患者血清微生物代谢物生物标志物研究，属临床人群研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "alzheimer",
+          "blood",
+          "clinical",
+          "participants",
+          "serum"
+        ],
+        "human_title": [],
+        "method": [
+          "algorithm",
+          "machine learning",
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "forest"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "869907c41ebafd61",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41782409": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "肠道菌代谢物调控肠稳态，含小鼠模型及溃疡性结肠炎人体样本",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "colitis",
+          "gut microb\\w*",
+          "human",
+          "mice",
+          "mouse",
+          "organoid",
+          "ulcerative colitis"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "175c8fe445954412",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41989380": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "ADHD儿童饮食干预与肠道微生物组多组学研究，属临床人群",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "children",
+          "fecal",
+          "gut microb\\w*",
+          "urine"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environmental",
+          "food"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "62db828da14e4288",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41454664": {
+      "category": "medical",
+      "confidence": 0.92,
+      "reason": "儿童偏头痛患者队列及益生菌干预，含动物模型，属临床研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adolescen\\w*",
+          "adult",
+          "clinical",
+          "fecal",
+          "gut microb\\w*",
+          "patients",
+          "plasma"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "animal"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "9a97060c9404c487",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41481156": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "MASLD患者粪便样本中胆汁盐水解酶活性与疾病进展研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "fecal",
+          "human",
+          "masld",
+          "patient",
+          "patients"
+        ],
+        "human_title": [
+          "masld"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "animal"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "fdc6acb98ae4dd8e",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42424228": {
+      "category": "bioinformatics_method",
+      "confidence": 0.85,
+      "reason": "提出FlaPro计算流程用于鞭毛组定量与功能注释，主要贡献为新工具",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cohort",
+          "colitis",
+          "crohn",
+          "human",
+          "ibd",
+          "ulcerative colitis"
+        ],
+        "human_title": [
+          "human",
+          "ibd"
+        ],
+        "method": [
+          "annotation",
+          "machine learning",
+          "pipeline",
+          "workflow"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "769c93984be0b593",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41586772": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "小鼠缺血性卒中后肠道细菌脑内易位，属人类疾病动物模型",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "mice"
+        ],
+        "human_title": [
+          "mice"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "9224dd59bb08b97f",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42421214": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "酒精相关肝病患者与小鼠模型研究PPI及抗生素对肠道菌群影响",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cirrhosis",
+          "fecal",
+          "gut microb\\w*",
+          "hepatitis",
+          "humans",
+          "masld",
+          "mice",
+          "patients"
+        ],
+        "human_title": [
+          "mice"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "7fe9a45c81443188",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41454672": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "综述肠道微生物组与人类衰老相关疾病及临床转化框架",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "clinical",
+          "fecal",
+          "gut microb\\w*",
+          "human"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [
+          "antimicrobial resistance",
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "f18b3d1418b48418",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42286866": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "化疗肠黏膜炎小鼠模型及人肠道离体器官培养，属人体健康与疾病模型研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "chemotherapy",
+          "human",
+          "mice",
+          "murine"
+        ],
+        "human_title": [
+          "chemotherapy"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "2fd43cf73ec924b9",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42374626": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "ALS患者队列与肠-脑轴机制综述，属人类疾病研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "gut microb\\w*",
+          "human",
+          "patient"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "8b24e9a2652995e8",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42878177": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "超重/肥胖成人随机干预队列，研究抗生素对肠道耐药组影响",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adults",
+          "gut microb\\w*",
+          "obesity"
+        ],
+        "human_title": [
+          "adults",
+          "gut microb\\w*",
+          "obesity"
+        ],
+        "method": [
+          "antibiotic resistance",
+          "resistome"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "8349b352354c9a89",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41904606": {
+      "category": "medical",
+      "confidence": 0.8,
+      "reason": "结肠炎小鼠疾病模型及粪菌移植保护机制，属疾病动物模型研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "colitis",
+          "fecal",
+          "gut microb\\w*",
+          "mice",
+          "plasma"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [
+          "metagenome-assembled"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ferment\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "bf861febd8dccf7c",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43007835": {
+      "category": "medical",
+      "confidence": 0.8,
+      "reason": "高脂饮食肥胖小鼠模型及益生菌干预，属代谢疾病动物模型研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "mice",
+          "murine",
+          "obesity",
+          "serum"
+        ],
+        "human_title": [
+          "obesity"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "c74b94348b7bae1b",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41520283": {
+      "category": "bioinformatics_method",
+      "confidence": 0.75,
+      "reason": "开发MBRA 3.0体外肠道微生物组建模平台，属新工具/系统贡献",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "fecal",
+          "human"
+        ],
+        "human_title": [],
+        "method": [
+          "platform"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*",
+          "environment"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "b1a6fad6d37fc01c",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42002835": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "血液肿瘤患者伊布替尼治疗纵向粪便宏基因组与临床结局研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "clinical",
+          "gut microb\\w*",
+          "patients",
+          "stool"
+        ],
+        "human_title": [
+          "clinical",
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ferment\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "4d6aba1d891e1eaa",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42026776": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "妊娠并发症与母体肠道微生态综述，属人类健康研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "diabetes",
+          "gut microb\\w*",
+          "maternal",
+          "neonat\\w*",
+          "pregnan\\w*",
+          "preterm"
+        ],
+        "human_title": [
+          "gut microb\\w*",
+          "pregnan\\w*"
+        ],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "8c629124afc455ba",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42343233": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "代谢综合征成人双盲安慰剂对照临床试验",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adults",
+          "clinical",
+          "gut microb\\w*",
+          "participants"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "41d4df428598a7f6",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41964107": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "原发性醛固酮增多症患者粪便宏基因组及无菌小鼠功能验证",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "fecal",
+          "gut microb\\w*",
+          "mice",
+          "patients",
+          "plasma",
+          "serum"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "930b20762127ea1a",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42400260": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "帕金森病患者粪便宏基因组与小鼠疾病模型，研究肠道菌群-宿主机制",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "c\\. elegans",
+          "fecal",
+          "gut microb\\w*",
+          "human",
+          "mice",
+          "parkinson",
+          "patients",
+          "serum"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "9c7258a85bbb8ca6",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42026803": {
+      "category": "bioinformatics_method",
+      "confidence": 0.85,
+      "reason": "提出BioP-VAE深度学习模型与基因水平特征预测ICI响应，属新方法/工具",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "cohort",
+          "gut microb\\w*",
+          "immunotherapy",
+          "patient",
+          "patients"
+        ],
+        "human_title": [
+          "cancer",
+          "gut microb\\w*"
+        ],
+        "method": [
+          "deep learning"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "9ca65a30d46d83a5",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42157481": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "健康人上消化道采样装置与人体微生态空间分布研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adults",
+          "gut microb\\w*",
+          "human",
+          "stool"
+        ],
+        "human_title": [],
+        "method": [
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "0210f7c83d0a185a",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42324599": {
+      "category": "non_medical",
+      "confidence": 0.6,
+      "reason": "以枯草芽孢杆菌生物膜提升益生菌耐受与递送，属益生菌制剂/应用研究，非人类疾病证据",
+      "flags": [
+        "low_confidence"
+      ],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "c\\. elegans"
+        ],
+        "human_title": [],
+        "method": [
+          "antimicrobial resistance",
+          "platform"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "98c475d14bc57ca0",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42622547": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "婴幼儿艰难梭菌相关疾病病例队列及小鼠粪菌移植模型",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "c\\. difficile",
+          "children",
+          "clostridioides difficile",
+          "fecal",
+          "infant",
+          "infants",
+          "mice"
+        ],
+        "human_title": [
+          "children",
+          "clostridioides difficile"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "e251f9d2aac9b717",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42021054": {
+      "category": "medical",
+      "confidence": 0.75,
+      "reason": "综述肠道菌群失调恢复与临床干预策略，面向患者结局",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "gut microb\\w*",
+          "patient"
+        ],
+        "human_title": [],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*",
+          "environment",
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "74421236be4218dd",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41689364": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "炎症性肠病DSS小鼠模型的益生菌纳米涂层治疗研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "colitis",
+          "ibd",
+          "mouse",
+          "ulcerative colitis"
+        ],
+        "human_title": [],
+        "method": [
+          "method"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environment"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "3f30da9d898c9593",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42627212": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "1269例抑郁症患者队列的肠道菌群因果推断研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "gut microb\\w*",
+          "humans",
+          "patients"
+        ],
+        "human_title": [
+          "humans"
+        ],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "animal"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "c141df0d6346de47",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41427586": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "IBD患者粪便样本微型生物反应器建模及无菌小鼠结肠炎模型",
+      "flags": [
+        "human_subject_conflict"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "c\\. difficile",
+          "clostridioides difficile",
+          "colitis",
+          "crohn",
+          "fecal",
+          "gut microb\\w*",
+          "ibd",
+          "mice",
+          "patients",
+          "ulcerative colitis"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "bioreactor"
+        ],
+        "strong_body": [
+          "bioreactor"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "a2735b18e0d22976",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42307633": {
+      "category": "medical",
+      "confidence": 0.7,
+      "reason": "综述人类肠道菌群相变功能可塑性与宿主互作，涉及人体微生态",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*",
+          "human"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "ecosystem"
+        ],
+        "weak_body": [
+          "ecolog\\w*",
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "085e83e90d41a964",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42374604": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "小鼠围产期抗生素暴露模型，研究母体肠道菌群与代谢及子代健康，属人类疾病动物模型。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cohort",
+          "fecal",
+          "infant",
+          "maternal",
+          "murine"
+        ],
+        "human_title": [
+          "fecal",
+          "maternal",
+          "murine"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "3bd01cab348baec3",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42434935": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "高脂饮食肥胖小鼠模型，评估益生菌干预代谢疾病，属人类疾病动物模型。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "mice",
+          "obesity",
+          "plasma"
+        ],
+        "human_title": [
+          "mice",
+          "obesity"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "food"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "6129a3c9ad47cce0",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41963777": {
+      "category": "bioinformatics_method",
+      "confidence": 0.8,
+      "reason": "提出全长16S纳米孔测序结合自定义拆分软件，实现梭杆菌属种级分辨，属新方法/软件。",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "clinical",
+          "colorectal"
+        ],
+        "human_title": [
+          "cancer",
+          "colorectal"
+        ],
+        "method": [
+          "method",
+          "software"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "bb940a5882090c2e",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42281243": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "34名成人随机交叉饮食试验，结合宏基因组与代谢组关联心血管代谢指标，属人体队列研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adults",
+          "blood",
+          "fecal",
+          "gut microb\\w*",
+          "plasma",
+          "urine"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "e0b0769d153c5c97",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42343156": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "Muc2敲除慢性结肠炎小鼠模型，研究菌群-色氨酸代谢与神经行为共病，属疾病动物模型。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "colitis",
+          "ibd",
+          "mice",
+          "mouse",
+          "serum"
+        ],
+        "human_title": [
+          "colitis",
+          "mouse"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "3c2b7e6c3fba6b64",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42286862": {
+      "category": "medical",
+      "confidence": 0.6,
+      "reason": "哺乳动物（含人类血清与人类肠道菌群）细胞分裂素代谢与菌群关系研究，涉及人体样本与无菌小鼠。",
+      "flags": [
+        "low_confidence"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*",
+          "human",
+          "humans",
+          "mice",
+          "mouse",
+          "serum",
+          "urine"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "pig",
+          "plant",
+          "plants"
+        ],
+        "weak_body": [
+          "animal"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "3afbda61d03edb9e",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41622997": {
+      "category": "medical",
+      "confidence": 0.8,
+      "reason": "高胆固醇饮食小鼠模型，研究益生菌胞外多糖改善胆固醇代谢，属人类疾病动物模型。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "fecal",
+          "fmt",
+          "mice",
+          "patient",
+          "serum"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "e2cd21f80b9495b0",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42677827": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "含MASLD患者队列及小鼠机制研究，属人类疾病与人体微生态研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cohort",
+          "gut microb\\w*",
+          "human",
+          "masld",
+          "patients"
+        ],
+        "human_title": [
+          "masld"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "0020833f6ae43a5f",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41481427": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "多发性骨髓瘤患者菌群分析与小鼠模型，研究益生菌抗肿瘤机制，属人类疾病研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "cohort",
+          "fecal",
+          "gut microb\\w*",
+          "mice",
+          "patients",
+          "serum",
+          "tumou?r"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "671c4b3a351ac2a7",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42758655": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "IgA缺陷小鼠模型研究麸质敏感与菌群依赖机制，属人类免疫缺陷相关疾病动物模型。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "mice"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "ed7ad6bf2cbf146e",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41718551": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "研究人结肠上皮细胞与肠道细菌的胞外囊泡互作，属人体微生态与宿主-微生物机制研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "human"
+        ],
+        "human_title": [
+          "human"
+        ],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "ba241c54f7f9fc1b",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41947046": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "婴儿湿疹前瞻性队列，粪便代谢组与16S，属人类临床队列研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "cohort",
+          "eczema",
+          "fecal",
+          "human",
+          "infant",
+          "infants"
+        ],
+        "human_title": [
+          "eczema",
+          "fecal",
+          "infant"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "46f9677d75c86413",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43179192": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "子痫前期孕妇多部位微生物组与产后血压，属人类疾病队列",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "clinical",
+          "gut microb\\w*",
+          "infant",
+          "maternal",
+          "pregnan\\w*"
+        ],
+        "human_title": [
+          "blood",
+          "infant",
+          "maternal"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "019b7fd6e7e34d07",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42249636": {
+      "category": "bioinformatics_method",
+      "confidence": 0.85,
+      "reason": "提出机器学习模型IC-tf高通量筛选肠道菌GUS抑制剂，属计算工具/方法贡献",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*",
+          "human"
+        ],
+        "human_title": [],
+        "method": [
+          "framework",
+          "machine learning",
+          "tool"
+        ],
+        "method_title": [
+          "machine learning"
+        ],
+        "strong_title": [],
+        "strong_body": [
+          "forest"
+        ],
+        "weak_body": [
+          "food"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "69f50a2007b13329",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42623122": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "肠易激综合征患者随机对照试验，属人类临床研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adults",
+          "clinical",
+          "gut microb\\w*",
+          "hospital",
+          "participants"
+        ],
+        "human_title": [
+          "clinical"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "24cb3077dda237cb",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41741392": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "健康人结肠镜清肠后黏膜微生物空间动态，属人体样本临床研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adults",
+          "clinical",
+          "human",
+          "humans"
+        ],
+        "human_title": [
+          "human"
+        ],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "ecosystem"
+        ],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "2dc49b23917f3d7c",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42464572": {
+      "category": "medical",
+      "confidence": 0.7,
+      "reason": "人类粪便样本比较德国与马达加斯加肠道真核与细菌群落，涉及人类肠道病原与健康",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "fecal",
+          "gut microb\\w*",
+          "human"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "ecosystem"
+        ],
+        "weak_body": [
+          "environmental",
+          "food"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "5568632ebca4e960",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41503704": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "慢性假性肠梗阻患者菌群与粪菌移植治疗，含患者与疾病动物模型",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "fecal",
+          "fmt",
+          "gut microb\\w*",
+          "mice",
+          "patient",
+          "patients"
+        ],
+        "human_title": [
+          "fecal",
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "9779a959340604c4",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41845563": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "肥胖患者治疗队列中肠道菌与代谢改善关联，属人类临床研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cohort",
+          "diabetes",
+          "gut microb\\w*",
+          "human",
+          "humans",
+          "obesity"
+        ],
+        "human_title": [
+          "humans",
+          "obesity"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "7bbe2b3028e6e98e",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41933291": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "幽门螺杆菌脲酶靶点与抗生素联合治疗，属临床病原与耐药研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "gut microb\\w*"
+        ],
+        "human_title": [],
+        "method": [
+          "antibiotic resistance",
+          "antimicrobial resistance"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "6877c6fad72bfb2a",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42879303": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "早产儿随机对照临床试验，研究抗生素对肠道菌群与耐药组的影响，属人体临床研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*",
+          "infants",
+          "preterm"
+        ],
+        "human_title": [
+          "gut microb\\w*",
+          "preterm"
+        ],
+        "method": [
+          "antibiotic resistance",
+          "antimicrobial resistance",
+          "resistome"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "23d2dc2f072791aa",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41482665": {
+      "category": "medical",
+      "confidence": 0.7,
+      "reason": "研究人肠道共生菌Blautia luti的代谢生理，属人体微生态机制研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*",
+          "human"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ferment\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "93beb0341500d2c4",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41536238": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "母婴队列研究母乳低聚糖与新生儿肠道菌群，属人体健康研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cohort",
+          "fecal",
+          "gut microb\\w*",
+          "human",
+          "human milk",
+          "infant",
+          "maternal",
+          "mother",
+          "mothers",
+          "neonat\\w*",
+          "obesity"
+        ],
+        "human_title": [
+          "gut microb\\w*",
+          "human",
+          "human milk",
+          "maternal",
+          "neonat\\w*",
+          "obesity"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "52d77441505f82a0",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42689867": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "胀气患者队列及随机对照临床试验，属人体疾病与干预研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "fecal",
+          "gut microb\\w*",
+          "participants"
+        ],
+        "human_title": [
+          "clinical",
+          "gut microb\\w*",
+          "participants"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ferment\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "9ea573d0307b5ae8",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42760849": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "临床队列结合MASLD/糖尿病小鼠疾病模型，属人类疾病动物模型研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "cohort",
+          "diabetes",
+          "gut microb\\w*",
+          "human",
+          "masld",
+          "mice",
+          "mouse"
+        ],
+        "human_title": [
+          "diabetes",
+          "masld"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "279d4b1c7ee70d77",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42400257": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "人源化AS3MT小鼠模型研究砷致肠道屏障损伤，属人类疾病动物模型",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "fecal",
+          "gut microb\\w*",
+          "human",
+          "humanized",
+          "mice",
+          "mouse"
+        ],
+        "human_title": [
+          "humanized",
+          "mice"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "c2e0a240bd9d397f",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41605865": {
+      "category": "medical",
+      "confidence": 0.75,
+      "reason": "研究益生菌与宿主免疫细胞互作机制，属人体免疫与微生态相关研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "gut microb\\w*"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "ef9a32c29ebdbff6",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42520140": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "老年人COVID-19疫苗免疫应答的随机安慰剂对照临床试验",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adults",
+          "blood",
+          "covid",
+          "influenza",
+          "participants"
+        ],
+        "human_title": [
+          "adults",
+          "covid"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "46c601f1fd2c2a46",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41999240": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "人体十二指肠内镜取样研究患者与健康人上消化道菌群，属人体临床研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "human",
+          "obesity",
+          "participants",
+          "patients"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "ecosystem"
+        ],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "d41db12408301107",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42878219": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "癌症免疫治疗患者生物标志物与肠道菌群失调，属临床研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "immunotherapy"
+        ],
+        "human_title": [
+          "cancer",
+          "immunotherapy"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "6f9fc986e53eaed7",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42206586": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "研究人类肠道微生物组与健康供体粪便分离株，属人体微生态范畴",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*",
+          "human"
+        ],
+        "human_title": [
+          "gut microb\\w*",
+          "human"
+        ],
+        "method": [
+          "framework",
+          "pipeline",
+          "tool"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "2f401a34051c8a04",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42610803": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "综述肠道菌群氨基酸代谢与癌症关系，涉及人类疾病",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "clinical",
+          "gut microb\\w*",
+          "human",
+          "tumou?r"
+        ],
+        "human_title": [
+          "gut microb\\w*",
+          "tumou?r"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "a5129234c4a4f262",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41520282": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "综述人类肠道微生物组与肠道感染及临床转化",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "gut microb\\w*",
+          "human"
+        ],
+        "human_title": [
+          "gut microb\\w*",
+          "human"
+        ],
+        "method": [
+          "antimicrobial resistance",
+          "resource"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*",
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "1d83443fcdfbbc09",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43051807": {
+      "category": "non_medical",
+      "confidence": 0.8,
+      "reason": "食品乳液包埋益生菌的稳定性研究，属食品科学应用",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "a44ba08a0bfa7d15",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41459804": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "超重人群随机对照临床试验，评估代谢健康",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adults",
+          "fecal",
+          "gut microb\\w*",
+          "obesity",
+          "plasma"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "plant"
+        ],
+        "weak_body": [
+          "ferment\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "959408415211ac25",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41527932": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "5xFAD阿尔茨海默病小鼠模型研究，属人类疾病动物模型",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "alzheimer",
+          "gut microb\\w*",
+          "mice",
+          "serum"
+        ],
+        "human_title": [
+          "mice"
+        ],
+        "method": [
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "543cd6cf6411855a",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42265922": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "肥胖人群粪便体外结肠模型，研究人类疾病相关微生态",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "fecal",
+          "gut microb\\w*",
+          "human",
+          "obesity"
+        ],
+        "human_title": [
+          "gut microb\\w*",
+          "obesity"
+        ],
+        "method": [
+          "platform"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "ecosystem"
+        ],
+        "weak_body": [
+          "environment",
+          "ferment\\w*",
+          "food"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "26830ecbfd0a70ab",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42381184": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "临床耐药病原菌与小鼠感染模型，属临床耐药研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "murine"
+        ],
+        "human_title": [],
+        "method": [
+          "antimicrobial resistance"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "896a5687a0920959",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41617669": {
+      "category": "medical",
+      "confidence": 0.8,
+      "reason": "综述人类肠道微生物组与精准益生菌治疗",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*",
+          "human"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environment",
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "fb2f8f25f7ee2bf7",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43254377": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "高脂饮食小鼠模型研究肠道菌与骨质疏松，属疾病动物模型",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "fecal",
+          "gut microb\\w*",
+          "mice"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "1d85b26812933428",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42044680": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "小鼠模型研究分娩方式与肠道菌群-屏障互作及结肠炎易感性，属人类疾病动物模型。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "colitis",
+          "mice",
+          "mouse"
+        ],
+        "human_title": [
+          "colitis",
+          "mice"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "96ef0463c1d3c493",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41851067": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "小鼠结肠炎/肠纤维化模型评估益生菌疗效与胆汁酸-GPBAR1机制，属疾病模型研究。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "colitis",
+          "crohn",
+          "mice",
+          "mouse",
+          "ulcerative colitis"
+        ],
+        "human_title": [
+          "colitis"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "8493be957d1b1b0c",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41856961": {
+      "category": "medical",
+      "confidence": 0.75,
+      "reason": "研究肠道共生/机会致病菌的黏蛋白降解酶，涉及宿主-微生物黏液屏障与肠道健康。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "94034adab4bb9445",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41807298": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "55例放疗患者前瞻队列结合小鼠粪菌移植，研究放射性直肠炎与菌群-NAD+机制。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "colorectal",
+          "fecal",
+          "mice",
+          "patient",
+          "patients"
+        ],
+        "human_title": [
+          "colorectal"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "628bee2a330a73f5",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42363866": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "早产儿临床队列研究早期抗生素暴露与疫苗免疫应答及肠道菌群。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "gut microb\\w*",
+          "infant",
+          "infants",
+          "neonat\\w*",
+          "plasma",
+          "preterm",
+          "sepsis",
+          "stool"
+        ],
+        "human_title": [
+          "infants",
+          "preterm"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "90d4426ef0727aeb",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42421295": {
+      "category": "medical",
+      "confidence": 0.8,
+      "reason": "综述肠道菌群与线粒体功能在代谢、免疫和疾病中的作用，属人体健康相关。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "b96eac9f2ef6dc00",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42421310": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "小鼠模型研究沙门氏菌与肠道共生菌群体感应信号对定植和炎症的影响。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "murine"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "d1d1d4b0333aac7c",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41482938": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "银屑病复发小鼠模型研究皮肤菌群调控与局部治疗，属人类疾病动物模型。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "mice",
+          "murine",
+          "psoriasis"
+        ],
+        "human_title": [
+          "psoriasis"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "b2040e272f01d22c",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42393826": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "多中心早产儿病例对照研究肠道菌群预测晚发型脓毒症，属临床队列。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "blood",
+          "clinical",
+          "fecal",
+          "gut microb\\w*",
+          "infants",
+          "preterm",
+          "sepsis"
+        ],
+        "human_title": [
+          "infants",
+          "preterm",
+          "sepsis"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "forest"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "398f3de264f08c2b",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42640624": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "120名超重成人随机双盲安慰剂对照试验，研究副益生菌与肠道菌群多样性。",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "adults",
+          "clinical",
+          "fecal",
+          "gut microb\\w*",
+          "obesity"
+        ],
+        "human_title": [
+          "adults",
+          "clinical",
+          "gut microb\\w*"
+        ],
+        "method": [
+          "protocol"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "b579bab1dffc29e9",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42841652": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "早产儿随机对照试验，肠道菌群与脑白质发育，属人体临床微生态研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*",
+          "infants",
+          "preterm"
+        ],
+        "human_title": [
+          "gut microb\\w*",
+          "infants",
+          "preterm"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ferment\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "ff2efc6caef2665a",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41957950": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "癌症患者临床试验粪便宏基因组与溶瘤病毒疗效，含小鼠验证",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "clinical",
+          "fecal",
+          "gut microb\\w*",
+          "humans",
+          "mice",
+          "mouse",
+          "patient",
+          "patients",
+          "serum"
+        ],
+        "human_title": [
+          "humans",
+          "mice"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "734d7bf835ee17b7",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41645037": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "小鼠诺如病毒感染模型，研究共生菌胞外囊泡抗病毒免疫机制",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "murine"
+        ],
+        "human_title": [
+          "murine"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "cbceb08f66005eaa",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42438056": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "慢性肾病患者随机对照试验与小鼠模型，益生菌干预",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "chronic kidney",
+          "clinical",
+          "gut microb\\w*",
+          "human",
+          "humans",
+          "mice",
+          "murine",
+          "patients"
+        ],
+        "human_title": [
+          "chronic kidney"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "76bcee1ae4633c8e",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41910214": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "大鼠产前应激模型，肠-脑轴与社交行为缺陷，疾病动物模型",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "fecal",
+          "gut microb\\w*",
+          "maternal"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "07db0cd934c848b3",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41969207": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "MASLD小鼠模型与弧菌感染易感性，疾病动物模型",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cirrhosis",
+          "fecal",
+          "gut microb\\w*",
+          "masld",
+          "mice",
+          "mouse",
+          "patients"
+        ],
+        "human_title": [
+          "gut microb\\w*",
+          "masld"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "d01780f05926aef7",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42026801": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "代谢综合征患者随机对照试验，燕麦饮食与肠道通透性",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "human",
+          "obesity",
+          "participants",
+          "plasma",
+          "serum"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "b88e1990db36adfc",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41949064": {
+      "category": "medical",
+      "confidence": 0.8,
+      "reason": "小鼠断奶后喂养模型，肠道屏障与DSS炎症，疾病动物模型",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "gut microb\\w*",
+          "human",
+          "mouse"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "food"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "e4653163d8055e75",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:41503894": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "讨论Akkermansia突变与人类代谢疾病流行，涉及人体队列与疾病",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cohort",
+          "human"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "942c057f57cd3446",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:42520137": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "溃疡性结肠炎患者粪便滤液与肠芯片模型，人体临床样本",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "colitis",
+          "fecal",
+          "gut microb\\w*",
+          "patients",
+          "ulcerative colitis"
+        ],
+        "human_title": [
+          "colitis",
+          "fecal",
+          "patients",
+          "ulcerative colitis"
+        ],
+        "method": [
+          "framework",
+          "methods",
+          "pipeline",
+          "platform"
+        ],
+        "method_title": [
+          "platform"
+        ],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "fa1d78781bae16d4",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43254375": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "综述早期肠道菌群与宿主表观遗传记忆，涉及人体免疫、代谢、神经发育及疾病预防",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "53302354cb8f413d",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43254024": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "研究肠道动力与菌群代谢反馈，属宿主-微生物互作与肠道功能机制",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "fecal",
+          "gut microb\\w*"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environment"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "0285480eae3d874d",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "pmid:43254023": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "结直肠癌患者样本、小鼠模型与类器官，研究肿瘤内菌驱动干性与化疗耐药",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "colorectal",
+          "mice",
+          "patient",
+          "patient-derived",
+          "patients",
+          "tumou?r"
+        ],
+        "human_title": [
+          "cancer",
+          "colorectal"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "4f9397c61e068eba",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1186/s40168-026-02566-8": {
+      "category": "bioinformatics_method",
+      "confidence": 0.8,
+      "reason": "提出β-内酰胺酶耐药组综合分析与可复用映射工具/流程，虽涉及环境样本但核心为方法学",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical"
+        ],
+        "human_title": [],
+        "method": [
+          "antibiotic resistance",
+          "resistome",
+          "tool",
+          "workflow"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "environmental microb\\w*",
+          "plant",
+          "wastewater"
+        ],
+        "weak_body": [
+          "aquatic",
+          "environment",
+          "environmental",
+          "terrestrial"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "1dde8c73fc662124",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1186/s13059-026-04301-w": {
+      "category": "bioinformatics_method",
+      "confidence": 0.95,
+      "reason": "提出Amira工具，从长读段直接检测AMR基因，属新算法软件",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "amr\\b",
+          "antimicrobial resistance",
+          "genome assembly",
+          "k-mer",
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "d33328cac81ea00b",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1186/s40168-026-02560-0": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "IVF患者阴道菌群纵向队列，关联妊娠结局与临床生物标志物",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cohort",
+          "pregnan\\w*",
+          "vaginal microb\\w*"
+        ],
+        "human_title": [],
+        "method": [
+          "methods",
+          "platform"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "32d0b34c6b9b9bc0",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1186/s13059-026-04324-3": {
+      "category": "bioinformatics_method",
+      "confidence": 0.95,
+      "reason": "提出STRUCT统计方法检测保守RNA二级结构，属新算法工具",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "hiv"
+        ],
+        "human_title": [],
+        "method": [
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "b0e82eba4b6f5a70",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.24.776689": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "小鼠牙周病模型，药物涂层结扎线促进牙槽骨再生并观察菌群变化",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "mice",
+          "saliva"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "drinking water"
+        ],
+        "weak_body": [
+          "animal",
+          "environment",
+          "food"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "8926392b0e6d8779",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.10.11.758280": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "高山湖泊原生生物与巨型病毒生态研究，无人类医学或新方法贡献",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "humans"
+        ],
+        "human_title": [],
+        "method": [
+          "framework"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "freshwater",
+          "lake"
+        ],
+        "weak_body": [
+          "environment"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "675888eef6e4705e",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.26.776853": {
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "猪二倍体基因组组装与农艺性状GWAS，属畜牧研究；HiCorr为辅助工具但主体非方法学论文",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "genome assembly",
+          "k-mer",
+          "toolkit"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "pig"
+        ],
+        "strong_body": [
+          "pig",
+          "pigs"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "8784ef055618423e",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.28.775916": {
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "土壤微生物群落中基因水平转移防控策略研究，属环境应用，无人类医学证据或新工具贡献",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "soil"
+        ],
+        "strong_body": [
+          "soil",
+          "soil microb\\w*"
+        ],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "beb6591d5b01181d",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.29.777306": {
+      "category": "medical",
+      "confidence": 0.8,
+      "reason": "氟嘧啶类化疗药敏感性机制研究，含人类HeLa细胞验证，属临床药理相关",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "c\\. elegans",
+          "clinical",
+          "human"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "animals"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "2e83773ff7383c2c",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.26.776840": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "伊朗橄榄品种全基因组多样性研究，属植物农业",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "resource"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "47db7b4d2a427ff5",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.26.776924": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "OptrA介导的利奈唑胺等抗生素耐药机制，属临床耐药研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "antibiotic resistance"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "bcbbdcbd088ddad7",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.26.776824": {
+      "category": "non_medical",
+      "confidence": 0.8,
+      "reason": "作物RNA-seq数据中微生物组分类流程比较，属植物相关应用，未提出新工具",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "benchmark",
+          "pipeline",
+          "workflow"
+        ],
+        "method_title": [],
+        "strong_title": [
+          "crops"
+        ],
+        "strong_body": [
+          "crop",
+          "crops",
+          "leaf",
+          "plant"
+        ],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "a77d19867e7bd4b6",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.28.777105": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "肠道微生物组与IBD、自闭症等人类疾病关联的多队列分析",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "autism",
+          "cohort",
+          "colitis",
+          "crohn",
+          "gut microb\\w*",
+          "ibd",
+          "ulcerative colitis"
+        ],
+        "human_title": [
+          "gut microb\\w*"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "9e0c1a318381e792",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.19.775400": {
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "秋葵基因组结构注释资源，属植物基因组学",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "annotation",
+          "genome assembly",
+          "resource"
+        ],
+        "method_title": [
+          "genome assembly",
+          "resource"
+        ],
+        "strong_title": [],
+        "strong_body": [
+          "crop",
+          "plant"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "f2d66dcf29150626",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.28.777146": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "肠道菌互作与IBD炎症，含人肠道菌群及小鼠结肠炎模型",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "colitis",
+          "gut microb\\w*",
+          "human",
+          "ibd",
+          "murine",
+          "patients"
+        ],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "65810452400685eb",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.30.776127": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "医院水系统中耐药质粒与机会致病菌监测，属临床环境耐药研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "hospital",
+          "intensive care"
+        ],
+        "human_title": [
+          "hospital"
+        ],
+        "method": [
+          "amr\\b",
+          "antibiotic resistance",
+          "antimicrobial resistance",
+          "plasmid"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "86a009b735123b38",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.29.777136": {
+      "category": "medical",
+      "confidence": 0.95,
+      "reason": "缺血性卒中患者肠道菌群多队列荟萃分析，属人类疾病研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "clinical",
+          "cohort",
+          "gut microb\\w*",
+          "patients"
+        ],
+        "human_title": [
+          "cohort",
+          "gut microb\\w*",
+          "patients"
+        ],
+        "method": [
+          "framework",
+          "workflow"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "5934c5184639cd4d",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1101/2025.02.07.637000": {
+      "category": "bioinformatics_method",
+      "confidence": 0.95,
+      "reason": "提出dar Bioconductor包，用于微生物组差异丰度分析的可复用流程，属工具开发",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "participant"
+        ],
+        "human_title": [],
+        "method": [
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "381b629feb7fa61f",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.04.05.714076": {
+      "category": "bioinformatics_method",
+      "confidence": 0.9,
+      "reason": "提出ARGMix图变换器方法用于局部祖源推断，属算法工具",
+      "flags": [
+        "weak_method"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [
+          "deep learning",
+          "framework",
+          "method",
+          "methods"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "trees"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "059ccc1015af7754",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.29.777437": {
+      "category": "medical",
+      "confidence": 0.85,
+      "reason": "人类鼻孢子虫病病原体的基因组组装与致病机制研究",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "humans"
+        ],
+        "human_title": [],
+        "method": [
+          "annotation",
+          "benchmarking",
+          "framework",
+          "genome assembly",
+          "hybrid assembly",
+          "resource"
+        ],
+        "method_title": [
+          "genome assembly"
+        ],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "animal"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "ab28a3454e035996",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.21.775755": {
+      "category": "non_medical",
+      "confidence": 0.75,
+      "reason": "微生物群落可预测性的生态学理论研究，无人类医学或新工具贡献",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "84dfa8273b49a90c",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.20.775527": {
+      "category": "medical",
+      "confidence": 0.8,
+      "reason": "斑马鱼CISH缺陷的肠肝轴研究，属模式生物基础研究，非人类疾病模型 | rule: human title anchor",
+      "flags": [
+        "human_anchor_override"
+      ],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "zebrafish"
+        ],
+        "human_title": [
+          "zebrafish"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "92208ce48ad53f7e",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.30.777554": {
+      "category": "non_medical",
+      "confidence": 0.8,
+      "reason": "猪群流感病毒监测与跨种传播，属兽医/畜牧研究",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [
+          "human",
+          "humans",
+          "influenza"
+        ],
+        "human_title": [
+          "influenza"
+        ],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "swine"
+        ],
+        "strong_body": [
+          "pig",
+          "pigs",
+          "porcine",
+          "swine"
+        ],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "cc3178b0ef259705",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.29.26371659": {
+      "category": "non_medical",
+      "confidence": 0.7,
+      "reason": "河口水中肠道病毒稳定性环境研究，属环境病毒学，非临床或新方法",
+      "flags": [],
+      "decision": "exclude",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "method": "llm",
+      "title_hash": "cfd6c230c2859479",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.64898/2026.12.29.26371426": {
+      "category": "medical",
+      "confidence": 0.9,
+      "reason": "乳腺癌遗传风险分层测序流程评估，涉及临床队列与患者风险",
+      "flags": [],
+      "decision": "keep",
+      "signals": {
+        "human": [
+          "cancer",
+          "clinical",
+          "cohort"
+        ],
+        "human_title": [
+          "cancer"
+        ],
+        "method": [
+          "platform",
+          "workflow"
+        ],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [],
+        "weak_body": []
+      },
+      "method": "llm",
+      "title_hash": "df800b4df9141e06",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "deepseek-chat"
+    },
+    "doi:10.1038/s41467-026-79440-6": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: seawater",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "seawater"
+        ],
+        "strong_body": [
+          "biogeochem\\w*",
+          "carbon cycle",
+          "marine",
+          "ocean",
+          "seawater"
+        ],
+        "weak_body": []
+      },
+      "title_hash": "88bc6b5fcdc8a1d3",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "rule"
+    },
+    "doi:10.64898/2026.12.26.776237": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: wheat",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "wheat"
+        ],
+        "strong_body": [
+          "agricultur\\w*",
+          "soil",
+          "wheat"
+        ],
+        "weak_body": []
+      },
+      "title_hash": "cb194efc7d47d129",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "rule"
+    },
+    "doi:10.64898/2026.12.26.776825": {
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "多个非医学主题信号: biogeochem\\w*, environment",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "biogeochem\\w*"
+        ],
+        "weak_body": [
+          "environment"
+        ]
+      },
+      "title_hash": "f2763e529eecba0e",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "rule"
+    },
+    "doi:10.64898/2026.12.30.777552": {
+      "category": "non_medical",
+      "confidence": 0.9,
+      "reason": "标题命中非医学主题: bee",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [
+          "bee"
+        ],
+        "strong_body": [
+          "bee",
+          "bees",
+          "plant"
+        ],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "title_hash": "b3833106ed6e6c2b",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "rule"
+    },
+    "doi:10.64898/2026.12.30.777486": {
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "多个非医学主题信号: algae, biodiversity, ecolog\\w*, glacier",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "algae",
+          "biodiversity",
+          "glacier"
+        ],
+        "weak_body": [
+          "ecolog\\w*"
+        ]
+      },
+      "title_hash": "a9e3a0ec0094df95",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "rule"
+    },
+    "doi:10.64898/2026.12.29.777348": {
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "多个非医学主题信号: environmental, leaves",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "leaves"
+        ],
+        "weak_body": [
+          "environmental"
+        ]
+      },
+      "title_hash": "f68c3afe8d94bc2c",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "rule"
+    },
+    "doi:10.64898/2026.12.29.777310": {
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "多个非医学主题信号: agricultur\\w*, crops, ecolog\\w*, environmental",
+      "flags": [],
+      "decision": "exclude",
+      "method": "rule",
+      "signals": {
+        "human": [],
+        "human_title": [],
+        "method": [],
+        "method_title": [],
+        "strong_title": [],
+        "strong_body": [
+          "agricultur\\w*",
+          "crops",
+          "tree",
+          "trees"
+        ],
+        "weak_body": [
+          "ecolog\\w*",
+          "environmental"
+        ]
+      },
+      "title_hash": "8f6056fb1fc73058",
+      "classified_at": "2026-12-31",
+      "prompt_version": "scope-v1",
+      "model": "rule"
     }
   },
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
 }
