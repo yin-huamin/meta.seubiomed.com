@@ -1,16 +1,17 @@
 {
-  "total": 5056,
+  "total": 5108,
   "by_type": {
-    "实验型": 3025,
-    "综述": 806,
-    "软件与算法": 627,
-    "资源型": 229,
-    "临床试验": 161,
-    "其他": 115,
+    "实验型": 3055,
+    "综述": 823,
+    "软件与算法": 628,
+    "资源型": 231,
+    "临床试验": 162,
+    "其他": 116,
     "Benchmark": 93
   },
   "by_year": {
-    "2026": 1935,
+    "2027": 6,
+    "2026": 1981,
     "2025": 623,
     "2024": 528,
     "2023": 444,
@@ -24,15 +25,15 @@
     "2015": 61
   },
   "by_source": {
-    "pubmed": 4342,
+    "pubmed": 4391,
     "biorxiv": 406,
-    "europepmc": 124,
+    "europepmc": 127,
     "medrxiv": 103,
     "openalex": 81
   },
   "preprint_total": 509,
   "top_journals": {
-    "Gut microbes": 437,
+    "Gut microbes": 438,
     "bioRxiv": 406,
     "Nature communications": 208,
     "Microbiome": 193,
@@ -44,7 +45,7 @@
     "NPJ biofilms and microbiomes": 88,
     "Nutrients": 88,
     "Briefings in bioinformatics": 81,
-    "Cell host & microbe": 78,
+    "Cell host & microbe": 79,
     "Gut": 67,
     "Journal of translational medicine": 65,
     "Proceedings of the National Academy of Sciences of the United States of America": 59,
@@ -56,7 +57,7 @@
   "top_diseases": {
     "结直肠癌": 108,
     "肥胖": 51,
-    "溃疡性结肠炎": 43,
+    "溃疡性结肠炎": 44,
     "克罗恩病": 38,
     "COVID-19": 37,
     "癌症": 37,
@@ -69,9 +70,9 @@
     "自闭症谱系障碍": 19,
     "炎症性肠病（IBD）": 18,
     "牙周炎": 18,
+    "阿尔茨海默病": 17,
     "囊性纤维化": 17,
     "1型糖尿病": 15,
-    "阿尔茨海默病": 15,
     "复发性艰难梭菌感染": 14,
     "乳腺癌": 13
   }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": {
     "pmid:24926861": {
       "uid": "pmid:24926861",
@@ -20496,6 +20496,104 @@
       "reason": "食品乳液包埋益生菌的稳定性研究，属食品科学应用",
       "method": "llm",
       "date": "2026-12-31",
+      "source": "pubmed"
+    },
+    "pmid:42336238": {
+      "uid": "pmid:42336238",
+      "pmid": "42336238",
+      "doi": "10.1016/j.cmi.2026.06.021",
+      "title": "The environmental burden of antimicrobial resistance: an unseen shadow.",
+      "journal": "Clinical microbiology and infection : the official publication of the European Society of Clinical Microbiology and Infectious Diseases",
+      "pub_date": "2026-06-24",
+      "category": "non_medical",
+      "confidence": 0.6,
+      "reason": "环境耐药负担综述，无摘要，按环境耐药监测归为非医学。",
+      "method": "llm",
+      "date": "2027-01-01",
+      "source": "pubmed"
+    },
+    "pmid:42743795": {
+      "uid": "pmid:42743795",
+      "pmid": "42743795",
+      "doi": "10.1016/j.micres.2026.128726",
+      "title": "Decoding the rhizosphere immune signaling network: Microbiome-driven modulation of plant immunity and disease resistance.",
+      "journal": "Microbiological research",
+      "pub_date": "2026-10-15",
+      "category": "non_medical",
+      "confidence": 0.95,
+      "reason": "根际微生物组调控植物免疫的综述，属植物/农业研究。",
+      "method": "llm",
+      "date": "2027-01-01",
+      "source": "pubmed"
+    },
+    "pmid:42832927": {
+      "uid": "pmid:42832927",
+      "pmid": "42832927",
+      "doi": "10.1016/j.micres.2026.128743",
+      "title": "Characterization of a novel strain of Bacillus subtilis and its antimicrobial activity against Clostridium perfringens.",
+      "journal": "Microbiological research",
+      "pub_date": "2026-10-15",
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "枯草芽孢杆菌益生菌候选用于畜牧生产，属兽医/畜牧研究。",
+      "method": "llm",
+      "date": "2027-01-01",
+      "source": "pubmed"
+    },
+    "pmid:43003155": {
+      "uid": "pmid:43003155",
+      "pmid": "43003155",
+      "doi": "10.1016/j.freeradbiomed.2026.11.015",
+      "title": "H2O2 as a universal interspecies signaling molecule.",
+      "journal": "Free radical biology & medicine",
+      "pub_date": "2026-12-07",
+      "category": "non_medical",
+      "confidence": 0.6,
+      "reason": "H2O2跨物种信号综述，侧重生态与农业，仅泛泛提及人类健康",
+      "method": "llm",
+      "date": "2027-01-01",
+      "source": "pubmed"
+    },
+    "pmid:43143351": {
+      "uid": "pmid:43143351",
+      "pmid": "43143351",
+      "doi": "10.1016/j.foodres.2026.121177",
+      "title": "Mechanism-informed phage biocontrol of Salmonella Enteritidis in seafood: temperature-dependent infection dynamics and genomic signatures of resistance.",
+      "journal": "Food research international (Ottawa, Ont.)",
+      "pub_date": "2027-01-01",
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "噬菌体生物防治海产品沙门氏菌，属食品安全/水产领域",
+      "method": "llm",
+      "date": "2027-01-01",
+      "source": "pubmed"
+    },
+    "pmid:43143355": {
+      "uid": "pmid:43143355",
+      "pmid": "43143355",
+      "doi": "10.1016/j.foodres.2026.121186",
+      "title": "Taxonomic and functional overlap between plant-based cheese analogue and dairy cheese microbiomes: An avenue for food innovation?",
+      "journal": "Food research international (Ottawa, Ont.)",
+      "pub_date": "2027-01-01",
+      "category": "non_medical",
+      "confidence": 0.85,
+      "reason": "植物基奶酪与乳酪微生物组比较，属食品发酵研究，未提出新方法。",
+      "method": "llm",
+      "date": "2027-01-01",
+      "source": "pubmed"
+    },
+    "pmid:43160957": {
+      "uid": "pmid:43160957",
+      "pmid": "43160957",
+      "doi": "10.1016/j.foodres.2026.121243",
+      "title": "Microbiome and resistome distribution on meat production: an integrated analysis of publicly available metagenomes.",
+      "journal": "Food research international (Ottawa, Ont.)",
+      "pub_date": "2027-01-01",
+      "category": "non_medical",
+      "confidence": 0.8,
+      "reason": "肉类生产链微生物组与耐药组整合分析，属食品/畜牧环境，非新方法。",
+      "method": "llm",
+      "date": "2027-01-01",
       "source": "pubmed"
     }
   }
